@@ -1,0 +1,5920 @@
+{
+  "generated_at_ist": "2026-12-07 20:15:59 IST",
+  "schedule_windows_ist": [
+    "08:15",
+    "08:45",
+    "10:15",
+    "12:15",
+    "14:15"
+  ],
+  "horizons_supported": [
+    "1W",
+    "1M",
+    "3M",
+    "6M"
+  ],
+  "historical_events_indexed": 39,
+  "tracked_stocks_count": 42,
+  "top_20_profitable": [
+    {
+      "symbol": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "Financial Services",
+      "cohort": "HIGH_CAGR_WINNER",
+      "ltp": 4072.0,
+      "day_change_pct": -0.98,
+      "ret_1m_pct": 14.87,
+      "vol_ratio": 0.81,
+      "event_score": 0.54,
+      "profit_score": 6.81,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.48,
+          "target_price": 4172.99,
+          "downside_risk_pct": 37.9,
+          "confidence_pct": 77.2
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 5.52,
+          "target_price": 4296.77,
+          "downside_risk_pct": 36.8,
+          "confidence_pct": 77.9
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 10.69,
+          "target_price": 4507.3,
+          "downside_risk_pct": 35.7,
+          "confidence_pct": 78.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 16.46,
+          "target_price": 4742.25,
+          "downside_risk_pct": 34.9,
+          "confidence_pct": 79.2
+        }
+      },
+      "matched_analogs": [
+        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 operating income ₹799.66 Cr (+113.7% YoY), PAT ₹454.57 Cr (+130.2% YoY); H1 PAT ₹868.01 Cr",
+        "Bullion & energy derivatives surge; Apr 2026 F&O STT hike (0.05% fut / 0.15% opt) caused ~7% Nov profit-booking"
+      ],
+      "key_historical_events": [
+        "32% 10Y CAGR (71% ROCE)",
+        "Oct 2023 TCS platform migration removed legacy fee drag"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "CUPID",
+      "name": "Cupid",
+      "sector": "Personal Care",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 453.75,
+      "day_change_pct": 3.15,
+      "ret_1m_pct": 32.35,
+      "vol_ratio": 1.31,
+      "event_score": 0.536,
+      "profit_score": 6.79,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.94,
+          "target_price": 467.09,
+          "downside_risk_pct": 27.9,
+          "confidence_pct": 79.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 6.01,
+          "target_price": 481.02,
+          "downside_risk_pct": 28.6,
+          "confidence_pct": 79.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 10.61,
+          "target_price": 501.89,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 78.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 15.31,
+          "target_price": 523.22,
+          "downside_risk_pct": 30.2,
+          "confidence_pct": 78.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+        "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+      ],
+      "key_historical_events": [
+        "152.1x 10Y multiple (65% CAGR)",
+        "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TIPSMUSIC",
+      "name": "Tips Music",
+      "sector": "Media & Entertainment",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 809.2,
+      "day_change_pct": -0.45,
+      "ret_1m_pct": 2.52,
+      "vol_ratio": 0.9,
+      "event_score": 0.388,
+      "profit_score": 5.65,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.66,
+          "target_price": 822.63,
+          "downside_risk_pct": 38.8,
+          "confidence_pct": 72.9
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.21,
+          "target_price": 843.27,
+          "downside_risk_pct": 36.1,
+          "confidence_pct": 74.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 9.2,
+          "target_price": 883.65,
+          "downside_risk_pct": 33.2,
+          "confidence_pct": 76.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 15.13,
+          "target_price": 931.63,
+          "downside_risk_pct": 31.2,
+          "confidence_pct": 78.0
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+        "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+      ],
+      "key_historical_events": [
+        "139.8x 10Y multiple (64% CAGR)",
+        "Pure-play music IP after 2022 film demerger"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "SHILCHAR",
+      "name": "Shilchar Technologies",
+      "sector": "Heavy Electrical Equipment",
+      "cohort": "HIGH_CAGR_WINNER",
+      "ltp": 3259.0,
+      "day_change_pct": 0.0,
+      "ret_1m_pct": 8.92,
+      "vol_ratio": 1.0,
+      "event_score": 0.309,
+      "profit_score": 5.32,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.87,
+          "target_price": 3319.94,
+          "downside_risk_pct": 37.1,
+          "confidence_pct": 68.0
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.49,
+          "target_price": 3405.33,
+          "downside_risk_pct": 35.1,
+          "confidence_pct": 69.3
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 9.34,
+          "target_price": 3563.39,
+          "downside_risk_pct": 32.9,
+          "confidence_pct": 70.8
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 14.93,
+          "target_price": 3745.57,
+          "downside_risk_pct": 31.4,
+          "confidence_pct": 71.8
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹184.6 Cr (+38.2% YoY), PAT ₹44.8 Cr (+41.5% YoY)",
+        ">30% operating margins on export solar/inverter transformer demand"
+      ],
+      "key_historical_events": [
+        "36% 10Y CAGR (51% ROCE)",
+        "7,500 MVA capacity & 1:1 bonus"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "GVT&D",
+      "name": "GE Vernova T&D India",
+      "sector": "Heavy Electrical Equipment",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 4145.0,
+      "day_change_pct": -2.88,
+      "ret_1m_pct": 0.95,
+      "vol_ratio": 0.9,
+      "event_score": 0.335,
+      "profit_score": 4.87,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.19,
+          "target_price": 4194.33,
+          "downside_risk_pct": 42.6,
+          "confidence_pct": 70.4
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.41,
+          "target_price": 4286.34,
+          "downside_risk_pct": 39.2,
+          "confidence_pct": 72.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 8.12,
+          "target_price": 4481.57,
+          "downside_risk_pct": 35.4,
+          "confidence_pct": 75.1
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 13.93,
+          "target_price": 4722.4,
+          "downside_risk_pct": 32.8,
+          "confidence_pct": 76.9
+        }
+      },
+      "matched_analogs": [
+        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+        "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
+        "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
+      ],
+      "key_historical_events": [
+        "30% 10Y CAGR (77% ROCE)",
+        "Net-cash status & 765-kV/HVDC grid boom"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TILAKNAGAR",
+      "name": "Tilaknagar Industries",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 570.85,
+      "day_change_pct": 4.0,
+      "ret_1m_pct": 17.79,
+      "vol_ratio": 1.76,
+      "event_score": 0.214,
+      "profit_score": 4.76,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.18,
+          "target_price": 583.29,
+          "downside_risk_pct": 36.8,
+          "confidence_pct": 75.6
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.45,
+          "target_price": 596.25,
+          "downside_risk_pct": 37.3,
+          "confidence_pct": 75.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 7.84,
+          "target_price": 615.6,
+          "downside_risk_pct": 38.1,
+          "confidence_pct": 74.8
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 11.22,
+          "target_price": 634.9,
+          "downside_risk_pct": 38.7,
+          "confidence_pct": 74.4
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹418.2 Cr (+11.5% YoY), EBITDA margin 17.8%, PAT ₹61.4 Cr (+19.2% YoY)",
+        "Net-cash balance sheet & super-premium brandy/whisky rollouts in South India"
+      ],
+      "key_historical_events": [
+        "36.6x 10Y multiple (43% CAGR)",
+        "Debt-free turnaround on Mansion House Brandy"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT Services",
+      "cohort": "LAGGARD_10Y_LOW",
+      "ltp": 2664.6,
+      "day_change_pct": 4.66,
+      "ret_1m_pct": 7.64,
+      "vol_ratio": 1.87,
+      "event_score": -0.03,
+      "profit_score": 4.63,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.68,
+          "target_price": 2709.37,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 72.9
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.86,
+          "target_price": 2767.45,
+          "downside_risk_pct": 38.2,
+          "confidence_pct": 73.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 7.73,
+          "target_price": 2870.57,
+          "downside_risk_pct": 36.9,
+          "confidence_pct": 74.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 11.97,
+          "target_price": 2983.55,
+          "downside_risk_pct": 36.2,
+          "confidence_pct": 75.1
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+        "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+      ],
+      "key_historical_events": [
+        "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "PTCIL",
+      "name": "PTC Industries",
+      "sector": "Castings & Forgings",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 26610.0,
+      "day_change_pct": -3.67,
+      "ret_1m_pct": 7.54,
+      "vol_ratio": 1.25,
+      "event_score": 0.531,
+      "profit_score": 4.09,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.56,
+          "target_price": 27025.12,
+          "downside_risk_pct": 38.9,
+          "confidence_pct": 72.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.5,
+          "target_price": 27541.35,
+          "downside_risk_pct": 38.1,
+          "confidence_pct": 72.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.89,
+          "target_price": 28443.43,
+          "downside_risk_pct": 37.2,
+          "confidence_pct": 73.4
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 10.75,
+          "target_price": 29470.57,
+          "downside_risk_pct": 36.5,
+          "confidence_pct": 73.9
+        }
+      },
+      "matched_analogs": [
+        "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+        "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr",
+        "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"
+      ],
+      "key_historical_events": [
+        "277.7x 10Y multiple (76% CAGR)",
+        "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "BBOX",
+      "name": "Black Box",
+      "sector": "IT-Enabled Services",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 1046.65,
+      "day_change_pct": 15.02,
+      "ret_1m_pct": 28.46,
+      "vol_ratio": 9.68,
+      "event_score": 0.067,
+      "profit_score": 3.76,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.81,
+          "target_price": 1065.59,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 73.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.66,
+          "target_price": 1084.96,
+          "downside_risk_pct": 38.2,
+          "confidence_pct": 73.3
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.37,
+          "target_price": 1113.32,
+          "downside_risk_pct": 39.0,
+          "confidence_pct": 72.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.98,
+          "target_price": 1140.64,
+          "downside_risk_pct": 39.7,
+          "confidence_pct": 72.3
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,612 Cr (+4.1% YoY), EBITDA margin 9.3% (+110 bps YoY), PAT ₹58.6 Cr (+29.4% YoY)",
+        "AI data-center networking & digital workplace deals in US/India"
+      ],
+      "key_historical_events": [
+        "49.5x 10Y multiple (48% CAGR)",
+        "Margin expansion via legacy contract pruning"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "PGEL",
+      "name": "PG Electroplast",
+      "sector": "Consumer Electronics",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 563.7,
+      "day_change_pct": -0.83,
+      "ret_1m_pct": -0.05,
+      "vol_ratio": 0.45,
+      "event_score": 0.506,
+      "profit_score": 3.75,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.39,
+          "target_price": 571.54,
+          "downside_risk_pct": 41.7,
+          "confidence_pct": 71.4
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.18,
+          "target_price": 581.63,
+          "downside_risk_pct": 40.8,
+          "confidence_pct": 72.0
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.37,
+          "target_price": 599.61,
+          "downside_risk_pct": 39.7,
+          "confidence_pct": 72.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 10.05,
+          "target_price": 620.35,
+          "downside_risk_pct": 38.9,
+          "confidence_pct": 73.3
+        }
+      },
+      "matched_analogs": [
+        "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+        "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+        "[2025] GST 2.0 Rate Cuts on Durables/Autos"
+      ],
+      "key_2026_events": [
+        "FY26 PAT ₹123.67 Cr (+46%, margin +269 bps to 8.21%); Q2 FY27 rev ₹812.5 Cr (+21% YoY), PAT ₹34.8 Cr (+78.5% YoY)",
+        "Backward integration into AC controllers/heat exchangers & JV TV/WM scaling"
+      ],
+      "key_historical_events": [
+        "39.8x 10Y multiple (45% CAGR)",
+        "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite",
+      "sector": "Commodity Chemicals",
+      "cohort": "HIGH_CAGR_WINNER",
+      "ltp": 1613.6,
+      "day_change_pct": 1.08,
+      "ret_1m_pct": 4.78,
+      "vol_ratio": 0.95,
+      "event_score": 0.39,
+      "profit_score": 3.63,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.56,
+          "target_price": 1638.77,
+          "downside_risk_pct": 41.0,
+          "confidence_pct": 72.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.33,
+          "target_price": 1667.33,
+          "downside_risk_pct": 40.9,
+          "confidence_pct": 72.4
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.17,
+          "target_price": 1713.16,
+          "downside_risk_pct": 40.8,
+          "confidence_pct": 72.5
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 9.23,
+          "target_price": 1762.54,
+          "downside_risk_pct": 40.7,
+          "confidence_pct": 72.5
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
+        "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
+      ],
+      "key_historical_events": [
+        "31% 10Y CAGR",
+        "Crude/feedstock swings & phenolics expansion"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "WELCORP",
+      "name": "Welspun Corp",
+      "sector": "Iron & Steel Products",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 2391.4,
+      "day_change_pct": 2.42,
+      "ret_1m_pct": 8.6,
+      "vol_ratio": 0.52,
+      "event_score": 0.237,
+      "profit_score": 3.6,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.54,
+          "target_price": 2428.23,
+          "downside_risk_pct": 40.5,
+          "confidence_pct": 72.2
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.29,
+          "target_price": 2470.08,
+          "downside_risk_pct": 40.3,
+          "confidence_pct": 72.3
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.14,
+          "target_price": 2538.23,
+          "downside_risk_pct": 40.2,
+          "confidence_pct": 72.4
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 9.16,
+          "target_price": 2610.45,
+          "downside_risk_pct": 40.1,
+          "confidence_pct": 72.5
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
+        "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
+      ],
+      "key_historical_events": [
+        "29.3x 10Y multiple (40% CAGR)",
+        "Pipeline order book & Sintex expansion"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys",
+      "sector": "IT Services",
+      "cohort": "LAGGARD_10Y_LOW",
+      "ltp": 1221.9,
+      "day_change_pct": 4.32,
+      "ret_1m_pct": 5.87,
+      "vol_ratio": 1.53,
+      "event_score": -0.04,
+      "profit_score": 3.41,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.35,
+          "target_price": 1238.4,
+          "downside_risk_pct": 42.0,
+          "confidence_pct": 71.2
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.02,
+          "target_price": 1258.8,
+          "downside_risk_pct": 41.4,
+          "confidence_pct": 71.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.88,
+          "target_price": 1293.75,
+          "downside_risk_pct": 40.7,
+          "confidence_pct": 72.1
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.93,
+          "target_price": 1331.02,
+          "downside_risk_pct": 40.4,
+          "confidence_pct": 72.2
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹49,244 Cr (+10.7% YoY, $5,145M), OPM 21.0%, PAT ₹7,823 Cr (+6.2% YoY)",
+        "₹26/sh interim dividend (23 Oct 2026); -7.31% 5Y CAGR on muted US discretionary tech spend"
+      ],
+      "key_historical_events": [
+        "2017 leadership transition; 2024-25 US tech spend & tariff caution"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "LLOYDSME",
+      "name": "Lloyds Metals and Energy",
+      "sector": "Mining (Industrial Minerals)",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 1512.8,
+      "day_change_pct": -0.06,
+      "ret_1m_pct": -16.28,
+      "vol_ratio": 1.22,
+      "event_score": 0.458,
+      "profit_score": 3.38,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.63,
+          "target_price": 1522.33,
+          "downside_risk_pct": 48.4,
+          "confidence_pct": 67.4
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.21,
+          "target_price": 1546.23,
+          "downside_risk_pct": 45.1,
+          "confidence_pct": 69.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.88,
+          "target_price": 1601.75,
+          "downside_risk_pct": 41.4,
+          "confidence_pct": 72.1
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 10.66,
+          "target_price": 1674.06,
+          "downside_risk_pct": 38.7,
+          "confidence_pct": 73.8
+        }
+      },
+      "matched_analogs": [
+        "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 total income ₹5,712.06 Cr (+54.1% YoY, -23.7% QoQ), PAT ₹1,023.24 Cr (+80.3% YoY)",
+        "Record H1 FY27 rev ₹13,194.8 Cr & PAT ₹2,757.1 Cr; Surjagarh mining & pellet ramp-up"
+      ],
+      "key_historical_events": [
+        "96.7x 10Y multiple (58% CAGR)",
+        "Surjagarh expansion & net-debt-free turnaround"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "PGIL",
+      "name": "Pearl Global Industries",
+      "sector": "Garments & Apparel",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 1545.0,
+      "day_change_pct": 2.36,
+      "ret_1m_pct": 15.41,
+      "vol_ratio": 0.55,
+      "event_score": 0.09,
+      "profit_score": 3.34,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.52,
+          "target_price": 1568.48,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 72.1
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.17,
+          "target_price": 1593.98,
+          "downside_risk_pct": 41.5,
+          "confidence_pct": 72.0
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.74,
+          "target_price": 1633.68,
+          "downside_risk_pct": 41.7,
+          "confidence_pct": 71.9
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.33,
+          "target_price": 1673.7,
+          "downside_risk_pct": 42.0,
+          "confidence_pct": 71.7
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,346 Cr (+11.8% YoY), EBITDA margin 9.0%, PAT ₹64.2 Cr (+15.6% YoY)",
+        "China+1 & Bangladesh vendor consolidation across India, Vietnam, Indonesia, Guatemala"
+      ],
+      "key_historical_events": [
+        "37.7x 10Y multiple (44% CAGR)",
+        "Multi-country apparel manufacturing footprint"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "KEI",
+      "name": "KEI Industries",
+      "sector": "Cables",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 3716.6,
+      "day_change_pct": 0.86,
+      "ret_1m_pct": -7.15,
+      "vol_ratio": 1.2,
+      "event_score": 0.354,
+      "profit_score": 3.29,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.95,
+          "target_price": 3751.91,
+          "downside_risk_pct": 44.5,
+          "confidence_pct": 69.1
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.52,
+          "target_price": 3810.26,
+          "downside_risk_pct": 42.6,
+          "confidence_pct": 70.4
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.71,
+          "target_price": 3928.82,
+          "downside_risk_pct": 40.4,
+          "confidence_pct": 71.8
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 9.59,
+          "target_price": 4073.02,
+          "downside_risk_pct": 38.8,
+          "confidence_pct": 72.9
+        }
+      },
+      "matched_analogs": [
+        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+        "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+      ],
+      "key_2026_events": [
+        "FY26 rev ₹11,906.32 Cr (+21.4%), PAT ₹918.43 Cr (+31.9%); Q2 FY27 rev ₹2,742 Cr (+20.3% YoY), PAT ₹194.2 Cr (+25.4% YoY)",
+        "EHV/HT/LT cable & solar demand + Sanand greenfield ramp-up"
+      ],
+      "key_historical_events": [
+        "32.3x 10Y multiple (42% CAGR)",
+        "₹2,000 Cr QIP & >₹1,600 Cr net cash"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power",
+      "sector": "Power",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 197.76,
+      "day_change_pct": 0.39,
+      "ret_1m_pct": -4.0,
+      "vol_ratio": 0.51,
+      "event_score": 0.303,
+      "profit_score": 3.25,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.97,
+          "target_price": 199.68,
+          "downside_risk_pct": 45.8,
+          "confidence_pct": 69.2
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.53,
+          "target_price": 202.76,
+          "downside_risk_pct": 43.9,
+          "confidence_pct": 70.4
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.65,
+          "target_price": 208.93,
+          "downside_risk_pct": 41.9,
+          "confidence_pct": 71.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 9.42,
+          "target_price": 216.39,
+          "downside_risk_pct": 40.5,
+          "confidence_pct": 72.7
+        }
+      },
+      "matched_analogs": [
+        "[2024] Lok Sabha Election Verdict Volatility",
+        "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
+      ],
+      "key_2026_events": [
+        "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+        "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+      ],
+      "key_historical_events": [
+        "41.4x 10Y multiple (45% CAGR)",
+        "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "GRAVITA",
+      "name": "Gravita India",
+      "sector": "Metals & Mining",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 1449.2,
+      "day_change_pct": -2.19,
+      "ret_1m_pct": -3.17,
+      "vol_ratio": 0.92,
+      "event_score": 0.358,
+      "profit_score": 3.21,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.84,
+          "target_price": 1461.37,
+          "downside_risk_pct": 46.1,
+          "confidence_pct": 68.5
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.37,
+          "target_price": 1483.55,
+          "downside_risk_pct": 43.8,
+          "confidence_pct": 70.0
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.59,
+          "target_price": 1530.21,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 71.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 9.59,
+          "target_price": 1588.18,
+          "downside_risk_pct": 39.5,
+          "confidence_pct": 72.9
+        }
+      },
+      "matched_analogs": [
+        "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave"
+      ],
+      "key_2026_events": [
+        "FY26 rev ₹4,342.20 Cr (+9.1%), PAT ₹378.33 Cr (+20.9%); Q2 FY27 rev ₹1,184 Cr (+14.2% YoY), PAT ₹89.4 Cr (+24.1% YoY)",
+        "5th straight year of FY26 net-margin expansion (8.71%); new Li-ion/rubber recycling lines"
+      ],
+      "key_historical_events": [
+        "39.8x 10Y multiple (45% CAGR)",
+        "Net-debt-free & 700,000+ MTPA global recycling roadmap"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 4652.0,
+      "day_change_pct": 1.14,
+      "ret_1m_pct": 2.0,
+      "vol_ratio": 0.71,
+      "event_score": 0.282,
+      "profit_score": 3.2,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.22,
+          "target_price": 4708.75,
+          "downside_risk_pct": 44.4,
+          "confidence_pct": 70.5
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.78,
+          "target_price": 4781.33,
+          "downside_risk_pct": 43.7,
+          "confidence_pct": 71.0
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.53,
+          "target_price": 4909.26,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 71.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.64,
+          "target_price": 5053.93,
+          "downside_risk_pct": 42.2,
+          "confidence_pct": 72.0
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+      ],
+      "key_historical_events": [
+        "37.1x 10Y multiple (44% CAGR)",
+        "Sitapur grain distillery & luxury spirits premiumization"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TATAELXSI",
+      "name": "Tata Elxsi",
+      "sector": "IT Services",
+      "cohort": "LAGGARD_10Y_LOW",
+      "ltp": 4071.0,
+      "day_change_pct": 6.85,
+      "ret_1m_pct": 4.66,
+      "vol_ratio": 14.6,
+      "event_score": -0.101,
+      "profit_score": 2.9,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.37,
+          "target_price": 4126.77,
+          "downside_risk_pct": 41.8,
+          "confidence_pct": 71.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.84,
+          "target_price": 4186.62,
+          "downside_risk_pct": 42.1,
+          "confidence_pct": 71.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.07,
+          "target_price": 4277.4,
+          "downside_risk_pct": 42.4,
+          "confidence_pct": 70.9
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 7.21,
+          "target_price": 4364.52,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 70.7
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+      ],
+      "key_2026_events": [
+        "FY26 operating rev ₹3,757.4 Cr, PBT margin 23.4%; Q2 FY27 operating rev ₹993.8 Cr (+4.2% QoQ)",
+        "Global auto R&D headwinds (-8.37% 5Y CAGR), but Q2 returned to +4.2% QoQ growth on GenAI & SDV wins"
+      ],
+      "key_historical_events": [
+        "Multiple compression from >75x P/E on auto ER&D slowdown"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    }
+  ],
+  "top_20_by_horizon": {
+    "1W": [
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 453.75,
+        "day_change_pct": 3.15,
+        "ret_1m_pct": 32.35,
+        "vol_ratio": 1.31,
+        "event_score": 0.536,
+        "profit_score": 6.79,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.94,
+            "target_price": 467.09,
+            "downside_risk_pct": 27.9,
+            "confidence_pct": 79.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 6.01,
+            "target_price": 481.02,
+            "downside_risk_pct": 28.6,
+            "confidence_pct": 79.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.61,
+            "target_price": 501.89,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.31,
+            "target_price": 523.22,
+            "downside_risk_pct": 30.2,
+            "confidence_pct": 78.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange",
+        "sector": "Financial Services",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 4072.0,
+        "day_change_pct": -0.98,
+        "ret_1m_pct": 14.87,
+        "vol_ratio": 0.81,
+        "event_score": 0.54,
+        "profit_score": 6.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.48,
+            "target_price": 4172.99,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 77.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 5.52,
+            "target_price": 4296.77,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 77.9
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.69,
+            "target_price": 4507.3,
+            "downside_risk_pct": 35.7,
+            "confidence_pct": 78.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.46,
+            "target_price": 4742.25,
+            "downside_risk_pct": 34.9,
+            "confidence_pct": 79.2
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 operating income ₹799.66 Cr (+113.7% YoY), PAT ₹454.57 Cr (+130.2% YoY); H1 PAT ₹868.01 Cr",
+          "Bullion & energy derivatives surge; Apr 2026 F&O STT hike (0.05% fut / 0.15% opt) caused ~7% Nov profit-booking"
+        ],
+        "key_historical_events": [
+          "32% 10Y CAGR (71% ROCE)",
+          "Oct 2023 TCS platform migration removed legacy fee drag"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TILAKNAGAR",
+        "name": "Tilaknagar Industries",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 570.85,
+        "day_change_pct": 4.0,
+        "ret_1m_pct": 17.79,
+        "vol_ratio": 1.76,
+        "event_score": 0.214,
+        "profit_score": 4.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.18,
+            "target_price": 583.29,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 75.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.45,
+            "target_price": 596.25,
+            "downside_risk_pct": 37.3,
+            "confidence_pct": 75.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.84,
+            "target_price": 615.6,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 74.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.22,
+            "target_price": 634.9,
+            "downside_risk_pct": 38.7,
+            "confidence_pct": 74.4
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹418.2 Cr (+11.5% YoY), EBITDA margin 17.8%, PAT ₹61.4 Cr (+19.2% YoY)",
+          "Net-cash balance sheet & super-premium brandy/whisky rollouts in South India"
+        ],
+        "key_historical_events": [
+          "36.6x 10Y multiple (43% CAGR)",
+          "Debt-free turnaround on Mansion House Brandy"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "SHILCHAR",
+        "name": "Shilchar Technologies",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 3259.0,
+        "day_change_pct": 0.0,
+        "ret_1m_pct": 8.92,
+        "vol_ratio": 1.0,
+        "event_score": 0.309,
+        "profit_score": 5.32,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.87,
+            "target_price": 3319.94,
+            "downside_risk_pct": 37.1,
+            "confidence_pct": 68.0
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.49,
+            "target_price": 3405.33,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 69.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.34,
+            "target_price": 3563.39,
+            "downside_risk_pct": 32.9,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.93,
+            "target_price": 3745.57,
+            "downside_risk_pct": 31.4,
+            "confidence_pct": 71.8
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹184.6 Cr (+38.2% YoY), PAT ₹44.8 Cr (+41.5% YoY)",
+          ">30% operating margins on export solar/inverter transformer demand"
+        ],
+        "key_historical_events": [
+          "36% 10Y CAGR (51% ROCE)",
+          "7,500 MVA capacity & 1:1 bonus"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "BBOX",
+        "name": "Black Box",
+        "sector": "IT-Enabled Services",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1046.65,
+        "day_change_pct": 15.02,
+        "ret_1m_pct": 28.46,
+        "vol_ratio": 9.68,
+        "event_score": 0.067,
+        "profit_score": 3.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.81,
+            "target_price": 1065.59,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 73.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.66,
+            "target_price": 1084.96,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 1113.32,
+            "downside_risk_pct": 39.0,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.98,
+            "target_price": 1140.64,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.3
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,612 Cr (+4.1% YoY), EBITDA margin 9.3% (+110 bps YoY), PAT ₹58.6 Cr (+29.4% YoY)",
+          "AI data-center networking & digital workplace deals in US/India"
+        ],
+        "key_historical_events": [
+          "49.5x 10Y multiple (48% CAGR)",
+          "Margin expansion via legacy contract pruning"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 2664.6,
+        "day_change_pct": 4.66,
+        "ret_1m_pct": 7.64,
+        "vol_ratio": 1.87,
+        "event_score": -0.03,
+        "profit_score": 4.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.68,
+            "target_price": 2709.37,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.86,
+            "target_price": 2767.45,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.73,
+            "target_price": 2870.57,
+            "downside_risk_pct": 36.9,
+            "confidence_pct": 74.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.97,
+            "target_price": 2983.55,
+            "downside_risk_pct": 36.2,
+            "confidence_pct": 75.1
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+          "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+        ],
+        "key_historical_events": [
+          "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TIPSMUSIC",
+        "name": "Tips Music",
+        "sector": "Media & Entertainment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 809.2,
+        "day_change_pct": -0.45,
+        "ret_1m_pct": 2.52,
+        "vol_ratio": 0.9,
+        "event_score": 0.388,
+        "profit_score": 5.65,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.66,
+            "target_price": 822.63,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.21,
+            "target_price": 843.27,
+            "downside_risk_pct": 36.1,
+            "confidence_pct": 74.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.2,
+            "target_price": 883.65,
+            "downside_risk_pct": 33.2,
+            "confidence_pct": 76.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.13,
+            "target_price": 931.63,
+            "downside_risk_pct": 31.2,
+            "confidence_pct": 78.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+        ],
+        "key_historical_events": [
+          "139.8x 10Y multiple (64% CAGR)",
+          "Pure-play music IP after 2022 film demerger"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PTCIL",
+        "name": "PTC Industries",
+        "sector": "Castings & Forgings",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 26610.0,
+        "day_change_pct": -3.67,
+        "ret_1m_pct": 7.54,
+        "vol_ratio": 1.25,
+        "event_score": 0.531,
+        "profit_score": 4.09,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 27025.12,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.5,
+            "target_price": 27541.35,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 72.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.89,
+            "target_price": 28443.43,
+            "downside_risk_pct": 37.2,
+            "confidence_pct": 73.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.75,
+            "target_price": 29470.57,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 73.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr",
+          "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"
+        ],
+        "key_historical_events": [
+          "277.7x 10Y multiple (76% CAGR)",
+          "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "DEEPAKNTR",
+        "name": "Deepak Nitrite",
+        "sector": "Commodity Chemicals",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 1613.6,
+        "day_change_pct": 1.08,
+        "ret_1m_pct": 4.78,
+        "vol_ratio": 0.95,
+        "event_score": 0.39,
+        "profit_score": 3.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 1638.77,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.33,
+            "target_price": 1667.33,
+            "downside_risk_pct": 40.9,
+            "confidence_pct": 72.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.17,
+            "target_price": 1713.16,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.5
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.23,
+            "target_price": 1762.54,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
+          "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
+        ],
+        "key_historical_events": [
+          "31% 10Y CAGR",
+          "Crude/feedstock swings & phenolics expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "WELCORP",
+        "name": "Welspun Corp",
+        "sector": "Iron & Steel Products",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 2391.4,
+        "day_change_pct": 2.42,
+        "ret_1m_pct": 8.6,
+        "vol_ratio": 0.52,
+        "event_score": 0.237,
+        "profit_score": 3.6,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.54,
+            "target_price": 2428.23,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.29,
+            "target_price": 2470.08,
+            "downside_risk_pct": 40.3,
+            "confidence_pct": 72.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.14,
+            "target_price": 2538.23,
+            "downside_risk_pct": 40.2,
+            "confidence_pct": 72.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.16,
+            "target_price": 2610.45,
+            "downside_risk_pct": 40.1,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
+          "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
+        ],
+        "key_historical_events": [
+          "29.3x 10Y multiple (40% CAGR)",
+          "Pipeline order book & Sintex expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGIL",
+        "name": "Pearl Global Industries",
+        "sector": "Garments & Apparel",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1545.0,
+        "day_change_pct": 2.36,
+        "ret_1m_pct": 15.41,
+        "vol_ratio": 0.55,
+        "event_score": 0.09,
+        "profit_score": 3.34,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.52,
+            "target_price": 1568.48,
+            "downside_risk_pct": 41.3,
+            "confidence_pct": 72.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.17,
+            "target_price": 1593.98,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.74,
+            "target_price": 1633.68,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.33,
+            "target_price": 1673.7,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,346 Cr (+11.8% YoY), EBITDA margin 9.0%, PAT ₹64.2 Cr (+15.6% YoY)",
+          "China+1 & Bangladesh vendor consolidation across India, Vietnam, Indonesia, Guatemala"
+        ],
+        "key_historical_events": [
+          "37.7x 10Y multiple (44% CAGR)",
+          "Multi-country apparel manufacturing footprint"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TANFACIND",
+        "name": "Tanfac Industries",
+        "sector": "Commodity Chemicals",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 3649.5,
+        "day_change_pct": 3.59,
+        "ret_1m_pct": 10.32,
+        "vol_ratio": 7.32,
+        "event_score": -0.022,
+        "profit_score": 2.83,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.42,
+            "target_price": 3701.32,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 71.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.85,
+            "target_price": 3753.51,
+            "downside_risk_pct": 42.7,
+            "confidence_pct": 71.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.94,
+            "target_price": 3829.79,
+            "downside_risk_pct": 43.3,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 6.91,
+            "target_price": 3901.68,
+            "downside_risk_pct": 43.9,
+            "confidence_pct": 70.4
+          }
+        },
+        "matched_analogs": [
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 record rev ₹230 Cr (+36.6% YoY), PAT ₹19 Cr (+10.6% YoY); gross margin 32.5% vs 39%",
+          "Solar DHF capacity +25% to 25,000 MTPA; ₹360 Cr HFC-32 plant 90% done; FY27 rev outlook 35-40%"
+        ],
+        "key_historical_events": [
+          "106.9x 10Y multiple (60% CAGR)",
+          "HF doubling to 29,700 MTPA & downstream fluorine capex"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGEL",
+        "name": "PG Electroplast",
+        "sector": "Consumer Electronics",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 563.7,
+        "day_change_pct": -0.83,
+        "ret_1m_pct": -0.05,
+        "vol_ratio": 0.45,
+        "event_score": 0.506,
+        "profit_score": 3.75,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.39,
+            "target_price": 571.54,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.18,
+            "target_price": 581.63,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 599.61,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.05,
+            "target_price": 620.35,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 73.3
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2025] GST 2.0 Rate Cuts on Durables/Autos"
+        ],
+        "key_2026_events": [
+          "FY26 PAT ₹123.67 Cr (+46%, margin +269 bps to 8.21%); Q2 FY27 rev ₹812.5 Cr (+21% YoY), PAT ₹34.8 Cr (+78.5% YoY)",
+          "Backward integration into AC controllers/heat exchangers & JV TV/WM scaling"
+        ],
+        "key_historical_events": [
+          "39.8x 10Y multiple (45% CAGR)",
+          "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 4071.0,
+        "day_change_pct": 6.85,
+        "ret_1m_pct": 4.66,
+        "vol_ratio": 14.6,
+        "event_score": -0.101,
+        "profit_score": 2.9,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.37,
+            "target_price": 4126.77,
+            "downside_risk_pct": 41.8,
+            "confidence_pct": 71.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.84,
+            "target_price": 4186.62,
+            "downside_risk_pct": 42.1,
+            "confidence_pct": 71.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.07,
+            "target_price": 4277.4,
+            "downside_risk_pct": 42.4,
+            "confidence_pct": 70.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.21,
+            "target_price": 4364.52,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 70.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 operating rev ₹3,757.4 Cr, PBT margin 23.4%; Q2 FY27 operating rev ₹993.8 Cr (+4.2% QoQ)",
+          "Global auto R&D headwinds (-8.37% 5Y CAGR), but Q2 returned to +4.2% QoQ growth on GenAI & SDV wins"
+        ],
+        "key_historical_events": [
+          "Multiple compression from >75x P/E on auto ER&D slowdown"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 1221.9,
+        "day_change_pct": 4.32,
+        "ret_1m_pct": 5.87,
+        "vol_ratio": 1.53,
+        "event_score": -0.04,
+        "profit_score": 3.41,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.35,
+            "target_price": 1238.4,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.02,
+            "target_price": 1258.8,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 71.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.88,
+            "target_price": 1293.75,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.93,
+            "target_price": 1331.02,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 72.2
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹49,244 Cr (+10.7% YoY, $5,145M), OPM 21.0%, PAT ₹7,823 Cr (+6.2% YoY)",
+          "₹26/sh interim dividend (23 Oct 2026); -7.31% 5Y CAGR on muted US discretionary tech spend"
+        ],
+        "key_historical_events": [
+          "2017 leadership transition; 2024-25 US tech spend & tariff caution"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "RADICO",
+        "name": "Radico Khaitan",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4652.0,
+        "day_change_pct": 1.14,
+        "ret_1m_pct": 2.0,
+        "vol_ratio": 0.71,
+        "event_score": 0.282,
+        "profit_score": 3.2,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.22,
+            "target_price": 4708.75,
+            "downside_risk_pct": 44.4,
+            "confidence_pct": 70.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.78,
+            "target_price": 4781.33,
+            "downside_risk_pct": 43.7,
+            "confidence_pct": 71.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.53,
+            "target_price": 4909.26,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.64,
+            "target_price": 5053.93,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 72.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+          "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+        ],
+        "key_historical_events": [
+          "37.1x 10Y multiple (44% CAGR)",
+          "Sitapur grain distillery & luxury spirits premiumization"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GVT&D",
+        "name": "GE Vernova T&D India",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4145.0,
+        "day_change_pct": -2.88,
+        "ret_1m_pct": 0.95,
+        "vol_ratio": 0.9,
+        "event_score": 0.335,
+        "profit_score": 4.87,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.19,
+            "target_price": 4194.33,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.41,
+            "target_price": 4286.34,
+            "downside_risk_pct": 39.2,
+            "confidence_pct": 72.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 8.12,
+            "target_price": 4481.57,
+            "downside_risk_pct": 35.4,
+            "confidence_pct": 75.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 13.93,
+            "target_price": 4722.4,
+            "downside_risk_pct": 32.8,
+            "confidence_pct": 76.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
+          "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
+        ],
+        "key_historical_events": [
+          "30% 10Y CAGR (77% ROCE)",
+          "Net-cash status & 765-kV/HVDC grid boom"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "OLECTRA",
+        "name": "Olectra Greentech",
+        "sector": "Automobiles",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1032.75,
+        "day_change_pct": 4.62,
+        "ret_1m_pct": -4.33,
+        "vol_ratio": 3.55,
+        "event_score": 0.168,
+        "profit_score": 2.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.06,
+            "target_price": 1043.7,
+            "downside_risk_pct": 45.0,
+            "confidence_pct": 69.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.45,
+            "target_price": 1058.05,
+            "downside_risk_pct": 44.2,
+            "confidence_pct": 70.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.93,
+            "target_price": 1083.66,
+            "downside_risk_pct": 43.4,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.73,
+            "target_price": 1112.58,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹687 Cr (+4.6% YoY, +19.4% QoQ), PAT ₹52.94 Cr (+6.8% YoY, +104% QoQ)",
+          "H1 FY27 rev ₹1,262.5 Cr; 759 e-buses delivered & insulators +37.3% YoY"
+        ],
+        "key_historical_events": [
+          "43.1x 10Y multiple (46% CAGR)",
+          "Seetharampur greenfield EV plant & 10,000+ e-bus order book"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "JSL",
+        "name": "Jindal Stainless",
+        "sector": "Iron & Steel Products",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 708.85,
+        "day_change_pct": -0.08,
+        "ret_1m_pct": 2.58,
+        "vol_ratio": 0.93,
+        "event_score": 0.245,
+        "profit_score": 2.78,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.03,
+            "target_price": 716.15,
+            "downside_risk_pct": 45.3,
+            "confidence_pct": 69.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.4,
+            "target_price": 725.86,
+            "downside_risk_pct": 44.4,
+            "confidence_pct": 70.1
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.89,
+            "target_price": 743.51,
+            "downside_risk_pct": 43.5,
+            "confidence_pct": 70.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.73,
+            "target_price": 763.64,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.1
+          }
+        },
+        "matched_analogs": [
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹10,412 Cr (+6.5% YoY), EBITDA ₹1,284 Cr, PAT ₹642 Cr (+14.8% YoY)",
+          "Domestic infra & railway stainless demand; Rabirun/Chromeni integration"
+        ],
+        "key_historical_events": [
+          "34% 10Y CAGR",
+          "Jajpur 3 MTPA melt capacity & deleveraging"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "ADANIPOWER",
+        "name": "Adani Power",
+        "sector": "Power",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 197.76,
+        "day_change_pct": 0.39,
+        "ret_1m_pct": -4.0,
+        "vol_ratio": 0.51,
+        "event_score": 0.303,
+        "profit_score": 3.25,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.97,
+            "target_price": 199.68,
+            "downside_risk_pct": 45.8,
+            "confidence_pct": 69.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.53,
+            "target_price": 202.76,
+            "downside_risk_pct": 43.9,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.65,
+            "target_price": 208.93,
+            "downside_risk_pct": 41.9,
+            "confidence_pct": 71.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.42,
+            "target_price": 216.39,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.7
+          }
+        },
+        "matched_analogs": [
+          "[2024] Lok Sabha Election Verdict Volatility",
+          "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+          "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+        ],
+        "key_historical_events": [
+          "41.4x 10Y multiple (45% CAGR)",
+          "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      }
+    ],
+    "1M": [
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 453.75,
+        "day_change_pct": 3.15,
+        "ret_1m_pct": 32.35,
+        "vol_ratio": 1.31,
+        "event_score": 0.536,
+        "profit_score": 6.79,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.94,
+            "target_price": 467.09,
+            "downside_risk_pct": 27.9,
+            "confidence_pct": 79.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 6.01,
+            "target_price": 481.02,
+            "downside_risk_pct": 28.6,
+            "confidence_pct": 79.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.61,
+            "target_price": 501.89,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.31,
+            "target_price": 523.22,
+            "downside_risk_pct": 30.2,
+            "confidence_pct": 78.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange",
+        "sector": "Financial Services",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 4072.0,
+        "day_change_pct": -0.98,
+        "ret_1m_pct": 14.87,
+        "vol_ratio": 0.81,
+        "event_score": 0.54,
+        "profit_score": 6.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.48,
+            "target_price": 4172.99,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 77.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 5.52,
+            "target_price": 4296.77,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 77.9
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.69,
+            "target_price": 4507.3,
+            "downside_risk_pct": 35.7,
+            "confidence_pct": 78.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.46,
+            "target_price": 4742.25,
+            "downside_risk_pct": 34.9,
+            "confidence_pct": 79.2
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 operating income ₹799.66 Cr (+113.7% YoY), PAT ₹454.57 Cr (+130.2% YoY); H1 PAT ₹868.01 Cr",
+          "Bullion & energy derivatives surge; Apr 2026 F&O STT hike (0.05% fut / 0.15% opt) caused ~7% Nov profit-booking"
+        ],
+        "key_historical_events": [
+          "32% 10Y CAGR (71% ROCE)",
+          "Oct 2023 TCS platform migration removed legacy fee drag"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "SHILCHAR",
+        "name": "Shilchar Technologies",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 3259.0,
+        "day_change_pct": 0.0,
+        "ret_1m_pct": 8.92,
+        "vol_ratio": 1.0,
+        "event_score": 0.309,
+        "profit_score": 5.32,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.87,
+            "target_price": 3319.94,
+            "downside_risk_pct": 37.1,
+            "confidence_pct": 68.0
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.49,
+            "target_price": 3405.33,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 69.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.34,
+            "target_price": 3563.39,
+            "downside_risk_pct": 32.9,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.93,
+            "target_price": 3745.57,
+            "downside_risk_pct": 31.4,
+            "confidence_pct": 71.8
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹184.6 Cr (+38.2% YoY), PAT ₹44.8 Cr (+41.5% YoY)",
+          ">30% operating margins on export solar/inverter transformer demand"
+        ],
+        "key_historical_events": [
+          "36% 10Y CAGR (51% ROCE)",
+          "7,500 MVA capacity & 1:1 bonus"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TILAKNAGAR",
+        "name": "Tilaknagar Industries",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 570.85,
+        "day_change_pct": 4.0,
+        "ret_1m_pct": 17.79,
+        "vol_ratio": 1.76,
+        "event_score": 0.214,
+        "profit_score": 4.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.18,
+            "target_price": 583.29,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 75.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.45,
+            "target_price": 596.25,
+            "downside_risk_pct": 37.3,
+            "confidence_pct": 75.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.84,
+            "target_price": 615.6,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 74.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.22,
+            "target_price": 634.9,
+            "downside_risk_pct": 38.7,
+            "confidence_pct": 74.4
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹418.2 Cr (+11.5% YoY), EBITDA margin 17.8%, PAT ₹61.4 Cr (+19.2% YoY)",
+          "Net-cash balance sheet & super-premium brandy/whisky rollouts in South India"
+        ],
+        "key_historical_events": [
+          "36.6x 10Y multiple (43% CAGR)",
+          "Debt-free turnaround on Mansion House Brandy"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TIPSMUSIC",
+        "name": "Tips Music",
+        "sector": "Media & Entertainment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 809.2,
+        "day_change_pct": -0.45,
+        "ret_1m_pct": 2.52,
+        "vol_ratio": 0.9,
+        "event_score": 0.388,
+        "profit_score": 5.65,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.66,
+            "target_price": 822.63,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.21,
+            "target_price": 843.27,
+            "downside_risk_pct": 36.1,
+            "confidence_pct": 74.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.2,
+            "target_price": 883.65,
+            "downside_risk_pct": 33.2,
+            "confidence_pct": 76.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.13,
+            "target_price": 931.63,
+            "downside_risk_pct": 31.2,
+            "confidence_pct": 78.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+        ],
+        "key_historical_events": [
+          "139.8x 10Y multiple (64% CAGR)",
+          "Pure-play music IP after 2022 film demerger"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 2664.6,
+        "day_change_pct": 4.66,
+        "ret_1m_pct": 7.64,
+        "vol_ratio": 1.87,
+        "event_score": -0.03,
+        "profit_score": 4.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.68,
+            "target_price": 2709.37,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.86,
+            "target_price": 2767.45,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.73,
+            "target_price": 2870.57,
+            "downside_risk_pct": 36.9,
+            "confidence_pct": 74.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.97,
+            "target_price": 2983.55,
+            "downside_risk_pct": 36.2,
+            "confidence_pct": 75.1
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+          "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+        ],
+        "key_historical_events": [
+          "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "BBOX",
+        "name": "Black Box",
+        "sector": "IT-Enabled Services",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1046.65,
+        "day_change_pct": 15.02,
+        "ret_1m_pct": 28.46,
+        "vol_ratio": 9.68,
+        "event_score": 0.067,
+        "profit_score": 3.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.81,
+            "target_price": 1065.59,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 73.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.66,
+            "target_price": 1084.96,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 1113.32,
+            "downside_risk_pct": 39.0,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.98,
+            "target_price": 1140.64,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.3
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,612 Cr (+4.1% YoY), EBITDA margin 9.3% (+110 bps YoY), PAT ₹58.6 Cr (+29.4% YoY)",
+          "AI data-center networking & digital workplace deals in US/India"
+        ],
+        "key_historical_events": [
+          "49.5x 10Y multiple (48% CAGR)",
+          "Margin expansion via legacy contract pruning"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PTCIL",
+        "name": "PTC Industries",
+        "sector": "Castings & Forgings",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 26610.0,
+        "day_change_pct": -3.67,
+        "ret_1m_pct": 7.54,
+        "vol_ratio": 1.25,
+        "event_score": 0.531,
+        "profit_score": 4.09,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 27025.12,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.5,
+            "target_price": 27541.35,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 72.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.89,
+            "target_price": 28443.43,
+            "downside_risk_pct": 37.2,
+            "confidence_pct": 73.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.75,
+            "target_price": 29470.57,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 73.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr",
+          "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"
+        ],
+        "key_historical_events": [
+          "277.7x 10Y multiple (76% CAGR)",
+          "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GVT&D",
+        "name": "GE Vernova T&D India",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4145.0,
+        "day_change_pct": -2.88,
+        "ret_1m_pct": 0.95,
+        "vol_ratio": 0.9,
+        "event_score": 0.335,
+        "profit_score": 4.87,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.19,
+            "target_price": 4194.33,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.41,
+            "target_price": 4286.34,
+            "downside_risk_pct": 39.2,
+            "confidence_pct": 72.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 8.12,
+            "target_price": 4481.57,
+            "downside_risk_pct": 35.4,
+            "confidence_pct": 75.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 13.93,
+            "target_price": 4722.4,
+            "downside_risk_pct": 32.8,
+            "confidence_pct": 76.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
+          "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
+        ],
+        "key_historical_events": [
+          "30% 10Y CAGR (77% ROCE)",
+          "Net-cash status & 765-kV/HVDC grid boom"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "DEEPAKNTR",
+        "name": "Deepak Nitrite",
+        "sector": "Commodity Chemicals",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 1613.6,
+        "day_change_pct": 1.08,
+        "ret_1m_pct": 4.78,
+        "vol_ratio": 0.95,
+        "event_score": 0.39,
+        "profit_score": 3.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 1638.77,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.33,
+            "target_price": 1667.33,
+            "downside_risk_pct": 40.9,
+            "confidence_pct": 72.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.17,
+            "target_price": 1713.16,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.5
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.23,
+            "target_price": 1762.54,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
+          "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
+        ],
+        "key_historical_events": [
+          "31% 10Y CAGR",
+          "Crude/feedstock swings & phenolics expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "WELCORP",
+        "name": "Welspun Corp",
+        "sector": "Iron & Steel Products",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 2391.4,
+        "day_change_pct": 2.42,
+        "ret_1m_pct": 8.6,
+        "vol_ratio": 0.52,
+        "event_score": 0.237,
+        "profit_score": 3.6,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.54,
+            "target_price": 2428.23,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.29,
+            "target_price": 2470.08,
+            "downside_risk_pct": 40.3,
+            "confidence_pct": 72.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.14,
+            "target_price": 2538.23,
+            "downside_risk_pct": 40.2,
+            "confidence_pct": 72.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.16,
+            "target_price": 2610.45,
+            "downside_risk_pct": 40.1,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
+          "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
+        ],
+        "key_historical_events": [
+          "29.3x 10Y multiple (40% CAGR)",
+          "Pipeline order book & Sintex expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGEL",
+        "name": "PG Electroplast",
+        "sector": "Consumer Electronics",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 563.7,
+        "day_change_pct": -0.83,
+        "ret_1m_pct": -0.05,
+        "vol_ratio": 0.45,
+        "event_score": 0.506,
+        "profit_score": 3.75,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.39,
+            "target_price": 571.54,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.18,
+            "target_price": 581.63,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 599.61,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.05,
+            "target_price": 620.35,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 73.3
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2025] GST 2.0 Rate Cuts on Durables/Autos"
+        ],
+        "key_2026_events": [
+          "FY26 PAT ₹123.67 Cr (+46%, margin +269 bps to 8.21%); Q2 FY27 rev ₹812.5 Cr (+21% YoY), PAT ₹34.8 Cr (+78.5% YoY)",
+          "Backward integration into AC controllers/heat exchangers & JV TV/WM scaling"
+        ],
+        "key_historical_events": [
+          "39.8x 10Y multiple (45% CAGR)",
+          "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGIL",
+        "name": "Pearl Global Industries",
+        "sector": "Garments & Apparel",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1545.0,
+        "day_change_pct": 2.36,
+        "ret_1m_pct": 15.41,
+        "vol_ratio": 0.55,
+        "event_score": 0.09,
+        "profit_score": 3.34,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.52,
+            "target_price": 1568.48,
+            "downside_risk_pct": 41.3,
+            "confidence_pct": 72.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.17,
+            "target_price": 1593.98,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.74,
+            "target_price": 1633.68,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.33,
+            "target_price": 1673.7,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,346 Cr (+11.8% YoY), EBITDA margin 9.0%, PAT ₹64.2 Cr (+15.6% YoY)",
+          "China+1 & Bangladesh vendor consolidation across India, Vietnam, Indonesia, Guatemala"
+        ],
+        "key_historical_events": [
+          "37.7x 10Y multiple (44% CAGR)",
+          "Multi-country apparel manufacturing footprint"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 1221.9,
+        "day_change_pct": 4.32,
+        "ret_1m_pct": 5.87,
+        "vol_ratio": 1.53,
+        "event_score": -0.04,
+        "profit_score": 3.41,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.35,
+            "target_price": 1238.4,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.02,
+            "target_price": 1258.8,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 71.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.88,
+            "target_price": 1293.75,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.93,
+            "target_price": 1331.02,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 72.2
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹49,244 Cr (+10.7% YoY, $5,145M), OPM 21.0%, PAT ₹7,823 Cr (+6.2% YoY)",
+          "₹26/sh interim dividend (23 Oct 2026); -7.31% 5Y CAGR on muted US discretionary tech spend"
+        ],
+        "key_historical_events": [
+          "2017 leadership transition; 2024-25 US tech spend & tariff caution"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TANFACIND",
+        "name": "Tanfac Industries",
+        "sector": "Commodity Chemicals",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 3649.5,
+        "day_change_pct": 3.59,
+        "ret_1m_pct": 10.32,
+        "vol_ratio": 7.32,
+        "event_score": -0.022,
+        "profit_score": 2.83,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.42,
+            "target_price": 3701.32,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 71.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.85,
+            "target_price": 3753.51,
+            "downside_risk_pct": 42.7,
+            "confidence_pct": 71.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.94,
+            "target_price": 3829.79,
+            "downside_risk_pct": 43.3,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 6.91,
+            "target_price": 3901.68,
+            "downside_risk_pct": 43.9,
+            "confidence_pct": 70.4
+          }
+        },
+        "matched_analogs": [
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 record rev ₹230 Cr (+36.6% YoY), PAT ₹19 Cr (+10.6% YoY); gross margin 32.5% vs 39%",
+          "Solar DHF capacity +25% to 25,000 MTPA; ₹360 Cr HFC-32 plant 90% done; FY27 rev outlook 35-40%"
+        ],
+        "key_historical_events": [
+          "106.9x 10Y multiple (60% CAGR)",
+          "HF doubling to 29,700 MTPA & downstream fluorine capex"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 4071.0,
+        "day_change_pct": 6.85,
+        "ret_1m_pct": 4.66,
+        "vol_ratio": 14.6,
+        "event_score": -0.101,
+        "profit_score": 2.9,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.37,
+            "target_price": 4126.77,
+            "downside_risk_pct": 41.8,
+            "confidence_pct": 71.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.84,
+            "target_price": 4186.62,
+            "downside_risk_pct": 42.1,
+            "confidence_pct": 71.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.07,
+            "target_price": 4277.4,
+            "downside_risk_pct": 42.4,
+            "confidence_pct": 70.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.21,
+            "target_price": 4364.52,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 70.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 operating rev ₹3,757.4 Cr, PBT margin 23.4%; Q2 FY27 operating rev ₹993.8 Cr (+4.2% QoQ)",
+          "Global auto R&D headwinds (-8.37% 5Y CAGR), but Q2 returned to +4.2% QoQ growth on GenAI & SDV wins"
+        ],
+        "key_historical_events": [
+          "Multiple compression from >75x P/E on auto ER&D slowdown"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "RADICO",
+        "name": "Radico Khaitan",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4652.0,
+        "day_change_pct": 1.14,
+        "ret_1m_pct": 2.0,
+        "vol_ratio": 0.71,
+        "event_score": 0.282,
+        "profit_score": 3.2,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.22,
+            "target_price": 4708.75,
+            "downside_risk_pct": 44.4,
+            "confidence_pct": 70.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.78,
+            "target_price": 4781.33,
+            "downside_risk_pct": 43.7,
+            "confidence_pct": 71.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.53,
+            "target_price": 4909.26,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.64,
+            "target_price": 5053.93,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 72.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+          "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+        ],
+        "key_historical_events": [
+          "37.1x 10Y multiple (44% CAGR)",
+          "Sitapur grain distillery & luxury spirits premiumization"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "ADANIPOWER",
+        "name": "Adani Power",
+        "sector": "Power",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 197.76,
+        "day_change_pct": 0.39,
+        "ret_1m_pct": -4.0,
+        "vol_ratio": 0.51,
+        "event_score": 0.303,
+        "profit_score": 3.25,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.97,
+            "target_price": 199.68,
+            "downside_risk_pct": 45.8,
+            "confidence_pct": 69.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.53,
+            "target_price": 202.76,
+            "downside_risk_pct": 43.9,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.65,
+            "target_price": 208.93,
+            "downside_risk_pct": 41.9,
+            "confidence_pct": 71.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.42,
+            "target_price": 216.39,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.7
+          }
+        },
+        "matched_analogs": [
+          "[2024] Lok Sabha Election Verdict Volatility",
+          "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+          "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+        ],
+        "key_historical_events": [
+          "41.4x 10Y multiple (45% CAGR)",
+          "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "KEI",
+        "name": "KEI Industries",
+        "sector": "Cables",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 3716.6,
+        "day_change_pct": 0.86,
+        "ret_1m_pct": -7.15,
+        "vol_ratio": 1.2,
+        "event_score": 0.354,
+        "profit_score": 3.29,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.95,
+            "target_price": 3751.91,
+            "downside_risk_pct": 44.5,
+            "confidence_pct": 69.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.52,
+            "target_price": 3810.26,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.71,
+            "target_price": 3928.82,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.59,
+            "target_price": 4073.02,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹11,906.32 Cr (+21.4%), PAT ₹918.43 Cr (+31.9%); Q2 FY27 rev ₹2,742 Cr (+20.3% YoY), PAT ₹194.2 Cr (+25.4% YoY)",
+          "EHV/HT/LT cable & solar demand + Sanand greenfield ramp-up"
+        ],
+        "key_historical_events": [
+          "32.3x 10Y multiple (42% CAGR)",
+          "₹2,000 Cr QIP & >₹1,600 Cr net cash"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "OLECTRA",
+        "name": "Olectra Greentech",
+        "sector": "Automobiles",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1032.75,
+        "day_change_pct": 4.62,
+        "ret_1m_pct": -4.33,
+        "vol_ratio": 3.55,
+        "event_score": 0.168,
+        "profit_score": 2.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.06,
+            "target_price": 1043.7,
+            "downside_risk_pct": 45.0,
+            "confidence_pct": 69.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.45,
+            "target_price": 1058.05,
+            "downside_risk_pct": 44.2,
+            "confidence_pct": 70.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.93,
+            "target_price": 1083.66,
+            "downside_risk_pct": 43.4,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.73,
+            "target_price": 1112.58,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹687 Cr (+4.6% YoY, +19.4% QoQ), PAT ₹52.94 Cr (+6.8% YoY, +104% QoQ)",
+          "H1 FY27 rev ₹1,262.5 Cr; 759 e-buses delivered & insulators +37.3% YoY"
+        ],
+        "key_historical_events": [
+          "43.1x 10Y multiple (46% CAGR)",
+          "Seetharampur greenfield EV plant & 10,000+ e-bus order book"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      }
+    ],
+    "3M": [
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange",
+        "sector": "Financial Services",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 4072.0,
+        "day_change_pct": -0.98,
+        "ret_1m_pct": 14.87,
+        "vol_ratio": 0.81,
+        "event_score": 0.54,
+        "profit_score": 6.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.48,
+            "target_price": 4172.99,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 77.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 5.52,
+            "target_price": 4296.77,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 77.9
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.69,
+            "target_price": 4507.3,
+            "downside_risk_pct": 35.7,
+            "confidence_pct": 78.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.46,
+            "target_price": 4742.25,
+            "downside_risk_pct": 34.9,
+            "confidence_pct": 79.2
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 operating income ₹799.66 Cr (+113.7% YoY), PAT ₹454.57 Cr (+130.2% YoY); H1 PAT ₹868.01 Cr",
+          "Bullion & energy derivatives surge; Apr 2026 F&O STT hike (0.05% fut / 0.15% opt) caused ~7% Nov profit-booking"
+        ],
+        "key_historical_events": [
+          "32% 10Y CAGR (71% ROCE)",
+          "Oct 2023 TCS platform migration removed legacy fee drag"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 453.75,
+        "day_change_pct": 3.15,
+        "ret_1m_pct": 32.35,
+        "vol_ratio": 1.31,
+        "event_score": 0.536,
+        "profit_score": 6.79,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.94,
+            "target_price": 467.09,
+            "downside_risk_pct": 27.9,
+            "confidence_pct": 79.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 6.01,
+            "target_price": 481.02,
+            "downside_risk_pct": 28.6,
+            "confidence_pct": 79.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.61,
+            "target_price": 501.89,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.31,
+            "target_price": 523.22,
+            "downside_risk_pct": 30.2,
+            "confidence_pct": 78.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "SHILCHAR",
+        "name": "Shilchar Technologies",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 3259.0,
+        "day_change_pct": 0.0,
+        "ret_1m_pct": 8.92,
+        "vol_ratio": 1.0,
+        "event_score": 0.309,
+        "profit_score": 5.32,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.87,
+            "target_price": 3319.94,
+            "downside_risk_pct": 37.1,
+            "confidence_pct": 68.0
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.49,
+            "target_price": 3405.33,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 69.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.34,
+            "target_price": 3563.39,
+            "downside_risk_pct": 32.9,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.93,
+            "target_price": 3745.57,
+            "downside_risk_pct": 31.4,
+            "confidence_pct": 71.8
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹184.6 Cr (+38.2% YoY), PAT ₹44.8 Cr (+41.5% YoY)",
+          ">30% operating margins on export solar/inverter transformer demand"
+        ],
+        "key_historical_events": [
+          "36% 10Y CAGR (51% ROCE)",
+          "7,500 MVA capacity & 1:1 bonus"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TIPSMUSIC",
+        "name": "Tips Music",
+        "sector": "Media & Entertainment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 809.2,
+        "day_change_pct": -0.45,
+        "ret_1m_pct": 2.52,
+        "vol_ratio": 0.9,
+        "event_score": 0.388,
+        "profit_score": 5.65,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.66,
+            "target_price": 822.63,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.21,
+            "target_price": 843.27,
+            "downside_risk_pct": 36.1,
+            "confidence_pct": 74.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.2,
+            "target_price": 883.65,
+            "downside_risk_pct": 33.2,
+            "confidence_pct": 76.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.13,
+            "target_price": 931.63,
+            "downside_risk_pct": 31.2,
+            "confidence_pct": 78.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+        ],
+        "key_historical_events": [
+          "139.8x 10Y multiple (64% CAGR)",
+          "Pure-play music IP after 2022 film demerger"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GVT&D",
+        "name": "GE Vernova T&D India",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4145.0,
+        "day_change_pct": -2.88,
+        "ret_1m_pct": 0.95,
+        "vol_ratio": 0.9,
+        "event_score": 0.335,
+        "profit_score": 4.87,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.19,
+            "target_price": 4194.33,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.41,
+            "target_price": 4286.34,
+            "downside_risk_pct": 39.2,
+            "confidence_pct": 72.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 8.12,
+            "target_price": 4481.57,
+            "downside_risk_pct": 35.4,
+            "confidence_pct": 75.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 13.93,
+            "target_price": 4722.4,
+            "downside_risk_pct": 32.8,
+            "confidence_pct": 76.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
+          "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
+        ],
+        "key_historical_events": [
+          "30% 10Y CAGR (77% ROCE)",
+          "Net-cash status & 765-kV/HVDC grid boom"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TILAKNAGAR",
+        "name": "Tilaknagar Industries",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 570.85,
+        "day_change_pct": 4.0,
+        "ret_1m_pct": 17.79,
+        "vol_ratio": 1.76,
+        "event_score": 0.214,
+        "profit_score": 4.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.18,
+            "target_price": 583.29,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 75.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.45,
+            "target_price": 596.25,
+            "downside_risk_pct": 37.3,
+            "confidence_pct": 75.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.84,
+            "target_price": 615.6,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 74.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.22,
+            "target_price": 634.9,
+            "downside_risk_pct": 38.7,
+            "confidence_pct": 74.4
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹418.2 Cr (+11.5% YoY), EBITDA margin 17.8%, PAT ₹61.4 Cr (+19.2% YoY)",
+          "Net-cash balance sheet & super-premium brandy/whisky rollouts in South India"
+        ],
+        "key_historical_events": [
+          "36.6x 10Y multiple (43% CAGR)",
+          "Debt-free turnaround on Mansion House Brandy"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 2664.6,
+        "day_change_pct": 4.66,
+        "ret_1m_pct": 7.64,
+        "vol_ratio": 1.87,
+        "event_score": -0.03,
+        "profit_score": 4.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.68,
+            "target_price": 2709.37,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.86,
+            "target_price": 2767.45,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.73,
+            "target_price": 2870.57,
+            "downside_risk_pct": 36.9,
+            "confidence_pct": 74.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.97,
+            "target_price": 2983.55,
+            "downside_risk_pct": 36.2,
+            "confidence_pct": 75.1
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+          "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+        ],
+        "key_historical_events": [
+          "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PTCIL",
+        "name": "PTC Industries",
+        "sector": "Castings & Forgings",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 26610.0,
+        "day_change_pct": -3.67,
+        "ret_1m_pct": 7.54,
+        "vol_ratio": 1.25,
+        "event_score": 0.531,
+        "profit_score": 4.09,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 27025.12,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.5,
+            "target_price": 27541.35,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 72.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.89,
+            "target_price": 28443.43,
+            "downside_risk_pct": 37.2,
+            "confidence_pct": 73.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.75,
+            "target_price": 29470.57,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 73.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr",
+          "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"
+        ],
+        "key_historical_events": [
+          "277.7x 10Y multiple (76% CAGR)",
+          "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "BBOX",
+        "name": "Black Box",
+        "sector": "IT-Enabled Services",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1046.65,
+        "day_change_pct": 15.02,
+        "ret_1m_pct": 28.46,
+        "vol_ratio": 9.68,
+        "event_score": 0.067,
+        "profit_score": 3.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.81,
+            "target_price": 1065.59,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 73.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.66,
+            "target_price": 1084.96,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 1113.32,
+            "downside_risk_pct": 39.0,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.98,
+            "target_price": 1140.64,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.3
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,612 Cr (+4.1% YoY), EBITDA margin 9.3% (+110 bps YoY), PAT ₹58.6 Cr (+29.4% YoY)",
+          "AI data-center networking & digital workplace deals in US/India"
+        ],
+        "key_historical_events": [
+          "49.5x 10Y multiple (48% CAGR)",
+          "Margin expansion via legacy contract pruning"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGEL",
+        "name": "PG Electroplast",
+        "sector": "Consumer Electronics",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 563.7,
+        "day_change_pct": -0.83,
+        "ret_1m_pct": -0.05,
+        "vol_ratio": 0.45,
+        "event_score": 0.506,
+        "profit_score": 3.75,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.39,
+            "target_price": 571.54,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.18,
+            "target_price": 581.63,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 599.61,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.05,
+            "target_price": 620.35,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 73.3
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2025] GST 2.0 Rate Cuts on Durables/Autos"
+        ],
+        "key_2026_events": [
+          "FY26 PAT ₹123.67 Cr (+46%, margin +269 bps to 8.21%); Q2 FY27 rev ₹812.5 Cr (+21% YoY), PAT ₹34.8 Cr (+78.5% YoY)",
+          "Backward integration into AC controllers/heat exchangers & JV TV/WM scaling"
+        ],
+        "key_historical_events": [
+          "39.8x 10Y multiple (45% CAGR)",
+          "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "DEEPAKNTR",
+        "name": "Deepak Nitrite",
+        "sector": "Commodity Chemicals",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 1613.6,
+        "day_change_pct": 1.08,
+        "ret_1m_pct": 4.78,
+        "vol_ratio": 0.95,
+        "event_score": 0.39,
+        "profit_score": 3.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 1638.77,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.33,
+            "target_price": 1667.33,
+            "downside_risk_pct": 40.9,
+            "confidence_pct": 72.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.17,
+            "target_price": 1713.16,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.5
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.23,
+            "target_price": 1762.54,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
+          "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
+        ],
+        "key_historical_events": [
+          "31% 10Y CAGR",
+          "Crude/feedstock swings & phenolics expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "WELCORP",
+        "name": "Welspun Corp",
+        "sector": "Iron & Steel Products",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 2391.4,
+        "day_change_pct": 2.42,
+        "ret_1m_pct": 8.6,
+        "vol_ratio": 0.52,
+        "event_score": 0.237,
+        "profit_score": 3.6,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.54,
+            "target_price": 2428.23,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.29,
+            "target_price": 2470.08,
+            "downside_risk_pct": 40.3,
+            "confidence_pct": 72.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.14,
+            "target_price": 2538.23,
+            "downside_risk_pct": 40.2,
+            "confidence_pct": 72.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.16,
+            "target_price": 2610.45,
+            "downside_risk_pct": 40.1,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
+          "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
+        ],
+        "key_historical_events": [
+          "29.3x 10Y multiple (40% CAGR)",
+          "Pipeline order book & Sintex expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "LLOYDSME",
+        "name": "Lloyds Metals and Energy",
+        "sector": "Mining (Industrial Minerals)",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1512.8,
+        "day_change_pct": -0.06,
+        "ret_1m_pct": -16.28,
+        "vol_ratio": 1.22,
+        "event_score": 0.458,
+        "profit_score": 3.38,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.63,
+            "target_price": 1522.33,
+            "downside_risk_pct": 48.4,
+            "confidence_pct": 67.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.21,
+            "target_price": 1546.23,
+            "downside_risk_pct": 45.1,
+            "confidence_pct": 69.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.88,
+            "target_price": 1601.75,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 72.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.66,
+            "target_price": 1674.06,
+            "downside_risk_pct": 38.7,
+            "confidence_pct": 73.8
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 total income ₹5,712.06 Cr (+54.1% YoY, -23.7% QoQ), PAT ₹1,023.24 Cr (+80.3% YoY)",
+          "Record H1 FY27 rev ₹13,194.8 Cr & PAT ₹2,757.1 Cr; Surjagarh mining & pellet ramp-up"
+        ],
+        "key_historical_events": [
+          "96.7x 10Y multiple (58% CAGR)",
+          "Surjagarh expansion & net-debt-free turnaround"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 1221.9,
+        "day_change_pct": 4.32,
+        "ret_1m_pct": 5.87,
+        "vol_ratio": 1.53,
+        "event_score": -0.04,
+        "profit_score": 3.41,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.35,
+            "target_price": 1238.4,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.02,
+            "target_price": 1258.8,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 71.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.88,
+            "target_price": 1293.75,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.93,
+            "target_price": 1331.02,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 72.2
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹49,244 Cr (+10.7% YoY, $5,145M), OPM 21.0%, PAT ₹7,823 Cr (+6.2% YoY)",
+          "₹26/sh interim dividend (23 Oct 2026); -7.31% 5Y CAGR on muted US discretionary tech spend"
+        ],
+        "key_historical_events": [
+          "2017 leadership transition; 2024-25 US tech spend & tariff caution"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGIL",
+        "name": "Pearl Global Industries",
+        "sector": "Garments & Apparel",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1545.0,
+        "day_change_pct": 2.36,
+        "ret_1m_pct": 15.41,
+        "vol_ratio": 0.55,
+        "event_score": 0.09,
+        "profit_score": 3.34,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.52,
+            "target_price": 1568.48,
+            "downside_risk_pct": 41.3,
+            "confidence_pct": 72.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.17,
+            "target_price": 1593.98,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.74,
+            "target_price": 1633.68,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.33,
+            "target_price": 1673.7,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,346 Cr (+11.8% YoY), EBITDA margin 9.0%, PAT ₹64.2 Cr (+15.6% YoY)",
+          "China+1 & Bangladesh vendor consolidation across India, Vietnam, Indonesia, Guatemala"
+        ],
+        "key_historical_events": [
+          "37.7x 10Y multiple (44% CAGR)",
+          "Multi-country apparel manufacturing footprint"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "KEI",
+        "name": "KEI Industries",
+        "sector": "Cables",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 3716.6,
+        "day_change_pct": 0.86,
+        "ret_1m_pct": -7.15,
+        "vol_ratio": 1.2,
+        "event_score": 0.354,
+        "profit_score": 3.29,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.95,
+            "target_price": 3751.91,
+            "downside_risk_pct": 44.5,
+            "confidence_pct": 69.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.52,
+            "target_price": 3810.26,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.71,
+            "target_price": 3928.82,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.59,
+            "target_price": 4073.02,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹11,906.32 Cr (+21.4%), PAT ₹918.43 Cr (+31.9%); Q2 FY27 rev ₹2,742 Cr (+20.3% YoY), PAT ₹194.2 Cr (+25.4% YoY)",
+          "EHV/HT/LT cable & solar demand + Sanand greenfield ramp-up"
+        ],
+        "key_historical_events": [
+          "32.3x 10Y multiple (42% CAGR)",
+          "₹2,000 Cr QIP & >₹1,600 Cr net cash"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "ADANIPOWER",
+        "name": "Adani Power",
+        "sector": "Power",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 197.76,
+        "day_change_pct": 0.39,
+        "ret_1m_pct": -4.0,
+        "vol_ratio": 0.51,
+        "event_score": 0.303,
+        "profit_score": 3.25,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.97,
+            "target_price": 199.68,
+            "downside_risk_pct": 45.8,
+            "confidence_pct": 69.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.53,
+            "target_price": 202.76,
+            "downside_risk_pct": 43.9,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.65,
+            "target_price": 208.93,
+            "downside_risk_pct": 41.9,
+            "confidence_pct": 71.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.42,
+            "target_price": 216.39,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.7
+          }
+        },
+        "matched_analogs": [
+          "[2024] Lok Sabha Election Verdict Volatility",
+          "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+          "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+        ],
+        "key_historical_events": [
+          "41.4x 10Y multiple (45% CAGR)",
+          "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GRAVITA",
+        "name": "Gravita India",
+        "sector": "Metals & Mining",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1449.2,
+        "day_change_pct": -2.19,
+        "ret_1m_pct": -3.17,
+        "vol_ratio": 0.92,
+        "event_score": 0.358,
+        "profit_score": 3.21,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.84,
+            "target_price": 1461.37,
+            "downside_risk_pct": 46.1,
+            "confidence_pct": 68.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.37,
+            "target_price": 1483.55,
+            "downside_risk_pct": 43.8,
+            "confidence_pct": 70.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.59,
+            "target_price": 1530.21,
+            "downside_risk_pct": 41.3,
+            "confidence_pct": 71.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.59,
+            "target_price": 1588.18,
+            "downside_risk_pct": 39.5,
+            "confidence_pct": 72.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹4,342.20 Cr (+9.1%), PAT ₹378.33 Cr (+20.9%); Q2 FY27 rev ₹1,184 Cr (+14.2% YoY), PAT ₹89.4 Cr (+24.1% YoY)",
+          "5th straight year of FY26 net-margin expansion (8.71%); new Li-ion/rubber recycling lines"
+        ],
+        "key_historical_events": [
+          "39.8x 10Y multiple (45% CAGR)",
+          "Net-debt-free & 700,000+ MTPA global recycling roadmap"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "RADICO",
+        "name": "Radico Khaitan",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4652.0,
+        "day_change_pct": 1.14,
+        "ret_1m_pct": 2.0,
+        "vol_ratio": 0.71,
+        "event_score": 0.282,
+        "profit_score": 3.2,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.22,
+            "target_price": 4708.75,
+            "downside_risk_pct": 44.4,
+            "confidence_pct": 70.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.78,
+            "target_price": 4781.33,
+            "downside_risk_pct": 43.7,
+            "confidence_pct": 71.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.53,
+            "target_price": 4909.26,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.64,
+            "target_price": 5053.93,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 72.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+          "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+        ],
+        "key_historical_events": [
+          "37.1x 10Y multiple (44% CAGR)",
+          "Sitapur grain distillery & luxury spirits premiumization"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 4071.0,
+        "day_change_pct": 6.85,
+        "ret_1m_pct": 4.66,
+        "vol_ratio": 14.6,
+        "event_score": -0.101,
+        "profit_score": 2.9,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.37,
+            "target_price": 4126.77,
+            "downside_risk_pct": 41.8,
+            "confidence_pct": 71.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.84,
+            "target_price": 4186.62,
+            "downside_risk_pct": 42.1,
+            "confidence_pct": 71.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.07,
+            "target_price": 4277.4,
+            "downside_risk_pct": 42.4,
+            "confidence_pct": 70.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.21,
+            "target_price": 4364.52,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 70.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 operating rev ₹3,757.4 Cr, PBT margin 23.4%; Q2 FY27 operating rev ₹993.8 Cr (+4.2% QoQ)",
+          "Global auto R&D headwinds (-8.37% 5Y CAGR), but Q2 returned to +4.2% QoQ growth on GenAI & SDV wins"
+        ],
+        "key_historical_events": [
+          "Multiple compression from >75x P/E on auto ER&D slowdown"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      }
+    ],
+    "6M": [
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange",
+        "sector": "Financial Services",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 4072.0,
+        "day_change_pct": -0.98,
+        "ret_1m_pct": 14.87,
+        "vol_ratio": 0.81,
+        "event_score": 0.54,
+        "profit_score": 6.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.48,
+            "target_price": 4172.99,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 77.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 5.52,
+            "target_price": 4296.77,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 77.9
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.69,
+            "target_price": 4507.3,
+            "downside_risk_pct": 35.7,
+            "confidence_pct": 78.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.46,
+            "target_price": 4742.25,
+            "downside_risk_pct": 34.9,
+            "confidence_pct": 79.2
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 operating income ₹799.66 Cr (+113.7% YoY), PAT ₹454.57 Cr (+130.2% YoY); H1 PAT ₹868.01 Cr",
+          "Bullion & energy derivatives surge; Apr 2026 F&O STT hike (0.05% fut / 0.15% opt) caused ~7% Nov profit-booking"
+        ],
+        "key_historical_events": [
+          "32% 10Y CAGR (71% ROCE)",
+          "Oct 2023 TCS platform migration removed legacy fee drag"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 453.75,
+        "day_change_pct": 3.15,
+        "ret_1m_pct": 32.35,
+        "vol_ratio": 1.31,
+        "event_score": 0.536,
+        "profit_score": 6.79,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.94,
+            "target_price": 467.09,
+            "downside_risk_pct": 27.9,
+            "confidence_pct": 79.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 6.01,
+            "target_price": 481.02,
+            "downside_risk_pct": 28.6,
+            "confidence_pct": 79.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.61,
+            "target_price": 501.89,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.31,
+            "target_price": 523.22,
+            "downside_risk_pct": 30.2,
+            "confidence_pct": 78.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TIPSMUSIC",
+        "name": "Tips Music",
+        "sector": "Media & Entertainment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 809.2,
+        "day_change_pct": -0.45,
+        "ret_1m_pct": 2.52,
+        "vol_ratio": 0.9,
+        "event_score": 0.388,
+        "profit_score": 5.65,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.66,
+            "target_price": 822.63,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.21,
+            "target_price": 843.27,
+            "downside_risk_pct": 36.1,
+            "confidence_pct": 74.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.2,
+            "target_price": 883.65,
+            "downside_risk_pct": 33.2,
+            "confidence_pct": 76.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 15.13,
+            "target_price": 931.63,
+            "downside_risk_pct": 31.2,
+            "confidence_pct": 78.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+        ],
+        "key_historical_events": [
+          "139.8x 10Y multiple (64% CAGR)",
+          "Pure-play music IP after 2022 film demerger"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "SHILCHAR",
+        "name": "Shilchar Technologies",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 3259.0,
+        "day_change_pct": 0.0,
+        "ret_1m_pct": 8.92,
+        "vol_ratio": 1.0,
+        "event_score": 0.309,
+        "profit_score": 5.32,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.87,
+            "target_price": 3319.94,
+            "downside_risk_pct": 37.1,
+            "confidence_pct": 68.0
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.49,
+            "target_price": 3405.33,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 69.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 9.34,
+            "target_price": 3563.39,
+            "downside_risk_pct": 32.9,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.93,
+            "target_price": 3745.57,
+            "downside_risk_pct": 31.4,
+            "confidence_pct": 71.8
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹184.6 Cr (+38.2% YoY), PAT ₹44.8 Cr (+41.5% YoY)",
+          ">30% operating margins on export solar/inverter transformer demand"
+        ],
+        "key_historical_events": [
+          "36% 10Y CAGR (51% ROCE)",
+          "7,500 MVA capacity & 1:1 bonus"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GVT&D",
+        "name": "GE Vernova T&D India",
+        "sector": "Heavy Electrical Equipment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4145.0,
+        "day_change_pct": -2.88,
+        "ret_1m_pct": 0.95,
+        "vol_ratio": 0.9,
+        "event_score": 0.335,
+        "profit_score": 4.87,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.19,
+            "target_price": 4194.33,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.41,
+            "target_price": 4286.34,
+            "downside_risk_pct": 39.2,
+            "confidence_pct": 72.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 8.12,
+            "target_price": 4481.57,
+            "downside_risk_pct": 35.4,
+            "confidence_pct": 75.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 13.93,
+            "target_price": 4722.4,
+            "downside_risk_pct": 32.8,
+            "confidence_pct": 76.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
+          "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
+        ],
+        "key_historical_events": [
+          "30% 10Y CAGR (77% ROCE)",
+          "Net-cash status & 765-kV/HVDC grid boom"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 2664.6,
+        "day_change_pct": 4.66,
+        "ret_1m_pct": 7.64,
+        "vol_ratio": 1.87,
+        "event_score": -0.03,
+        "profit_score": 4.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.68,
+            "target_price": 2709.37,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.86,
+            "target_price": 2767.45,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.73,
+            "target_price": 2870.57,
+            "downside_risk_pct": 36.9,
+            "confidence_pct": 74.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.97,
+            "target_price": 2983.55,
+            "downside_risk_pct": 36.2,
+            "confidence_pct": 75.1
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+          "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+        ],
+        "key_historical_events": [
+          "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TILAKNAGAR",
+        "name": "Tilaknagar Industries",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 570.85,
+        "day_change_pct": 4.0,
+        "ret_1m_pct": 17.79,
+        "vol_ratio": 1.76,
+        "event_score": 0.214,
+        "profit_score": 4.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.18,
+            "target_price": 583.29,
+            "downside_risk_pct": 36.8,
+            "confidence_pct": 75.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.45,
+            "target_price": 596.25,
+            "downside_risk_pct": 37.3,
+            "confidence_pct": 75.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.84,
+            "target_price": 615.6,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 74.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.22,
+            "target_price": 634.9,
+            "downside_risk_pct": 38.7,
+            "confidence_pct": 74.4
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹418.2 Cr (+11.5% YoY), EBITDA margin 17.8%, PAT ₹61.4 Cr (+19.2% YoY)",
+          "Net-cash balance sheet & super-premium brandy/whisky rollouts in South India"
+        ],
+        "key_historical_events": [
+          "36.6x 10Y multiple (43% CAGR)",
+          "Debt-free turnaround on Mansion House Brandy"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PTCIL",
+        "name": "PTC Industries",
+        "sector": "Castings & Forgings",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 26610.0,
+        "day_change_pct": -3.67,
+        "ret_1m_pct": 7.54,
+        "vol_ratio": 1.25,
+        "event_score": 0.531,
+        "profit_score": 4.09,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 27025.12,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.5,
+            "target_price": 27541.35,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 72.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.89,
+            "target_price": 28443.43,
+            "downside_risk_pct": 37.2,
+            "confidence_pct": 73.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.75,
+            "target_price": 29470.57,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 73.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr",
+          "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"
+        ],
+        "key_historical_events": [
+          "277.7x 10Y multiple (76% CAGR)",
+          "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "LLOYDSME",
+        "name": "Lloyds Metals and Energy",
+        "sector": "Mining (Industrial Minerals)",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1512.8,
+        "day_change_pct": -0.06,
+        "ret_1m_pct": -16.28,
+        "vol_ratio": 1.22,
+        "event_score": 0.458,
+        "profit_score": 3.38,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.63,
+            "target_price": 1522.33,
+            "downside_risk_pct": 48.4,
+            "confidence_pct": 67.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.21,
+            "target_price": 1546.23,
+            "downside_risk_pct": 45.1,
+            "confidence_pct": 69.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.88,
+            "target_price": 1601.75,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 72.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.66,
+            "target_price": 1674.06,
+            "downside_risk_pct": 38.7,
+            "confidence_pct": 73.8
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 total income ₹5,712.06 Cr (+54.1% YoY, -23.7% QoQ), PAT ₹1,023.24 Cr (+80.3% YoY)",
+          "Record H1 FY27 rev ₹13,194.8 Cr & PAT ₹2,757.1 Cr; Surjagarh mining & pellet ramp-up"
+        ],
+        "key_historical_events": [
+          "96.7x 10Y multiple (58% CAGR)",
+          "Surjagarh expansion & net-debt-free turnaround"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGEL",
+        "name": "PG Electroplast",
+        "sector": "Consumer Electronics",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 563.7,
+        "day_change_pct": -0.83,
+        "ret_1m_pct": -0.05,
+        "vol_ratio": 0.45,
+        "event_score": 0.506,
+        "profit_score": 3.75,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.39,
+            "target_price": 571.54,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.4
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.18,
+            "target_price": 581.63,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 599.61,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.05,
+            "target_price": 620.35,
+            "downside_risk_pct": 38.9,
+            "confidence_pct": 73.3
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+          "[2025] GST 2.0 Rate Cuts on Durables/Autos"
+        ],
+        "key_2026_events": [
+          "FY26 PAT ₹123.67 Cr (+46%, margin +269 bps to 8.21%); Q2 FY27 rev ₹812.5 Cr (+21% YoY), PAT ₹34.8 Cr (+78.5% YoY)",
+          "Backward integration into AC controllers/heat exchangers & JV TV/WM scaling"
+        ],
+        "key_historical_events": [
+          "39.8x 10Y multiple (45% CAGR)",
+          "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GRAVITA",
+        "name": "Gravita India",
+        "sector": "Metals & Mining",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1449.2,
+        "day_change_pct": -2.19,
+        "ret_1m_pct": -3.17,
+        "vol_ratio": 0.92,
+        "event_score": 0.358,
+        "profit_score": 3.21,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.84,
+            "target_price": 1461.37,
+            "downside_risk_pct": 46.1,
+            "confidence_pct": 68.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.37,
+            "target_price": 1483.55,
+            "downside_risk_pct": 43.8,
+            "confidence_pct": 70.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.59,
+            "target_price": 1530.21,
+            "downside_risk_pct": 41.3,
+            "confidence_pct": 71.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.59,
+            "target_price": 1588.18,
+            "downside_risk_pct": 39.5,
+            "confidence_pct": 72.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹4,342.20 Cr (+9.1%), PAT ₹378.33 Cr (+20.9%); Q2 FY27 rev ₹1,184 Cr (+14.2% YoY), PAT ₹89.4 Cr (+24.1% YoY)",
+          "5th straight year of FY26 net-margin expansion (8.71%); new Li-ion/rubber recycling lines"
+        ],
+        "key_historical_events": [
+          "39.8x 10Y multiple (45% CAGR)",
+          "Net-debt-free & 700,000+ MTPA global recycling roadmap"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "KEI",
+        "name": "KEI Industries",
+        "sector": "Cables",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 3716.6,
+        "day_change_pct": 0.86,
+        "ret_1m_pct": -7.15,
+        "vol_ratio": 1.2,
+        "event_score": 0.354,
+        "profit_score": 3.29,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.95,
+            "target_price": 3751.91,
+            "downside_risk_pct": 44.5,
+            "confidence_pct": 69.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.52,
+            "target_price": 3810.26,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.71,
+            "target_price": 3928.82,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.59,
+            "target_price": 4073.02,
+            "downside_risk_pct": 38.8,
+            "confidence_pct": 72.9
+          }
+        },
+        "matched_analogs": [
+          "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+          "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+          "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹11,906.32 Cr (+21.4%), PAT ₹918.43 Cr (+31.9%); Q2 FY27 rev ₹2,742 Cr (+20.3% YoY), PAT ₹194.2 Cr (+25.4% YoY)",
+          "EHV/HT/LT cable & solar demand + Sanand greenfield ramp-up"
+        ],
+        "key_historical_events": [
+          "32.3x 10Y multiple (42% CAGR)",
+          "₹2,000 Cr QIP & >₹1,600 Cr net cash"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "ADANIPOWER",
+        "name": "Adani Power",
+        "sector": "Power",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 197.76,
+        "day_change_pct": 0.39,
+        "ret_1m_pct": -4.0,
+        "vol_ratio": 0.51,
+        "event_score": 0.303,
+        "profit_score": 3.25,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.97,
+            "target_price": 199.68,
+            "downside_risk_pct": 45.8,
+            "confidence_pct": 69.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.53,
+            "target_price": 202.76,
+            "downside_risk_pct": 43.9,
+            "confidence_pct": 70.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.65,
+            "target_price": 208.93,
+            "downside_risk_pct": 41.9,
+            "confidence_pct": 71.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.42,
+            "target_price": 216.39,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.7
+          }
+        },
+        "matched_analogs": [
+          "[2024] Lok Sabha Election Verdict Volatility",
+          "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
+        ],
+        "key_2026_events": [
+          "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+          "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+        ],
+        "key_historical_events": [
+          "41.4x 10Y multiple (45% CAGR)",
+          "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "DEEPAKNTR",
+        "name": "Deepak Nitrite",
+        "sector": "Commodity Chemicals",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 1613.6,
+        "day_change_pct": 1.08,
+        "ret_1m_pct": 4.78,
+        "vol_ratio": 0.95,
+        "event_score": 0.39,
+        "profit_score": 3.63,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.56,
+            "target_price": 1638.77,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.33,
+            "target_price": 1667.33,
+            "downside_risk_pct": 40.9,
+            "confidence_pct": 72.4
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.17,
+            "target_price": 1713.16,
+            "downside_risk_pct": 40.8,
+            "confidence_pct": 72.5
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.23,
+            "target_price": 1762.54,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
+          "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
+        ],
+        "key_historical_events": [
+          "31% 10Y CAGR",
+          "Crude/feedstock swings & phenolics expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "WELCORP",
+        "name": "Welspun Corp",
+        "sector": "Iron & Steel Products",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 2391.4,
+        "day_change_pct": 2.42,
+        "ret_1m_pct": 8.6,
+        "vol_ratio": 0.52,
+        "event_score": 0.237,
+        "profit_score": 3.6,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.54,
+            "target_price": 2428.23,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 72.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.29,
+            "target_price": 2470.08,
+            "downside_risk_pct": 40.3,
+            "confidence_pct": 72.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.14,
+            "target_price": 2538.23,
+            "downside_risk_pct": 40.2,
+            "confidence_pct": 72.4
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 9.16,
+            "target_price": 2610.45,
+            "downside_risk_pct": 40.1,
+            "confidence_pct": 72.5
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
+          "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
+        ],
+        "key_historical_events": [
+          "29.3x 10Y multiple (40% CAGR)",
+          "Pipeline order book & Sintex expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "BBOX",
+        "name": "Black Box",
+        "sector": "IT-Enabled Services",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1046.65,
+        "day_change_pct": 15.02,
+        "ret_1m_pct": 28.46,
+        "vol_ratio": 9.68,
+        "event_score": 0.067,
+        "profit_score": 3.76,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.81,
+            "target_price": 1065.59,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 73.7
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.66,
+            "target_price": 1084.96,
+            "downside_risk_pct": 38.2,
+            "confidence_pct": 73.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.37,
+            "target_price": 1113.32,
+            "downside_risk_pct": 39.0,
+            "confidence_pct": 72.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.98,
+            "target_price": 1140.64,
+            "downside_risk_pct": 39.7,
+            "confidence_pct": 72.3
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,612 Cr (+4.1% YoY), EBITDA margin 9.3% (+110 bps YoY), PAT ₹58.6 Cr (+29.4% YoY)",
+          "AI data-center networking & digital workplace deals in US/India"
+        ],
+        "key_historical_events": [
+          "49.5x 10Y multiple (48% CAGR)",
+          "Margin expansion via legacy contract pruning"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "ltp": 1221.9,
+        "day_change_pct": 4.32,
+        "ret_1m_pct": 5.87,
+        "vol_ratio": 1.53,
+        "event_score": -0.04,
+        "profit_score": 3.41,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.35,
+            "target_price": 1238.4,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.02,
+            "target_price": 1258.8,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 71.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.88,
+            "target_price": 1293.75,
+            "downside_risk_pct": 40.7,
+            "confidence_pct": 72.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.93,
+            "target_price": 1331.02,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 72.2
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹49,244 Cr (+10.7% YoY, $5,145M), OPM 21.0%, PAT ₹7,823 Cr (+6.2% YoY)",
+          "₹26/sh interim dividend (23 Oct 2026); -7.31% 5Y CAGR on muted US discretionary tech spend"
+        ],
+        "key_historical_events": [
+          "2017 leadership transition; 2024-25 US tech spend & tariff caution"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "RADICO",
+        "name": "Radico Khaitan",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4652.0,
+        "day_change_pct": 1.14,
+        "ret_1m_pct": 2.0,
+        "vol_ratio": 0.71,
+        "event_score": 0.282,
+        "profit_score": 3.2,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.22,
+            "target_price": 4708.75,
+            "downside_risk_pct": 44.4,
+            "confidence_pct": 70.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.78,
+            "target_price": 4781.33,
+            "downside_risk_pct": 43.7,
+            "confidence_pct": 71.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.53,
+            "target_price": 4909.26,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.64,
+            "target_price": 5053.93,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 72.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+          "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+        ],
+        "key_historical_events": [
+          "37.1x 10Y multiple (44% CAGR)",
+          "Sitapur grain distillery & luxury spirits premiumization"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "PGIL",
+        "name": "Pearl Global Industries",
+        "sector": "Garments & Apparel",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1545.0,
+        "day_change_pct": 2.36,
+        "ret_1m_pct": 15.41,
+        "vol_ratio": 0.55,
+        "event_score": 0.09,
+        "profit_score": 3.34,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.52,
+            "target_price": 1568.48,
+            "downside_risk_pct": 41.3,
+            "confidence_pct": 72.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.17,
+            "target_price": 1593.98,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.74,
+            "target_price": 1633.68,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.33,
+            "target_price": 1673.7,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,346 Cr (+11.8% YoY), EBITDA margin 9.0%, PAT ₹64.2 Cr (+15.6% YoY)",
+          "China+1 & Bangladesh vendor consolidation across India, Vietnam, Indonesia, Guatemala"
+        ],
+        "key_historical_events": [
+          "37.7x 10Y multiple (44% CAGR)",
+          "Multi-country apparel manufacturing footprint"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "OLECTRA",
+        "name": "Olectra Greentech",
+        "sector": "Automobiles",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1032.75,
+        "day_change_pct": 4.62,
+        "ret_1m_pct": -4.33,
+        "vol_ratio": 3.55,
+        "event_score": 0.168,
+        "profit_score": 2.81,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.06,
+            "target_price": 1043.7,
+            "downside_risk_pct": 45.0,
+            "confidence_pct": 69.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.45,
+            "target_price": 1058.05,
+            "downside_risk_pct": 44.2,
+            "confidence_pct": 70.2
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.93,
+            "target_price": 1083.66,
+            "downside_risk_pct": 43.4,
+            "confidence_pct": 70.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.73,
+            "target_price": 1112.58,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 71.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹687 Cr (+4.6% YoY, +19.4% QoQ), PAT ₹52.94 Cr (+6.8% YoY, +104% QoQ)",
+          "H1 FY27 rev ₹1,262.5 Cr; 759 e-buses delivered & insulators +37.3% YoY"
+        ],
+        "key_historical_events": [
+          "43.1x 10Y multiple (46% CAGR)",
+          "Seetharampur greenfield EV plant & 10,000+ e-bus order book"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      }
+    ]
+  },
+  "tagged_stocks_monitoring": [
+    {
+      "symbol": "PTCIL",
+      "name": "PTC Industries",
+      "sector": "Castings & Forgings",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 26610.0,
+      "day_change_pct": -3.67,
+      "ret_1m_pct": 7.54,
+      "vol_ratio": 1.25,
+      "event_score": 0.531,
+      "profit_score": 4.09,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.56,
+          "target_price": 27025.12,
+          "downside_risk_pct": 38.9,
+          "confidence_pct": 72.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.5,
+          "target_price": 27541.35,
+          "downside_risk_pct": 38.1,
+          "confidence_pct": 72.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.89,
+          "target_price": 28443.43,
+          "downside_risk_pct": 37.2,
+          "confidence_pct": 73.4
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 10.75,
+          "target_price": 29470.57,
+          "downside_risk_pct": 36.5,
+          "confidence_pct": 73.9
+        }
+      },
+      "matched_analogs": [
+        "[2024] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave",
+        "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr",
+        "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"
+      ],
+      "key_historical_events": [
+        "277.7x 10Y multiple (76% CAGR)",
+        "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "WAAREERTL",
+      "name": "Waaree Renewable Technologies",
+      "sector": "Electrical Equipment",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 721.1,
+      "day_change_pct": -1.1,
+      "ret_1m_pct": -2.02,
+      "vol_ratio": 0.09,
+      "event_score": 0.006,
+      "profit_score": 2.18,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.33,
+          "target_price": 723.48,
+          "downside_risk_pct": 50.1,
+          "confidence_pct": 65.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 1.39,
+          "target_price": 731.12,
+          "downside_risk_pct": 47.5,
+          "confidence_pct": 67.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 3.98,
+          "target_price": 749.8,
+          "downside_risk_pct": 44.6,
+          "confidence_pct": 69.5
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 7.29,
+          "target_price": 773.67,
+          "downside_risk_pct": 42.7,
+          "confidence_pct": 70.7
+        }
+      },
+      "matched_analogs": [
+        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,057.84 Cr (+36.5% YoY), PAT ₹81.48 Cr (-30% YoY on mix)",
+        "120-MWp solar EPC win (+14% jump)"
+      ],
+      "key_historical_events": [
+        "171.2x 10Y multiple (67% CAGR)",
+        "3.48+ GWp solar EPC order book & 1:5 split"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "CUPID",
+      "name": "Cupid",
+      "sector": "Personal Care",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 453.75,
+      "day_change_pct": 3.15,
+      "ret_1m_pct": 32.35,
+      "vol_ratio": 1.31,
+      "event_score": 0.536,
+      "profit_score": 6.79,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.94,
+          "target_price": 467.09,
+          "downside_risk_pct": 27.9,
+          "confidence_pct": 79.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 6.01,
+          "target_price": 481.02,
+          "downside_risk_pct": 28.6,
+          "confidence_pct": 79.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 10.61,
+          "target_price": 501.89,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 78.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 15.31,
+          "target_price": 523.22,
+          "downside_risk_pct": 30.2,
+          "confidence_pct": 78.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+        "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+      ],
+      "key_historical_events": [
+        "152.1x 10Y multiple (65% CAGR)",
+        "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "IDEA",
+      "name": "Vodafone Idea",
+      "sector": "Telecom",
+      "cohort": "WEALTH_DESTROYER",
+      "ltp": 12.03,
+      "day_change_pct": 0.75,
+      "ret_1m_pct": -5.05,
+      "vol_ratio": 1.01,
+      "event_score": -0.624,
+      "profit_score": -6.27,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -2.26,
+          "target_price": 11.76,
+          "downside_risk_pct": 77.9,
+          "confidence_pct": 76.0
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -5.07,
+          "target_price": 11.42,
+          "downside_risk_pct": 79.0,
+          "confidence_pct": 76.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -9.98,
+          "target_price": 10.83,
+          "downside_risk_pct": 80.3,
+          "confidence_pct": 77.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": -15.49,
+          "target_price": 10.17,
+          "downside_risk_pct": 81.2,
+          "confidence_pct": 78.3
+        }
+      },
+      "matched_analogs": [
+        "[2025] GoI Converts ₹36,950 Cr Vi Dues & SMBC 20% Stake in YES Bank"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹11,884 Cr (+6.15% YoY), EBITDA ₹4,519 Cr (-3.52% YoY), net loss widened to -₹5,975 Cr vs -₹3,754 Cr Q1",
+        "~₹6,000 Cr of ₹13,200 Cr capex executed, ₹4,000 Cr raised, ₹25,000 Cr bank debt talks & 3-mo spectrum extension"
+      ],
+      "key_historical_events": [
+        "GoI converted ₹36,950 Cr dues to 48.99% equity (May 2025)",
+        "₹18,000 Cr FPO (Apr 2024); severe AGR & subscriber pressure"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "High regulatory/policy overhang with negative near-term drift"
+      ]
+    },
+    {
+      "symbol": "YESBANK",
+      "name": "YES Bank",
+      "sector": "Private Banking",
+      "cohort": "WEALTH_DESTROYER",
+      "ltp": 17.51,
+      "day_change_pct": -0.51,
+      "ret_1m_pct": 2.82,
+      "vol_ratio": 0.41,
+      "event_score": 0.22,
+      "profit_score": 0.51,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.31,
+          "target_price": 17.56,
+          "downside_risk_pct": 51.1,
+          "confidence_pct": 65.6
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.59,
+          "target_price": 17.61,
+          "downside_risk_pct": 51.3,
+          "confidence_pct": 65.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 0.94,
+          "target_price": 17.67,
+          "downside_risk_pct": 51.6,
+          "confidence_pct": 65.3
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 1.32,
+          "target_price": 17.74,
+          "downside_risk_pct": 51.7,
+          "confidence_pct": 65.2
+        }
+      },
+      "matched_analogs": [
+        "[2025] GoI Converts ₹36,950 Cr Vi Dues & SMBC 20% Stake in YES Bank",
+        "[2026] RBI 5.25% Repo Hold, 7.8% Q1 FY27 GDP & 19.3% Credit Growth"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 PAT ₹1,080 Cr (+65% YoY), NII ₹2,822 Cr (+22.7% YoY), GNPA 1.2% (-40 bps YoY), NNPA 0.2%, PCR 80.5%, CET-I 13.7%",
+        "Advances >₹3L Cr (₹3,09,510 Cr, +23.7% YoY) & deposits >₹3.5L Cr (₹3,54,004 Cr) with ₹18,575 Cr FCNR(B) inflows"
+      ],
+      "key_historical_events": [
+        ">90% drop from 2018-20 crisis & SBI 2020 rescue",
+        "SMBC 20% strategic stake deal (2025) & ₹48,000 Cr ARC cleanup (2022)"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "IEX",
+      "name": "Indian Energy Exchange",
+      "sector": "Power Exchange",
+      "cohort": "LAGGARD_10Y_LOW",
+      "ltp": 109.33,
+      "day_change_pct": -1.24,
+      "ret_1m_pct": -3.02,
+      "vol_ratio": 0.4,
+      "event_score": -0.221,
+      "profit_score": 1.19,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -0.25,
+          "target_price": 109.06,
+          "downside_risk_pct": 63.9,
+          "confidence_pct": 65.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.32,
+          "target_price": 109.68,
+          "downside_risk_pct": 60.7,
+          "confidence_pct": 64.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.33,
+          "target_price": 111.88,
+          "downside_risk_pct": 57.1,
+          "confidence_pct": 67.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 5.13,
+          "target_price": 114.94,
+          "downside_risk_pct": 54.8,
+          "confidence_pct": 68.7
+        }
+      },
+      "matched_analogs": [
+        "[2025] CERC Market Coupling Order Hits IEX"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹203.0 Cr (+10.7% YoY), PAT ₹139.2 Cr (+12.9% YoY); H1 PAT ₹274.0 Cr (+12.3% YoY)",
+        "Down ~18% YTD in 2026 (~₹110) on CERC/Grid-India DAM market coupling overhang; 30 Nov 2026 Board approved exploring Mineral Exchange subsidiary"
+      ],
+      "key_historical_events": [
+        "-15.37% 5Y CAGR; CERC coupling orders (Jun 2023 & Jul 2025)"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    }
+  ],
+  "immediate_fall_alerts": [
+    {
+      "symbol": "IDEA",
+      "name": "Vodafone Idea",
+      "sector": "Telecom",
+      "cohort": "WEALTH_DESTROYER",
+      "ltp": 12.03,
+      "day_change_pct": 0.75,
+      "ret_1m_pct": -5.05,
+      "vol_ratio": 1.01,
+      "event_score": -0.624,
+      "profit_score": -6.27,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -2.26,
+          "target_price": 11.76,
+          "downside_risk_pct": 77.9,
+          "confidence_pct": 76.0
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -5.07,
+          "target_price": 11.42,
+          "downside_risk_pct": 79.0,
+          "confidence_pct": 76.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -9.98,
+          "target_price": 10.83,
+          "downside_risk_pct": 80.3,
+          "confidence_pct": 77.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": -15.49,
+          "target_price": 10.17,
+          "downside_risk_pct": 81.2,
+          "confidence_pct": 78.3
+        }
+      },
+      "matched_analogs": [
+        "[2025] GoI Converts ₹36,950 Cr Vi Dues & SMBC 20% Stake in YES Bank"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹11,884 Cr (+6.15% YoY), EBITDA ₹4,519 Cr (-3.52% YoY), net loss widened to -₹5,975 Cr vs -₹3,754 Cr Q1",
+        "~₹6,000 Cr of ₹13,200 Cr capex executed, ₹4,000 Cr raised, ₹25,000 Cr bank debt talks & 3-mo spectrum extension"
+      ],
+      "key_historical_events": [
+        "GoI converted ₹36,950 Cr dues to 48.99% equity (May 2025)",
+        "₹18,000 Cr FPO (Apr 2024); severe AGR & subscriber pressure"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "High regulatory/policy overhang with negative near-term drift"
+      ]
+    }
+  ]
+}
