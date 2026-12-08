@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-08 10:08:41 IST",
+  "generated_at_ist": "2026-12-08 10:11:36 IST",
   "schedule_windows_ist": [
     "08:15",
     "08:45",
@@ -77,9 +77,9 @@
       "name": "Cupid",
       "sector": "Personal Care",
       "cohort": "TOP_25_WINNER",
-      "ltp": 452.6,
-      "day_change_pct": -0.25,
-      "ret_1m_pct": 32.01,
+      "ltp": 453.4,
+      "day_change_pct": -0.08,
+      "ret_1m_pct": 32.24,
       "vol_ratio": 0.33,
       "event_score": 0.536,
       "profit_score": 6.79,
@@ -87,28 +87,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.94,
-          "target_price": 465.91,
+          "target_price": 466.73,
           "downside_risk_pct": 27.9,
           "confidence_pct": 79.7
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 6.01,
-          "target_price": 479.8,
+          "target_price": 480.65,
           "downside_risk_pct": 28.6,
           "confidence_pct": 79.2
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.61,
-          "target_price": 500.62,
+          "target_price": 501.51,
           "downside_risk_pct": 29.6,
           "confidence_pct": 78.6
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 15.31,
-          "target_price": 521.89,
+          "target_price": 522.82,
           "downside_risk_pct": 30.2,
           "confidence_pct": 78.1
         }
@@ -130,38 +130,38 @@
       "name": "Tips Music",
       "sector": "Media & Entertainment",
       "cohort": "TOP_25_WINNER",
-      "ltp": 798.8,
-      "day_change_pct": -1.73,
-      "ret_1m_pct": 1.2,
+      "ltp": 798.6,
+      "day_change_pct": -1.75,
+      "ret_1m_pct": 1.18,
       "vol_ratio": 0.16,
       "event_score": 0.388,
       "profit_score": 5.36,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.47,
-          "target_price": 810.54,
+          "expected_return_pct": 1.46,
+          "target_price": 810.26,
           "downside_risk_pct": 40.4,
           "confidence_pct": 71.8
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.89,
-          "target_price": 829.87,
+          "target_price": 829.67,
           "downside_risk_pct": 37.4,
           "confidence_pct": 73.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 8.8,
-          "target_price": 869.09,
+          "expected_return_pct": 8.79,
+          "target_price": 868.8,
           "downside_risk_pct": 34.0,
           "confidence_pct": 76.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.73,
-          "target_price": 916.46,
+          "expected_return_pct": 14.72,
+          "target_price": 916.15,
           "downside_risk_pct": 31.7,
           "confidence_pct": 77.6
         }
@@ -174,64 +174,6 @@
       "key_historical_events": [
         "139.8x 10Y multiple (64% CAGR)",
         "Pure-play music IP after 2022 film demerger"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
-      "symbol": "GVT&D",
-      "name": "GE Vernova T&D India",
-      "sector": "Heavy Electrical Equipment",
-      "cohort": "TOP_25_WINNER",
-      "ltp": 4140.5,
-      "day_change_pct": -0.11,
-      "ret_1m_pct": 0.84,
-      "vol_ratio": 0.25,
-      "event_score": 0.335,
-      "profit_score": 5.32,
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 1.49,
-          "target_price": 4202.19,
-          "downside_risk_pct": 40.2,
-          "confidence_pct": 71.9
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 3.9,
-          "target_price": 4301.98,
-          "downside_risk_pct": 37.3,
-          "confidence_pct": 73.9
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 8.73,
-          "target_price": 4501.97,
-          "downside_risk_pct": 34.1,
-          "confidence_pct": 76.0
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 14.54,
-          "target_price": 4742.53,
-          "downside_risk_pct": 32.0,
-          "confidence_pct": 77.4
-        }
-      },
-      "matched_analogs": [
-        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
-        "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
-        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
-        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
-      ],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
-        "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
-      ],
-      "key_historical_events": [
-        "30% 10Y CAGR (77% ROCE)",
-        "Net-cash status & 765-kV/HVDC grid boom"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -290,43 +232,101 @@
       "fall_reasons": []
     },
     {
+      "symbol": "GVT&D",
+      "name": "GE Vernova T&D India",
+      "sector": "Heavy Electrical Equipment",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 4133.1,
+      "day_change_pct": -0.29,
+      "ret_1m_pct": 0.66,
+      "vol_ratio": 0.26,
+      "event_score": 0.335,
+      "profit_score": 5.28,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.46,
+          "target_price": 4193.44,
+          "downside_risk_pct": 40.4,
+          "confidence_pct": 71.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.86,
+          "target_price": 4292.64,
+          "downside_risk_pct": 37.5,
+          "confidence_pct": 73.7
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 8.68,
+          "target_price": 4491.85,
+          "downside_risk_pct": 34.2,
+          "confidence_pct": 75.9
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 14.48,
+          "target_price": 4731.57,
+          "downside_risk_pct": 32.0,
+          "confidence_pct": 77.4
+        }
+      },
+      "matched_analogs": [
+        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+        "[2025] Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)",
+        "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"
+      ],
+      "key_historical_events": [
+        "30% 10Y CAGR (77% ROCE)",
+        "Net-cash status & 765-kV/HVDC grid boom"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
       "symbol": "PTCIL",
       "name": "PTC Industries",
       "sector": "Castings & Forgings",
       "cohort": "TOP_25_WINNER",
-      "ltp": 26820.0,
-      "day_change_pct": 0.79,
-      "ret_1m_pct": 8.39,
+      "ltp": 26865.0,
+      "day_change_pct": 0.96,
+      "ret_1m_pct": 8.57,
       "vol_ratio": 0.24,
       "event_score": 0.531,
-      "profit_score": 4.76,
+      "profit_score": 4.8,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.02,
-          "target_price": 27361.76,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 74.7
+          "expected_return_pct": 2.04,
+          "target_price": 27413.05,
+          "downside_risk_pct": 35.1,
+          "confidence_pct": 74.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.26,
-          "target_price": 27962.53,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 74.8
+          "expected_return_pct": 4.3,
+          "target_price": 28020.19,
+          "downside_risk_pct": 35.1,
+          "confidence_pct": 74.9
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.84,
-          "target_price": 28922.69,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 74.7
+          "expected_return_pct": 7.89,
+          "target_price": 28984.65,
+          "downside_risk_pct": 35.2,
+          "confidence_pct": 74.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.69,
-          "target_price": 29955.26,
-          "downside_risk_pct": 35.2,
+          "expected_return_pct": 11.74,
+          "target_price": 30018.95,
+          "downside_risk_pct": 35.1,
           "confidence_pct": 74.8
         }
       },
@@ -352,9 +352,9 @@
       "name": "Tilaknagar Industries",
       "sector": "Distilleries",
       "cohort": "TOP_25_WINNER",
-      "ltp": 581.0,
-      "day_change_pct": 1.78,
-      "ret_1m_pct": 19.88,
+      "ltp": 580.85,
+      "day_change_pct": 1.75,
+      "ret_1m_pct": 19.85,
       "vol_ratio": 0.76,
       "event_score": 0.214,
       "profit_score": 4.76,
@@ -362,28 +362,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.18,
-          "target_price": 593.67,
+          "target_price": 593.51,
           "downside_risk_pct": 36.8,
           "confidence_pct": 75.6
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 4.45,
-          "target_price": 606.85,
+          "target_price": 606.7,
           "downside_risk_pct": 37.3,
           "confidence_pct": 75.2
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 7.84,
-          "target_price": 626.55,
+          "target_price": 626.39,
           "downside_risk_pct": 38.1,
           "confidence_pct": 74.8
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 11.22,
-          "target_price": 646.19,
+          "target_price": 646.02,
           "downside_risk_pct": 38.7,
           "confidence_pct": 74.4
         }
@@ -405,40 +405,40 @@
       "name": "PG Electroplast",
       "sector": "Consumer Electronics",
       "cohort": "TOP_25_WINNER",
-      "ltp": 579.35,
-      "day_change_pct": 2.78,
-      "ret_1m_pct": 2.72,
+      "ltp": 578.9,
+      "day_change_pct": 2.7,
+      "ret_1m_pct": 2.64,
       "vol_ratio": 0.21,
       "event_score": 0.506,
-      "profit_score": 4.42,
+      "profit_score": 4.4,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.86,
-          "target_price": 590.13,
-          "downside_risk_pct": 37.9,
-          "confidence_pct": 73.9
+          "expected_return_pct": 1.85,
+          "target_price": 589.61,
+          "downside_risk_pct": 38.0,
+          "confidence_pct": 73.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.95,
-          "target_price": 602.23,
-          "downside_risk_pct": 37.8,
-          "confidence_pct": 74.0
+          "expected_return_pct": 3.94,
+          "target_price": 601.71,
+          "downside_risk_pct": 37.9,
+          "confidence_pct": 73.9
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.34,
-          "target_price": 621.87,
-          "downside_risk_pct": 37.7,
-          "confidence_pct": 74.1
+          "expected_return_pct": 7.31,
+          "target_price": 621.22,
+          "downside_risk_pct": 37.8,
+          "confidence_pct": 74.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.02,
-          "target_price": 643.19,
-          "downside_risk_pct": 37.5,
-          "confidence_pct": 74.2
+          "expected_return_pct": 10.99,
+          "target_price": 642.52,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 74.1
         }
       },
       "matched_analogs": [
@@ -462,38 +462,38 @@
       "name": "Gravita India",
       "sector": "Metals & Mining",
       "cohort": "TOP_25_WINNER",
-      "ltp": 1475.8,
-      "day_change_pct": 1.84,
-      "ret_1m_pct": -1.39,
+      "ltp": 1475.3,
+      "day_change_pct": 1.8,
+      "ret_1m_pct": -1.42,
       "vol_ratio": 0.49,
       "event_score": 0.358,
-      "profit_score": 3.94,
+      "profit_score": 3.93,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.37,
-          "target_price": 1496.02,
+          "expected_return_pct": 1.36,
+          "target_price": 1495.36,
           "downside_risk_pct": 41.9,
           "confidence_pct": 71.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.23,
-          "target_price": 1523.47,
-          "downside_risk_pct": 40.5,
-          "confidence_pct": 72.2
+          "target_price": 1522.95,
+          "downside_risk_pct": 40.6,
+          "confidence_pct": 72.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.68,
-          "target_price": 1574.38,
+          "expected_return_pct": 6.67,
+          "target_price": 1573.7,
           "downside_risk_pct": 39.1,
-          "confidence_pct": 73.2
+          "confidence_pct": 73.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 10.67,
-          "target_price": 1633.27,
+          "expected_return_pct": 10.66,
+          "target_price": 1632.57,
           "downside_risk_pct": 38.0,
           "confidence_pct": 73.8
         }
@@ -517,38 +517,38 @@
       "name": "Black Box",
       "sector": "IT-Enabled Services",
       "cohort": "TOP_25_WINNER",
-      "ltp": 1060.0,
-      "day_change_pct": 1.28,
-      "ret_1m_pct": 30.1,
-      "vol_ratio": 0.9,
+      "ltp": 1061.0,
+      "day_change_pct": 1.37,
+      "ret_1m_pct": 30.22,
+      "vol_ratio": 0.91,
       "event_score": 0.067,
       "profit_score": 3.76,
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.81,
-          "target_price": 1079.19,
+          "target_price": 1080.2,
           "downside_risk_pct": 37.6,
           "confidence_pct": 73.7
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.66,
-          "target_price": 1098.8,
+          "target_price": 1099.83,
           "downside_risk_pct": 38.2,
           "confidence_pct": 73.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 6.37,
-          "target_price": 1127.52,
+          "target_price": 1128.59,
           "downside_risk_pct": 39.0,
           "confidence_pct": 72.7
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 8.98,
-          "target_price": 1155.19,
+          "target_price": 1156.28,
           "downside_risk_pct": 39.7,
           "confidence_pct": 72.3
         }
@@ -570,9 +570,9 @@
       "name": "Lloyds Metals and Energy",
       "sector": "Mining (Industrial Minerals)",
       "cohort": "TOP_25_WINNER",
-      "ltp": 1526.2,
-      "day_change_pct": 0.83,
-      "ret_1m_pct": -15.54,
+      "ltp": 1526.1,
+      "day_change_pct": 0.82,
+      "ret_1m_pct": -15.55,
       "vol_ratio": 0.12,
       "event_score": 0.458,
       "profit_score": 3.73,
@@ -580,28 +580,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 0.89,
-          "target_price": 1539.78,
+          "target_price": 1539.68,
           "downside_risk_pct": 46.4,
           "confidence_pct": 68.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 2.63,
-          "target_price": 1566.34,
+          "expected_return_pct": 2.62,
+          "target_price": 1566.08,
           "downside_risk_pct": 43.6,
           "confidence_pct": 70.6
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 6.4,
-          "target_price": 1623.88,
+          "target_price": 1623.77,
           "downside_risk_pct": 40.3,
           "confidence_pct": 72.8
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 11.18,
-          "target_price": 1696.83,
+          "target_price": 1696.72,
           "downside_risk_pct": 38.0,
           "confidence_pct": 74.3
         }
@@ -626,40 +626,40 @@
       "name": "KEI Industries",
       "sector": "Cables",
       "cohort": "TOP_25_WINNER",
-      "ltp": 3801.8,
-      "day_change_pct": 2.29,
-      "ret_1m_pct": -5.02,
+      "ltp": 3790.3,
+      "day_change_pct": 1.98,
+      "ret_1m_pct": -5.31,
       "vol_ratio": 0.18,
       "event_score": 0.354,
-      "profit_score": 3.67,
+      "profit_score": 3.62,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.23,
-          "target_price": 3848.56,
-          "downside_risk_pct": 42.3,
-          "confidence_pct": 70.6
+          "expected_return_pct": 1.19,
+          "target_price": 3835.4,
+          "downside_risk_pct": 42.6,
+          "confidence_pct": 70.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 2.98,
-          "target_price": 3915.09,
-          "downside_risk_pct": 40.8,
-          "confidence_pct": 71.5
+          "expected_return_pct": 2.91,
+          "target_price": 3900.6,
+          "downside_risk_pct": 41.1,
+          "confidence_pct": 71.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.28,
-          "target_price": 4040.55,
-          "downside_risk_pct": 39.2,
-          "confidence_pct": 72.6
+          "expected_return_pct": 6.2,
+          "target_price": 4025.3,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 72.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 10.16,
-          "target_price": 4188.06,
-          "downside_risk_pct": 38.0,
-          "confidence_pct": 73.4
+          "expected_return_pct": 10.08,
+          "target_price": 4172.36,
+          "downside_risk_pct": 38.1,
+          "confidence_pct": 73.3
         }
       },
       "matched_analogs": [
@@ -683,40 +683,40 @@
       "name": "Deepak Nitrite",
       "sector": "Commodity Chemicals",
       "cohort": "HIGH_CAGR_WINNER",
-      "ltp": 1624.0,
-      "day_change_pct": 0.64,
-      "ret_1m_pct": 5.45,
-      "vol_ratio": 0.48,
+      "ltp": 1621.0,
+      "day_change_pct": 0.46,
+      "ret_1m_pct": 5.26,
+      "vol_ratio": 0.49,
       "event_score": 0.39,
-      "profit_score": 3.54,
+      "profit_score": 3.5,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.5,
-          "target_price": 1648.36,
-          "downside_risk_pct": 41.5,
-          "confidence_pct": 72.0
+          "expected_return_pct": 1.47,
+          "target_price": 1644.83,
+          "downside_risk_pct": 41.7,
+          "confidence_pct": 71.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.22,
-          "target_price": 1676.29,
-          "downside_risk_pct": 41.3,
-          "confidence_pct": 72.1
+          "expected_return_pct": 3.17,
+          "target_price": 1672.39,
+          "downside_risk_pct": 41.5,
+          "confidence_pct": 72.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.03,
-          "target_price": 1721.93,
-          "downside_risk_pct": 41.1,
-          "confidence_pct": 72.3
+          "expected_return_pct": 5.97,
+          "target_price": 1717.77,
+          "downside_risk_pct": 41.2,
+          "confidence_pct": 72.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 9.09,
-          "target_price": 1771.62,
-          "downside_risk_pct": 40.9,
-          "confidence_pct": 72.4
+          "expected_return_pct": 9.04,
+          "target_price": 1767.54,
+          "downside_risk_pct": 41.0,
+          "confidence_pct": 72.3
         }
       },
       "matched_analogs": [
@@ -739,9 +739,9 @@
       "name": "Tata Consultancy Services",
       "sector": "IT Services",
       "cohort": "LAGGARD_10Y_LOW",
-      "ltp": 2645.6,
-      "day_change_pct": -0.71,
-      "ret_1m_pct": 6.88,
+      "ltp": 2645.2,
+      "day_change_pct": -0.73,
+      "ret_1m_pct": 6.86,
       "vol_ratio": 0.21,
       "event_score": -0.03,
       "profit_score": 3.46,
@@ -749,28 +749,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 0.86,
-          "target_price": 2668.35,
-          "downside_risk_pct": 45.9,
+          "target_price": 2667.95,
+          "downside_risk_pct": 46.0,
           "confidence_pct": 68.6
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 2.5,
-          "target_price": 2711.74,
+          "target_price": 2711.33,
           "downside_risk_pct": 43.3,
           "confidence_pct": 70.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 6.03,
-          "target_price": 2805.13,
+          "target_price": 2804.71,
           "downside_risk_pct": 40.4,
           "confidence_pct": 72.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 10.29,
-          "target_price": 2917.83,
+          "expected_return_pct": 10.28,
+          "target_price": 2917.13,
           "downside_risk_pct": 38.6,
           "confidence_pct": 73.5
         }
@@ -791,95 +791,42 @@
       "fall_reasons": []
     },
     {
-      "symbol": "RADICO",
-      "name": "Radico Khaitan",
-      "sector": "Distilleries",
-      "cohort": "TOP_25_WINNER",
-      "ltp": 4741.0,
-      "day_change_pct": 1.91,
-      "ret_1m_pct": 3.95,
-      "vol_ratio": 0.38,
-      "event_score": 0.282,
-      "profit_score": 3.37,
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 1.35,
-          "target_price": 4805.0,
-          "downside_risk_pct": 43.4,
-          "confidence_pct": 71.2
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 2.99,
-          "target_price": 4882.76,
-          "downside_risk_pct": 42.9,
-          "confidence_pct": 71.6
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 5.79,
-          "target_price": 5015.5,
-          "downside_risk_pct": 42.3,
-          "confidence_pct": 71.9
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 8.9,
-          "target_price": 5162.95,
-          "downside_risk_pct": 41.9,
-          "confidence_pct": 72.2
-        }
-      },
-      "matched_analogs": [],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
-        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
-      ],
-      "key_historical_events": [
-        "37.1x 10Y multiple (44% CAGR)",
-        "Sitapur grain distillery & luxury spirits premiumization"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
       "symbol": "WELCORP",
       "name": "Welspun Corp",
       "sector": "Iron & Steel Products",
       "cohort": "TOP_25_WINNER",
-      "ltp": 2364.0,
-      "day_change_pct": 1.24,
-      "ret_1m_pct": 7.35,
+      "ltp": 2364.3,
+      "day_change_pct": 1.25,
+      "ret_1m_pct": 7.37,
       "vol_ratio": 0.12,
       "event_score": 0.237,
-      "profit_score": 3.36,
+      "profit_score": 3.37,
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.37,
-          "target_price": 2396.39,
+          "target_price": 2396.69,
           "downside_risk_pct": 41.8,
           "confidence_pct": 71.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.01,
-          "target_price": 2435.16,
+          "expected_return_pct": 3.02,
+          "target_price": 2435.7,
           "downside_risk_pct": 41.4,
           "confidence_pct": 71.6
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 5.79,
-          "target_price": 2500.88,
+          "target_price": 2501.19,
           "downside_risk_pct": 40.9,
           "confidence_pct": 71.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 8.82,
-          "target_price": 2572.5,
+          "target_price": 2572.83,
           "downside_risk_pct": 40.6,
           "confidence_pct": 72.1
         }
@@ -897,44 +844,97 @@
       "fall_reasons": []
     },
     {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "ltp": 4739.0,
+      "day_change_pct": 1.87,
+      "ret_1m_pct": 3.91,
+      "vol_ratio": 0.39,
+      "event_score": 0.282,
+      "profit_score": 3.36,
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.34,
+          "target_price": 4802.5,
+          "downside_risk_pct": 43.5,
+          "confidence_pct": 71.2
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.98,
+          "target_price": 4880.22,
+          "downside_risk_pct": 42.9,
+          "confidence_pct": 71.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.78,
+          "target_price": 5012.91,
+          "downside_risk_pct": 42.3,
+          "confidence_pct": 71.9
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.89,
+          "target_price": 5160.3,
+          "downside_risk_pct": 41.9,
+          "confidence_pct": 72.2
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+      ],
+      "key_historical_events": [
+        "37.1x 10Y multiple (44% CAGR)",
+        "Sitapur grain distillery & luxury spirits premiumization"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
       "symbol": "PGIL",
       "name": "Pearl Global Industries",
       "sector": "Garments & Apparel",
       "cohort": "TOP_25_WINNER",
-      "ltp": 1536.3,
-      "day_change_pct": 1.78,
-      "ret_1m_pct": 14.76,
+      "ltp": 1537.8,
+      "day_change_pct": 1.88,
+      "ret_1m_pct": 14.87,
       "vol_ratio": 0.11,
       "event_score": 0.09,
-      "profit_score": 3.22,
+      "profit_score": 3.24,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.44,
-          "target_price": 1558.42,
-          "downside_risk_pct": 42.0,
+          "expected_return_pct": 1.45,
+          "target_price": 1560.1,
+          "downside_risk_pct": 41.9,
           "confidence_pct": 71.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.03,
-          "target_price": 1582.85,
-          "downside_risk_pct": 42.0,
+          "expected_return_pct": 3.06,
+          "target_price": 1584.86,
+          "downside_risk_pct": 41.9,
           "confidence_pct": 71.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.56,
-          "target_price": 1621.72,
-          "downside_risk_pct": 42.1,
-          "confidence_pct": 71.6
+          "expected_return_pct": 5.59,
+          "target_price": 1623.76,
+          "downside_risk_pct": 42.0,
+          "confidence_pct": 71.7
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.16,
-          "target_price": 1661.66,
+          "expected_return_pct": 8.19,
+          "target_price": 1663.75,
           "downside_risk_pct": 42.2,
-          "confidence_pct": 71.5
+          "confidence_pct": 71.6
         }
       },
       "matched_analogs": [
@@ -956,40 +956,40 @@
       "name": "Tanfac Industries",
       "sector": "Commodity Chemicals",
       "cohort": "TOP_25_WINNER",
-      "ltp": 3743.0,
-      "day_change_pct": 6.24,
-      "ret_1m_pct": 13.15,
-      "vol_ratio": 0.45,
+      "ltp": 3738.45,
+      "day_change_pct": 6.11,
+      "ret_1m_pct": 13.01,
+      "vol_ratio": 0.46,
       "event_score": -0.022,
-      "profit_score": 2.95,
+      "profit_score": 2.93,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.51,
-          "target_price": 3799.52,
-          "downside_risk_pct": 41.4,
-          "confidence_pct": 72.0
+          "expected_return_pct": 1.49,
+          "target_price": 3794.15,
+          "downside_risk_pct": 41.6,
+          "confidence_pct": 71.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.0,
-          "target_price": 3855.29,
-          "downside_risk_pct": 42.1,
-          "confidence_pct": 71.6
+          "expected_return_pct": 2.97,
+          "target_price": 3849.48,
+          "downside_risk_pct": 42.2,
+          "confidence_pct": 71.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.13,
-          "target_price": 3935.02,
-          "downside_risk_pct": 42.9,
+          "expected_return_pct": 5.1,
+          "target_price": 3929.11,
+          "downside_risk_pct": 43.0,
           "confidence_pct": 71.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.1,
-          "target_price": 4008.75,
+          "expected_return_pct": 7.06,
+          "target_price": 4002.38,
           "downside_risk_pct": 43.7,
-          "confidence_pct": 70.6
+          "confidence_pct": 70.5
         }
       },
       "matched_analogs": [
@@ -1011,38 +1011,38 @@
       "name": "Jindal Stainless",
       "sector": "Iron & Steel Products",
       "cohort": "HIGH_CAGR_WINNER",
-      "ltp": 711.8,
-      "day_change_pct": 0.34,
+      "ltp": 711.75,
+      "day_change_pct": 0.33,
       "ret_1m_pct": 3.0,
       "vol_ratio": 0.04,
       "event_score": 0.245,
-      "profit_score": 2.84,
+      "profit_score": 2.83,
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.07,
-          "target_price": 719.42,
+          "target_price": 719.37,
           "downside_risk_pct": 45.0,
           "confidence_pct": 69.7
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 2.46,
-          "target_price": 729.31,
+          "target_price": 729.26,
           "downside_risk_pct": 44.2,
           "confidence_pct": 70.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.97,
-          "target_price": 747.18,
+          "expected_return_pct": 4.96,
+          "target_price": 747.05,
           "downside_risk_pct": 43.3,
           "confidence_pct": 70.8
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 7.81,
-          "target_price": 767.39,
+          "target_price": 767.34,
           "downside_risk_pct": 42.7,
           "confidence_pct": 71.2
         }
@@ -1066,38 +1066,38 @@
       "name": "Cholamandalam Inv. & Finance",
       "sector": "Financial Services",
       "cohort": "HIGH_CAGR_WINNER",
-      "ltp": 1769.9,
-      "day_change_pct": 2.15,
-      "ret_1m_pct": -1.17,
-      "vol_ratio": 0.57,
+      "ltp": 1769.1,
+      "day_change_pct": 2.1,
+      "ret_1m_pct": -1.21,
+      "vol_ratio": 0.58,
       "event_score": 0.292,
-      "profit_score": 2.65,
+      "profit_score": 2.64,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.09,
-          "target_price": 1789.19,
-          "downside_risk_pct": 44.1,
+          "expected_return_pct": 1.08,
+          "target_price": 1788.21,
+          "downside_risk_pct": 44.2,
           "confidence_pct": 69.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 2.4,
-          "target_price": 1812.38,
-          "downside_risk_pct": 43.7,
-          "confidence_pct": 70.1
+          "expected_return_pct": 2.39,
+          "target_price": 1811.38,
+          "downside_risk_pct": 43.8,
+          "confidence_pct": 70.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.64,
-          "target_price": 1852.02,
-          "downside_risk_pct": 43.2,
+          "expected_return_pct": 4.63,
+          "target_price": 1851.01,
+          "downside_risk_pct": 43.3,
           "confidence_pct": 70.4
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.15,
-          "target_price": 1896.45,
+          "expected_return_pct": 7.13,
+          "target_price": 1895.24,
           "downside_risk_pct": 42.9,
           "confidence_pct": 70.6
         }
@@ -1127,9 +1127,9 @@
         "name": "Cupid",
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
-        "ltp": 452.6,
-        "day_change_pct": -0.25,
-        "ret_1m_pct": 32.01,
+        "ltp": 453.4,
+        "day_change_pct": -0.08,
+        "ret_1m_pct": 32.24,
         "vol_ratio": 0.33,
         "event_score": 0.536,
         "profit_score": 6.79,
@@ -1137,28 +1137,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.94,
-            "target_price": 465.91,
+            "target_price": 466.73,
             "downside_risk_pct": 27.9,
             "confidence_pct": 79.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 6.01,
-            "target_price": 479.8,
+            "target_price": 480.65,
             "downside_risk_pct": 28.6,
             "confidence_pct": 79.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.61,
-            "target_price": 500.62,
+            "target_price": 501.51,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.6
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 15.31,
-            "target_price": 521.89,
+            "target_price": 522.82,
             "downside_risk_pct": 30.2,
             "confidence_pct": 78.1
           }
@@ -1236,9 +1236,9 @@
         "name": "Tilaknagar Industries",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 581.0,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 19.88,
+        "ltp": 580.85,
+        "day_change_pct": 1.75,
+        "ret_1m_pct": 19.85,
         "vol_ratio": 0.76,
         "event_score": 0.214,
         "profit_score": 4.76,
@@ -1246,28 +1246,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.18,
-            "target_price": 593.67,
+            "target_price": 593.51,
             "downside_risk_pct": 36.8,
             "confidence_pct": 75.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 4.45,
-            "target_price": 606.85,
+            "target_price": 606.7,
             "downside_risk_pct": 37.3,
             "confidence_pct": 75.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 7.84,
-            "target_price": 626.55,
+            "target_price": 626.39,
             "downside_risk_pct": 38.1,
             "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.22,
-            "target_price": 646.19,
+            "target_price": 646.02,
             "downside_risk_pct": 38.7,
             "confidence_pct": 74.4
           }
@@ -1289,39 +1289,39 @@
         "name": "PTC Industries",
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
-        "ltp": 26820.0,
-        "day_change_pct": 0.79,
-        "ret_1m_pct": 8.39,
+        "ltp": 26865.0,
+        "day_change_pct": 0.96,
+        "ret_1m_pct": 8.57,
         "vol_ratio": 0.24,
         "event_score": 0.531,
-        "profit_score": 4.76,
+        "profit_score": 4.8,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.02,
-            "target_price": 27361.76,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 2.04,
+            "target_price": 27413.05,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 4.26,
-            "target_price": 27962.53,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.8
+            "expected_return_pct": 4.3,
+            "target_price": 28020.19,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.84,
-            "target_price": 28922.69,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 7.89,
+            "target_price": 28984.65,
+            "downside_risk_pct": 35.2,
+            "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.69,
-            "target_price": 29955.26,
-            "downside_risk_pct": 35.2,
+            "expected_return_pct": 11.74,
+            "target_price": 30018.95,
+            "downside_risk_pct": 35.1,
             "confidence_pct": 74.8
           }
         },
@@ -1400,40 +1400,40 @@
         "name": "PG Electroplast",
         "sector": "Consumer Electronics",
         "cohort": "TOP_25_WINNER",
-        "ltp": 579.35,
-        "day_change_pct": 2.78,
-        "ret_1m_pct": 2.72,
+        "ltp": 578.9,
+        "day_change_pct": 2.7,
+        "ret_1m_pct": 2.64,
         "vol_ratio": 0.21,
         "event_score": 0.506,
-        "profit_score": 4.42,
+        "profit_score": 4.4,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.86,
-            "target_price": 590.13,
-            "downside_risk_pct": 37.9,
-            "confidence_pct": 73.9
+            "expected_return_pct": 1.85,
+            "target_price": 589.61,
+            "downside_risk_pct": 38.0,
+            "confidence_pct": 73.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.95,
-            "target_price": 602.23,
-            "downside_risk_pct": 37.8,
-            "confidence_pct": 74.0
+            "expected_return_pct": 3.94,
+            "target_price": 601.71,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 73.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.34,
-            "target_price": 621.87,
-            "downside_risk_pct": 37.7,
-            "confidence_pct": 74.1
+            "expected_return_pct": 7.31,
+            "target_price": 621.22,
+            "downside_risk_pct": 37.8,
+            "confidence_pct": 74.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.02,
-            "target_price": 643.19,
-            "downside_risk_pct": 37.5,
-            "confidence_pct": 74.2
+            "expected_return_pct": 10.99,
+            "target_price": 642.52,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.1
           }
         },
         "matched_analogs": [
@@ -1457,38 +1457,38 @@
         "name": "Black Box",
         "sector": "IT-Enabled Services",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1060.0,
-        "day_change_pct": 1.28,
-        "ret_1m_pct": 30.1,
-        "vol_ratio": 0.9,
+        "ltp": 1061.0,
+        "day_change_pct": 1.37,
+        "ret_1m_pct": 30.22,
+        "vol_ratio": 0.91,
         "event_score": 0.067,
         "profit_score": 3.76,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.81,
-            "target_price": 1079.19,
+            "target_price": 1080.2,
             "downside_risk_pct": 37.6,
             "confidence_pct": 73.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.66,
-            "target_price": 1098.8,
+            "target_price": 1099.83,
             "downside_risk_pct": 38.2,
             "confidence_pct": 73.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.37,
-            "target_price": 1127.52,
+            "target_price": 1128.59,
             "downside_risk_pct": 39.0,
             "confidence_pct": 72.7
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.98,
-            "target_price": 1155.19,
+            "target_price": 1156.28,
             "downside_risk_pct": 39.7,
             "confidence_pct": 72.3
           }
@@ -1510,40 +1510,40 @@
         "name": "Tanfac Industries",
         "sector": "Commodity Chemicals",
         "cohort": "TOP_25_WINNER",
-        "ltp": 3743.0,
-        "day_change_pct": 6.24,
-        "ret_1m_pct": 13.15,
-        "vol_ratio": 0.45,
+        "ltp": 3738.45,
+        "day_change_pct": 6.11,
+        "ret_1m_pct": 13.01,
+        "vol_ratio": 0.46,
         "event_score": -0.022,
-        "profit_score": 2.95,
+        "profit_score": 2.93,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.51,
-            "target_price": 3799.52,
-            "downside_risk_pct": 41.4,
-            "confidence_pct": 72.0
+            "expected_return_pct": 1.49,
+            "target_price": 3794.15,
+            "downside_risk_pct": 41.6,
+            "confidence_pct": 71.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.0,
-            "target_price": 3855.29,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
+            "expected_return_pct": 2.97,
+            "target_price": 3849.48,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 71.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.13,
-            "target_price": 3935.02,
-            "downside_risk_pct": 42.9,
+            "expected_return_pct": 5.1,
+            "target_price": 3929.11,
+            "downside_risk_pct": 43.0,
             "confidence_pct": 71.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.1,
-            "target_price": 4008.75,
+            "expected_return_pct": 7.06,
+            "target_price": 4002.38,
             "downside_risk_pct": 43.7,
-            "confidence_pct": 70.6
+            "confidence_pct": 70.5
           }
         },
         "matched_analogs": [
@@ -1565,40 +1565,40 @@
         "name": "Deepak Nitrite",
         "sector": "Commodity Chemicals",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 1624.0,
-        "day_change_pct": 0.64,
-        "ret_1m_pct": 5.45,
-        "vol_ratio": 0.48,
+        "ltp": 1621.0,
+        "day_change_pct": 0.46,
+        "ret_1m_pct": 5.26,
+        "vol_ratio": 0.49,
         "event_score": 0.39,
-        "profit_score": 3.54,
+        "profit_score": 3.5,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.5,
-            "target_price": 1648.36,
-            "downside_risk_pct": 41.5,
-            "confidence_pct": 72.0
+            "expected_return_pct": 1.47,
+            "target_price": 1644.83,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.22,
-            "target_price": 1676.29,
-            "downside_risk_pct": 41.3,
-            "confidence_pct": 72.1
+            "expected_return_pct": 3.17,
+            "target_price": 1672.39,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.03,
-            "target_price": 1721.93,
-            "downside_risk_pct": 41.1,
-            "confidence_pct": 72.3
+            "expected_return_pct": 5.97,
+            "target_price": 1717.77,
+            "downside_risk_pct": 41.2,
+            "confidence_pct": 72.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 9.09,
-            "target_price": 1771.62,
-            "downside_risk_pct": 40.9,
-            "confidence_pct": 72.4
+            "expected_return_pct": 9.04,
+            "target_price": 1767.54,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
           }
         },
         "matched_analogs": [
@@ -1617,42 +1617,95 @@
         "fall_reasons": []
       },
       {
+        "symbol": "TIPSMUSIC",
+        "name": "Tips Music",
+        "sector": "Media & Entertainment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 798.6,
+        "day_change_pct": -1.75,
+        "ret_1m_pct": 1.18,
+        "vol_ratio": 0.16,
+        "event_score": 0.388,
+        "profit_score": 5.36,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.46,
+            "target_price": 810.26,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.89,
+            "target_price": 829.67,
+            "downside_risk_pct": 37.4,
+            "confidence_pct": 73.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 8.79,
+            "target_price": 868.8,
+            "downside_risk_pct": 34.0,
+            "confidence_pct": 76.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.72,
+            "target_price": 916.15,
+            "downside_risk_pct": 31.7,
+            "confidence_pct": 77.6
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+        ],
+        "key_historical_events": [
+          "139.8x 10Y multiple (64% CAGR)",
+          "Pure-play music IP after 2022 film demerger"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
         "symbol": "GVT&D",
         "name": "GE Vernova T&D India",
         "sector": "Heavy Electrical Equipment",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4140.5,
-        "day_change_pct": -0.11,
-        "ret_1m_pct": 0.84,
-        "vol_ratio": 0.25,
+        "ltp": 4133.1,
+        "day_change_pct": -0.29,
+        "ret_1m_pct": 0.66,
+        "vol_ratio": 0.26,
         "event_score": 0.335,
-        "profit_score": 5.32,
+        "profit_score": 5.28,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.49,
-            "target_price": 4202.19,
-            "downside_risk_pct": 40.2,
-            "confidence_pct": 71.9
+            "expected_return_pct": 1.46,
+            "target_price": 4193.44,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.9,
-            "target_price": 4301.98,
-            "downside_risk_pct": 37.3,
-            "confidence_pct": 73.9
+            "expected_return_pct": 3.86,
+            "target_price": 4292.64,
+            "downside_risk_pct": 37.5,
+            "confidence_pct": 73.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 8.73,
-            "target_price": 4501.97,
-            "downside_risk_pct": 34.1,
-            "confidence_pct": 76.0
+            "expected_return_pct": 8.68,
+            "target_price": 4491.85,
+            "downside_risk_pct": 34.2,
+            "confidence_pct": 75.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.54,
-            "target_price": 4742.53,
+            "expected_return_pct": 14.48,
+            "target_price": 4731.57,
             "downside_risk_pct": 32.0,
             "confidence_pct": 77.4
           }
@@ -1675,97 +1728,44 @@
         "fall_reasons": []
       },
       {
-        "symbol": "TIPSMUSIC",
-        "name": "Tips Music",
-        "sector": "Media & Entertainment",
-        "cohort": "TOP_25_WINNER",
-        "ltp": 798.8,
-        "day_change_pct": -1.73,
-        "ret_1m_pct": 1.2,
-        "vol_ratio": 0.16,
-        "event_score": 0.388,
-        "profit_score": 5.36,
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 1.47,
-            "target_price": 810.54,
-            "downside_risk_pct": 40.4,
-            "confidence_pct": 71.8
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 3.89,
-            "target_price": 829.87,
-            "downside_risk_pct": 37.4,
-            "confidence_pct": 73.8
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 8.8,
-            "target_price": 869.09,
-            "downside_risk_pct": 34.0,
-            "confidence_pct": 76.1
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 14.73,
-            "target_price": 916.46,
-            "downside_risk_pct": 31.7,
-            "confidence_pct": 77.6
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
-          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
-        ],
-        "key_historical_events": [
-          "139.8x 10Y multiple (64% CAGR)",
-          "Pure-play music IP after 2022 film demerger"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "PGIL",
         "name": "Pearl Global Industries",
         "sector": "Garments & Apparel",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1536.3,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 14.76,
+        "ltp": 1537.8,
+        "day_change_pct": 1.88,
+        "ret_1m_pct": 14.87,
         "vol_ratio": 0.11,
         "event_score": 0.09,
-        "profit_score": 3.22,
+        "profit_score": 3.24,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.44,
-            "target_price": 1558.42,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 1.45,
+            "target_price": 1560.1,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.03,
-            "target_price": 1582.85,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 3.06,
+            "target_price": 1584.86,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.56,
-            "target_price": 1621.72,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
+            "expected_return_pct": 5.59,
+            "target_price": 1623.76,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.16,
-            "target_price": 1661.66,
+            "expected_return_pct": 8.19,
+            "target_price": 1663.75,
             "downside_risk_pct": 42.2,
-            "confidence_pct": 71.5
+            "confidence_pct": 71.6
           }
         },
         "matched_analogs": [
@@ -1783,42 +1783,95 @@
         "fall_reasons": []
       },
       {
-        "symbol": "GRAVITA",
-        "name": "Gravita India",
-        "sector": "Metals & Mining",
+        "symbol": "WELCORP",
+        "name": "Welspun Corp",
+        "sector": "Iron & Steel Products",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1475.8,
-        "day_change_pct": 1.84,
-        "ret_1m_pct": -1.39,
-        "vol_ratio": 0.49,
-        "event_score": 0.358,
-        "profit_score": 3.94,
+        "ltp": 2364.3,
+        "day_change_pct": 1.25,
+        "ret_1m_pct": 7.37,
+        "vol_ratio": 0.12,
+        "event_score": 0.237,
+        "profit_score": 3.37,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.37,
-            "target_price": 1496.02,
+            "target_price": 2396.69,
+            "downside_risk_pct": 41.8,
+            "confidence_pct": 71.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.02,
+            "target_price": 2435.7,
+            "downside_risk_pct": 41.4,
+            "confidence_pct": 71.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.79,
+            "target_price": 2501.19,
+            "downside_risk_pct": 40.9,
+            "confidence_pct": 71.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.82,
+            "target_price": 2572.83,
+            "downside_risk_pct": 40.6,
+            "confidence_pct": 72.1
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
+          "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
+        ],
+        "key_historical_events": [
+          "29.3x 10Y multiple (40% CAGR)",
+          "Pipeline order book & Sintex expansion"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "GRAVITA",
+        "name": "Gravita India",
+        "sector": "Metals & Mining",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 1475.3,
+        "day_change_pct": 1.8,
+        "ret_1m_pct": -1.42,
+        "vol_ratio": 0.49,
+        "event_score": 0.358,
+        "profit_score": 3.93,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.36,
+            "target_price": 1495.36,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.23,
-            "target_price": 1523.47,
-            "downside_risk_pct": 40.5,
-            "confidence_pct": 72.2
+            "target_price": 1522.95,
+            "downside_risk_pct": 40.6,
+            "confidence_pct": 72.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.68,
-            "target_price": 1574.38,
+            "expected_return_pct": 6.67,
+            "target_price": 1573.7,
             "downside_risk_pct": 39.1,
-            "confidence_pct": 73.2
+            "confidence_pct": 73.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.67,
-            "target_price": 1633.27,
+            "expected_return_pct": 10.66,
+            "target_price": 1632.57,
             "downside_risk_pct": 38.0,
             "confidence_pct": 73.8
           }
@@ -1838,95 +1891,42 @@
         "fall_reasons": []
       },
       {
-        "symbol": "WELCORP",
-        "name": "Welspun Corp",
-        "sector": "Iron & Steel Products",
-        "cohort": "TOP_25_WINNER",
-        "ltp": 2364.0,
-        "day_change_pct": 1.24,
-        "ret_1m_pct": 7.35,
-        "vol_ratio": 0.12,
-        "event_score": 0.237,
-        "profit_score": 3.36,
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 1.37,
-            "target_price": 2396.39,
-            "downside_risk_pct": 41.8,
-            "confidence_pct": 71.3
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 3.01,
-            "target_price": 2435.16,
-            "downside_risk_pct": 41.4,
-            "confidence_pct": 71.6
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 5.79,
-            "target_price": 2500.88,
-            "downside_risk_pct": 40.9,
-            "confidence_pct": 71.9
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 8.82,
-            "target_price": 2572.5,
-            "downside_risk_pct": 40.6,
-            "confidence_pct": 72.1
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)",
-          "US/Saudi line-pipe execution & Sintex plastic pipe scaling"
-        ],
-        "key_historical_events": [
-          "29.3x 10Y multiple (40% CAGR)",
-          "Pipeline order book & Sintex expansion"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "RADICO",
         "name": "Radico Khaitan",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4741.0,
-        "day_change_pct": 1.91,
-        "ret_1m_pct": 3.95,
-        "vol_ratio": 0.38,
+        "ltp": 4739.0,
+        "day_change_pct": 1.87,
+        "ret_1m_pct": 3.91,
+        "vol_ratio": 0.39,
         "event_score": 0.282,
-        "profit_score": 3.37,
+        "profit_score": 3.36,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.35,
-            "target_price": 4805.0,
-            "downside_risk_pct": 43.4,
+            "expected_return_pct": 1.34,
+            "target_price": 4802.5,
+            "downside_risk_pct": 43.5,
             "confidence_pct": 71.2
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.99,
-            "target_price": 4882.76,
+            "expected_return_pct": 2.98,
+            "target_price": 4880.22,
             "downside_risk_pct": 42.9,
-            "confidence_pct": 71.6
+            "confidence_pct": 71.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.79,
-            "target_price": 5015.5,
+            "expected_return_pct": 5.78,
+            "target_price": 5012.91,
             "downside_risk_pct": 42.3,
             "confidence_pct": 71.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.9,
-            "target_price": 5162.95,
+            "expected_return_pct": 8.89,
+            "target_price": 5160.3,
             "downside_risk_pct": 41.9,
             "confidence_pct": 72.2
           }
@@ -1948,40 +1948,40 @@
         "name": "KEI Industries",
         "sector": "Cables",
         "cohort": "TOP_25_WINNER",
-        "ltp": 3801.8,
-        "day_change_pct": 2.29,
-        "ret_1m_pct": -5.02,
+        "ltp": 3790.3,
+        "day_change_pct": 1.98,
+        "ret_1m_pct": -5.31,
         "vol_ratio": 0.18,
         "event_score": 0.354,
-        "profit_score": 3.67,
+        "profit_score": 3.62,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.23,
-            "target_price": 3848.56,
-            "downside_risk_pct": 42.3,
-            "confidence_pct": 70.6
+            "expected_return_pct": 1.19,
+            "target_price": 3835.4,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.3
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.98,
-            "target_price": 3915.09,
-            "downside_risk_pct": 40.8,
-            "confidence_pct": 71.5
+            "expected_return_pct": 2.91,
+            "target_price": 3900.6,
+            "downside_risk_pct": 41.1,
+            "confidence_pct": 71.3
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.28,
-            "target_price": 4040.55,
-            "downside_risk_pct": 39.2,
-            "confidence_pct": 72.6
+            "expected_return_pct": 6.2,
+            "target_price": 4025.3,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.5
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.16,
-            "target_price": 4188.06,
-            "downside_risk_pct": 38.0,
-            "confidence_pct": 73.4
+            "expected_return_pct": 10.08,
+            "target_price": 4172.36,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 73.3
           }
         },
         "matched_analogs": [
@@ -2005,38 +2005,38 @@
         "name": "Cholamandalam Inv. & Finance",
         "sector": "Financial Services",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 1769.9,
-        "day_change_pct": 2.15,
-        "ret_1m_pct": -1.17,
-        "vol_ratio": 0.57,
+        "ltp": 1769.1,
+        "day_change_pct": 2.1,
+        "ret_1m_pct": -1.21,
+        "vol_ratio": 0.58,
         "event_score": 0.292,
-        "profit_score": 2.65,
+        "profit_score": 2.64,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.09,
-            "target_price": 1789.19,
-            "downside_risk_pct": 44.1,
+            "expected_return_pct": 1.08,
+            "target_price": 1788.21,
+            "downside_risk_pct": 44.2,
             "confidence_pct": 69.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.4,
-            "target_price": 1812.38,
-            "downside_risk_pct": 43.7,
-            "confidence_pct": 70.1
+            "expected_return_pct": 2.39,
+            "target_price": 1811.38,
+            "downside_risk_pct": 43.8,
+            "confidence_pct": 70.0
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.64,
-            "target_price": 1852.02,
-            "downside_risk_pct": 43.2,
+            "expected_return_pct": 4.63,
+            "target_price": 1851.01,
+            "downside_risk_pct": 43.3,
             "confidence_pct": 70.4
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.15,
-            "target_price": 1896.45,
+            "expected_return_pct": 7.13,
+            "target_price": 1895.24,
             "downside_risk_pct": 42.9,
             "confidence_pct": 70.6
           }
@@ -2063,38 +2063,38 @@
         "name": "Jindal Stainless",
         "sector": "Iron & Steel Products",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 711.8,
-        "day_change_pct": 0.34,
+        "ltp": 711.75,
+        "day_change_pct": 0.33,
         "ret_1m_pct": 3.0,
         "vol_ratio": 0.04,
         "event_score": 0.245,
-        "profit_score": 2.84,
+        "profit_score": 2.83,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.07,
-            "target_price": 719.42,
+            "target_price": 719.37,
             "downside_risk_pct": 45.0,
             "confidence_pct": 69.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.46,
-            "target_price": 729.31,
+            "target_price": 729.26,
             "downside_risk_pct": 44.2,
             "confidence_pct": 70.2
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.97,
-            "target_price": 747.18,
+            "expected_return_pct": 4.96,
+            "target_price": 747.05,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.81,
-            "target_price": 767.39,
+            "target_price": 767.34,
             "downside_risk_pct": 42.7,
             "confidence_pct": 71.2
           }
@@ -2118,9 +2118,9 @@
         "name": "Lloyds Metals and Energy",
         "sector": "Mining (Industrial Minerals)",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1526.2,
-        "day_change_pct": 0.83,
-        "ret_1m_pct": -15.54,
+        "ltp": 1526.1,
+        "day_change_pct": 0.82,
+        "ret_1m_pct": -15.55,
         "vol_ratio": 0.12,
         "event_score": 0.458,
         "profit_score": 3.73,
@@ -2128,28 +2128,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.89,
-            "target_price": 1539.78,
+            "target_price": 1539.68,
             "downside_risk_pct": 46.4,
             "confidence_pct": 68.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.63,
-            "target_price": 1566.34,
+            "expected_return_pct": 2.62,
+            "target_price": 1566.08,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.4,
-            "target_price": 1623.88,
+            "target_price": 1623.77,
             "downside_risk_pct": 40.3,
             "confidence_pct": 72.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.18,
-            "target_price": 1696.83,
+            "target_price": 1696.72,
             "downside_risk_pct": 38.0,
             "confidence_pct": 74.3
           }
@@ -2174,38 +2174,38 @@
         "name": "Choice International",
         "sector": "Financial Services",
         "cohort": "TOP_25_WINNER",
-        "ltp": 768.55,
-        "day_change_pct": -0.42,
-        "ret_1m_pct": 2.53,
+        "ltp": 769.0,
+        "day_change_pct": -0.36,
+        "ret_1m_pct": 2.59,
         "vol_ratio": 0.46,
         "event_score": 0.192,
-        "profit_score": 2.58,
+        "profit_score": 2.59,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.86,
-            "target_price": 775.16,
-            "downside_risk_pct": 48.0,
+            "expected_return_pct": 0.87,
+            "target_price": 775.69,
+            "downside_risk_pct": 47.9,
             "confidence_pct": 68.6
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.13,
-            "target_price": 784.92,
+            "expected_return_pct": 2.14,
+            "target_price": 785.46,
             "downside_risk_pct": 46.8,
             "confidence_pct": 69.4
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.57,
-            "target_price": 803.67,
+            "expected_return_pct": 4.58,
+            "target_price": 804.22,
             "downside_risk_pct": 45.5,
             "confidence_pct": 70.3
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.43,
-            "target_price": 825.65,
+            "expected_return_pct": 7.45,
+            "target_price": 826.29,
             "downside_risk_pct": 44.6,
             "confidence_pct": 70.9
           }
@@ -2231,9 +2231,9 @@
         "name": "Cupid",
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
-        "ltp": 452.6,
-        "day_change_pct": -0.25,
-        "ret_1m_pct": 32.01,
+        "ltp": 453.4,
+        "day_change_pct": -0.08,
+        "ret_1m_pct": 32.24,
         "vol_ratio": 0.33,
         "event_score": 0.536,
         "profit_score": 6.79,
@@ -2241,28 +2241,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.94,
-            "target_price": 465.91,
+            "target_price": 466.73,
             "downside_risk_pct": 27.9,
             "confidence_pct": 79.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 6.01,
-            "target_price": 479.8,
+            "target_price": 480.65,
             "downside_risk_pct": 28.6,
             "confidence_pct": 79.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.61,
-            "target_price": 500.62,
+            "target_price": 501.51,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.6
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 15.31,
-            "target_price": 521.89,
+            "target_price": 522.82,
             "downside_risk_pct": 30.2,
             "confidence_pct": 78.1
           }
@@ -2393,9 +2393,9 @@
         "name": "Tilaknagar Industries",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 581.0,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 19.88,
+        "ltp": 580.85,
+        "day_change_pct": 1.75,
+        "ret_1m_pct": 19.85,
         "vol_ratio": 0.76,
         "event_score": 0.214,
         "profit_score": 4.76,
@@ -2403,28 +2403,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.18,
-            "target_price": 593.67,
+            "target_price": 593.51,
             "downside_risk_pct": 36.8,
             "confidence_pct": 75.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 4.45,
-            "target_price": 606.85,
+            "target_price": 606.7,
             "downside_risk_pct": 37.3,
             "confidence_pct": 75.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 7.84,
-            "target_price": 626.55,
+            "target_price": 626.39,
             "downside_risk_pct": 38.1,
             "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.22,
-            "target_price": 646.19,
+            "target_price": 646.02,
             "downside_risk_pct": 38.7,
             "confidence_pct": 74.4
           }
@@ -2446,39 +2446,39 @@
         "name": "PTC Industries",
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
-        "ltp": 26820.0,
-        "day_change_pct": 0.79,
-        "ret_1m_pct": 8.39,
+        "ltp": 26865.0,
+        "day_change_pct": 0.96,
+        "ret_1m_pct": 8.57,
         "vol_ratio": 0.24,
         "event_score": 0.531,
-        "profit_score": 4.76,
+        "profit_score": 4.8,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.02,
-            "target_price": 27361.76,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 2.04,
+            "target_price": 27413.05,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 4.26,
-            "target_price": 27962.53,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.8
+            "expected_return_pct": 4.3,
+            "target_price": 28020.19,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.84,
-            "target_price": 28922.69,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 7.89,
+            "target_price": 28984.65,
+            "downside_risk_pct": 35.2,
+            "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.69,
-            "target_price": 29955.26,
-            "downside_risk_pct": 35.2,
+            "expected_return_pct": 11.74,
+            "target_price": 30018.95,
+            "downside_risk_pct": 35.1,
             "confidence_pct": 74.8
           }
         },
@@ -2504,40 +2504,40 @@
         "name": "PG Electroplast",
         "sector": "Consumer Electronics",
         "cohort": "TOP_25_WINNER",
-        "ltp": 579.35,
-        "day_change_pct": 2.78,
-        "ret_1m_pct": 2.72,
+        "ltp": 578.9,
+        "day_change_pct": 2.7,
+        "ret_1m_pct": 2.64,
         "vol_ratio": 0.21,
         "event_score": 0.506,
-        "profit_score": 4.42,
+        "profit_score": 4.4,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.86,
-            "target_price": 590.13,
-            "downside_risk_pct": 37.9,
-            "confidence_pct": 73.9
+            "expected_return_pct": 1.85,
+            "target_price": 589.61,
+            "downside_risk_pct": 38.0,
+            "confidence_pct": 73.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.95,
-            "target_price": 602.23,
-            "downside_risk_pct": 37.8,
-            "confidence_pct": 74.0
+            "expected_return_pct": 3.94,
+            "target_price": 601.71,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 73.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.34,
-            "target_price": 621.87,
-            "downside_risk_pct": 37.7,
-            "confidence_pct": 74.1
+            "expected_return_pct": 7.31,
+            "target_price": 621.22,
+            "downside_risk_pct": 37.8,
+            "confidence_pct": 74.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.02,
-            "target_price": 643.19,
-            "downside_risk_pct": 37.5,
-            "confidence_pct": 74.2
+            "expected_return_pct": 10.99,
+            "target_price": 642.52,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.1
           }
         },
         "matched_analogs": [
@@ -2557,42 +2557,95 @@
         "fall_reasons": []
       },
       {
+        "symbol": "TIPSMUSIC",
+        "name": "Tips Music",
+        "sector": "Media & Entertainment",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 798.6,
+        "day_change_pct": -1.75,
+        "ret_1m_pct": 1.18,
+        "vol_ratio": 0.16,
+        "event_score": 0.388,
+        "profit_score": 5.36,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.46,
+            "target_price": 810.26,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 3.89,
+            "target_price": 829.67,
+            "downside_risk_pct": 37.4,
+            "confidence_pct": 73.8
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 8.79,
+            "target_price": 868.8,
+            "downside_risk_pct": 34.0,
+            "confidence_pct": 76.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.72,
+            "target_price": 916.15,
+            "downside_risk_pct": 31.7,
+            "confidence_pct": 77.6
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
+          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
+        ],
+        "key_historical_events": [
+          "139.8x 10Y multiple (64% CAGR)",
+          "Pure-play music IP after 2022 film demerger"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
         "symbol": "GVT&D",
         "name": "GE Vernova T&D India",
         "sector": "Heavy Electrical Equipment",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4140.5,
-        "day_change_pct": -0.11,
-        "ret_1m_pct": 0.84,
-        "vol_ratio": 0.25,
+        "ltp": 4133.1,
+        "day_change_pct": -0.29,
+        "ret_1m_pct": 0.66,
+        "vol_ratio": 0.26,
         "event_score": 0.335,
-        "profit_score": 5.32,
+        "profit_score": 5.28,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.49,
-            "target_price": 4202.19,
-            "downside_risk_pct": 40.2,
-            "confidence_pct": 71.9
+            "expected_return_pct": 1.46,
+            "target_price": 4193.44,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.9,
-            "target_price": 4301.98,
-            "downside_risk_pct": 37.3,
-            "confidence_pct": 73.9
+            "expected_return_pct": 3.86,
+            "target_price": 4292.64,
+            "downside_risk_pct": 37.5,
+            "confidence_pct": 73.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 8.73,
-            "target_price": 4501.97,
-            "downside_risk_pct": 34.1,
-            "confidence_pct": 76.0
+            "expected_return_pct": 8.68,
+            "target_price": 4491.85,
+            "downside_risk_pct": 34.2,
+            "confidence_pct": 75.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.54,
-            "target_price": 4742.53,
+            "expected_return_pct": 14.48,
+            "target_price": 4731.57,
             "downside_risk_pct": 32.0,
             "confidence_pct": 77.4
           }
@@ -2615,95 +2668,42 @@
         "fall_reasons": []
       },
       {
-        "symbol": "TIPSMUSIC",
-        "name": "Tips Music",
-        "sector": "Media & Entertainment",
-        "cohort": "TOP_25_WINNER",
-        "ltp": 798.8,
-        "day_change_pct": -1.73,
-        "ret_1m_pct": 1.2,
-        "vol_ratio": 0.16,
-        "event_score": 0.388,
-        "profit_score": 5.36,
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 1.47,
-            "target_price": 810.54,
-            "downside_risk_pct": 40.4,
-            "confidence_pct": 71.8
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 3.89,
-            "target_price": 829.87,
-            "downside_risk_pct": 37.4,
-            "confidence_pct": 73.8
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 8.8,
-            "target_price": 869.09,
-            "downside_risk_pct": 34.0,
-            "confidence_pct": 76.1
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 14.73,
-            "target_price": 916.46,
-            "downside_risk_pct": 31.7,
-            "confidence_pct": 77.6
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹120.1 Cr (+35% YoY), EBITDA margin 71%, PAT ₹65.7 Cr (+24% YoY)",
-          "₹6.50/sh interim dividend & ₹45.1 Cr buyback completed; ₹71 Cr H1 content spend"
-        ],
-        "key_historical_events": [
-          "139.8x 10Y multiple (64% CAGR)",
-          "Pure-play music IP after 2022 film demerger"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "BBOX",
         "name": "Black Box",
         "sector": "IT-Enabled Services",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1060.0,
-        "day_change_pct": 1.28,
-        "ret_1m_pct": 30.1,
-        "vol_ratio": 0.9,
+        "ltp": 1061.0,
+        "day_change_pct": 1.37,
+        "ret_1m_pct": 30.22,
+        "vol_ratio": 0.91,
         "event_score": 0.067,
         "profit_score": 3.76,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.81,
-            "target_price": 1079.19,
+            "target_price": 1080.2,
             "downside_risk_pct": 37.6,
             "confidence_pct": 73.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.66,
-            "target_price": 1098.8,
+            "target_price": 1099.83,
             "downside_risk_pct": 38.2,
             "confidence_pct": 73.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.37,
-            "target_price": 1127.52,
+            "target_price": 1128.59,
             "downside_risk_pct": 39.0,
             "confidence_pct": 72.7
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.98,
-            "target_price": 1155.19,
+            "target_price": 1156.28,
             "downside_risk_pct": 39.7,
             "confidence_pct": 72.3
           }
@@ -2725,38 +2725,38 @@
         "name": "Gravita India",
         "sector": "Metals & Mining",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1475.8,
-        "day_change_pct": 1.84,
-        "ret_1m_pct": -1.39,
+        "ltp": 1475.3,
+        "day_change_pct": 1.8,
+        "ret_1m_pct": -1.42,
         "vol_ratio": 0.49,
         "event_score": 0.358,
-        "profit_score": 3.94,
+        "profit_score": 3.93,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.37,
-            "target_price": 1496.02,
+            "expected_return_pct": 1.36,
+            "target_price": 1495.36,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.23,
-            "target_price": 1523.47,
-            "downside_risk_pct": 40.5,
-            "confidence_pct": 72.2
+            "target_price": 1522.95,
+            "downside_risk_pct": 40.6,
+            "confidence_pct": 72.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.68,
-            "target_price": 1574.38,
+            "expected_return_pct": 6.67,
+            "target_price": 1573.7,
             "downside_risk_pct": 39.1,
-            "confidence_pct": 73.2
+            "confidence_pct": 73.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.67,
-            "target_price": 1633.27,
+            "expected_return_pct": 10.66,
+            "target_price": 1632.57,
             "downside_risk_pct": 38.0,
             "confidence_pct": 73.8
           }
@@ -2780,40 +2780,40 @@
         "name": "Deepak Nitrite",
         "sector": "Commodity Chemicals",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 1624.0,
-        "day_change_pct": 0.64,
-        "ret_1m_pct": 5.45,
-        "vol_ratio": 0.48,
+        "ltp": 1621.0,
+        "day_change_pct": 0.46,
+        "ret_1m_pct": 5.26,
+        "vol_ratio": 0.49,
         "event_score": 0.39,
-        "profit_score": 3.54,
+        "profit_score": 3.5,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.5,
-            "target_price": 1648.36,
-            "downside_risk_pct": 41.5,
-            "confidence_pct": 72.0
+            "expected_return_pct": 1.47,
+            "target_price": 1644.83,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.22,
-            "target_price": 1676.29,
-            "downside_risk_pct": 41.3,
-            "confidence_pct": 72.1
+            "expected_return_pct": 3.17,
+            "target_price": 1672.39,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.03,
-            "target_price": 1721.93,
-            "downside_risk_pct": 41.1,
-            "confidence_pct": 72.3
+            "expected_return_pct": 5.97,
+            "target_price": 1717.77,
+            "downside_risk_pct": 41.2,
+            "confidence_pct": 72.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 9.09,
-            "target_price": 1771.62,
-            "downside_risk_pct": 40.9,
-            "confidence_pct": 72.4
+            "expected_return_pct": 9.04,
+            "target_price": 1767.54,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
           }
         },
         "matched_analogs": [
@@ -2836,40 +2836,40 @@
         "name": "Pearl Global Industries",
         "sector": "Garments & Apparel",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1536.3,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 14.76,
+        "ltp": 1537.8,
+        "day_change_pct": 1.88,
+        "ret_1m_pct": 14.87,
         "vol_ratio": 0.11,
         "event_score": 0.09,
-        "profit_score": 3.22,
+        "profit_score": 3.24,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.44,
-            "target_price": 1558.42,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 1.45,
+            "target_price": 1560.1,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.03,
-            "target_price": 1582.85,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 3.06,
+            "target_price": 1584.86,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.56,
-            "target_price": 1621.72,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
+            "expected_return_pct": 5.59,
+            "target_price": 1623.76,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.16,
-            "target_price": 1661.66,
+            "expected_return_pct": 8.19,
+            "target_price": 1663.75,
             "downside_risk_pct": 42.2,
-            "confidence_pct": 71.5
+            "confidence_pct": 71.6
           }
         },
         "matched_analogs": [
@@ -2891,38 +2891,38 @@
         "name": "Welspun Corp",
         "sector": "Iron & Steel Products",
         "cohort": "TOP_25_WINNER",
-        "ltp": 2364.0,
-        "day_change_pct": 1.24,
-        "ret_1m_pct": 7.35,
+        "ltp": 2364.3,
+        "day_change_pct": 1.25,
+        "ret_1m_pct": 7.37,
         "vol_ratio": 0.12,
         "event_score": 0.237,
-        "profit_score": 3.36,
+        "profit_score": 3.37,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.37,
-            "target_price": 2396.39,
+            "target_price": 2396.69,
             "downside_risk_pct": 41.8,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.01,
-            "target_price": 2435.16,
+            "expected_return_pct": 3.02,
+            "target_price": 2435.7,
             "downside_risk_pct": 41.4,
             "confidence_pct": 71.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 5.79,
-            "target_price": 2500.88,
+            "target_price": 2501.19,
             "downside_risk_pct": 40.9,
             "confidence_pct": 71.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.82,
-            "target_price": 2572.5,
+            "target_price": 2572.83,
             "downside_risk_pct": 40.6,
             "confidence_pct": 72.1
           }
@@ -2940,97 +2940,42 @@
         "fall_reasons": []
       },
       {
-        "symbol": "TANFACIND",
-        "name": "Tanfac Industries",
-        "sector": "Commodity Chemicals",
-        "cohort": "TOP_25_WINNER",
-        "ltp": 3743.0,
-        "day_change_pct": 6.24,
-        "ret_1m_pct": 13.15,
-        "vol_ratio": 0.45,
-        "event_score": -0.022,
-        "profit_score": 2.95,
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 1.51,
-            "target_price": 3799.52,
-            "downside_risk_pct": 41.4,
-            "confidence_pct": 72.0
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 3.0,
-            "target_price": 3855.29,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 5.13,
-            "target_price": 3935.02,
-            "downside_risk_pct": 42.9,
-            "confidence_pct": 71.0
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 7.1,
-            "target_price": 4008.75,
-            "downside_risk_pct": 43.7,
-            "confidence_pct": 70.6
-          }
-        },
-        "matched_analogs": [
-          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
-        ],
-        "key_2026_events": [
-          "Q2 FY27 record rev ₹230 Cr (+36.6% YoY), PAT ₹19 Cr (+10.6% YoY); gross margin 32.5% vs 39%",
-          "Solar DHF capacity +25% to 25,000 MTPA; ₹360 Cr HFC-32 plant 90% done; FY27 rev outlook 35-40%"
-        ],
-        "key_historical_events": [
-          "106.9x 10Y multiple (60% CAGR)",
-          "HF doubling to 29,700 MTPA & downstream fluorine capex"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "RADICO",
         "name": "Radico Khaitan",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4741.0,
-        "day_change_pct": 1.91,
-        "ret_1m_pct": 3.95,
-        "vol_ratio": 0.38,
+        "ltp": 4739.0,
+        "day_change_pct": 1.87,
+        "ret_1m_pct": 3.91,
+        "vol_ratio": 0.39,
         "event_score": 0.282,
-        "profit_score": 3.37,
+        "profit_score": 3.36,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.35,
-            "target_price": 4805.0,
-            "downside_risk_pct": 43.4,
+            "expected_return_pct": 1.34,
+            "target_price": 4802.5,
+            "downside_risk_pct": 43.5,
             "confidence_pct": 71.2
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.99,
-            "target_price": 4882.76,
+            "expected_return_pct": 2.98,
+            "target_price": 4880.22,
             "downside_risk_pct": 42.9,
-            "confidence_pct": 71.6
+            "confidence_pct": 71.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.79,
-            "target_price": 5015.5,
+            "expected_return_pct": 5.78,
+            "target_price": 5012.91,
             "downside_risk_pct": 42.3,
             "confidence_pct": 71.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.9,
-            "target_price": 5162.95,
+            "expected_return_pct": 8.89,
+            "target_price": 5160.3,
             "downside_risk_pct": 41.9,
             "confidence_pct": 72.2
           }
@@ -3048,44 +2993,99 @@
         "fall_reasons": []
       },
       {
-        "symbol": "KEI",
-        "name": "KEI Industries",
-        "sector": "Cables",
+        "symbol": "TANFACIND",
+        "name": "Tanfac Industries",
+        "sector": "Commodity Chemicals",
         "cohort": "TOP_25_WINNER",
-        "ltp": 3801.8,
-        "day_change_pct": 2.29,
-        "ret_1m_pct": -5.02,
-        "vol_ratio": 0.18,
-        "event_score": 0.354,
-        "profit_score": 3.67,
+        "ltp": 3738.45,
+        "day_change_pct": 6.11,
+        "ret_1m_pct": 13.01,
+        "vol_ratio": 0.46,
+        "event_score": -0.022,
+        "profit_score": 2.93,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.23,
-            "target_price": 3848.56,
-            "downside_risk_pct": 42.3,
-            "confidence_pct": 70.6
+            "expected_return_pct": 1.49,
+            "target_price": 3794.15,
+            "downside_risk_pct": 41.6,
+            "confidence_pct": 71.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.98,
-            "target_price": 3915.09,
-            "downside_risk_pct": 40.8,
+            "expected_return_pct": 2.97,
+            "target_price": 3849.48,
+            "downside_risk_pct": 42.2,
             "confidence_pct": 71.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.28,
-            "target_price": 4040.55,
-            "downside_risk_pct": 39.2,
-            "confidence_pct": 72.6
+            "expected_return_pct": 5.1,
+            "target_price": 3929.11,
+            "downside_risk_pct": 43.0,
+            "confidence_pct": 71.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.16,
-            "target_price": 4188.06,
-            "downside_risk_pct": 38.0,
-            "confidence_pct": 73.4
+            "expected_return_pct": 7.06,
+            "target_price": 4002.38,
+            "downside_risk_pct": 43.7,
+            "confidence_pct": 70.5
+          }
+        },
+        "matched_analogs": [
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 record rev ₹230 Cr (+36.6% YoY), PAT ₹19 Cr (+10.6% YoY); gross margin 32.5% vs 39%",
+          "Solar DHF capacity +25% to 25,000 MTPA; ₹360 Cr HFC-32 plant 90% done; FY27 rev outlook 35-40%"
+        ],
+        "key_historical_events": [
+          "106.9x 10Y multiple (60% CAGR)",
+          "HF doubling to 29,700 MTPA & downstream fluorine capex"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "KEI",
+        "name": "KEI Industries",
+        "sector": "Cables",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 3790.3,
+        "day_change_pct": 1.98,
+        "ret_1m_pct": -5.31,
+        "vol_ratio": 0.18,
+        "event_score": 0.354,
+        "profit_score": 3.62,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.19,
+            "target_price": 3835.4,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.3
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.91,
+            "target_price": 3900.6,
+            "downside_risk_pct": 41.1,
+            "confidence_pct": 71.3
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 6.2,
+            "target_price": 4025.3,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.5
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 10.08,
+            "target_price": 4172.36,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 73.3
           }
         },
         "matched_analogs": [
@@ -3109,9 +3109,9 @@
         "name": "Lloyds Metals and Energy",
         "sector": "Mining (Industrial Minerals)",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1526.2,
-        "day_change_pct": 0.83,
-        "ret_1m_pct": -15.54,
+        "ltp": 1526.1,
+        "day_change_pct": 0.82,
+        "ret_1m_pct": -15.55,
         "vol_ratio": 0.12,
         "event_score": 0.458,
         "profit_score": 3.73,
@@ -3119,28 +3119,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.89,
-            "target_price": 1539.78,
+            "target_price": 1539.68,
             "downside_risk_pct": 46.4,
             "confidence_pct": 68.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.63,
-            "target_price": 1566.34,
+            "expected_return_pct": 2.62,
+            "target_price": 1566.08,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.4,
-            "target_price": 1623.88,
+            "target_price": 1623.77,
             "downside_risk_pct": 40.3,
             "confidence_pct": 72.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.18,
-            "target_price": 1696.83,
+            "target_price": 1696.72,
             "downside_risk_pct": 38.0,
             "confidence_pct": 74.3
           }
@@ -3165,9 +3165,9 @@
         "name": "Tata Consultancy Services",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "ltp": 2645.6,
-        "day_change_pct": -0.71,
-        "ret_1m_pct": 6.88,
+        "ltp": 2645.2,
+        "day_change_pct": -0.73,
+        "ret_1m_pct": 6.86,
         "vol_ratio": 0.21,
         "event_score": -0.03,
         "profit_score": 3.46,
@@ -3175,28 +3175,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.86,
-            "target_price": 2668.35,
-            "downside_risk_pct": 45.9,
+            "target_price": 2667.95,
+            "downside_risk_pct": 46.0,
             "confidence_pct": 68.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.5,
-            "target_price": 2711.74,
+            "target_price": 2711.33,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.03,
-            "target_price": 2805.13,
+            "target_price": 2804.71,
             "downside_risk_pct": 40.4,
             "confidence_pct": 72.3
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.29,
-            "target_price": 2917.83,
+            "expected_return_pct": 10.28,
+            "target_price": 2917.13,
             "downside_risk_pct": 38.6,
             "confidence_pct": 73.5
           }
@@ -3221,38 +3221,38 @@
         "name": "Jindal Stainless",
         "sector": "Iron & Steel Products",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 711.8,
-        "day_change_pct": 0.34,
+        "ltp": 711.75,
+        "day_change_pct": 0.33,
         "ret_1m_pct": 3.0,
         "vol_ratio": 0.04,
         "event_score": 0.245,
-        "profit_score": 2.84,
+        "profit_score": 2.83,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.07,
-            "target_price": 719.42,
+            "target_price": 719.37,
             "downside_risk_pct": 45.0,
             "confidence_pct": 69.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.46,
-            "target_price": 729.31,
+            "target_price": 729.26,
             "downside_risk_pct": 44.2,
             "confidence_pct": 70.2
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.97,
-            "target_price": 747.18,
+            "expected_return_pct": 4.96,
+            "target_price": 747.05,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.81,
-            "target_price": 767.39,
+            "target_price": 767.34,
             "downside_risk_pct": 42.7,
             "confidence_pct": 71.2
           }
@@ -3276,38 +3276,38 @@
         "name": "Cholamandalam Inv. & Finance",
         "sector": "Financial Services",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 1769.9,
-        "day_change_pct": 2.15,
-        "ret_1m_pct": -1.17,
-        "vol_ratio": 0.57,
+        "ltp": 1769.1,
+        "day_change_pct": 2.1,
+        "ret_1m_pct": -1.21,
+        "vol_ratio": 0.58,
         "event_score": 0.292,
-        "profit_score": 2.65,
+        "profit_score": 2.64,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.09,
-            "target_price": 1789.19,
-            "downside_risk_pct": 44.1,
+            "expected_return_pct": 1.08,
+            "target_price": 1788.21,
+            "downside_risk_pct": 44.2,
             "confidence_pct": 69.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.4,
-            "target_price": 1812.38,
-            "downside_risk_pct": 43.7,
-            "confidence_pct": 70.1
+            "expected_return_pct": 2.39,
+            "target_price": 1811.38,
+            "downside_risk_pct": 43.8,
+            "confidence_pct": 70.0
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.64,
-            "target_price": 1852.02,
-            "downside_risk_pct": 43.2,
+            "expected_return_pct": 4.63,
+            "target_price": 1851.01,
+            "downside_risk_pct": 43.3,
             "confidence_pct": 70.4
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.15,
-            "target_price": 1896.45,
+            "expected_return_pct": 7.13,
+            "target_price": 1895.24,
             "downside_risk_pct": 42.9,
             "confidence_pct": 70.6
           }
@@ -3392,9 +3392,9 @@
         "name": "Cupid",
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
-        "ltp": 452.6,
-        "day_change_pct": -0.25,
-        "ret_1m_pct": 32.01,
+        "ltp": 453.4,
+        "day_change_pct": -0.08,
+        "ret_1m_pct": 32.24,
         "vol_ratio": 0.33,
         "event_score": 0.536,
         "profit_score": 6.79,
@@ -3402,28 +3402,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.94,
-            "target_price": 465.91,
+            "target_price": 466.73,
             "downside_risk_pct": 27.9,
             "confidence_pct": 79.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 6.01,
-            "target_price": 479.8,
+            "target_price": 480.65,
             "downside_risk_pct": 28.6,
             "confidence_pct": 79.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.61,
-            "target_price": 500.62,
+            "target_price": 501.51,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.6
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 15.31,
-            "target_price": 521.89,
+            "target_price": 522.82,
             "downside_risk_pct": 30.2,
             "confidence_pct": 78.1
           }
@@ -3498,38 +3498,38 @@
         "name": "Tips Music",
         "sector": "Media & Entertainment",
         "cohort": "TOP_25_WINNER",
-        "ltp": 798.8,
-        "day_change_pct": -1.73,
-        "ret_1m_pct": 1.2,
+        "ltp": 798.6,
+        "day_change_pct": -1.75,
+        "ret_1m_pct": 1.18,
         "vol_ratio": 0.16,
         "event_score": 0.388,
         "profit_score": 5.36,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.47,
-            "target_price": 810.54,
+            "expected_return_pct": 1.46,
+            "target_price": 810.26,
             "downside_risk_pct": 40.4,
             "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.89,
-            "target_price": 829.87,
+            "target_price": 829.67,
             "downside_risk_pct": 37.4,
             "confidence_pct": 73.8
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 8.8,
-            "target_price": 869.09,
+            "expected_return_pct": 8.79,
+            "target_price": 868.8,
             "downside_risk_pct": 34.0,
             "confidence_pct": 76.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.73,
-            "target_price": 916.46,
+            "expected_return_pct": 14.72,
+            "target_price": 916.15,
             "downside_risk_pct": 31.7,
             "confidence_pct": 77.6
           }
@@ -3551,38 +3551,38 @@
         "name": "GE Vernova T&D India",
         "sector": "Heavy Electrical Equipment",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4140.5,
-        "day_change_pct": -0.11,
-        "ret_1m_pct": 0.84,
-        "vol_ratio": 0.25,
+        "ltp": 4133.1,
+        "day_change_pct": -0.29,
+        "ret_1m_pct": 0.66,
+        "vol_ratio": 0.26,
         "event_score": 0.335,
-        "profit_score": 5.32,
+        "profit_score": 5.28,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.49,
-            "target_price": 4202.19,
-            "downside_risk_pct": 40.2,
-            "confidence_pct": 71.9
+            "expected_return_pct": 1.46,
+            "target_price": 4193.44,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.9,
-            "target_price": 4301.98,
-            "downside_risk_pct": 37.3,
-            "confidence_pct": 73.9
+            "expected_return_pct": 3.86,
+            "target_price": 4292.64,
+            "downside_risk_pct": 37.5,
+            "confidence_pct": 73.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 8.73,
-            "target_price": 4501.97,
-            "downside_risk_pct": 34.1,
-            "confidence_pct": 76.0
+            "expected_return_pct": 8.68,
+            "target_price": 4491.85,
+            "downside_risk_pct": 34.2,
+            "confidence_pct": 75.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.54,
-            "target_price": 4742.53,
+            "expected_return_pct": 14.48,
+            "target_price": 4731.57,
             "downside_risk_pct": 32.0,
             "confidence_pct": 77.4
           }
@@ -3609,39 +3609,39 @@
         "name": "PTC Industries",
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
-        "ltp": 26820.0,
-        "day_change_pct": 0.79,
-        "ret_1m_pct": 8.39,
+        "ltp": 26865.0,
+        "day_change_pct": 0.96,
+        "ret_1m_pct": 8.57,
         "vol_ratio": 0.24,
         "event_score": 0.531,
-        "profit_score": 4.76,
+        "profit_score": 4.8,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.02,
-            "target_price": 27361.76,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 2.04,
+            "target_price": 27413.05,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 4.26,
-            "target_price": 27962.53,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.8
+            "expected_return_pct": 4.3,
+            "target_price": 28020.19,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.84,
-            "target_price": 28922.69,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 7.89,
+            "target_price": 28984.65,
+            "downside_risk_pct": 35.2,
+            "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.69,
-            "target_price": 29955.26,
-            "downside_risk_pct": 35.2,
+            "expected_return_pct": 11.74,
+            "target_price": 30018.95,
+            "downside_risk_pct": 35.1,
             "confidence_pct": 74.8
           }
         },
@@ -3667,9 +3667,9 @@
         "name": "Tilaknagar Industries",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 581.0,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 19.88,
+        "ltp": 580.85,
+        "day_change_pct": 1.75,
+        "ret_1m_pct": 19.85,
         "vol_ratio": 0.76,
         "event_score": 0.214,
         "profit_score": 4.76,
@@ -3677,28 +3677,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.18,
-            "target_price": 593.67,
+            "target_price": 593.51,
             "downside_risk_pct": 36.8,
             "confidence_pct": 75.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 4.45,
-            "target_price": 606.85,
+            "target_price": 606.7,
             "downside_risk_pct": 37.3,
             "confidence_pct": 75.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 7.84,
-            "target_price": 626.55,
+            "target_price": 626.39,
             "downside_risk_pct": 38.1,
             "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.22,
-            "target_price": 646.19,
+            "target_price": 646.02,
             "downside_risk_pct": 38.7,
             "confidence_pct": 74.4
           }
@@ -3720,40 +3720,40 @@
         "name": "PG Electroplast",
         "sector": "Consumer Electronics",
         "cohort": "TOP_25_WINNER",
-        "ltp": 579.35,
-        "day_change_pct": 2.78,
-        "ret_1m_pct": 2.72,
+        "ltp": 578.9,
+        "day_change_pct": 2.7,
+        "ret_1m_pct": 2.64,
         "vol_ratio": 0.21,
         "event_score": 0.506,
-        "profit_score": 4.42,
+        "profit_score": 4.4,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.86,
-            "target_price": 590.13,
-            "downside_risk_pct": 37.9,
-            "confidence_pct": 73.9
+            "expected_return_pct": 1.85,
+            "target_price": 589.61,
+            "downside_risk_pct": 38.0,
+            "confidence_pct": 73.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.95,
-            "target_price": 602.23,
-            "downside_risk_pct": 37.8,
-            "confidence_pct": 74.0
+            "expected_return_pct": 3.94,
+            "target_price": 601.71,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 73.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.34,
-            "target_price": 621.87,
-            "downside_risk_pct": 37.7,
-            "confidence_pct": 74.1
+            "expected_return_pct": 7.31,
+            "target_price": 621.22,
+            "downside_risk_pct": 37.8,
+            "confidence_pct": 74.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.02,
-            "target_price": 643.19,
-            "downside_risk_pct": 37.5,
-            "confidence_pct": 74.2
+            "expected_return_pct": 10.99,
+            "target_price": 642.52,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.1
           }
         },
         "matched_analogs": [
@@ -3777,38 +3777,38 @@
         "name": "Gravita India",
         "sector": "Metals & Mining",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1475.8,
-        "day_change_pct": 1.84,
-        "ret_1m_pct": -1.39,
+        "ltp": 1475.3,
+        "day_change_pct": 1.8,
+        "ret_1m_pct": -1.42,
         "vol_ratio": 0.49,
         "event_score": 0.358,
-        "profit_score": 3.94,
+        "profit_score": 3.93,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.37,
-            "target_price": 1496.02,
+            "expected_return_pct": 1.36,
+            "target_price": 1495.36,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.23,
-            "target_price": 1523.47,
-            "downside_risk_pct": 40.5,
-            "confidence_pct": 72.2
+            "target_price": 1522.95,
+            "downside_risk_pct": 40.6,
+            "confidence_pct": 72.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.68,
-            "target_price": 1574.38,
+            "expected_return_pct": 6.67,
+            "target_price": 1573.7,
             "downside_risk_pct": 39.1,
-            "confidence_pct": 73.2
+            "confidence_pct": 73.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.67,
-            "target_price": 1633.27,
+            "expected_return_pct": 10.66,
+            "target_price": 1632.57,
             "downside_risk_pct": 38.0,
             "confidence_pct": 73.8
           }
@@ -3832,9 +3832,9 @@
         "name": "Lloyds Metals and Energy",
         "sector": "Mining (Industrial Minerals)",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1526.2,
-        "day_change_pct": 0.83,
-        "ret_1m_pct": -15.54,
+        "ltp": 1526.1,
+        "day_change_pct": 0.82,
+        "ret_1m_pct": -15.55,
         "vol_ratio": 0.12,
         "event_score": 0.458,
         "profit_score": 3.73,
@@ -3842,28 +3842,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.89,
-            "target_price": 1539.78,
+            "target_price": 1539.68,
             "downside_risk_pct": 46.4,
             "confidence_pct": 68.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.63,
-            "target_price": 1566.34,
+            "expected_return_pct": 2.62,
+            "target_price": 1566.08,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.4,
-            "target_price": 1623.88,
+            "target_price": 1623.77,
             "downside_risk_pct": 40.3,
             "confidence_pct": 72.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.18,
-            "target_price": 1696.83,
+            "target_price": 1696.72,
             "downside_risk_pct": 38.0,
             "confidence_pct": 74.3
           }
@@ -3888,38 +3888,38 @@
         "name": "Black Box",
         "sector": "IT-Enabled Services",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1060.0,
-        "day_change_pct": 1.28,
-        "ret_1m_pct": 30.1,
-        "vol_ratio": 0.9,
+        "ltp": 1061.0,
+        "day_change_pct": 1.37,
+        "ret_1m_pct": 30.22,
+        "vol_ratio": 0.91,
         "event_score": 0.067,
         "profit_score": 3.76,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.81,
-            "target_price": 1079.19,
+            "target_price": 1080.2,
             "downside_risk_pct": 37.6,
             "confidence_pct": 73.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.66,
-            "target_price": 1098.8,
+            "target_price": 1099.83,
             "downside_risk_pct": 38.2,
             "confidence_pct": 73.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.37,
-            "target_price": 1127.52,
+            "target_price": 1128.59,
             "downside_risk_pct": 39.0,
             "confidence_pct": 72.7
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.98,
-            "target_price": 1155.19,
+            "target_price": 1156.28,
             "downside_risk_pct": 39.7,
             "confidence_pct": 72.3
           }
@@ -3941,40 +3941,40 @@
         "name": "KEI Industries",
         "sector": "Cables",
         "cohort": "TOP_25_WINNER",
-        "ltp": 3801.8,
-        "day_change_pct": 2.29,
-        "ret_1m_pct": -5.02,
+        "ltp": 3790.3,
+        "day_change_pct": 1.98,
+        "ret_1m_pct": -5.31,
         "vol_ratio": 0.18,
         "event_score": 0.354,
-        "profit_score": 3.67,
+        "profit_score": 3.62,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.23,
-            "target_price": 3848.56,
-            "downside_risk_pct": 42.3,
-            "confidence_pct": 70.6
+            "expected_return_pct": 1.19,
+            "target_price": 3835.4,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.3
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.98,
-            "target_price": 3915.09,
-            "downside_risk_pct": 40.8,
-            "confidence_pct": 71.5
+            "expected_return_pct": 2.91,
+            "target_price": 3900.6,
+            "downside_risk_pct": 41.1,
+            "confidence_pct": 71.3
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.28,
-            "target_price": 4040.55,
-            "downside_risk_pct": 39.2,
-            "confidence_pct": 72.6
+            "expected_return_pct": 6.2,
+            "target_price": 4025.3,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.5
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.16,
-            "target_price": 4188.06,
-            "downside_risk_pct": 38.0,
-            "confidence_pct": 73.4
+            "expected_return_pct": 10.08,
+            "target_price": 4172.36,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 73.3
           }
         },
         "matched_analogs": [
@@ -3994,69 +3994,13 @@
         "fall_reasons": []
       },
       {
-        "symbol": "DEEPAKNTR",
-        "name": "Deepak Nitrite",
-        "sector": "Commodity Chemicals",
-        "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 1624.0,
-        "day_change_pct": 0.64,
-        "ret_1m_pct": 5.45,
-        "vol_ratio": 0.48,
-        "event_score": 0.39,
-        "profit_score": 3.54,
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 1.5,
-            "target_price": 1648.36,
-            "downside_risk_pct": 41.5,
-            "confidence_pct": 72.0
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 3.22,
-            "target_price": 1676.29,
-            "downside_risk_pct": 41.3,
-            "confidence_pct": 72.1
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 6.03,
-            "target_price": 1721.93,
-            "downside_risk_pct": 41.1,
-            "confidence_pct": 72.3
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 9.09,
-            "target_price": 1771.62,
-            "downside_risk_pct": 40.9,
-            "confidence_pct": 72.4
-          }
-        },
-        "matched_analogs": [
-          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
-          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
-        ],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
-          "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
-        ],
-        "key_historical_events": [
-          "31% 10Y CAGR",
-          "Crude/feedstock swings & phenolics expansion"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "TCS",
         "name": "Tata Consultancy Services",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "ltp": 2645.6,
-        "day_change_pct": -0.71,
-        "ret_1m_pct": 6.88,
+        "ltp": 2645.2,
+        "day_change_pct": -0.73,
+        "ret_1m_pct": 6.86,
         "vol_ratio": 0.21,
         "event_score": -0.03,
         "profit_score": 3.46,
@@ -4064,28 +4008,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.86,
-            "target_price": 2668.35,
-            "downside_risk_pct": 45.9,
+            "target_price": 2667.95,
+            "downside_risk_pct": 46.0,
             "confidence_pct": 68.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.5,
-            "target_price": 2711.74,
+            "target_price": 2711.33,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.03,
-            "target_price": 2805.13,
+            "target_price": 2804.71,
             "downside_risk_pct": 40.4,
             "confidence_pct": 72.3
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.29,
-            "target_price": 2917.83,
+            "expected_return_pct": 10.28,
+            "target_price": 2917.13,
             "downside_risk_pct": 38.6,
             "confidence_pct": 73.5
           }
@@ -4106,54 +4050,57 @@
         "fall_reasons": []
       },
       {
-        "symbol": "RADICO",
-        "name": "Radico Khaitan",
-        "sector": "Distilleries",
-        "cohort": "TOP_25_WINNER",
-        "ltp": 4741.0,
-        "day_change_pct": 1.91,
-        "ret_1m_pct": 3.95,
-        "vol_ratio": 0.38,
-        "event_score": 0.282,
-        "profit_score": 3.37,
+        "symbol": "DEEPAKNTR",
+        "name": "Deepak Nitrite",
+        "sector": "Commodity Chemicals",
+        "cohort": "HIGH_CAGR_WINNER",
+        "ltp": 1621.0,
+        "day_change_pct": 0.46,
+        "ret_1m_pct": 5.26,
+        "vol_ratio": 0.49,
+        "event_score": 0.39,
+        "profit_score": 3.5,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.35,
-            "target_price": 4805.0,
-            "downside_risk_pct": 43.4,
-            "confidence_pct": 71.2
+            "expected_return_pct": 1.47,
+            "target_price": 1644.83,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.99,
-            "target_price": 4882.76,
-            "downside_risk_pct": 42.9,
-            "confidence_pct": 71.6
+            "expected_return_pct": 3.17,
+            "target_price": 1672.39,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.79,
-            "target_price": 5015.5,
-            "downside_risk_pct": 42.3,
-            "confidence_pct": 71.9
+            "expected_return_pct": 5.97,
+            "target_price": 1717.77,
+            "downside_risk_pct": 41.2,
+            "confidence_pct": 72.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.9,
-            "target_price": 5162.95,
-            "downside_risk_pct": 41.9,
-            "confidence_pct": 72.2
+            "expected_return_pct": 9.04,
+            "target_price": 1767.54,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
           }
         },
-        "matched_analogs": [],
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
         "key_2026_events": [
-          "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
-          "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+          "Q2 FY27 rev ₹3,091 Cr (+61% YoY), EBITDA ₹643 Cr (+187% YoY, 20.8% margin), PAT ₹398 Cr (+235% YoY)",
+          "Sharp rebound after FY26 PAT dip; phenolics H1 rev ₹4,066 Cr & EBIT ₹933 Cr on backward integration"
         ],
         "key_historical_events": [
-          "37.1x 10Y multiple (44% CAGR)",
-          "Sitapur grain distillery & luxury spirits premiumization"
+          "31% 10Y CAGR",
+          "Crude/feedstock swings & phenolics expansion"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -4163,38 +4110,38 @@
         "name": "Welspun Corp",
         "sector": "Iron & Steel Products",
         "cohort": "TOP_25_WINNER",
-        "ltp": 2364.0,
-        "day_change_pct": 1.24,
-        "ret_1m_pct": 7.35,
+        "ltp": 2364.3,
+        "day_change_pct": 1.25,
+        "ret_1m_pct": 7.37,
         "vol_ratio": 0.12,
         "event_score": 0.237,
-        "profit_score": 3.36,
+        "profit_score": 3.37,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.37,
-            "target_price": 2396.39,
+            "target_price": 2396.69,
             "downside_risk_pct": 41.8,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.01,
-            "target_price": 2435.16,
+            "expected_return_pct": 3.02,
+            "target_price": 2435.7,
             "downside_risk_pct": 41.4,
             "confidence_pct": 71.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 5.79,
-            "target_price": 2500.88,
+            "target_price": 2501.19,
             "downside_risk_pct": 40.9,
             "confidence_pct": 71.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.82,
-            "target_price": 2572.5,
+            "target_price": 2572.83,
             "downside_risk_pct": 40.6,
             "confidence_pct": 72.1
           }
@@ -4212,44 +4159,97 @@
         "fall_reasons": []
       },
       {
+        "symbol": "RADICO",
+        "name": "Radico Khaitan",
+        "sector": "Distilleries",
+        "cohort": "TOP_25_WINNER",
+        "ltp": 4739.0,
+        "day_change_pct": 1.87,
+        "ret_1m_pct": 3.91,
+        "vol_ratio": 0.39,
+        "event_score": 0.282,
+        "profit_score": 3.36,
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 1.34,
+            "target_price": 4802.5,
+            "downside_risk_pct": 43.5,
+            "confidence_pct": 71.2
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 2.98,
+            "target_price": 4880.22,
+            "downside_risk_pct": 42.9,
+            "confidence_pct": 71.5
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 5.78,
+            "target_price": 5012.91,
+            "downside_risk_pct": 42.3,
+            "confidence_pct": 71.9
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 8.89,
+            "target_price": 5160.3,
+            "downside_risk_pct": 41.9,
+            "confidence_pct": 72.2
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+          "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+        ],
+        "key_historical_events": [
+          "37.1x 10Y multiple (44% CAGR)",
+          "Sitapur grain distillery & luxury spirits premiumization"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
         "symbol": "PGIL",
         "name": "Pearl Global Industries",
         "sector": "Garments & Apparel",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1536.3,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 14.76,
+        "ltp": 1537.8,
+        "day_change_pct": 1.88,
+        "ret_1m_pct": 14.87,
         "vol_ratio": 0.11,
         "event_score": 0.09,
-        "profit_score": 3.22,
+        "profit_score": 3.24,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.44,
-            "target_price": 1558.42,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 1.45,
+            "target_price": 1560.1,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.03,
-            "target_price": 1582.85,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 3.06,
+            "target_price": 1584.86,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.56,
-            "target_price": 1621.72,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
+            "expected_return_pct": 5.59,
+            "target_price": 1623.76,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.16,
-            "target_price": 1661.66,
+            "expected_return_pct": 8.19,
+            "target_price": 1663.75,
             "downside_risk_pct": 42.2,
-            "confidence_pct": 71.5
+            "confidence_pct": 71.6
           }
         },
         "matched_analogs": [
@@ -4271,40 +4271,40 @@
         "name": "Tanfac Industries",
         "sector": "Commodity Chemicals",
         "cohort": "TOP_25_WINNER",
-        "ltp": 3743.0,
-        "day_change_pct": 6.24,
-        "ret_1m_pct": 13.15,
-        "vol_ratio": 0.45,
+        "ltp": 3738.45,
+        "day_change_pct": 6.11,
+        "ret_1m_pct": 13.01,
+        "vol_ratio": 0.46,
         "event_score": -0.022,
-        "profit_score": 2.95,
+        "profit_score": 2.93,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.51,
-            "target_price": 3799.52,
-            "downside_risk_pct": 41.4,
-            "confidence_pct": 72.0
+            "expected_return_pct": 1.49,
+            "target_price": 3794.15,
+            "downside_risk_pct": 41.6,
+            "confidence_pct": 71.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.0,
-            "target_price": 3855.29,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
+            "expected_return_pct": 2.97,
+            "target_price": 3849.48,
+            "downside_risk_pct": 42.2,
+            "confidence_pct": 71.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.13,
-            "target_price": 3935.02,
-            "downside_risk_pct": 42.9,
+            "expected_return_pct": 5.1,
+            "target_price": 3929.11,
+            "downside_risk_pct": 43.0,
             "confidence_pct": 71.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.1,
-            "target_price": 4008.75,
+            "expected_return_pct": 7.06,
+            "target_price": 4002.38,
             "downside_risk_pct": 43.7,
-            "confidence_pct": 70.6
+            "confidence_pct": 70.5
           }
         },
         "matched_analogs": [
@@ -4326,38 +4326,38 @@
         "name": "Jindal Stainless",
         "sector": "Iron & Steel Products",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 711.8,
-        "day_change_pct": 0.34,
+        "ltp": 711.75,
+        "day_change_pct": 0.33,
         "ret_1m_pct": 3.0,
         "vol_ratio": 0.04,
         "event_score": 0.245,
-        "profit_score": 2.84,
+        "profit_score": 2.83,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.07,
-            "target_price": 719.42,
+            "target_price": 719.37,
             "downside_risk_pct": 45.0,
             "confidence_pct": 69.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.46,
-            "target_price": 729.31,
+            "target_price": 729.26,
             "downside_risk_pct": 44.2,
             "confidence_pct": 70.2
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.97,
-            "target_price": 747.18,
+            "expected_return_pct": 4.96,
+            "target_price": 747.05,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.81,
-            "target_price": 767.39,
+            "target_price": 767.34,
             "downside_risk_pct": 42.7,
             "confidence_pct": 71.2
           }
@@ -4381,38 +4381,38 @@
         "name": "Infosys",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "ltp": 1227.8,
-        "day_change_pct": 0.48,
-        "ret_1m_pct": 6.39,
-        "vol_ratio": 0.5,
+        "ltp": 1227.1,
+        "day_change_pct": 0.43,
+        "ret_1m_pct": 6.33,
+        "vol_ratio": 0.51,
         "event_score": -0.04,
-        "profit_score": 2.63,
+        "profit_score": 2.62,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.78,
-            "target_price": 1237.38,
+            "expected_return_pct": 0.77,
+            "target_price": 1236.55,
             "downside_risk_pct": 46.6,
             "confidence_pct": 68.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.07,
-            "target_price": 1253.22,
+            "expected_return_pct": 2.05,
+            "target_price": 1252.26,
             "downside_risk_pct": 45.0,
             "confidence_pct": 69.2
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.69,
-            "target_price": 1285.38,
+            "expected_return_pct": 4.67,
+            "target_price": 1284.41,
             "downside_risk_pct": 43.2,
             "confidence_pct": 70.4
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.75,
-            "target_price": 1322.95,
+            "expected_return_pct": 7.73,
+            "target_price": 1321.95,
             "downside_risk_pct": 42.1,
             "confidence_pct": 71.1
           }
@@ -4495,9 +4495,9 @@
         "name": "Cupid",
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
-        "ltp": 452.6,
-        "day_change_pct": -0.25,
-        "ret_1m_pct": 32.01,
+        "ltp": 453.4,
+        "day_change_pct": -0.08,
+        "ret_1m_pct": 32.24,
         "vol_ratio": 0.33,
         "event_score": 0.536,
         "profit_score": 6.79,
@@ -4505,28 +4505,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.94,
-            "target_price": 465.91,
+            "target_price": 466.73,
             "downside_risk_pct": 27.9,
             "confidence_pct": 79.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 6.01,
-            "target_price": 479.8,
+            "target_price": 480.65,
             "downside_risk_pct": 28.6,
             "confidence_pct": 79.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.61,
-            "target_price": 500.62,
+            "target_price": 501.51,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.6
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 15.31,
-            "target_price": 521.89,
+            "target_price": 522.82,
             "downside_risk_pct": 30.2,
             "confidence_pct": 78.1
           }
@@ -4601,38 +4601,38 @@
         "name": "Tips Music",
         "sector": "Media & Entertainment",
         "cohort": "TOP_25_WINNER",
-        "ltp": 798.8,
-        "day_change_pct": -1.73,
-        "ret_1m_pct": 1.2,
+        "ltp": 798.6,
+        "day_change_pct": -1.75,
+        "ret_1m_pct": 1.18,
         "vol_ratio": 0.16,
         "event_score": 0.388,
         "profit_score": 5.36,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.47,
-            "target_price": 810.54,
+            "expected_return_pct": 1.46,
+            "target_price": 810.26,
             "downside_risk_pct": 40.4,
             "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.89,
-            "target_price": 829.87,
+            "target_price": 829.67,
             "downside_risk_pct": 37.4,
             "confidence_pct": 73.8
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 8.8,
-            "target_price": 869.09,
+            "expected_return_pct": 8.79,
+            "target_price": 868.8,
             "downside_risk_pct": 34.0,
             "confidence_pct": 76.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.73,
-            "target_price": 916.46,
+            "expected_return_pct": 14.72,
+            "target_price": 916.15,
             "downside_risk_pct": 31.7,
             "confidence_pct": 77.6
           }
@@ -4654,38 +4654,38 @@
         "name": "GE Vernova T&D India",
         "sector": "Heavy Electrical Equipment",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4140.5,
-        "day_change_pct": -0.11,
-        "ret_1m_pct": 0.84,
-        "vol_ratio": 0.25,
+        "ltp": 4133.1,
+        "day_change_pct": -0.29,
+        "ret_1m_pct": 0.66,
+        "vol_ratio": 0.26,
         "event_score": 0.335,
-        "profit_score": 5.32,
+        "profit_score": 5.28,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.49,
-            "target_price": 4202.19,
-            "downside_risk_pct": 40.2,
-            "confidence_pct": 71.9
+            "expected_return_pct": 1.46,
+            "target_price": 4193.44,
+            "downside_risk_pct": 40.4,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.9,
-            "target_price": 4301.98,
-            "downside_risk_pct": 37.3,
-            "confidence_pct": 73.9
+            "expected_return_pct": 3.86,
+            "target_price": 4292.64,
+            "downside_risk_pct": 37.5,
+            "confidence_pct": 73.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 8.73,
-            "target_price": 4501.97,
-            "downside_risk_pct": 34.1,
-            "confidence_pct": 76.0
+            "expected_return_pct": 8.68,
+            "target_price": 4491.85,
+            "downside_risk_pct": 34.2,
+            "confidence_pct": 75.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.54,
-            "target_price": 4742.53,
+            "expected_return_pct": 14.48,
+            "target_price": 4731.57,
             "downside_risk_pct": 32.0,
             "confidence_pct": 77.4
           }
@@ -4712,39 +4712,39 @@
         "name": "PTC Industries",
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
-        "ltp": 26820.0,
-        "day_change_pct": 0.79,
-        "ret_1m_pct": 8.39,
+        "ltp": 26865.0,
+        "day_change_pct": 0.96,
+        "ret_1m_pct": 8.57,
         "vol_ratio": 0.24,
         "event_score": 0.531,
-        "profit_score": 4.76,
+        "profit_score": 4.8,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.02,
-            "target_price": 27361.76,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 2.04,
+            "target_price": 27413.05,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 4.26,
-            "target_price": 27962.53,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.8
+            "expected_return_pct": 4.3,
+            "target_price": 28020.19,
+            "downside_risk_pct": 35.1,
+            "confidence_pct": 74.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.84,
-            "target_price": 28922.69,
-            "downside_risk_pct": 35.3,
-            "confidence_pct": 74.7
+            "expected_return_pct": 7.89,
+            "target_price": 28984.65,
+            "downside_risk_pct": 35.2,
+            "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.69,
-            "target_price": 29955.26,
-            "downside_risk_pct": 35.2,
+            "expected_return_pct": 11.74,
+            "target_price": 30018.95,
+            "downside_risk_pct": 35.1,
             "confidence_pct": 74.8
           }
         },
@@ -4770,9 +4770,9 @@
         "name": "Tilaknagar Industries",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 581.0,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 19.88,
+        "ltp": 580.85,
+        "day_change_pct": 1.75,
+        "ret_1m_pct": 19.85,
         "vol_ratio": 0.76,
         "event_score": 0.214,
         "profit_score": 4.76,
@@ -4780,28 +4780,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.18,
-            "target_price": 593.67,
+            "target_price": 593.51,
             "downside_risk_pct": 36.8,
             "confidence_pct": 75.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 4.45,
-            "target_price": 606.85,
+            "target_price": 606.7,
             "downside_risk_pct": 37.3,
             "confidence_pct": 75.2
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 7.84,
-            "target_price": 626.55,
+            "target_price": 626.39,
             "downside_risk_pct": 38.1,
             "confidence_pct": 74.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.22,
-            "target_price": 646.19,
+            "target_price": 646.02,
             "downside_risk_pct": 38.7,
             "confidence_pct": 74.4
           }
@@ -4823,9 +4823,9 @@
         "name": "Lloyds Metals and Energy",
         "sector": "Mining (Industrial Minerals)",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1526.2,
-        "day_change_pct": 0.83,
-        "ret_1m_pct": -15.54,
+        "ltp": 1526.1,
+        "day_change_pct": 0.82,
+        "ret_1m_pct": -15.55,
         "vol_ratio": 0.12,
         "event_score": 0.458,
         "profit_score": 3.73,
@@ -4833,28 +4833,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.89,
-            "target_price": 1539.78,
+            "target_price": 1539.68,
             "downside_risk_pct": 46.4,
             "confidence_pct": 68.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.63,
-            "target_price": 1566.34,
+            "expected_return_pct": 2.62,
+            "target_price": 1566.08,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.4,
-            "target_price": 1623.88,
+            "target_price": 1623.77,
             "downside_risk_pct": 40.3,
             "confidence_pct": 72.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 11.18,
-            "target_price": 1696.83,
+            "target_price": 1696.72,
             "downside_risk_pct": 38.0,
             "confidence_pct": 74.3
           }
@@ -4879,40 +4879,40 @@
         "name": "PG Electroplast",
         "sector": "Consumer Electronics",
         "cohort": "TOP_25_WINNER",
-        "ltp": 579.35,
-        "day_change_pct": 2.78,
-        "ret_1m_pct": 2.72,
+        "ltp": 578.9,
+        "day_change_pct": 2.7,
+        "ret_1m_pct": 2.64,
         "vol_ratio": 0.21,
         "event_score": 0.506,
-        "profit_score": 4.42,
+        "profit_score": 4.4,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.86,
-            "target_price": 590.13,
-            "downside_risk_pct": 37.9,
-            "confidence_pct": 73.9
+            "expected_return_pct": 1.85,
+            "target_price": 589.61,
+            "downside_risk_pct": 38.0,
+            "confidence_pct": 73.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.95,
-            "target_price": 602.23,
-            "downside_risk_pct": 37.8,
-            "confidence_pct": 74.0
+            "expected_return_pct": 3.94,
+            "target_price": 601.71,
+            "downside_risk_pct": 37.9,
+            "confidence_pct": 73.9
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.34,
-            "target_price": 621.87,
-            "downside_risk_pct": 37.7,
-            "confidence_pct": 74.1
+            "expected_return_pct": 7.31,
+            "target_price": 621.22,
+            "downside_risk_pct": 37.8,
+            "confidence_pct": 74.0
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.02,
-            "target_price": 643.19,
-            "downside_risk_pct": 37.5,
-            "confidence_pct": 74.2
+            "expected_return_pct": 10.99,
+            "target_price": 642.52,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.1
           }
         },
         "matched_analogs": [
@@ -4936,38 +4936,38 @@
         "name": "Gravita India",
         "sector": "Metals & Mining",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1475.8,
-        "day_change_pct": 1.84,
-        "ret_1m_pct": -1.39,
+        "ltp": 1475.3,
+        "day_change_pct": 1.8,
+        "ret_1m_pct": -1.42,
         "vol_ratio": 0.49,
         "event_score": 0.358,
-        "profit_score": 3.94,
+        "profit_score": 3.93,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.37,
-            "target_price": 1496.02,
+            "expected_return_pct": 1.36,
+            "target_price": 1495.36,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.23,
-            "target_price": 1523.47,
-            "downside_risk_pct": 40.5,
-            "confidence_pct": 72.2
+            "target_price": 1522.95,
+            "downside_risk_pct": 40.6,
+            "confidence_pct": 72.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.68,
-            "target_price": 1574.38,
+            "expected_return_pct": 6.67,
+            "target_price": 1573.7,
             "downside_risk_pct": 39.1,
-            "confidence_pct": 73.2
+            "confidence_pct": 73.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.67,
-            "target_price": 1633.27,
+            "expected_return_pct": 10.66,
+            "target_price": 1632.57,
             "downside_risk_pct": 38.0,
             "confidence_pct": 73.8
           }
@@ -4991,9 +4991,9 @@
         "name": "Tata Consultancy Services",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "ltp": 2645.6,
-        "day_change_pct": -0.71,
-        "ret_1m_pct": 6.88,
+        "ltp": 2645.2,
+        "day_change_pct": -0.73,
+        "ret_1m_pct": 6.86,
         "vol_ratio": 0.21,
         "event_score": -0.03,
         "profit_score": 3.46,
@@ -5001,28 +5001,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 0.86,
-            "target_price": 2668.35,
-            "downside_risk_pct": 45.9,
+            "target_price": 2667.95,
+            "downside_risk_pct": 46.0,
             "confidence_pct": 68.6
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.5,
-            "target_price": 2711.74,
+            "target_price": 2711.33,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.03,
-            "target_price": 2805.13,
+            "target_price": 2804.71,
             "downside_risk_pct": 40.4,
             "confidence_pct": 72.3
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.29,
-            "target_price": 2917.83,
+            "expected_return_pct": 10.28,
+            "target_price": 2917.13,
             "downside_risk_pct": 38.6,
             "confidence_pct": 73.5
           }
@@ -5047,40 +5047,40 @@
         "name": "KEI Industries",
         "sector": "Cables",
         "cohort": "TOP_25_WINNER",
-        "ltp": 3801.8,
-        "day_change_pct": 2.29,
-        "ret_1m_pct": -5.02,
+        "ltp": 3790.3,
+        "day_change_pct": 1.98,
+        "ret_1m_pct": -5.31,
         "vol_ratio": 0.18,
         "event_score": 0.354,
-        "profit_score": 3.67,
+        "profit_score": 3.62,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.23,
-            "target_price": 3848.56,
-            "downside_risk_pct": 42.3,
-            "confidence_pct": 70.6
+            "expected_return_pct": 1.19,
+            "target_price": 3835.4,
+            "downside_risk_pct": 42.6,
+            "confidence_pct": 70.3
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.98,
-            "target_price": 3915.09,
-            "downside_risk_pct": 40.8,
-            "confidence_pct": 71.5
+            "expected_return_pct": 2.91,
+            "target_price": 3900.6,
+            "downside_risk_pct": 41.1,
+            "confidence_pct": 71.3
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.28,
-            "target_price": 4040.55,
-            "downside_risk_pct": 39.2,
-            "confidence_pct": 72.6
+            "expected_return_pct": 6.2,
+            "target_price": 4025.3,
+            "downside_risk_pct": 39.4,
+            "confidence_pct": 72.5
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 10.16,
-            "target_price": 4188.06,
-            "downside_risk_pct": 38.0,
-            "confidence_pct": 73.4
+            "expected_return_pct": 10.08,
+            "target_price": 4172.36,
+            "downside_risk_pct": 38.1,
+            "confidence_pct": 73.3
           }
         },
         "matched_analogs": [
@@ -5104,40 +5104,40 @@
         "name": "Deepak Nitrite",
         "sector": "Commodity Chemicals",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 1624.0,
-        "day_change_pct": 0.64,
-        "ret_1m_pct": 5.45,
-        "vol_ratio": 0.48,
+        "ltp": 1621.0,
+        "day_change_pct": 0.46,
+        "ret_1m_pct": 5.26,
+        "vol_ratio": 0.49,
         "event_score": 0.39,
-        "profit_score": 3.54,
+        "profit_score": 3.5,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.5,
-            "target_price": 1648.36,
-            "downside_risk_pct": 41.5,
-            "confidence_pct": 72.0
+            "expected_return_pct": 1.47,
+            "target_price": 1644.83,
+            "downside_risk_pct": 41.7,
+            "confidence_pct": 71.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.22,
-            "target_price": 1676.29,
-            "downside_risk_pct": 41.3,
-            "confidence_pct": 72.1
+            "expected_return_pct": 3.17,
+            "target_price": 1672.39,
+            "downside_risk_pct": 41.5,
+            "confidence_pct": 72.0
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 6.03,
-            "target_price": 1721.93,
-            "downside_risk_pct": 41.1,
-            "confidence_pct": 72.3
+            "expected_return_pct": 5.97,
+            "target_price": 1717.77,
+            "downside_risk_pct": 41.2,
+            "confidence_pct": 72.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 9.09,
-            "target_price": 1771.62,
-            "downside_risk_pct": 40.9,
-            "confidence_pct": 72.4
+            "expected_return_pct": 9.04,
+            "target_price": 1767.54,
+            "downside_risk_pct": 41.0,
+            "confidence_pct": 72.3
           }
         },
         "matched_analogs": [
@@ -5160,38 +5160,38 @@
         "name": "Black Box",
         "sector": "IT-Enabled Services",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1060.0,
-        "day_change_pct": 1.28,
-        "ret_1m_pct": 30.1,
-        "vol_ratio": 0.9,
+        "ltp": 1061.0,
+        "day_change_pct": 1.37,
+        "ret_1m_pct": 30.22,
+        "vol_ratio": 0.91,
         "event_score": 0.067,
         "profit_score": 3.76,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.81,
-            "target_price": 1079.19,
+            "target_price": 1080.2,
             "downside_risk_pct": 37.6,
             "confidence_pct": 73.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.66,
-            "target_price": 1098.8,
+            "target_price": 1099.83,
             "downside_risk_pct": 38.2,
             "confidence_pct": 73.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 6.37,
-            "target_price": 1127.52,
+            "target_price": 1128.59,
             "downside_risk_pct": 39.0,
             "confidence_pct": 72.7
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.98,
-            "target_price": 1155.19,
+            "target_price": 1156.28,
             "downside_risk_pct": 39.7,
             "confidence_pct": 72.3
           }
@@ -5213,38 +5213,38 @@
         "name": "Radico Khaitan",
         "sector": "Distilleries",
         "cohort": "TOP_25_WINNER",
-        "ltp": 4741.0,
-        "day_change_pct": 1.91,
-        "ret_1m_pct": 3.95,
-        "vol_ratio": 0.38,
+        "ltp": 4739.0,
+        "day_change_pct": 1.87,
+        "ret_1m_pct": 3.91,
+        "vol_ratio": 0.39,
         "event_score": 0.282,
-        "profit_score": 3.37,
+        "profit_score": 3.36,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.35,
-            "target_price": 4805.0,
-            "downside_risk_pct": 43.4,
+            "expected_return_pct": 1.34,
+            "target_price": 4802.5,
+            "downside_risk_pct": 43.5,
             "confidence_pct": 71.2
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.99,
-            "target_price": 4882.76,
+            "expected_return_pct": 2.98,
+            "target_price": 4880.22,
             "downside_risk_pct": 42.9,
-            "confidence_pct": 71.6
+            "confidence_pct": 71.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.79,
-            "target_price": 5015.5,
+            "expected_return_pct": 5.78,
+            "target_price": 5012.91,
             "downside_risk_pct": 42.3,
             "confidence_pct": 71.9
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.9,
-            "target_price": 5162.95,
+            "expected_return_pct": 8.89,
+            "target_price": 5160.3,
             "downside_risk_pct": 41.9,
             "confidence_pct": 72.2
           }
@@ -5266,38 +5266,38 @@
         "name": "Welspun Corp",
         "sector": "Iron & Steel Products",
         "cohort": "TOP_25_WINNER",
-        "ltp": 2364.0,
-        "day_change_pct": 1.24,
-        "ret_1m_pct": 7.35,
+        "ltp": 2364.3,
+        "day_change_pct": 1.25,
+        "ret_1m_pct": 7.37,
         "vol_ratio": 0.12,
         "event_score": 0.237,
-        "profit_score": 3.36,
+        "profit_score": 3.37,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.37,
-            "target_price": 2396.39,
+            "target_price": 2396.69,
             "downside_risk_pct": 41.8,
             "confidence_pct": 71.3
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.01,
-            "target_price": 2435.16,
+            "expected_return_pct": 3.02,
+            "target_price": 2435.7,
             "downside_risk_pct": 41.4,
             "confidence_pct": 71.6
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 5.79,
-            "target_price": 2500.88,
+            "target_price": 2501.19,
             "downside_risk_pct": 40.9,
             "confidence_pct": 71.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 8.82,
-            "target_price": 2572.5,
+            "target_price": 2572.83,
             "downside_risk_pct": 40.6,
             "confidence_pct": 72.1
           }
@@ -5319,40 +5319,40 @@
         "name": "Pearl Global Industries",
         "sector": "Garments & Apparel",
         "cohort": "TOP_25_WINNER",
-        "ltp": 1536.3,
-        "day_change_pct": 1.78,
-        "ret_1m_pct": 14.76,
+        "ltp": 1537.8,
+        "day_change_pct": 1.88,
+        "ret_1m_pct": 14.87,
         "vol_ratio": 0.11,
         "event_score": 0.09,
-        "profit_score": 3.22,
+        "profit_score": 3.24,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 1.44,
-            "target_price": 1558.42,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 1.45,
+            "target_price": 1560.1,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 3.03,
-            "target_price": 1582.85,
-            "downside_risk_pct": 42.0,
+            "expected_return_pct": 3.06,
+            "target_price": 1584.86,
+            "downside_risk_pct": 41.9,
             "confidence_pct": 71.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 5.56,
-            "target_price": 1621.72,
-            "downside_risk_pct": 42.1,
-            "confidence_pct": 71.6
+            "expected_return_pct": 5.59,
+            "target_price": 1623.76,
+            "downside_risk_pct": 42.0,
+            "confidence_pct": 71.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.16,
-            "target_price": 1661.66,
+            "expected_return_pct": 8.19,
+            "target_price": 1663.75,
             "downside_risk_pct": 42.2,
-            "confidence_pct": 71.5
+            "confidence_pct": 71.6
           }
         },
         "matched_analogs": [
@@ -5374,38 +5374,38 @@
         "name": "Jindal Stainless",
         "sector": "Iron & Steel Products",
         "cohort": "HIGH_CAGR_WINNER",
-        "ltp": 711.8,
-        "day_change_pct": 0.34,
+        "ltp": 711.75,
+        "day_change_pct": 0.33,
         "ret_1m_pct": 3.0,
         "vol_ratio": 0.04,
         "event_score": 0.245,
-        "profit_score": 2.84,
+        "profit_score": 2.83,
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.07,
-            "target_price": 719.42,
+            "target_price": 719.37,
             "downside_risk_pct": 45.0,
             "confidence_pct": 69.7
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 2.46,
-            "target_price": 729.31,
+            "target_price": 729.26,
             "downside_risk_pct": 44.2,
             "confidence_pct": 70.2
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.97,
-            "target_price": 747.18,
+            "expected_return_pct": 4.96,
+            "target_price": 747.05,
             "downside_risk_pct": 43.3,
             "confidence_pct": 70.8
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.81,
-            "target_price": 767.39,
+            "target_price": 767.34,
             "downside_risk_pct": 42.7,
             "confidence_pct": 71.2
           }
@@ -5425,100 +5425,95 @@
         "fall_reasons": []
       },
       {
-        "symbol": "ADANIPOWER",
-        "name": "Adani Power",
-        "sector": "Power",
+        "symbol": "GRWRHITECH",
+        "name": "Garware Hi-Tech Films",
+        "sector": "Industrial Plastic Products",
         "cohort": "TOP_25_WINNER",
-        "ltp": 190.26,
-        "day_change_pct": -3.79,
-        "ret_1m_pct": -7.64,
-        "vol_ratio": 51.42,
-        "event_score": 0.303,
-        "profit_score": 2.17,
+        "ltp": 7054.5,
+        "day_change_pct": 1.23,
+        "ret_1m_pct": -10.23,
+        "vol_ratio": 0.43,
+        "event_score": 0.073,
+        "profit_score": 2.31,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.16,
-            "target_price": 190.56,
-            "downside_risk_pct": 52.2,
-            "confidence_pct": 64.8
+            "expected_return_pct": 0.33,
+            "target_price": 7077.78,
+            "downside_risk_pct": 50.2,
+            "confidence_pct": 65.8
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.18,
-            "target_price": 192.51,
-            "downside_risk_pct": 49.0,
-            "confidence_pct": 67.0
+            "expected_return_pct": 1.44,
+            "target_price": 7156.08,
+            "downside_risk_pct": 47.3,
+            "confidence_pct": 67.6
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 3.96,
-            "target_price": 197.79,
-            "downside_risk_pct": 45.4,
-            "confidence_pct": 69.4
+            "expected_return_pct": 4.2,
+            "target_price": 7350.79,
+            "downside_risk_pct": 44.2,
+            "confidence_pct": 69.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.75,
-            "target_price": 205.01,
-            "downside_risk_pct": 42.8,
-            "confidence_pct": 71.1
+            "expected_return_pct": 7.76,
+            "target_price": 7601.93,
+            "downside_risk_pct": 42.1,
+            "confidence_pct": 71.2
           }
         },
-        "matched_analogs": [
-          "[2024] Lok Sabha Election Verdict Volatility",
-          "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
-        ],
+        "matched_analogs": [],
         "key_2026_events": [
-          "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
-          "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+          "Q2 FY27 rev ₹642.5 Cr (+14.6% YoY), EBITDA margin 23%, PAT ₹98.4 Cr (+18.9% YoY)",
+          "PPF & solar-control films >80% of specialty revenue; US/EU export traction"
         ],
         "key_historical_events": [
-          "41.4x 10Y multiple (45% CAGR)",
-          "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+          "58.2x 10Y multiple (50% CAGR)",
+          "Waluj TPU extrusion line & high-margin specialty films"
         ],
-        "major_fall_alert": true,
-        "fall_reasons": [
-          "Sharp intraday drop -3.79% on 51.42x volume"
-        ]
+        "major_fall_alert": false,
+        "fall_reasons": []
       },
       {
         "symbol": "INFY",
         "name": "Infosys",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "ltp": 1227.8,
-        "day_change_pct": 0.48,
-        "ret_1m_pct": 6.39,
-        "vol_ratio": 0.5,
+        "ltp": 1227.1,
+        "day_change_pct": 0.43,
+        "ret_1m_pct": 6.33,
+        "vol_ratio": 0.51,
         "event_score": -0.04,
-        "profit_score": 2.63,
+        "profit_score": 2.62,
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.78,
-            "target_price": 1237.38,
+            "expected_return_pct": 0.77,
+            "target_price": 1236.55,
             "downside_risk_pct": 46.6,
             "confidence_pct": 68.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 2.07,
-            "target_price": 1253.22,
+            "expected_return_pct": 2.05,
+            "target_price": 1252.26,
             "downside_risk_pct": 45.0,
             "confidence_pct": 69.2
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.69,
-            "target_price": 1285.38,
+            "expected_return_pct": 4.67,
+            "target_price": 1284.41,
             "downside_risk_pct": 43.2,
             "confidence_pct": 70.4
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.75,
-            "target_price": 1322.95,
+            "expected_return_pct": 7.73,
+            "target_price": 1321.95,
             "downside_risk_pct": 42.1,
             "confidence_pct": 71.1
           }
@@ -5546,39 +5541,39 @@
       "name": "PTC Industries",
       "sector": "Castings & Forgings",
       "cohort": "TOP_25_WINNER",
-      "ltp": 26820.0,
-      "day_change_pct": 0.79,
-      "ret_1m_pct": 8.39,
+      "ltp": 26865.0,
+      "day_change_pct": 0.96,
+      "ret_1m_pct": 8.57,
       "vol_ratio": 0.24,
       "event_score": 0.531,
-      "profit_score": 4.76,
+      "profit_score": 4.8,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.02,
-          "target_price": 27361.76,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 74.7
+          "expected_return_pct": 2.04,
+          "target_price": 27413.05,
+          "downside_risk_pct": 35.1,
+          "confidence_pct": 74.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.26,
-          "target_price": 27962.53,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 74.8
+          "expected_return_pct": 4.3,
+          "target_price": 28020.19,
+          "downside_risk_pct": 35.1,
+          "confidence_pct": 74.9
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.84,
-          "target_price": 28922.69,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 74.7
+          "expected_return_pct": 7.89,
+          "target_price": 28984.65,
+          "downside_risk_pct": 35.2,
+          "confidence_pct": 74.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.69,
-          "target_price": 29955.26,
-          "downside_risk_pct": 35.2,
+          "expected_return_pct": 11.74,
+          "target_price": 30018.95,
+          "downside_risk_pct": 35.1,
           "confidence_pct": 74.8
         }
       },
@@ -5604,39 +5599,39 @@
       "name": "Waaree Renewable Technologies",
       "sector": "Electrical Equipment",
       "cohort": "TOP_25_WINNER",
-      "ltp": 723.35,
-      "day_change_pct": 0.31,
-      "ret_1m_pct": -1.72,
+      "ltp": 724.2,
+      "day_change_pct": 0.43,
+      "ret_1m_pct": -1.6,
       "vol_ratio": 0.04,
       "event_score": 0.006,
-      "profit_score": 2.37,
+      "profit_score": 2.39,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.48,
-          "target_price": 726.82,
-          "downside_risk_pct": 49.0,
+          "expected_return_pct": 0.5,
+          "target_price": 727.82,
+          "downside_risk_pct": 48.8,
           "confidence_pct": 66.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.63,
-          "target_price": 735.14,
-          "downside_risk_pct": 46.6,
-          "confidence_pct": 68.1
+          "expected_return_pct": 1.66,
+          "target_price": 736.22,
+          "downside_risk_pct": 46.5,
+          "confidence_pct": 68.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.28,
-          "target_price": 754.31,
-          "downside_risk_pct": 44.0,
+          "expected_return_pct": 4.32,
+          "target_price": 755.49,
+          "downside_risk_pct": 43.9,
           "confidence_pct": 69.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.59,
-          "target_price": 778.25,
-          "downside_risk_pct": 42.3,
+          "expected_return_pct": 7.63,
+          "target_price": 779.46,
+          "downside_risk_pct": 42.2,
           "confidence_pct": 71.0
         }
       },
@@ -5659,9 +5654,9 @@
       "name": "Cupid",
       "sector": "Personal Care",
       "cohort": "TOP_25_WINNER",
-      "ltp": 452.6,
-      "day_change_pct": -0.25,
-      "ret_1m_pct": 32.01,
+      "ltp": 453.4,
+      "day_change_pct": -0.08,
+      "ret_1m_pct": 32.24,
       "vol_ratio": 0.33,
       "event_score": 0.536,
       "profit_score": 6.79,
@@ -5669,28 +5664,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.94,
-          "target_price": 465.91,
+          "target_price": 466.73,
           "downside_risk_pct": 27.9,
           "confidence_pct": 79.7
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 6.01,
-          "target_price": 479.8,
+          "target_price": 480.65,
           "downside_risk_pct": 28.6,
           "confidence_pct": 79.2
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.61,
-          "target_price": 500.62,
+          "target_price": 501.51,
           "downside_risk_pct": 29.6,
           "confidence_pct": 78.6
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 15.31,
-          "target_price": 521.89,
+          "target_price": 522.82,
           "downside_risk_pct": 30.2,
           "confidence_pct": 78.1
         }
@@ -5769,39 +5764,39 @@
       "name": "YES Bank",
       "sector": "Private Banking",
       "cohort": "WEALTH_DESTROYER",
-      "ltp": 17.61,
-      "day_change_pct": 0.57,
-      "ret_1m_pct": 3.41,
+      "ltp": 17.6,
+      "day_change_pct": 0.51,
+      "ret_1m_pct": 3.35,
       "vol_ratio": 0.11,
       "event_score": 0.22,
-      "profit_score": 0.61,
+      "profit_score": 0.6,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.39,
-          "target_price": 17.68,
+          "expected_return_pct": 0.38,
+          "target_price": 17.67,
           "downside_risk_pct": 50.4,
-          "confidence_pct": 66.1
+          "confidence_pct": 66.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.73,
-          "target_price": 17.74,
-          "downside_risk_pct": 50.7,
+          "expected_return_pct": 0.72,
+          "target_price": 17.73,
+          "downside_risk_pct": 50.8,
           "confidence_pct": 65.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.12,
-          "target_price": 17.81,
+          "expected_return_pct": 1.11,
+          "target_price": 17.8,
           "downside_risk_pct": 51.2,
           "confidence_pct": 65.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.49,
-          "target_price": 17.87,
-          "downside_risk_pct": 51.4,
+          "expected_return_pct": 1.48,
+          "target_price": 17.86,
+          "downside_risk_pct": 51.5,
           "confidence_pct": 65.4
         }
       },
@@ -5825,9 +5820,9 @@
       "name": "Indian Energy Exchange",
       "sector": "Power Exchange",
       "cohort": "LAGGARD_10Y_LOW",
-      "ltp": 109.23,
-      "day_change_pct": -0.09,
-      "ret_1m_pct": -3.11,
+      "ltp": 109.25,
+      "day_change_pct": -0.07,
+      "ret_1m_pct": -3.1,
       "vol_ratio": 0.11,
       "event_score": -0.221,
       "profit_score": 1.32,
@@ -5835,28 +5830,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -0.15,
-          "target_price": 109.07,
+          "target_price": 109.09,
           "downside_risk_pct": 63.1,
           "confidence_pct": 64.8
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 0.49,
-          "target_price": 109.77,
+          "target_price": 109.79,
           "downside_risk_pct": 60.0,
           "confidence_pct": 65.2
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 2.55,
-          "target_price": 112.02,
-          "downside_risk_pct": 56.7,
+          "target_price": 112.04,
+          "downside_risk_pct": 56.6,
           "confidence_pct": 67.5
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 5.35,
-          "target_price": 115.07,
+          "target_price": 115.09,
           "downside_risk_pct": 54.5,
           "confidence_pct": 68.9
         }
