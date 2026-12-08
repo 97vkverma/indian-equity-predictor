@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-08 15:40:38 IST",
+  "generated_at_ist": "2026-12-08 15:50:40 IST",
   "max_selected_stocks": 5,
   "selected_symbols": [
     "PTCIL",
@@ -24,42 +24,42 @@
       "sector": "Castings & Forgings",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 24915.0,
-      "day_change_pct": -6.37,
-      "ret_1m_pct": 0.69,
+      "ltp": 24815.0,
+      "day_change_pct": -6.75,
+      "ret_1m_pct": 0.28,
       "vol_ratio": 3.75,
       "event_score": 0.316,
-      "profit_score": 2.41,
+      "profit_score": 2.31,
       "pre_fall_risk_score": 19.4,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.38,
-          "target_price": 25009.68,
-          "downside_risk_pct": 48.3,
-          "confidence_pct": 66.0
+          "expected_return_pct": 0.31,
+          "target_price": 24891.93,
+          "downside_risk_pct": 48.9,
+          "confidence_pct": 65.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.53,
-          "target_price": 25296.2,
-          "downside_risk_pct": 45.6,
-          "confidence_pct": 67.9
+          "expected_return_pct": 1.41,
+          "target_price": 25164.89,
+          "downside_risk_pct": 46.1,
+          "confidence_pct": 67.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.34,
-          "target_price": 25996.31,
-          "downside_risk_pct": 42.5,
-          "confidence_pct": 70.0
+          "expected_return_pct": 4.19,
+          "target_price": 25854.75,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 69.7
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.04,
-          "target_price": 26918.17,
-          "downside_risk_pct": 40.3,
-          "confidence_pct": 71.4
+          "expected_return_pct": 7.89,
+          "target_price": 26772.9,
+          "downside_risk_pct": 40.5,
+          "confidence_pct": 71.3
         }
       },
       "matched_analogs": [
@@ -75,7 +75,7 @@
       "recent_headlines": [],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
+        "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
       ]
     },
     {
@@ -85,9 +85,9 @@
       "sector": "Personal Care",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 444.55,
-      "day_change_pct": -2.03,
-      "ret_1m_pct": 29.66,
+      "ltp": 443.5,
+      "day_change_pct": -2.26,
+      "ret_1m_pct": 29.36,
       "vol_ratio": 0.84,
       "event_score": 0.425,
       "profit_score": 6.41,
@@ -97,28 +97,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.73,
-          "target_price": 456.69,
+          "target_price": 455.61,
           "downside_risk_pct": 29.6,
           "confidence_pct": 78.5
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 5.65,
-          "target_price": 469.67,
+          "target_price": 468.56,
           "downside_risk_pct": 30.0,
           "confidence_pct": 78.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.13,
-          "target_price": 489.58,
+          "target_price": 488.43,
           "downside_risk_pct": 30.6,
           "confidence_pct": 77.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 14.74,
-          "target_price": 510.08,
+          "target_price": 508.87,
           "downside_risk_pct": 31.0,
           "confidence_pct": 77.6
         }
@@ -142,42 +142,42 @@
       "sector": "Electrical Equipment",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 727.7,
-      "day_change_pct": 0.92,
-      "ret_1m_pct": -1.13,
+      "ltp": 726.5,
+      "day_change_pct": 0.75,
+      "ret_1m_pct": -1.29,
       "vol_ratio": 0.13,
       "event_score": -0.076,
-      "profit_score": 2.25,
+      "profit_score": 2.22,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.41,
-          "target_price": 730.68,
-          "downside_risk_pct": 49.5,
-          "confidence_pct": 66.2
+          "expected_return_pct": 0.39,
+          "target_price": 729.33,
+          "downside_risk_pct": 49.7,
+          "confidence_pct": 66.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.51,
-          "target_price": 738.69,
-          "downside_risk_pct": 47.1,
-          "confidence_pct": 67.8
+          "expected_return_pct": 1.47,
+          "target_price": 737.18,
+          "downside_risk_pct": 47.2,
+          "confidence_pct": 67.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.1,
-          "target_price": 757.54,
-          "downside_risk_pct": 44.4,
+          "expected_return_pct": 4.05,
+          "target_price": 755.92,
+          "downside_risk_pct": 44.5,
           "confidence_pct": 69.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.34,
-          "target_price": 781.11,
-          "downside_risk_pct": 42.6,
-          "confidence_pct": 70.8
+          "expected_return_pct": 7.29,
+          "target_price": 779.46,
+          "downside_risk_pct": 42.7,
+          "confidence_pct": 70.7
         }
       },
       "matched_analogs": [],
@@ -258,42 +258,42 @@
       "sector": "Power Exchange",
       "cohort": "LAGGARD_10Y_LOW",
       "is_tagged": true,
-      "ltp": 108.67,
-      "day_change_pct": -0.6,
-      "ret_1m_pct": -3.61,
+      "ltp": 108.57,
+      "day_change_pct": -0.7,
+      "ret_1m_pct": -3.7,
       "vol_ratio": 0.42,
       "event_score": -0.249,
-      "profit_score": 1.16,
-      "pre_fall_risk_score": 20.7,
+      "profit_score": 1.14,
+      "pre_fall_risk_score": 20.8,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.27,
-          "target_price": 108.38,
-          "downside_risk_pct": 64.1,
-          "confidence_pct": 65.4
+          "expected_return_pct": -0.29,
+          "target_price": 108.26,
+          "downside_risk_pct": 64.2,
+          "confidence_pct": 65.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.28,
-          "target_price": 108.97,
-          "downside_risk_pct": 60.8,
+          "expected_return_pct": 0.26,
+          "target_price": 108.85,
+          "downside_risk_pct": 60.9,
           "confidence_pct": 64.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.28,
-          "target_price": 111.15,
-          "downside_risk_pct": 57.2,
+          "expected_return_pct": 2.25,
+          "target_price": 111.01,
+          "downside_risk_pct": 57.3,
           "confidence_pct": 67.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.06,
-          "target_price": 114.17,
+          "expected_return_pct": 5.03,
+          "target_price": 114.03,
           "downside_risk_pct": 54.9,
-          "confidence_pct": 68.7
+          "confidence_pct": 68.6
         }
       },
       "matched_analogs": [
@@ -321,9 +321,9 @@
       "sector": "Personal Care",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 444.55,
-      "day_change_pct": -2.03,
-      "ret_1m_pct": 29.66,
+      "ltp": 443.5,
+      "day_change_pct": -2.26,
+      "ret_1m_pct": 29.36,
       "vol_ratio": 0.84,
       "event_score": 0.425,
       "profit_score": 6.41,
@@ -333,28 +333,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.73,
-          "target_price": 456.69,
+          "target_price": 455.61,
           "downside_risk_pct": 29.6,
           "confidence_pct": 78.5
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 5.65,
-          "target_price": 469.67,
+          "target_price": 468.56,
           "downside_risk_pct": 30.0,
           "confidence_pct": 78.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.13,
-          "target_price": 489.58,
+          "target_price": 488.43,
           "downside_risk_pct": 30.6,
           "confidence_pct": 77.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 14.74,
-          "target_price": 510.08,
+          "target_price": 508.87,
           "downside_risk_pct": 31.0,
           "confidence_pct": 77.6
         }
@@ -378,42 +378,42 @@
       "sector": "Castings & Forgings",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 24915.0,
-      "day_change_pct": -6.37,
-      "ret_1m_pct": 0.69,
+      "ltp": 24815.0,
+      "day_change_pct": -6.75,
+      "ret_1m_pct": 0.28,
       "vol_ratio": 3.75,
       "event_score": 0.316,
-      "profit_score": 2.41,
+      "profit_score": 2.31,
       "pre_fall_risk_score": 19.4,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.38,
-          "target_price": 25009.68,
-          "downside_risk_pct": 48.3,
-          "confidence_pct": 66.0
+          "expected_return_pct": 0.31,
+          "target_price": 24891.93,
+          "downside_risk_pct": 48.9,
+          "confidence_pct": 65.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.53,
-          "target_price": 25296.2,
-          "downside_risk_pct": 45.6,
-          "confidence_pct": 67.9
+          "expected_return_pct": 1.41,
+          "target_price": 25164.89,
+          "downside_risk_pct": 46.1,
+          "confidence_pct": 67.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.34,
-          "target_price": 25996.31,
-          "downside_risk_pct": 42.5,
-          "confidence_pct": 70.0
+          "expected_return_pct": 4.19,
+          "target_price": 25854.75,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 69.7
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.04,
-          "target_price": 26918.17,
-          "downside_risk_pct": 40.3,
-          "confidence_pct": 71.4
+          "expected_return_pct": 7.89,
+          "target_price": 26772.9,
+          "downside_risk_pct": 40.5,
+          "confidence_pct": 71.3
         }
       },
       "matched_analogs": [
@@ -429,7 +429,7 @@
       "recent_headlines": [],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
+        "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
       ]
     },
     {
@@ -439,42 +439,42 @@
       "sector": "Electrical Equipment",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 727.7,
-      "day_change_pct": 0.92,
-      "ret_1m_pct": -1.13,
+      "ltp": 726.5,
+      "day_change_pct": 0.75,
+      "ret_1m_pct": -1.29,
       "vol_ratio": 0.13,
       "event_score": -0.076,
-      "profit_score": 2.25,
+      "profit_score": 2.22,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.41,
-          "target_price": 730.68,
-          "downside_risk_pct": 49.5,
-          "confidence_pct": 66.2
+          "expected_return_pct": 0.39,
+          "target_price": 729.33,
+          "downside_risk_pct": 49.7,
+          "confidence_pct": 66.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.51,
-          "target_price": 738.69,
-          "downside_risk_pct": 47.1,
-          "confidence_pct": 67.8
+          "expected_return_pct": 1.47,
+          "target_price": 737.18,
+          "downside_risk_pct": 47.2,
+          "confidence_pct": 67.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.1,
-          "target_price": 757.54,
-          "downside_risk_pct": 44.4,
+          "expected_return_pct": 4.05,
+          "target_price": 755.92,
+          "downside_risk_pct": 44.5,
           "confidence_pct": 69.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.34,
-          "target_price": 781.11,
-          "downside_risk_pct": 42.6,
-          "confidence_pct": 70.8
+          "expected_return_pct": 7.29,
+          "target_price": 779.46,
+          "downside_risk_pct": 42.7,
+          "confidence_pct": 70.7
         }
       },
       "matched_analogs": [],
@@ -496,42 +496,42 @@
       "sector": "Power Exchange",
       "cohort": "LAGGARD_10Y_LOW",
       "is_tagged": true,
-      "ltp": 108.67,
-      "day_change_pct": -0.6,
-      "ret_1m_pct": -3.61,
+      "ltp": 108.57,
+      "day_change_pct": -0.7,
+      "ret_1m_pct": -3.7,
       "vol_ratio": 0.42,
       "event_score": -0.249,
-      "profit_score": 1.16,
-      "pre_fall_risk_score": 20.7,
+      "profit_score": 1.14,
+      "pre_fall_risk_score": 20.8,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.27,
-          "target_price": 108.38,
-          "downside_risk_pct": 64.1,
-          "confidence_pct": 65.4
+          "expected_return_pct": -0.29,
+          "target_price": 108.26,
+          "downside_risk_pct": 64.2,
+          "confidence_pct": 65.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.28,
-          "target_price": 108.97,
-          "downside_risk_pct": 60.8,
+          "expected_return_pct": 0.26,
+          "target_price": 108.85,
+          "downside_risk_pct": 60.9,
           "confidence_pct": 64.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.28,
-          "target_price": 111.15,
-          "downside_risk_pct": 57.2,
+          "expected_return_pct": 2.25,
+          "target_price": 111.01,
+          "downside_risk_pct": 57.3,
           "confidence_pct": 67.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.06,
-          "target_price": 114.17,
+          "expected_return_pct": 5.03,
+          "target_price": 114.03,
           "downside_risk_pct": 54.9,
-          "confidence_pct": 68.7
+          "confidence_pct": 68.6
         }
       },
       "matched_analogs": [
@@ -619,9 +619,9 @@
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 444.55,
-        "day_change_pct": -2.03,
-        "ret_1m_pct": 29.66,
+        "ltp": 443.5,
+        "day_change_pct": -2.26,
+        "ret_1m_pct": 29.36,
         "vol_ratio": 0.84,
         "event_score": 0.425,
         "profit_score": 6.41,
@@ -631,28 +631,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.73,
-            "target_price": 456.69,
+            "target_price": 455.61,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.5
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 5.65,
-            "target_price": 469.67,
+            "target_price": 468.56,
             "downside_risk_pct": 30.0,
             "confidence_pct": 78.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.13,
-            "target_price": 489.58,
+            "target_price": 488.43,
             "downside_risk_pct": 30.6,
             "confidence_pct": 77.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 14.74,
-            "target_price": 510.08,
+            "target_price": 508.87,
             "downside_risk_pct": 31.0,
             "confidence_pct": 77.6
           }
@@ -676,42 +676,42 @@
         "sector": "Electrical Equipment",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 727.7,
-        "day_change_pct": 0.92,
-        "ret_1m_pct": -1.13,
+        "ltp": 726.5,
+        "day_change_pct": 0.75,
+        "ret_1m_pct": -1.29,
         "vol_ratio": 0.13,
         "event_score": -0.076,
-        "profit_score": 2.25,
+        "profit_score": 2.22,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.41,
-            "target_price": 730.68,
-            "downside_risk_pct": 49.5,
-            "confidence_pct": 66.2
+            "expected_return_pct": 0.39,
+            "target_price": 729.33,
+            "downside_risk_pct": 49.7,
+            "confidence_pct": 66.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.51,
-            "target_price": 738.69,
-            "downside_risk_pct": 47.1,
-            "confidence_pct": 67.8
+            "expected_return_pct": 1.47,
+            "target_price": 737.18,
+            "downside_risk_pct": 47.2,
+            "confidence_pct": 67.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.1,
-            "target_price": 757.54,
-            "downside_risk_pct": 44.4,
+            "expected_return_pct": 4.05,
+            "target_price": 755.92,
+            "downside_risk_pct": 44.5,
             "confidence_pct": 69.6
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.34,
-            "target_price": 781.11,
-            "downside_risk_pct": 42.6,
-            "confidence_pct": 70.8
+            "expected_return_pct": 7.29,
+            "target_price": 779.46,
+            "downside_risk_pct": 42.7,
+            "confidence_pct": 70.7
           }
         },
         "matched_analogs": [],
@@ -733,42 +733,42 @@
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 24915.0,
-        "day_change_pct": -6.37,
-        "ret_1m_pct": 0.69,
+        "ltp": 24815.0,
+        "day_change_pct": -6.75,
+        "ret_1m_pct": 0.28,
         "vol_ratio": 3.75,
         "event_score": 0.316,
-        "profit_score": 2.41,
+        "profit_score": 2.31,
         "pre_fall_risk_score": 19.4,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.38,
-            "target_price": 25009.68,
-            "downside_risk_pct": 48.3,
-            "confidence_pct": 66.0
+            "expected_return_pct": 0.31,
+            "target_price": 24891.93,
+            "downside_risk_pct": 48.9,
+            "confidence_pct": 65.6
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.53,
-            "target_price": 25296.2,
-            "downside_risk_pct": 45.6,
-            "confidence_pct": 67.9
+            "expected_return_pct": 1.41,
+            "target_price": 25164.89,
+            "downside_risk_pct": 46.1,
+            "confidence_pct": 67.6
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.34,
-            "target_price": 25996.31,
-            "downside_risk_pct": 42.5,
-            "confidence_pct": 70.0
+            "expected_return_pct": 4.19,
+            "target_price": 25854.75,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 69.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.04,
-            "target_price": 26918.17,
-            "downside_risk_pct": 40.3,
-            "confidence_pct": 71.4
+            "expected_return_pct": 7.89,
+            "target_price": 26772.9,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 71.3
           }
         },
         "matched_analogs": [
@@ -784,7 +784,7 @@
         "recent_headlines": [],
         "major_fall_alert": false,
         "fall_reasons": [
-          "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
+          "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
         ]
       },
       {
@@ -794,42 +794,42 @@
         "sector": "Power Exchange",
         "cohort": "LAGGARD_10Y_LOW",
         "is_tagged": true,
-        "ltp": 108.67,
-        "day_change_pct": -0.6,
-        "ret_1m_pct": -3.61,
+        "ltp": 108.57,
+        "day_change_pct": -0.7,
+        "ret_1m_pct": -3.7,
         "vol_ratio": 0.42,
         "event_score": -0.249,
-        "profit_score": 1.16,
-        "pre_fall_risk_score": 20.7,
+        "profit_score": 1.14,
+        "pre_fall_risk_score": 20.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": -0.27,
-            "target_price": 108.38,
-            "downside_risk_pct": 64.1,
-            "confidence_pct": 65.4
+            "expected_return_pct": -0.29,
+            "target_price": 108.26,
+            "downside_risk_pct": 64.2,
+            "confidence_pct": 65.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 0.28,
-            "target_price": 108.97,
-            "downside_risk_pct": 60.8,
+            "expected_return_pct": 0.26,
+            "target_price": 108.85,
+            "downside_risk_pct": 60.9,
             "confidence_pct": 64.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 2.28,
-            "target_price": 111.15,
-            "downside_risk_pct": 57.2,
+            "expected_return_pct": 2.25,
+            "target_price": 111.01,
+            "downside_risk_pct": 57.3,
             "confidence_pct": 67.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 5.06,
-            "target_price": 114.17,
+            "expected_return_pct": 5.03,
+            "target_price": 114.03,
             "downside_risk_pct": 54.9,
-            "confidence_pct": 68.7
+            "confidence_pct": 68.6
           }
         },
         "matched_analogs": [
@@ -916,9 +916,9 @@
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 444.55,
-        "day_change_pct": -2.03,
-        "ret_1m_pct": 29.66,
+        "ltp": 443.5,
+        "day_change_pct": -2.26,
+        "ret_1m_pct": 29.36,
         "vol_ratio": 0.84,
         "event_score": 0.425,
         "profit_score": 6.41,
@@ -928,28 +928,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.73,
-            "target_price": 456.69,
+            "target_price": 455.61,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.5
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 5.65,
-            "target_price": 469.67,
+            "target_price": 468.56,
             "downside_risk_pct": 30.0,
             "confidence_pct": 78.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.13,
-            "target_price": 489.58,
+            "target_price": 488.43,
             "downside_risk_pct": 30.6,
             "confidence_pct": 77.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 14.74,
-            "target_price": 510.08,
+            "target_price": 508.87,
             "downside_risk_pct": 31.0,
             "confidence_pct": 77.6
           }
@@ -967,109 +967,48 @@
         "fall_reasons": []
       },
       {
-        "symbol": "PTCIL",
-        "yf_ticker": "PTCIL.NS",
-        "name": "PTC Industries",
-        "sector": "Castings & Forgings",
-        "cohort": "TOP_25_WINNER",
-        "is_tagged": true,
-        "ltp": 24915.0,
-        "day_change_pct": -6.37,
-        "ret_1m_pct": 0.69,
-        "vol_ratio": 3.75,
-        "event_score": 0.316,
-        "profit_score": 2.41,
-        "pre_fall_risk_score": 19.4,
-        "fall_warning_level": "LOW",
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 0.38,
-            "target_price": 25009.68,
-            "downside_risk_pct": 48.3,
-            "confidence_pct": 66.0
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 1.53,
-            "target_price": 25296.2,
-            "downside_risk_pct": 45.6,
-            "confidence_pct": 67.9
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 4.34,
-            "target_price": 25996.31,
-            "downside_risk_pct": 42.5,
-            "confidence_pct": 70.0
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 8.04,
-            "target_price": 26918.17,
-            "downside_risk_pct": 40.3,
-            "confidence_pct": 71.4
-          }
-        },
-        "matched_analogs": [
-          "[2026] Budget 2026-27 Capex vs STT Hike"
-        ],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr",
-          "Scaling aerospace titanium casting in Lucknow"
-        ],
-        "key_historical_events": [
-          "277.7x 10Y multiple & Safran/Dassault OEM deals"
-        ],
-        "recent_headlines": [],
-        "major_fall_alert": false,
-        "fall_reasons": [
-          "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
-        ]
-      },
-      {
         "symbol": "WAAREERTL",
         "yf_ticker": "WAAREERTL.NS",
         "name": "Waaree Renewable Technologies",
         "sector": "Electrical Equipment",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 727.7,
-        "day_change_pct": 0.92,
-        "ret_1m_pct": -1.13,
+        "ltp": 726.5,
+        "day_change_pct": 0.75,
+        "ret_1m_pct": -1.29,
         "vol_ratio": 0.13,
         "event_score": -0.076,
-        "profit_score": 2.25,
+        "profit_score": 2.22,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.41,
-            "target_price": 730.68,
-            "downside_risk_pct": 49.5,
-            "confidence_pct": 66.2
+            "expected_return_pct": 0.39,
+            "target_price": 729.33,
+            "downside_risk_pct": 49.7,
+            "confidence_pct": 66.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.51,
-            "target_price": 738.69,
-            "downside_risk_pct": 47.1,
-            "confidence_pct": 67.8
+            "expected_return_pct": 1.47,
+            "target_price": 737.18,
+            "downside_risk_pct": 47.2,
+            "confidence_pct": 67.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.1,
-            "target_price": 757.54,
-            "downside_risk_pct": 44.4,
+            "expected_return_pct": 4.05,
+            "target_price": 755.92,
+            "downside_risk_pct": 44.5,
             "confidence_pct": 69.6
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.34,
-            "target_price": 781.11,
-            "downside_risk_pct": 42.6,
-            "confidence_pct": 70.8
+            "expected_return_pct": 7.29,
+            "target_price": 779.46,
+            "downside_risk_pct": 42.7,
+            "confidence_pct": 70.7
           }
         },
         "matched_analogs": [],
@@ -1085,48 +1024,109 @@
         "fall_reasons": []
       },
       {
+        "symbol": "PTCIL",
+        "yf_ticker": "PTCIL.NS",
+        "name": "PTC Industries",
+        "sector": "Castings & Forgings",
+        "cohort": "TOP_25_WINNER",
+        "is_tagged": true,
+        "ltp": 24815.0,
+        "day_change_pct": -6.75,
+        "ret_1m_pct": 0.28,
+        "vol_ratio": 3.75,
+        "event_score": 0.316,
+        "profit_score": 2.31,
+        "pre_fall_risk_score": 19.4,
+        "fall_warning_level": "LOW",
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 0.31,
+            "target_price": 24891.93,
+            "downside_risk_pct": 48.9,
+            "confidence_pct": 65.6
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 1.41,
+            "target_price": 25164.89,
+            "downside_risk_pct": 46.1,
+            "confidence_pct": 67.6
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 4.19,
+            "target_price": 25854.75,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 69.7
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 7.89,
+            "target_price": 26772.9,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 71.3
+          }
+        },
+        "matched_analogs": [
+          "[2026] Budget 2026-27 Capex vs STT Hike"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr",
+          "Scaling aerospace titanium casting in Lucknow"
+        ],
+        "key_historical_events": [
+          "277.7x 10Y multiple & Safran/Dassault OEM deals"
+        ],
+        "recent_headlines": [],
+        "major_fall_alert": false,
+        "fall_reasons": [
+          "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
+        ]
+      },
+      {
         "symbol": "IEX",
         "yf_ticker": "IEX.NS",
         "name": "Indian Energy Exchange",
         "sector": "Power Exchange",
         "cohort": "LAGGARD_10Y_LOW",
         "is_tagged": true,
-        "ltp": 108.67,
-        "day_change_pct": -0.6,
-        "ret_1m_pct": -3.61,
+        "ltp": 108.57,
+        "day_change_pct": -0.7,
+        "ret_1m_pct": -3.7,
         "vol_ratio": 0.42,
         "event_score": -0.249,
-        "profit_score": 1.16,
-        "pre_fall_risk_score": 20.7,
+        "profit_score": 1.14,
+        "pre_fall_risk_score": 20.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": -0.27,
-            "target_price": 108.38,
-            "downside_risk_pct": 64.1,
-            "confidence_pct": 65.4
+            "expected_return_pct": -0.29,
+            "target_price": 108.26,
+            "downside_risk_pct": 64.2,
+            "confidence_pct": 65.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 0.28,
-            "target_price": 108.97,
-            "downside_risk_pct": 60.8,
+            "expected_return_pct": 0.26,
+            "target_price": 108.85,
+            "downside_risk_pct": 60.9,
             "confidence_pct": 64.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 2.28,
-            "target_price": 111.15,
-            "downside_risk_pct": 57.2,
+            "expected_return_pct": 2.25,
+            "target_price": 111.01,
+            "downside_risk_pct": 57.3,
             "confidence_pct": 67.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 5.06,
-            "target_price": 114.17,
+            "expected_return_pct": 5.03,
+            "target_price": 114.03,
             "downside_risk_pct": 54.9,
-            "confidence_pct": 68.7
+            "confidence_pct": 68.6
           }
         },
         "matched_analogs": [
@@ -1213,9 +1213,9 @@
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 444.55,
-        "day_change_pct": -2.03,
-        "ret_1m_pct": 29.66,
+        "ltp": 443.5,
+        "day_change_pct": -2.26,
+        "ret_1m_pct": 29.36,
         "vol_ratio": 0.84,
         "event_score": 0.425,
         "profit_score": 6.41,
@@ -1225,28 +1225,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.73,
-            "target_price": 456.69,
+            "target_price": 455.61,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.5
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 5.65,
-            "target_price": 469.67,
+            "target_price": 468.56,
             "downside_risk_pct": 30.0,
             "confidence_pct": 78.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.13,
-            "target_price": 489.58,
+            "target_price": 488.43,
             "downside_risk_pct": 30.6,
             "confidence_pct": 77.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 14.74,
-            "target_price": 510.08,
+            "target_price": 508.87,
             "downside_risk_pct": 31.0,
             "confidence_pct": 77.6
           }
@@ -1270,42 +1270,42 @@
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 24915.0,
-        "day_change_pct": -6.37,
-        "ret_1m_pct": 0.69,
+        "ltp": 24815.0,
+        "day_change_pct": -6.75,
+        "ret_1m_pct": 0.28,
         "vol_ratio": 3.75,
         "event_score": 0.316,
-        "profit_score": 2.41,
+        "profit_score": 2.31,
         "pre_fall_risk_score": 19.4,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.38,
-            "target_price": 25009.68,
-            "downside_risk_pct": 48.3,
-            "confidence_pct": 66.0
+            "expected_return_pct": 0.31,
+            "target_price": 24891.93,
+            "downside_risk_pct": 48.9,
+            "confidence_pct": 65.6
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.53,
-            "target_price": 25296.2,
-            "downside_risk_pct": 45.6,
-            "confidence_pct": 67.9
+            "expected_return_pct": 1.41,
+            "target_price": 25164.89,
+            "downside_risk_pct": 46.1,
+            "confidence_pct": 67.6
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.34,
-            "target_price": 25996.31,
-            "downside_risk_pct": 42.5,
-            "confidence_pct": 70.0
+            "expected_return_pct": 4.19,
+            "target_price": 25854.75,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 69.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.04,
-            "target_price": 26918.17,
-            "downside_risk_pct": 40.3,
-            "confidence_pct": 71.4
+            "expected_return_pct": 7.89,
+            "target_price": 26772.9,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 71.3
           }
         },
         "matched_analogs": [
@@ -1321,7 +1321,7 @@
         "recent_headlines": [],
         "major_fall_alert": false,
         "fall_reasons": [
-          "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
+          "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
         ]
       },
       {
@@ -1331,42 +1331,42 @@
         "sector": "Electrical Equipment",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 727.7,
-        "day_change_pct": 0.92,
-        "ret_1m_pct": -1.13,
+        "ltp": 726.5,
+        "day_change_pct": 0.75,
+        "ret_1m_pct": -1.29,
         "vol_ratio": 0.13,
         "event_score": -0.076,
-        "profit_score": 2.25,
+        "profit_score": 2.22,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.41,
-            "target_price": 730.68,
-            "downside_risk_pct": 49.5,
-            "confidence_pct": 66.2
+            "expected_return_pct": 0.39,
+            "target_price": 729.33,
+            "downside_risk_pct": 49.7,
+            "confidence_pct": 66.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.51,
-            "target_price": 738.69,
-            "downside_risk_pct": 47.1,
-            "confidence_pct": 67.8
+            "expected_return_pct": 1.47,
+            "target_price": 737.18,
+            "downside_risk_pct": 47.2,
+            "confidence_pct": 67.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.1,
-            "target_price": 757.54,
-            "downside_risk_pct": 44.4,
+            "expected_return_pct": 4.05,
+            "target_price": 755.92,
+            "downside_risk_pct": 44.5,
             "confidence_pct": 69.6
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.34,
-            "target_price": 781.11,
-            "downside_risk_pct": 42.6,
-            "confidence_pct": 70.8
+            "expected_return_pct": 7.29,
+            "target_price": 779.46,
+            "downside_risk_pct": 42.7,
+            "confidence_pct": 70.7
           }
         },
         "matched_analogs": [],
@@ -1388,42 +1388,42 @@
         "sector": "Power Exchange",
         "cohort": "LAGGARD_10Y_LOW",
         "is_tagged": true,
-        "ltp": 108.67,
-        "day_change_pct": -0.6,
-        "ret_1m_pct": -3.61,
+        "ltp": 108.57,
+        "day_change_pct": -0.7,
+        "ret_1m_pct": -3.7,
         "vol_ratio": 0.42,
         "event_score": -0.249,
-        "profit_score": 1.16,
-        "pre_fall_risk_score": 20.7,
+        "profit_score": 1.14,
+        "pre_fall_risk_score": 20.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": -0.27,
-            "target_price": 108.38,
-            "downside_risk_pct": 64.1,
-            "confidence_pct": 65.4
+            "expected_return_pct": -0.29,
+            "target_price": 108.26,
+            "downside_risk_pct": 64.2,
+            "confidence_pct": 65.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 0.28,
-            "target_price": 108.97,
-            "downside_risk_pct": 60.8,
+            "expected_return_pct": 0.26,
+            "target_price": 108.85,
+            "downside_risk_pct": 60.9,
             "confidence_pct": 64.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 2.28,
-            "target_price": 111.15,
-            "downside_risk_pct": 57.2,
+            "expected_return_pct": 2.25,
+            "target_price": 111.01,
+            "downside_risk_pct": 57.3,
             "confidence_pct": 67.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 5.06,
-            "target_price": 114.17,
+            "expected_return_pct": 5.03,
+            "target_price": 114.03,
             "downside_risk_pct": 54.9,
-            "confidence_pct": 68.7
+            "confidence_pct": 68.6
           }
         },
         "matched_analogs": [
@@ -1510,9 +1510,9 @@
         "sector": "Personal Care",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 444.55,
-        "day_change_pct": -2.03,
-        "ret_1m_pct": 29.66,
+        "ltp": 443.5,
+        "day_change_pct": -2.26,
+        "ret_1m_pct": 29.36,
         "vol_ratio": 0.84,
         "event_score": 0.425,
         "profit_score": 6.41,
@@ -1522,28 +1522,28 @@
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 2.73,
-            "target_price": 456.69,
+            "target_price": 455.61,
             "downside_risk_pct": 29.6,
             "confidence_pct": 78.5
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 5.65,
-            "target_price": 469.67,
+            "target_price": 468.56,
             "downside_risk_pct": 30.0,
             "confidence_pct": 78.3
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 10.13,
-            "target_price": 489.58,
+            "target_price": 488.43,
             "downside_risk_pct": 30.6,
             "confidence_pct": 77.9
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 14.74,
-            "target_price": 510.08,
+            "target_price": 508.87,
             "downside_risk_pct": 31.0,
             "confidence_pct": 77.6
           }
@@ -1567,42 +1567,42 @@
         "sector": "Castings & Forgings",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 24915.0,
-        "day_change_pct": -6.37,
-        "ret_1m_pct": 0.69,
+        "ltp": 24815.0,
+        "day_change_pct": -6.75,
+        "ret_1m_pct": 0.28,
         "vol_ratio": 3.75,
         "event_score": 0.316,
-        "profit_score": 2.41,
+        "profit_score": 2.31,
         "pre_fall_risk_score": 19.4,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.38,
-            "target_price": 25009.68,
-            "downside_risk_pct": 48.3,
-            "confidence_pct": 66.0
+            "expected_return_pct": 0.31,
+            "target_price": 24891.93,
+            "downside_risk_pct": 48.9,
+            "confidence_pct": 65.6
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.53,
-            "target_price": 25296.2,
-            "downside_risk_pct": 45.6,
-            "confidence_pct": 67.9
+            "expected_return_pct": 1.41,
+            "target_price": 25164.89,
+            "downside_risk_pct": 46.1,
+            "confidence_pct": 67.6
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.34,
-            "target_price": 25996.31,
-            "downside_risk_pct": 42.5,
-            "confidence_pct": 70.0
+            "expected_return_pct": 4.19,
+            "target_price": 25854.75,
+            "downside_risk_pct": 42.8,
+            "confidence_pct": 69.7
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 8.04,
-            "target_price": 26918.17,
-            "downside_risk_pct": 40.3,
-            "confidence_pct": 71.4
+            "expected_return_pct": 7.89,
+            "target_price": 26772.9,
+            "downside_risk_pct": 40.5,
+            "confidence_pct": 71.3
           }
         },
         "matched_analogs": [
@@ -1618,7 +1618,7 @@
         "recent_headlines": [],
         "major_fall_alert": false,
         "fall_reasons": [
-          "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
+          "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
         ]
       },
       {
@@ -1628,42 +1628,42 @@
         "sector": "Electrical Equipment",
         "cohort": "TOP_25_WINNER",
         "is_tagged": true,
-        "ltp": 727.7,
-        "day_change_pct": 0.92,
-        "ret_1m_pct": -1.13,
+        "ltp": 726.5,
+        "day_change_pct": 0.75,
+        "ret_1m_pct": -1.29,
         "vol_ratio": 0.13,
         "event_score": -0.076,
-        "profit_score": 2.25,
+        "profit_score": 2.22,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 0.41,
-            "target_price": 730.68,
-            "downside_risk_pct": 49.5,
-            "confidence_pct": 66.2
+            "expected_return_pct": 0.39,
+            "target_price": 729.33,
+            "downside_risk_pct": 49.7,
+            "confidence_pct": 66.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 1.51,
-            "target_price": 738.69,
-            "downside_risk_pct": 47.1,
-            "confidence_pct": 67.8
+            "expected_return_pct": 1.47,
+            "target_price": 737.18,
+            "downside_risk_pct": 47.2,
+            "confidence_pct": 67.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 4.1,
-            "target_price": 757.54,
-            "downside_risk_pct": 44.4,
+            "expected_return_pct": 4.05,
+            "target_price": 755.92,
+            "downside_risk_pct": 44.5,
             "confidence_pct": 69.6
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 7.34,
-            "target_price": 781.11,
-            "downside_risk_pct": 42.6,
-            "confidence_pct": 70.8
+            "expected_return_pct": 7.29,
+            "target_price": 779.46,
+            "downside_risk_pct": 42.7,
+            "confidence_pct": 70.7
           }
         },
         "matched_analogs": [],
@@ -1685,42 +1685,42 @@
         "sector": "Power Exchange",
         "cohort": "LAGGARD_10Y_LOW",
         "is_tagged": true,
-        "ltp": 108.67,
-        "day_change_pct": -0.6,
-        "ret_1m_pct": -3.61,
+        "ltp": 108.57,
+        "day_change_pct": -0.7,
+        "ret_1m_pct": -3.7,
         "vol_ratio": 0.42,
         "event_score": -0.249,
-        "profit_score": 1.16,
-        "pre_fall_risk_score": 20.7,
+        "profit_score": 1.14,
+        "pre_fall_risk_score": 20.8,
         "fall_warning_level": "LOW",
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": -0.27,
-            "target_price": 108.38,
-            "downside_risk_pct": 64.1,
-            "confidence_pct": 65.4
+            "expected_return_pct": -0.29,
+            "target_price": 108.26,
+            "downside_risk_pct": 64.2,
+            "confidence_pct": 65.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 0.28,
-            "target_price": 108.97,
-            "downside_risk_pct": 60.8,
+            "expected_return_pct": 0.26,
+            "target_price": 108.85,
+            "downside_risk_pct": 60.9,
             "confidence_pct": 64.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 2.28,
-            "target_price": 111.15,
-            "downside_risk_pct": 57.2,
+            "expected_return_pct": 2.25,
+            "target_price": 111.01,
+            "downside_risk_pct": 57.3,
             "confidence_pct": 67.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 5.06,
-            "target_price": 114.17,
+            "expected_return_pct": 5.03,
+            "target_price": 114.03,
             "downside_risk_pct": 54.9,
-            "confidence_pct": 68.7
+            "confidence_pct": 68.6
           }
         },
         "matched_analogs": [
@@ -1808,42 +1808,42 @@
       "sector": "Castings & Forgings",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 24915.0,
-      "day_change_pct": -6.37,
-      "ret_1m_pct": 0.69,
+      "ltp": 24815.0,
+      "day_change_pct": -6.75,
+      "ret_1m_pct": 0.28,
       "vol_ratio": 3.75,
       "event_score": 0.316,
-      "profit_score": 2.41,
+      "profit_score": 2.31,
       "pre_fall_risk_score": 19.4,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.38,
-          "target_price": 25009.68,
-          "downside_risk_pct": 48.3,
-          "confidence_pct": 66.0
+          "expected_return_pct": 0.31,
+          "target_price": 24891.93,
+          "downside_risk_pct": 48.9,
+          "confidence_pct": 65.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.53,
-          "target_price": 25296.2,
-          "downside_risk_pct": 45.6,
-          "confidence_pct": 67.9
+          "expected_return_pct": 1.41,
+          "target_price": 25164.89,
+          "downside_risk_pct": 46.1,
+          "confidence_pct": 67.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.34,
-          "target_price": 25996.31,
-          "downside_risk_pct": 42.5,
-          "confidence_pct": 70.0
+          "expected_return_pct": 4.19,
+          "target_price": 25854.75,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 69.7
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.04,
-          "target_price": 26918.17,
-          "downside_risk_pct": 40.3,
-          "confidence_pct": 71.4
+          "expected_return_pct": 7.89,
+          "target_price": 26772.9,
+          "downside_risk_pct": 40.5,
+          "confidence_pct": 71.3
         }
       },
       "matched_analogs": [
@@ -1859,7 +1859,7 @@
       "recent_headlines": [],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Stealth distribution: -6.37% on 3.75x volume before major breakdown"
+        "Stealth distribution: -6.75% on 3.75x volume before major breakdown"
       ]
     },
     {
@@ -1869,9 +1869,9 @@
       "sector": "Personal Care",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 444.55,
-      "day_change_pct": -2.03,
-      "ret_1m_pct": 29.66,
+      "ltp": 443.5,
+      "day_change_pct": -2.26,
+      "ret_1m_pct": 29.36,
       "vol_ratio": 0.84,
       "event_score": 0.425,
       "profit_score": 6.41,
@@ -1881,28 +1881,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.73,
-          "target_price": 456.69,
+          "target_price": 455.61,
           "downside_risk_pct": 29.6,
           "confidence_pct": 78.5
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 5.65,
-          "target_price": 469.67,
+          "target_price": 468.56,
           "downside_risk_pct": 30.0,
           "confidence_pct": 78.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.13,
-          "target_price": 489.58,
+          "target_price": 488.43,
           "downside_risk_pct": 30.6,
           "confidence_pct": 77.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 14.74,
-          "target_price": 510.08,
+          "target_price": 508.87,
           "downside_risk_pct": 31.0,
           "confidence_pct": 77.6
         }
@@ -1926,42 +1926,42 @@
       "sector": "Electrical Equipment",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
-      "ltp": 727.7,
-      "day_change_pct": 0.92,
-      "ret_1m_pct": -1.13,
+      "ltp": 726.5,
+      "day_change_pct": 0.75,
+      "ret_1m_pct": -1.29,
       "vol_ratio": 0.13,
       "event_score": -0.076,
-      "profit_score": 2.25,
+      "profit_score": 2.22,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.41,
-          "target_price": 730.68,
-          "downside_risk_pct": 49.5,
-          "confidence_pct": 66.2
+          "expected_return_pct": 0.39,
+          "target_price": 729.33,
+          "downside_risk_pct": 49.7,
+          "confidence_pct": 66.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.51,
-          "target_price": 738.69,
-          "downside_risk_pct": 47.1,
-          "confidence_pct": 67.8
+          "expected_return_pct": 1.47,
+          "target_price": 737.18,
+          "downside_risk_pct": 47.2,
+          "confidence_pct": 67.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.1,
-          "target_price": 757.54,
-          "downside_risk_pct": 44.4,
+          "expected_return_pct": 4.05,
+          "target_price": 755.92,
+          "downside_risk_pct": 44.5,
           "confidence_pct": 69.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.34,
-          "target_price": 781.11,
-          "downside_risk_pct": 42.6,
-          "confidence_pct": 70.8
+          "expected_return_pct": 7.29,
+          "target_price": 779.46,
+          "downside_risk_pct": 42.7,
+          "confidence_pct": 70.7
         }
       },
       "matched_analogs": [],
@@ -2042,42 +2042,42 @@
       "sector": "Power Exchange",
       "cohort": "LAGGARD_10Y_LOW",
       "is_tagged": true,
-      "ltp": 108.67,
-      "day_change_pct": -0.6,
-      "ret_1m_pct": -3.61,
+      "ltp": 108.57,
+      "day_change_pct": -0.7,
+      "ret_1m_pct": -3.7,
       "vol_ratio": 0.42,
       "event_score": -0.249,
-      "profit_score": 1.16,
-      "pre_fall_risk_score": 20.7,
+      "profit_score": 1.14,
+      "pre_fall_risk_score": 20.8,
       "fall_warning_level": "LOW",
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.27,
-          "target_price": 108.38,
-          "downside_risk_pct": 64.1,
-          "confidence_pct": 65.4
+          "expected_return_pct": -0.29,
+          "target_price": 108.26,
+          "downside_risk_pct": 64.2,
+          "confidence_pct": 65.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.28,
-          "target_price": 108.97,
-          "downside_risk_pct": 60.8,
+          "expected_return_pct": 0.26,
+          "target_price": 108.85,
+          "downside_risk_pct": 60.9,
           "confidence_pct": 64.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.28,
-          "target_price": 111.15,
-          "downside_risk_pct": 57.2,
+          "expected_return_pct": 2.25,
+          "target_price": 111.01,
+          "downside_risk_pct": 57.3,
           "confidence_pct": 67.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.06,
-          "target_price": 114.17,
+          "expected_return_pct": 5.03,
+          "target_price": 114.03,
           "downside_risk_pct": 54.9,
-          "confidence_pct": 68.7
+          "confidence_pct": 68.6
         }
       },
       "matched_analogs": [
