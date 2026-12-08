@@ -1,13 +1,13 @@
 import argparse
 import datetime as dt
 import json
-import math
 import os
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo
-import requests
+
 import numpy as np
+import requests
 
 IST = ZoneInfo("Asia/Kolkata")
 
@@ -44,17 +44,17 @@ class StockProfile:
     roce_pct: Optional[float]
     rev_growth_pct: float
     pat_growth_pct: float
-    margin_signal: float   # -1.0 to +1.0 (e.g. margin expansion vs compression)
-    debt_health: float     # -1.0 (severe distress/IBC/AGR) to +1.0 (net cash/deleveraging)
-    governance_score: float# -1.0 (SEBI/fraud/pledge/auditor red flags) to +1.0 (clean/institutional backing)
-    regulatory_risk: float # 0.0 (low) to 1.0 (high, e.g. market coupling/STT/PSU board)
+    margin_signal: float    # -1.0 to +1.0
+    debt_health: float      # -1.0 (severe distress/IBC/AGR) to +1.0 (net cash/deleveraging)
+    governance_score: float # -1.0 (SEBI/fraud/pledge/auditor red flags) to +1.0 (clean/institutional)
+    regulatory_risk: float  # 0.0 (low) to 1.0 (high, e.g. market coupling/STT/PSU board)
     near_10y_low: bool = False
     key_2026_events: List[str] = field(default_factory=list)
     key_historical_events: List[str] = field(default_factory=list)
 
 
 # ---------------------------------------------------------------------------
-# 1. HISTORICAL EVENT ARCHIVE (2015–2026 FROM UPLOADED PDFS)
+# 1. HISTORICAL EVENT ARCHIVE (2015–2026 FROM COMPENDIUM PDFs)
 # ---------------------------------------------------------------------------
 HISTORICAL_EVENTS: List[HistoricalEvent] = [
     # 2015
@@ -107,7 +107,7 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
 
     # 2025
     HistoricalEvent(2025, "1 Feb & 7 Feb 2025", "Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins", "POLICY_RATE_BUDGET", 0.70, 0.85, ["Financial Services", "Consumer Electronics", "Heavy Electrical Equipment"], ["CHOLAFIN", "PGEL", "GVT&D", "PTCIL"], "Lower rates and consumption boost support NBFCs, durables, and capex."),
-    HistoricalEvent(2025, "2 Apr 2025", "US Reciprocal Tariffs & Global Trade Volatility", "MACRO_SHOCK", -0.40, 0.75, ["IT Services", "Garments & Apparel", "Specialty Chemicals"], ["TCS", "INFY", "LTIM", "TATAELXSI", "PGIL", "DEEPAKNTR"], "Trade friction weighs on export/IT sentiment while spurring supply-chain shifts."),
+    HistoricalEvent(2025, "2 Apr 2025", "US Reciprocal Tariffs & Global Trade Volatility", "MACRO_SHOCK", -0.40, 0.75, ["IT Services", "Garments & Apparel", "Commodity Chemicals"], ["TCS", "INFY", "TATAELXSI", "PGIL", "DEEPAKNTR"], "Trade friction weighs on export/IT sentiment while spurring supply-chain shifts."),
     HistoricalEvent(2025, "Apr 2025", "SEBI Interim Order on Gensol Engineering", "GOVERNANCE_DEBT", -0.95, 0.90, ["Renewable EPC"], [], "Fund-diversion & rating-letter probes cause -97% collapse."),
     HistoricalEvent(2025, "May 2025", "GoI Converts ₹36,950 Cr Vi Dues & SMBC 20% Stake in YES Bank", "CAPEX_ORDER_QIP", 0.45, 0.80, ["Telecom", "Private Banking"], ["IDEA", "YESBANK"], "Strategic bank entry aids YES Bank; Vi still carries heavy legacy debt."),
     HistoricalEvent(2025, "Jul 2025", "CERC Market Coupling Order Hits IEX", "REGULATORY_TAX", -0.80, 0.85, ["Power Exchange"], ["IEX"], "Single-day ~29% drop on DAM coupling timeline."),
@@ -118,7 +118,7 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
     HistoricalEvent(2026, "27 Feb-8 Apr 2026", "West Asia Conflict Drawdown & Ceasefire Rebound", "MACRO_SHOCK", -0.15, 0.85, ["All"], [], "Sharp March sell-off followed by strong April ceasefire bounce."),
     HistoricalEvent(2026, "29 May & 11 Nov 2026", "MSCI Semi-Annual Rebalancings & Passive Flows", "MACRO_SHOCK", -0.15, 0.75, ["All"], ["INFY", "TCS", "CHOLAFIN", "JSL", "PTCIL", "GVT&D", "LLOYDSME"], "Closing-session block volatility and institutional rotation."),
     HistoricalEvent(2026, "Jun-Aug 2026", "RBI 5.25% Repo Hold, 7.8% Q1 FY27 GDP & 19.3% Credit Growth", "POLICY_RATE_BUDGET", 0.65, 0.80, ["Financial Services", "Private Banking"], ["CHOLAFIN", "YESBANK", "BANDHANBNK"], "Strong macro growth and credit expansion support lenders."),
-    HistoricalEvent(2026, "Sep-Oct 2026", "Crude Rebound, 4.8% CPI & Rupee >88.5/USD", "MACRO_SHOCK", -0.20, 0.75, ["IT Services", "Specialty Chemicals"], ["TCS", "INFY", "LTIM", "DEEPAKNTR", "TANFACIND"], "INR depreciation aids IT translation; crude/input costs pressure chemicals."),
+    HistoricalEvent(2026, "Sep-Oct 2026", "Crude Rebound, 4.8% CPI & Rupee >88.5/USD", "MACRO_SHOCK", -0.20, 0.75, ["IT Services", "Commodity Chemicals"], ["TCS", "INFY", "DEEPAKNTR", "TANFACIND"], "INR depreciation aids IT translation; crude/input costs pressure chemicals."),
 ]
 
 
@@ -126,7 +126,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
 # 2. COMPENDIUM EQUITY UNIVERSE (2016–2026)
 # ---------------------------------------------------------------------------
 COMPENDIUM_STOCKS: List[StockProfile] = [
-    # Top 25 Multibaggers
     StockProfile("PTCIL", "PTCIL.NS", "PTC Industries", "Castings & Forgings", "TOP_25_WINNER", 24100.0, 36000.0, 22.0, 80.0, 80.8, 0.65, 0.75, 0.90, 0.10, False,
                  ["Q2 FY27 rev ₹224.32 Cr (+80% YoY), PAT ₹33.28 Cr; CWIP ₹460.04 Cr", "Scaling vacuum-arc remelting & aerospace titanium casting in Lucknow"],
                  ["277.7x 10Y multiple (76% CAGR)", "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"]),
@@ -261,10 +260,9 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
 
 
 # ---------------------------------------------------------------------------
-# 3. LIVE MARKET & EVENT FETCHER (WITH SAFE FALLBACKS)
+# 3. LIVE MARKET DATA FETCHER (WITH SAFE FALLBACKS)
 # ---------------------------------------------------------------------------
 def fetch_live_market_snapshot(stock: StockProfile) -> Dict:
-    """Fetches live/recent price, intraday move, 1M return, and relative volume via yfinance."""
     fallback_ret_1m = max(-0.22, min(0.28, (stock.pat_growth_pct / 400.0) * (0.6 + 0.4 * stock.margin_signal)))
     data = {
         "ltp": stock.ref_price,
@@ -304,7 +302,6 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Dict:
 # 4. FINE-GRAINED EVENT & FUNDAMENTAL SCORING ENGINE
 # ---------------------------------------------------------------------------
 def compute_event_score(stock: StockProfile) -> Tuple[float, List[str]]:
-    """Combines stock-specific 2026/historical catalysts + sector/macro analogs from 2015–2026 PDFs."""
     matched_analogs = []
     weighted_sum = 0.0
     weight_total = 0.0
@@ -314,7 +311,6 @@ def compute_event_score(stock: StockProfile) -> Tuple[float, List[str]]:
         sector_match = ("All" in ev.sectors) or (stock.sector in ev.sectors)
         if not (ticker_match or sector_match):
             continue
-        # Recency & specificity boost: direct ticker match & recent years (2023–2026) weigh more
         recency_factor = 0.65 + 0.35 * max(0.0, (ev.year - 2015) / 11.0)
         specificity = 1.35 if ticker_match else 0.80
         w = ev.impact_weight * recency_factor * specificity
@@ -325,7 +321,6 @@ def compute_event_score(stock: StockProfile) -> Tuple[float, List[str]]:
 
     analog_score = (weighted_sum / weight_total) if weight_total > 0 else 0.0
 
-    # Micro fundamental & catalyst adjustment from 2026 filings
     rev_clamped = max(-0.5, min(1.0, stock.rev_growth_pct / 100.0))
     pat_clamped = max(-0.8, min(1.5, stock.pat_growth_pct / 100.0))
     micro_score = (
@@ -336,7 +331,6 @@ def compute_event_score(stock: StockProfile) -> Tuple[float, List[str]]:
     )
     micro_score = max(-1.0, min(1.0, micro_score))
 
-    # Penalties for governance/insolvency/regulatory drag
     drag_penalty = (
         0.22 * max(0.0, -stock.governance_score)
         + 0.18 * max(0.0, -stock.debt_health)
@@ -350,18 +344,15 @@ def compute_event_score(stock: StockProfile) -> Tuple[float, List[str]]:
 def predict_horizons(stock: StockProfile, market: Dict) -> Dict:
     event_score, analogs = compute_event_score(stock)
 
-    # Fundamental quality composite (-1 to +1)
     roce_norm = 0.0
     if stock.roce_pct is not None:
         roce_norm = max(-0.8, min(1.0, (stock.roce_pct - 12.0) / 35.0))
     fund_score = max(-1.0, min(1.0, 0.45 * roce_norm + 0.35 * stock.margin_signal + 0.20 * stock.debt_health))
 
-    # Momentum & volume signal (-1 to +1)
     mom_raw = (0.65 * (market["ret_1m_pct"] / 15.0)) + (0.35 * (market["day_change_pct"] / 4.0))
     vol_boost = 1.15 if market["vol_ratio"] >= 1.5 else (0.85 if market["vol_ratio"] < 0.6 else 1.0)
     mom_score = max(-1.0, min(1.0, mom_raw * vol_boost))
 
-    # Regime score (2026 macro backdrop: resilient domestic growth + credit expansion, moderated by F&O STT & West Asia/INR volatility)
     regime_score = (0.25 * stock.debt_health) - (0.30 * stock.regulatory_risk) + (0.15 if stock.cohort != "WEALTH_DESTROYER" else -0.25)
     regime_score = max(-1.0, min(1.0, regime_score))
 
@@ -375,13 +366,11 @@ def predict_horizons(stock: StockProfile, market: Dict) -> Dict:
             + cfg["fund_w"] * fund_score
             + cfg["regime_w"] * regime_score
         )
-        # Apply structural cap on severe wealth destroyers / high regulatory risk
         if stock.cohort == "WEALTH_DESTROYER" and composite > 0:
             composite *= 0.65
         expected_ret_pct = round(composite * cfg["scale"] * 100.0, 2)
         target_price = round(ltp * (1.0 + expected_ret_pct / 100.0), 2)
 
-        # Downside probability & confidence estimate
         downside_prob = round(
             max(8.0, min(92.0, 50.0 - composite * 36.0 + stock.regulatory_risk * 14.0 + max(0.0, -stock.governance_score) * 18.0)),
             1,
@@ -399,7 +388,6 @@ def predict_horizons(stock: StockProfile, market: Dict) -> Dict:
             "confidence_pct": confidence,
         }
 
-    # Risk-adjusted profit score for ranking Top 20 (blends 1M, 3M, 6M expected return & confidence)
     profit_score = round(
         (0.20 * horizon_forecasts["1W"]["expected_return_pct"]
          + 0.30 * horizon_forecasts["1M"]["expected_return_pct"]
@@ -409,7 +397,6 @@ def predict_horizons(stock: StockProfile, market: Dict) -> Dict:
         2,
     )
 
-    # Major-fall alert logic
     fall_reasons = []
     if horizon_forecasts["1W"]["expected_return_pct"] <= -5.0:
         fall_reasons.append(f"1W forecast drop {horizon_forecasts['1W']['expected_return_pct']}% (<= -5.0% threshold)")
@@ -440,8 +427,42 @@ def predict_horizons(stock: StockProfile, market: Dict) -> Dict:
     }
 
 
-def dispatch_alerts(alerts: List[Dict], payload: Dict) -> None:
-    """Sends immediate alerts via webhook / FCM if configured, and always writes alerts.json."""
+# ---------------------------------------------------------------------------
+# 5. CLOUD FIRESTORE & WEBHOOK PUBLISHER
+# ---------------------------------------------------------------------------
+def sync_to_firestore(payload: Dict, all_results: List[Dict], alerts: List[Dict]) -> None:
+    sa_json = os.environ.get("FIREBASE_SERVICE_ACCOUNT", "").strip()
+    if not sa_json:
+        print("FIREBASE_SERVICE_ACCOUNT not set; skipping Firestore sync.")
+        return
+
+    try:
+        import firebase_admin
+        from firebase_admin import credentials, firestore
+
+        if not firebase_admin._apps:
+            cred = credentials.Certificate(json.loads(sa_json))
+            firebase_admin.initialize_app(cred)
+
+        fs = firestore.client()
+        fs.collection("predictions").document("latest").set(payload)
+        fs.collection("alerts").document("latest").set({
+            "generated_at_ist": payload["generated_at_ist"],
+            "alert_count": len(alerts),
+            "alerts": alerts,
+        })
+
+        batch = fs.batch()
+        for item in all_results:
+            doc_ref = fs.collection("stocks").document(item["symbol"])
+            batch.set(doc_ref, {**item, "updated_at_ist": payload["generated_at_ist"]})
+        batch.commit()
+        print("Successfully synced predictions, alerts, and stock profiles to Cloud Firestore.")
+    except Exception as exc:
+        print(f"Firestore sync error: {exc}")
+
+
+def dispatch_webhook(alerts: List[Dict], payload: Dict) -> None:
     webhook = os.environ.get("ALERT_WEBHOOK_URL", "").strip()
     if webhook and alerts:
         try:
@@ -457,28 +478,10 @@ def dispatch_alerts(alerts: List[Dict], payload: Dict) -> None:
         except Exception:
             pass
 
-    fcm_key = os.environ.get("FIREBASE_SERVER_KEY", "").strip()
-    if fcm_key and alerts:
-        for al in alerts:
-            try:
-                requests.post(
-                    "https://fcm.googleapis.com/fcm/send",
-                    headers={"Authorization": f"key={fcm_key}", "Content-Type": "application/json"},
-                    json={
-                        "to": f"/topics/stock_{al['symbol']}",
-                        "priority": "high",
-                        "notification": {
-                            "title": f"MAJOR FALL ALERT: {al['symbol']} ({al['name']})",
-                            "body": "; ".join(al["fall_reasons"]) + f" | LTP ₹{al['ltp']}",
-                        },
-                        "data": al,
-                    },
-                    timeout=8,
-                )
-            except Exception:
-                pass
 
-
+# ---------------------------------------------------------------------------
+# 6. MAIN EXECUTION CYCLE
+# ---------------------------------------------------------------------------
 def run_cycle(tagged_symbols: List[str], out_dir: str) -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
@@ -489,7 +492,6 @@ def run_cycle(tagged_symbols: List[str], out_dir: str) -> Dict:
         rec = predict_horizons(stock, mkt)
         all_results.append(rec)
 
-    # Top 20 most profitable shares overall (risk-adjusted) and per horizon
     top_20_overall = sorted(all_results, key=lambda x: x["profit_score"], reverse=True)[:20]
     top_20_by_horizon = {
         h: sorted(all_results, key=lambda x: x["forecasts"][h]["expected_return_pct"], reverse=True)[:20]
@@ -498,7 +500,7 @@ def run_cycle(tagged_symbols: List[str], out_dir: str) -> Dict:
 
     tagged_set = {s.strip().upper() for s in tagged_symbols if s.strip()}
     tagged_details = [r for r in all_results if r["symbol"].upper() in tagged_set]
-    major_fall_alerts = [r for r in tagged_details if r["major_fall_alert"]]
+    major_fall_alerts = [r for r in all_results if r["major_fall_alert"]]
 
     payload = {
         "generated_at_ist": now_ist.strftime("%Y-%m-%d %H:%M:%S %Z"),
@@ -506,6 +508,7 @@ def run_cycle(tagged_symbols: List[str], out_dir: str) -> Dict:
         "horizons_supported": ["1W", "1M", "3M", "6M"],
         "historical_events_indexed": len(HISTORICAL_EVENTS),
         "tracked_stocks_count": len(all_results),
+        "all_stocks": all_results,
         "top_20_profitable": top_20_overall,
         "top_20_by_horizon": top_20_by_horizon,
         "tagged_stocks_monitoring": tagged_details,
@@ -526,7 +529,8 @@ def run_cycle(tagged_symbols: List[str], out_dir: str) -> Dict:
             ensure_ascii=False,
         )
 
-    dispatch_alerts(major_fall_alerts, payload)
+    sync_to_firestore(payload, all_results, major_fall_alerts)
+    dispatch_webhook(major_fall_alerts, payload)
     return payload
 
 
@@ -539,19 +543,13 @@ def main():
     tagged = [x.strip() for x in args.tagged.split(",") if x.strip()]
     payload = run_cycle(tagged, args.out_dir)
 
-    print(f"Run complete at {payload['generated_at_ist']} | Tracked: {payload['tracked_stocks_count']} | Top 20: {len(payload['top_20_profitable'])} | Alerts: {len(payload['immediate_fall_alerts'])}")
-    print("\nTop 5 Most Profitable (Risk-Adjusted):")
+    print(f"Run complete at {payload['generated_at_ist']} | Tracked: {payload['tracked_stocks_count']} | Top 20: {len(payload['top_20_profitable'])} | Fall Alerts: {len(payload['immediate_fall_alerts'])}")
     for idx, item in enumerate(payload["top_20_profitable"][:5], 1):
         f1w = item["forecasts"]["1W"]["expected_return_pct"]
         f1m = item["forecasts"]["1M"]["expected_return_pct"]
         f3m = item["forecasts"]["3M"]["expected_return_pct"]
         f6m = item["forecasts"]["6M"]["expected_return_pct"]
         print(f"  {idx}. {item['symbol']} ({item['name']}) — 1W: {f1w:+.2f}%, 1M: {f1m:+.2f}%, 3M: {f3m:+.2f}%, 6M: {f6m:+.2f}% [Score: {item['profit_score']}]")
-
-    if payload["immediate_fall_alerts"]:
-        print("\nIMMEDIATE MAJOR-FALL ALERTS:")
-        for al in payload["immediate_fall_alerts"]:
-            print(f"  ! {al['symbol']} ({al['name']}): {', '.join(al['fall_reasons'])}")
 
 
 if __name__ == "__main__":
