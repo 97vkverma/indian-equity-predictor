@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-07 20:15:59 IST",
+  "generated_at_ist": "2026-12-08 09:09:59 IST",
   "alerts": [
     {
       "symbol": "IDEA",
@@ -7,39 +7,39 @@
       "sector": "Telecom",
       "cohort": "WEALTH_DESTROYER",
       "ltp": 12.03,
-      "day_change_pct": 0.75,
+      "day_change_pct": 0.0,
       "ret_1m_pct": -5.05,
       "vol_ratio": 1.01,
       "event_score": -0.624,
-      "profit_score": -6.27,
+      "profit_score": -6.39,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -2.26,
-          "target_price": 11.76,
-          "downside_risk_pct": 77.9,
-          "confidence_pct": 76.0
+          "expected_return_pct": -2.34,
+          "target_price": 11.75,
+          "downside_risk_pct": 78.5,
+          "confidence_pct": 76.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -5.07,
-          "target_price": 11.42,
-          "downside_risk_pct": 79.0,
-          "confidence_pct": 76.8
+          "expected_return_pct": -5.2,
+          "target_price": 11.4,
+          "downside_risk_pct": 79.5,
+          "confidence_pct": 77.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -9.98,
-          "target_price": 10.83,
-          "downside_risk_pct": 80.3,
-          "confidence_pct": 77.7
+          "expected_return_pct": -10.15,
+          "target_price": 10.81,
+          "downside_risk_pct": 80.7,
+          "confidence_pct": 77.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -15.49,
-          "target_price": 10.17,
-          "downside_risk_pct": 81.2,
-          "confidence_pct": 78.3
+          "expected_return_pct": -15.66,
+          "target_price": 10.15,
+          "downside_risk_pct": 81.5,
+          "confidence_pct": 78.5
         }
       },
       "matched_analogs": [
