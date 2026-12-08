@@ -1,16 +1,6 @@
 name: Indian Equity Event Monitor
 
 on:
-  schedule:
-    # Pre-market checks (08:15 AM & 08:45 AM IST)
-    - cron: "45 2 * * 1-5"       # 08:15 AM IST
-    - cron: "15 3 * * 1-5"       # 08:45 AM IST
-
-    # Every 15 minutes during market hours (09:15 AM – 03:30 PM IST)
-    - cron: "45 3 * * 1-5"       # 09:15 AM IST (Market Open)
-    - cron: "0,15,30,45 4-9 * * 1-5" # 09:30 AM – 03:15 PM IST (every 15 mins)
-    - cron: "0 10 * * 1-5"       # 03:30 PM IST (Market Close)
-
   workflow_dispatch:
     inputs:
       tagged_tickers:
