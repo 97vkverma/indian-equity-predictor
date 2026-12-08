@@ -1,9 +1,9 @@
-name: Indian Equity Event Monitor
+name: Indian Equity Event Monitor & Predictor
 
 on:
   schedule:
-    - cron: "45 2 * * 1-5"   # 08:15 AM IST (1 hr before market open)
-    - cron: "15 3 * * 1-5"   # 08:45 AM IST (30 min before market open)
+    - cron: "45 2 * * 1-5"   # 08:15 AM IST (1 hr pre-market)
+    - cron: "15 3 * * 1-5"   # 08:45 AM IST (30 min pre-market)
     - cron: "45 4 * * 1-5"   # 10:15 AM IST (Market open +1h)
     - cron: "45 6 * * 1-5"   # 12:15 PM IST (Mid-session)
     - cron: "45 8 * * 1-5"   # 02:15 PM IST (Pre-close)
@@ -18,31 +18,32 @@ permissions:
   contents: write
 
 jobs:
-  predict:
+  run-predictor:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python 3.11
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install Python dependencies
+      - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install requests yfinance numpy firebase-admin
+          pip install requests yfinance numpy pandas
 
-      - name: Run Event Monitor & Push to Firestore
+      - name: Run Event Monitor & Multi-Horizon Predictor
         env:
           TAGGED_TICKERS: ${{ github.event.inputs.tagged_tickers || 'PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK' }}
-          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          FIREBASE_DB_URL: ${{ secrets.FIREBASE_DB_URL }}
+          FIREBASE_SERVER_KEY: ${{ secrets.FIREBASE_SERVER_KEY }}
         run: |
           python equity_event_monitor.py --tagged "$TAGGED_TICKERS" --out-dir output
 
-      - name: Save JSON snapshots to repo
+      - name: Commit latest predictions & alerts
         run: |
           git config user.name "equity-monitor-bot"
           git config user.email "bot@users.noreply.github.com"
