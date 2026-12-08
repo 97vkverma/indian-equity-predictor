@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-08 16:50:40 IST",
+  "generated_at_ist": "2026-12-08 18:07:47 IST",
   "horizons_supported": [
     "1W",
     "1M",
@@ -7,8 +7,9 @@
     "6M"
   ],
   "historical_events_indexed": 39,
-  "tracked_stocks_count": 42,
+  "tracked_stocks_count": 43,
   "custom_selected_symbols": [
+    "HAL",
     "PTCIL",
     "CUPID",
     "WAAREERTL",
@@ -801,6 +802,7 @@
         "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
       ],
       "recent_headlines": [
+        "Why Adani Power shares fell 9% in intraday today; buy or avoid? Stock up 33% in 1 year; know reason behind jump & slump - Livemint",
         "Adani Power plunges 9% amid block deals; clocks ₹17,600 crore turnover - Business Standard"
       ],
       "major_fall_alert": false,
@@ -1477,6 +1479,8 @@
         "Oct 2023 TCS platform migration removed legacy fee drag"
       ],
       "recent_headlines": [
+        "MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "MCX Share Price - Upstox",
         "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue"
       ],
       "major_fall_alert": false,
@@ -2443,8 +2447,10 @@
         "2017 leadership transition; 2024-25 US tech spend & tariff caution"
       ],
       "recent_headlines": [
+        "Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
         "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-        "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+        "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
+        "Infosys INFY TITAN Group AI Digital Transformation Deal - Kalkine India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -2568,6 +2574,62 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": []
+    },
+    {
+      "symbol": "HAL",
+      "name": "HINDUSTAN AERONAUTICS LTD",
+      "sector": "Industrials",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 5505.0,
+      "day_change_pct": 1.1,
+      "ret_1m_pct": 10.12,
+      "vol_ratio": 0.87,
+      "event_score": -0.064,
+      "profit_score": 1.28,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.72,
+          "target_price": 5544.64,
+          "downside_risk_pct": 47.7,
+          "confidence_pct": 67.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 1.41,
+          "target_price": 5582.62,
+          "downside_risk_pct": 48.1,
+          "confidence_pct": 67.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.36,
+          "target_price": 5634.92,
+          "downside_risk_pct": 48.6,
+          "confidence_pct": 67.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.17,
+          "target_price": 5679.51,
+          "downside_risk_pct": 49.1,
+          "confidence_pct": 66.9
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via live news/reports & technical pre-fall radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "HAL Share Price - Upstox"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
     }
   ],
   "top_20_profitable": [
@@ -2629,6 +2691,8 @@
         "Oct 2023 TCS platform migration removed legacy fee drag"
       ],
       "recent_headlines": [
+        "MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "MCX Share Price - Upstox",
         "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue"
       ],
       "major_fall_alert": false,
@@ -3597,8 +3661,10 @@
         "2017 leadership transition; 2024-25 US tech spend & tariff caution"
       ],
       "recent_headlines": [
+        "Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
         "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-        "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+        "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
+        "Infosys INFY TITAN Group AI Digital Transformation Deal - Kalkine India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -3910,6 +3976,8 @@
           "Oct 2023 TCS platform migration removed legacy fee drag"
         ],
         "recent_headlines": [
+          "MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+          "MCX Share Price - Upstox",
           "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue"
         ],
         "major_fall_alert": false,
@@ -4943,8 +5011,10 @@
           "2017 leadership transition; 2024-25 US tech spend & tariff caution"
         ],
         "recent_headlines": [
+          "Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
+          "Infosys INFY TITAN Group AI Digital Transformation Deal - Kalkine India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -5127,6 +5197,8 @@
           "Oct 2023 TCS platform migration removed legacy fee drag"
         ],
         "recent_headlines": [
+          "MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+          "MCX Share Price - Upstox",
           "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue"
         ],
         "major_fall_alert": false,
@@ -6160,8 +6232,10 @@
           "2017 leadership transition; 2024-25 US tech spend & tariff caution"
         ],
         "recent_headlines": [
+          "Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
+          "Infosys INFY TITAN Group AI Digital Transformation Deal - Kalkine India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -6286,6 +6360,8 @@
           "Oct 2023 TCS platform migration removed legacy fee drag"
         ],
         "recent_headlines": [
+          "MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+          "MCX Share Price - Upstox",
           "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue"
         ],
         "major_fall_alert": false,
@@ -7254,8 +7330,10 @@
           "2017 leadership transition; 2024-25 US tech spend & tariff caution"
         ],
         "recent_headlines": [
+          "Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
+          "Infosys INFY TITAN Group AI Digital Transformation Deal - Kalkine India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -7508,6 +7586,8 @@
           "Oct 2023 TCS platform migration removed legacy fee drag"
         ],
         "recent_headlines": [
+          "MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+          "MCX Share Price - Upstox",
           "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue"
         ],
         "major_fall_alert": false,
@@ -8481,8 +8561,10 @@
           "2017 leadership transition; 2024-25 US tech spend & tariff caution"
         ],
         "recent_headlines": [
+          "Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+          "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
+          "Infosys INFY TITAN Group AI Digital Transformation Deal - Kalkine India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -8669,7 +8751,64 @@
       }
     ]
   },
-  "custom_demat_stocks": [],
+  "custom_demat_stocks": [
+    {
+      "symbol": "HAL",
+      "name": "HINDUSTAN AERONAUTICS LTD",
+      "sector": "Industrials",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 5505.0,
+      "day_change_pct": 1.1,
+      "ret_1m_pct": 10.12,
+      "vol_ratio": 0.87,
+      "event_score": -0.064,
+      "profit_score": 1.28,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.72,
+          "target_price": 5544.64,
+          "downside_risk_pct": 47.7,
+          "confidence_pct": 67.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 1.41,
+          "target_price": 5582.62,
+          "downside_risk_pct": 48.1,
+          "confidence_pct": 67.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.36,
+          "target_price": 5634.92,
+          "downside_risk_pct": 48.6,
+          "confidence_pct": 67.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.17,
+          "target_price": 5679.51,
+          "downside_risk_pct": 49.1,
+          "confidence_pct": 66.9
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via live news/reports & technical pre-fall radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "HAL Share Price - Upstox"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    }
+  ],
   "tagged_stocks_monitoring": [
     {
       "symbol": "IDEA",
@@ -8917,6 +9056,62 @@
         "SMBC 20% strategic stake deal (2025) & ₹48,000 Cr ARC cleanup (2022)"
       ],
       "recent_headlines": [],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "HAL",
+      "name": "HINDUSTAN AERONAUTICS LTD",
+      "sector": "Industrials",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 5505.0,
+      "day_change_pct": 1.1,
+      "ret_1m_pct": 10.12,
+      "vol_ratio": 0.87,
+      "event_score": -0.064,
+      "profit_score": 1.28,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.72,
+          "target_price": 5544.64,
+          "downside_risk_pct": 47.7,
+          "confidence_pct": 67.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 1.41,
+          "target_price": 5582.62,
+          "downside_risk_pct": 48.1,
+          "confidence_pct": 67.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.36,
+          "target_price": 5634.92,
+          "downside_risk_pct": 48.6,
+          "confidence_pct": 67.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.17,
+          "target_price": 5679.51,
+          "downside_risk_pct": 49.1,
+          "confidence_pct": 66.9
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via live news/reports & technical pre-fall radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "HAL Share Price - Upstox"
+      ],
       "major_fall_alert": false,
       "fall_reasons": []
     },
