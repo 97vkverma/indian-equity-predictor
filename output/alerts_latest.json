@@ -1,45 +1,45 @@
 {
-  "generated_at_ist": "2026-12-08 12:01:46 IST",
+  "generated_at_ist": "2026-12-08 12:48:38 IST",
   "alerts": [
     {
       "symbol": "IDEA",
       "name": "Vodafone Idea",
       "sector": "Telecom",
       "cohort": "WEALTH_DESTROYER",
-      "ltp": 11.98,
-      "day_change_pct": -0.42,
-      "ret_1m_pct": -5.45,
-      "vol_ratio": 0.44,
+      "ltp": 12.02,
+      "day_change_pct": -0.08,
+      "ret_1m_pct": -5.13,
+      "vol_ratio": 0.51,
       "event_score": -0.624,
-      "profit_score": -6.42,
+      "profit_score": -6.34,
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -2.36,
-          "target_price": 11.7,
-          "downside_risk_pct": 78.7,
-          "confidence_pct": 76.6
+          "expected_return_pct": -2.31,
+          "target_price": 11.74,
+          "downside_risk_pct": 78.3,
+          "confidence_pct": 76.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -5.23,
-          "target_price": 11.35,
-          "downside_risk_pct": 79.6,
-          "confidence_pct": 77.2
+          "expected_return_pct": -5.15,
+          "target_price": 11.4,
+          "downside_risk_pct": 79.3,
+          "confidence_pct": 77.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -10.18,
-          "target_price": 10.76,
-          "downside_risk_pct": 80.7,
-          "confidence_pct": 78.0
+          "expected_return_pct": -10.09,
+          "target_price": 10.81,
+          "downside_risk_pct": 80.5,
+          "confidence_pct": 77.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -15.7,
-          "target_price": 10.1,
-          "downside_risk_pct": 81.5,
-          "confidence_pct": 78.5
+          "expected_return_pct": -15.6,
+          "target_price": 10.14,
+          "downside_risk_pct": 81.4,
+          "confidence_pct": 78.4
         }
       },
       "matched_analogs": [
