@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 12:30:52 IST",
+  "generated_at_ist": "2026-12-09 12:40:43 IST",
   "custom_selected_symbols": [
     "COALINDIA",
     "CUPID",
@@ -21,13 +21,13 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 469.2,
+      "ltp": 468.05,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 10.2,
-      "since_tagged_change_pct": 2.22,
-      "day_change_pct": 5.79,
-      "ret_1m_pct": 36.85,
-      "vol_ratio": 1.28,
+      "since_tagged_change_inr": 9.05,
+      "since_tagged_change_pct": 1.97,
+      "day_change_pct": 5.54,
+      "ret_1m_pct": 36.52,
+      "vol_ratio": 1.29,
       "event_score": 0.756,
       "profit_score": 8.29,
       "pre_fall_risk_score": 1.4,
@@ -45,28 +45,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 4.85,
-          "target_price": 491.96,
+          "target_price": 490.75,
           "downside_risk_pct": 12.6,
           "confidence_pct": 89.8
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 8.82,
-          "target_price": 510.58,
+          "target_price": 509.33,
           "downside_risk_pct": 18.0,
           "confidence_pct": 86.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 11.57,
-          "target_price": 523.49,
+          "target_price": 522.2,
           "downside_risk_pct": 27.6,
           "confidence_pct": 79.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 16.46,
-          "target_price": 546.43,
+          "target_price": 545.09,
           "downside_risk_pct": 28.6,
           "confidence_pct": 79.2
         }
@@ -103,13 +103,13 @@
       "cohort": "LAGGARD_10Y_LOW",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 2706.9,
+      "ltp": 2707.0,
       "tagged_baseline_price": 2693.6,
-      "since_tagged_change_inr": 13.3,
-      "since_tagged_change_pct": 0.49,
-      "day_change_pct": 1.49,
-      "ret_1m_pct": 9.35,
-      "vol_ratio": 0.6,
+      "since_tagged_change_inr": 13.4,
+      "since_tagged_change_pct": 0.5,
+      "day_change_pct": 1.5,
+      "ret_1m_pct": 9.36,
+      "vol_ratio": 0.64,
       "event_score": 0.164,
       "profit_score": 5.1,
       "pre_fall_risk_score": 2.8,
@@ -126,28 +126,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.61,
-          "target_price": 2777.55,
+          "target_price": 2777.65,
           "downside_risk_pct": 31.9,
           "confidence_pct": 77.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.18,
-          "target_price": 2847.12,
+          "expected_return_pct": 5.19,
+          "target_price": 2847.49,
           "downside_risk_pct": 33.2,
           "confidence_pct": 77.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 7.76,
-          "target_price": 2916.96,
+          "target_price": 2917.06,
           "downside_risk_pct": 36.8,
           "confidence_pct": 74.6
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 12.17,
-          "target_price": 3036.33,
+          "target_price": 3036.44,
           "downside_risk_pct": 36.0,
           "confidence_pct": 75.2
         }
@@ -183,53 +183,53 @@
       "cohort": "HIGH_CAGR_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4101.6,
+      "ltp": 4113.0,
       "tagged_baseline_price": 4098.5,
-      "since_tagged_change_inr": 3.1,
-      "since_tagged_change_pct": 0.08,
-      "day_change_pct": -0.35,
-      "ret_1m_pct": 15.7,
-      "vol_ratio": 0.72,
+      "since_tagged_change_inr": 14.5,
+      "since_tagged_change_pct": 0.35,
+      "day_change_pct": -0.07,
+      "ret_1m_pct": 16.02,
+      "vol_ratio": 0.73,
       "event_score": 0.627,
-      "profit_score": 7.73,
+      "profit_score": 7.8,
       "pre_fall_risk_score": 7.7,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.4,
+      "surge_radar_score": 53.7,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo\"",
-        "Blended 1W upside +3.64% (Target ₹4250.90)",
+        "Blended 1W upside +3.69% (Target ₹4264.77)",
         "Strong earnings momentum (PAT +130.2% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 3.64,
-          "target_price": 4250.9,
-          "downside_risk_pct": 28.5,
-          "confidence_pct": 83.4
+          "expected_return_pct": 3.69,
+          "target_price": 4264.77,
+          "downside_risk_pct": 28.2,
+          "confidence_pct": 83.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 7.23,
-          "target_price": 4398.15,
-          "downside_risk_pct": 30.3,
-          "confidence_pct": 82.3
+          "expected_return_pct": 7.31,
+          "target_price": 4413.66,
+          "downside_risk_pct": 30.0,
+          "confidence_pct": 82.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.31,
-          "target_price": 4565.49,
-          "downside_risk_pct": 34.4,
-          "confidence_pct": 79.5
+          "expected_return_pct": 11.41,
+          "target_price": 4582.29,
+          "downside_risk_pct": 34.2,
+          "confidence_pct": 79.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 17.14,
-          "target_price": 4804.61,
-          "downside_risk_pct": 34.0,
-          "confidence_pct": 79.8
+          "expected_return_pct": 17.24,
+          "target_price": 4822.08,
+          "downside_risk_pct": 33.8,
+          "confidence_pct": 79.9
         }
       },
       "matched_analogs": [
