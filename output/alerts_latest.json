@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 12:20:40 IST",
+  "generated_at_ist": "2026-12-09 12:30:52 IST",
   "custom_selected_symbols": [
     "COALINDIA",
     "CUPID",
@@ -21,13 +21,13 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 468.8,
+      "ltp": 469.2,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 9.8,
-      "since_tagged_change_pct": 2.14,
-      "day_change_pct": 5.7,
-      "ret_1m_pct": 36.74,
-      "vol_ratio": 1.27,
+      "since_tagged_change_inr": 10.2,
+      "since_tagged_change_pct": 2.22,
+      "day_change_pct": 5.79,
+      "ret_1m_pct": 36.85,
+      "vol_ratio": 1.28,
       "event_score": 0.756,
       "profit_score": 8.29,
       "pre_fall_risk_score": 1.4,
@@ -45,28 +45,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 4.85,
-          "target_price": 491.54,
+          "target_price": 491.96,
           "downside_risk_pct": 12.6,
           "confidence_pct": 89.8
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 8.82,
-          "target_price": 510.15,
+          "target_price": 510.58,
           "downside_risk_pct": 18.0,
           "confidence_pct": 86.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 11.57,
-          "target_price": 523.04,
+          "target_price": 523.49,
           "downside_risk_pct": 27.6,
           "confidence_pct": 79.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 16.46,
-          "target_price": 545.96,
+          "target_price": 546.43,
           "downside_risk_pct": 28.6,
           "confidence_pct": 79.2
         }
@@ -103,53 +103,53 @@
       "cohort": "LAGGARD_10Y_LOW",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 2705.4,
+      "ltp": 2706.9,
       "tagged_baseline_price": 2693.6,
-      "since_tagged_change_inr": 11.8,
-      "since_tagged_change_pct": 0.44,
-      "day_change_pct": 1.44,
-      "ret_1m_pct": 9.29,
-      "vol_ratio": 0.58,
+      "since_tagged_change_inr": 13.3,
+      "since_tagged_change_pct": 0.49,
+      "day_change_pct": 1.49,
+      "ret_1m_pct": 9.35,
+      "vol_ratio": 0.6,
       "event_score": 0.164,
-      "profit_score": 4.94,
+      "profit_score": 5.1,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 63.1,
+      "surge_radar_score": 63.7,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
         "Cleared 10-day resistance high (₹2702.80)",
-        "Momentum above 20-DMA (₹2512.64)"
+        "Momentum above 20-DMA (₹2512.72)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.5,
-          "target_price": 2773.03,
-          "downside_risk_pct": 32.8,
-          "confidence_pct": 77.3
+          "expected_return_pct": 2.61,
+          "target_price": 2777.55,
+          "downside_risk_pct": 31.9,
+          "confidence_pct": 77.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.0,
-          "target_price": 2840.67,
-          "downside_risk_pct": 33.8,
-          "confidence_pct": 76.6
+          "expected_return_pct": 5.18,
+          "target_price": 2847.12,
+          "downside_risk_pct": 33.2,
+          "confidence_pct": 77.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.53,
-          "target_price": 2909.12,
-          "downside_risk_pct": 37.3,
-          "confidence_pct": 74.3
+          "expected_return_pct": 7.76,
+          "target_price": 2916.96,
+          "downside_risk_pct": 36.8,
+          "confidence_pct": 74.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.94,
-          "target_price": 3028.42,
-          "downside_risk_pct": 36.3,
-          "confidence_pct": 75.0
+          "expected_return_pct": 12.17,
+          "target_price": 3036.33,
+          "downside_risk_pct": 36.0,
+          "confidence_pct": 75.2
         }
       },
       "matched_analogs": [
@@ -183,54 +183,53 @@
       "cohort": "HIGH_CAGR_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4124.0,
+      "ltp": 4101.6,
       "tagged_baseline_price": 4098.5,
-      "since_tagged_change_inr": 25.5,
-      "since_tagged_change_pct": 0.62,
-      "day_change_pct": 0.19,
-      "ret_1m_pct": 16.33,
-      "vol_ratio": 0.7,
+      "since_tagged_change_inr": 3.1,
+      "since_tagged_change_pct": 0.08,
+      "day_change_pct": -0.35,
+      "ret_1m_pct": 15.7,
+      "vol_ratio": 0.72,
       "event_score": 0.627,
-      "profit_score": 7.89,
+      "profit_score": 7.73,
       "pre_fall_risk_score": 7.7,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 62.0,
+      "surge_radar_score": 53.4,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo\"",
-        "Momentum above 20-DMA (₹3829.65)",
-        "Blended 1W upside +3.74% (Target ₹4278.24)",
+        "Blended 1W upside +3.64% (Target ₹4250.90)",
         "Strong earnings momentum (PAT +130.2% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 3.74,
-          "target_price": 4278.24,
-          "downside_risk_pct": 27.8,
-          "confidence_pct": 83.9
+          "expected_return_pct": 3.64,
+          "target_price": 4250.9,
+          "downside_risk_pct": 28.5,
+          "confidence_pct": 83.4
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 7.39,
-          "target_price": 4428.76,
-          "downside_risk_pct": 29.7,
-          "confidence_pct": 82.7
+          "expected_return_pct": 7.23,
+          "target_price": 4398.15,
+          "downside_risk_pct": 30.3,
+          "confidence_pct": 82.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.5,
-          "target_price": 4598.26,
-          "downside_risk_pct": 34.0,
-          "confidence_pct": 79.8
+          "expected_return_pct": 11.31,
+          "target_price": 4565.49,
+          "downside_risk_pct": 34.4,
+          "confidence_pct": 79.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 17.34,
-          "target_price": 4839.1,
-          "downside_risk_pct": 33.7,
-          "confidence_pct": 80.0
+          "expected_return_pct": 17.14,
+          "target_price": 4804.61,
+          "downside_risk_pct": 34.0,
+          "confidence_pct": 79.8
         }
       },
       "matched_analogs": [
@@ -249,6 +248,7 @@
         "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
         "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
         "[Corporate Filings & Reports] Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo",
+        "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
         "[Economic Times Markets] Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%"
       ],
       "news_sources_checked": [
