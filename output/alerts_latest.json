@@ -1,9 +1,10 @@
 {
-  "generated_at_ist": "2026-12-09 11:50:39 IST",
+  "generated_at_ist": "2026-12-09 12:00:44 IST",
   "custom_selected_symbols": [
     "COALINDIA",
     "CUPID",
     "MCX",
+    "TATAELXSI",
     "TCS",
     "PTCIL",
     "WAAREERTL",
@@ -20,54 +21,54 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 466.65,
+      "ltp": 468.35,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 7.65,
-      "since_tagged_change_pct": 1.67,
-      "day_change_pct": 5.22,
-      "ret_1m_pct": 36.11,
-      "vol_ratio": 1.16,
-      "event_score": 0.756,
-      "profit_score": 8.29,
+      "since_tagged_change_inr": 9.35,
+      "since_tagged_change_pct": 2.04,
+      "day_change_pct": 5.6,
+      "ret_1m_pct": 36.6,
+      "vol_ratio": 1.2,
+      "event_score": 0.794,
+      "profit_score": 8.52,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 88.5,
+      "surge_radar_score": 94.1,
       "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Cleared 10-day resistance high (₹459.25)"
+        "Momentum & price breakout (Corporate Filings & Reports): \"Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times\""
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 4.85,
-          "target_price": 489.28,
-          "downside_risk_pct": 12.6,
-          "confidence_pct": 89.8
+          "expected_return_pct": 5.11,
+          "target_price": 492.28,
+          "downside_risk_pct": 10.6,
+          "confidence_pct": 90.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 8.82,
-          "target_price": 507.81,
-          "downside_risk_pct": 18.0,
-          "confidence_pct": 86.3
+          "expected_return_pct": 9.21,
+          "target_price": 511.49,
+          "downside_risk_pct": 16.5,
+          "confidence_pct": 87.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.57,
-          "target_price": 520.64,
-          "downside_risk_pct": 27.6,
-          "confidence_pct": 79.9
+          "expected_return_pct": 11.74,
+          "target_price": 523.33,
+          "downside_risk_pct": 27.2,
+          "confidence_pct": 80.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.46,
-          "target_price": 543.46,
-          "downside_risk_pct": 28.6,
-          "confidence_pct": 79.2
+          "expected_return_pct": 16.66,
+          "target_price": 546.38,
+          "downside_risk_pct": 28.3,
+          "confidence_pct": 79.4
         }
       },
       "matched_analogs": [],
@@ -80,16 +81,97 @@
         "Palava FMCG/diagnostics expansion (+770M condom capacity)"
       ],
       "recent_headlines": [
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
         "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
         "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-        "[Corporate Filings & Reports] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-        "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com",
         "[Corporate Filings & Reports] Cupid Limited corrects typographical error in Q1FY27 audit report label - scanx.trade",
-        "[Corporate Filings & Reports] Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest"
+        "[Corporate Filings & Reports] Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint",
+        "[Corporate Filings & Reports] 21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
-        "Economic Times Markets"
+        "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT Services",
+      "cohort": "LAGGARD_10Y_LOW",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 2705.0,
+      "tagged_baseline_price": 2693.6,
+      "since_tagged_change_inr": 11.4,
+      "since_tagged_change_pct": 0.42,
+      "day_change_pct": 1.42,
+      "ret_1m_pct": 9.28,
+      "vol_ratio": 0.52,
+      "event_score": 0.164,
+      "profit_score": 4.94,
+      "pre_fall_risk_score": 2.8,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 63.1,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
+        "Cleared 10-day resistance high (₹2702.80)",
+        "Momentum above 20-DMA (₹2512.62)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.5,
+          "target_price": 2772.62,
+          "downside_risk_pct": 32.8,
+          "confidence_pct": 77.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 5.0,
+          "target_price": 2840.25,
+          "downside_risk_pct": 33.9,
+          "confidence_pct": 76.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 7.53,
+          "target_price": 2908.69,
+          "downside_risk_pct": 37.3,
+          "confidence_pct": 74.3
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 11.94,
+          "target_price": 3027.98,
+          "downside_risk_pct": 36.3,
+          "confidence_pct": 75.0
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+        "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+      ],
+      "key_historical_events": [
+        "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+      ],
+      "recent_headlines": [
+        "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
+        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+        "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -101,53 +183,54 @@
       "cohort": "HIGH_CAGR_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4114.0,
+      "ltp": 4117.9,
       "tagged_baseline_price": 4098.5,
-      "since_tagged_change_inr": 15.5,
-      "since_tagged_change_pct": 0.38,
-      "day_change_pct": -0.05,
-      "ret_1m_pct": 16.05,
-      "vol_ratio": 0.66,
+      "since_tagged_change_inr": 19.4,
+      "since_tagged_change_pct": 0.47,
+      "day_change_pct": 0.05,
+      "ret_1m_pct": 16.16,
+      "vol_ratio": 0.67,
       "event_score": 0.627,
-      "profit_score": 7.82,
+      "profit_score": 7.84,
       "pre_fall_risk_score": 7.7,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.8,
+      "surge_radar_score": 61.9,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo\"",
-        "Blended 1W upside +3.70% (Target ₹4266.22)",
+        "Momentum above 20-DMA (₹3829.34)",
+        "Blended 1W upside +3.71% (Target ₹4270.67)",
         "Strong earnings momentum (PAT +130.2% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 3.7,
-          "target_price": 4266.22,
-          "downside_risk_pct": 28.1,
-          "confidence_pct": 83.7
+          "expected_return_pct": 3.71,
+          "target_price": 4270.67,
+          "downside_risk_pct": 28.0,
+          "confidence_pct": 83.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 7.32,
-          "target_price": 4415.14,
-          "downside_risk_pct": 30.0,
-          "confidence_pct": 82.5
+          "expected_return_pct": 7.35,
+          "target_price": 4420.57,
+          "downside_risk_pct": 29.9,
+          "confidence_pct": 82.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.42,
-          "target_price": 4583.82,
-          "downside_risk_pct": 34.2,
+          "expected_return_pct": 11.45,
+          "target_price": 4589.4,
+          "downside_risk_pct": 34.1,
           "confidence_pct": 79.7
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 17.25,
-          "target_price": 4823.66,
+          "expected_return_pct": 17.29,
+          "target_price": 4829.88,
           "downside_risk_pct": 33.8,
-          "confidence_pct": 79.9
+          "confidence_pct": 80.0
         }
       },
       "matched_analogs": [
@@ -177,77 +260,79 @@
       "fall_reasons": []
     },
     {
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
-      "sector": "IT Services",
-      "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": true,
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power",
+      "sector": "Power",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 2694.8,
-      "tagged_baseline_price": 2693.6,
-      "since_tagged_change_inr": 1.2,
-      "since_tagged_change_pct": 0.04,
-      "day_change_pct": 1.04,
-      "ret_1m_pct": 8.86,
-      "vol_ratio": 0.49,
-      "event_score": 0.164,
-      "profit_score": 4.86,
-      "pre_fall_risk_score": 2.8,
+      "ltp": 188.39,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.78,
+      "ret_1m_pct": -8.55,
+      "vol_ratio": 4.1,
+      "event_score": 0.513,
+      "profit_score": 4.05,
+      "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 52.7,
-      "surge_level": "HIGH",
+      "surge_radar_score": 49.7,
+      "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
-        "Momentum above 20-DMA (₹2512.11)"
+        "Brokerage / credit rating upgrade (Corporate Filings & Reports): \"Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with ‘outperform’ rating | Here's what it said - Livemint\"",
+        "Strong earnings momentum (PAT +141.5% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.44,
-          "target_price": 2760.55,
-          "downside_risk_pct": 33.3,
-          "confidence_pct": 77.0
+          "expected_return_pct": 2.36,
+          "target_price": 192.84,
+          "downside_risk_pct": 34.6,
+          "confidence_pct": 76.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.91,
-          "target_price": 2827.11,
-          "downside_risk_pct": 34.2,
-          "confidence_pct": 76.4
+          "expected_return_pct": 4.53,
+          "target_price": 196.92,
+          "downside_risk_pct": 36.3,
+          "confidence_pct": 75.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.41,
-          "target_price": 2894.48,
-          "downside_risk_pct": 37.5,
-          "confidence_pct": 74.2
+          "expected_return_pct": 5.96,
+          "target_price": 199.62,
+          "downside_risk_pct": 41.2,
+          "confidence_pct": 72.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.82,
-          "target_price": 3013.33,
-          "downside_risk_pct": 36.4,
-          "confidence_pct": 74.9
+          "expected_return_pct": 9.92,
+          "target_price": 207.08,
+          "downside_risk_pct": 39.8,
+          "confidence_pct": 73.2
         }
       },
       "matched_analogs": [
-        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
-        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
-        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        "[2024] Lok Sabha Election Verdict Volatility",
+        "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
       ],
       "key_2026_events": [
-        "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
-        "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+        "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+        "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
       ],
       "key_historical_events": [
-        "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+        "41.4x 10Y multiple (45% CAGR)",
+        "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
       ],
       "recent_headlines": [
-        "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
-        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
-        "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI",
-        "[Economic Times Markets] Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term"
+        "[Google News India] Stocks to Watch Today: Adani Power, Anthem Bio, Aptech, Trident, Swara Baby Products, Monomark... - Moneycontrol.com",
+        "[Google News India] Adani Power Block Deal Sees 73.4 Crore Shares Worth ₹13,650 Crore Change Hands as Global Fund Likely Exits - Kotak Neo",
+        "[Google News India] Adani Power plunges 9% amid block deals; clocks ₹17,600 crore turnover - Business Standard",
+        "[Corporate Filings & Reports] Adani Power sets Aug 14 EGM to approve ₹15,000 crore QIP - scanx.trade",
+        "[Corporate Filings & Reports] Adani Power stock fall offers buying opportunity, says Bernstein; sees 18% upside - The Economic Times",
+        "[Corporate Filings & Reports] Adani Power best placed to benefit from ₹15/unit evening power prices in CY27: Bernstein - ET EnergyWorld"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -258,5 +343,80 @@
       "fall_reasons": []
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 4676.5,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -0.88,
+      "ret_1m_pct": 2.54,
+      "vol_ratio": 0.41,
+      "event_score": 0.021,
+      "profit_score": 1.7,
+      "pre_fall_risk_score": 32.8,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 2.4,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -0.6,
+          "target_price": 4648.44,
+          "downside_risk_pct": 71.3,
+          "confidence_pct": 67.2
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.02,
+          "target_price": 4677.44,
+          "downside_risk_pct": 66.4,
+          "confidence_pct": 64.0
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 3.97,
+          "target_price": 4862.16,
+          "downside_risk_pct": 58.3,
+          "confidence_pct": 69.4
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 6.87,
+          "target_price": 4997.78,
+          "downside_risk_pct": 57.0,
+          "confidence_pct": 70.3
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+      ],
+      "key_historical_events": [
+        "37.1x 10Y multiple (44% CAGR)",
+        "Sitapur grain distillery & luxury spirits premiumization"
+      ],
+      "recent_headlines": [
+        "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
+        "[Corporate Filings & Reports] Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit",
+        "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "Operational/margin headwind (Corporate Filings & Reports): \"Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit\""
+      ]
+    }
+  ]
 }
