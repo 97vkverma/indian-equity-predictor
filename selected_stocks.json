@@ -1,17 +1,16 @@
 {
   "max_stocks": 5,
   "symbols": [
-    "COALINDIA",
     "CUPID",
     "MCX",
-    "TATAELXSI",
-    "TCS"
+    "SRIT",
+    "TCS",
+    "ZOMATO"
   ],
   "baselines": {
-    "COALINDIA": 390.5,
     "CUPID": 459,
     "MCX": 4098.5,
-    "TATAELXSI": 4088,
+    "SRIT": 106.07,
     "TCS": 2693.6
   }
 }
