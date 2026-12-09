@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 15:50:45 IST",
+  "generated_at_ist": "2026-12-09 18:53:55 IST",
   "horizons_supported": [
     "1W",
     "1M",
@@ -7,13 +7,13 @@
     "6M"
   ],
   "historical_events_indexed": 39,
-  "tracked_stocks_count": 46,
+  "tracked_stocks_count": 47,
   "custom_selected_symbols": [
-    "COALINDIA",
     "CUPID",
     "MCX",
-    "TATAELXSI",
+    "SRIT",
     "TCS",
+    "ZOMATO",
     "PTCIL",
     "WAAREERTL",
     "IDEA",
@@ -90,12 +90,14 @@
         "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
       ],
       "recent_headlines": [
+        "[Google News India] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
+        "[Google News India] PTC Industries Share Price Fall Streak and Analysis - Univest",
         "[Corporate Filings & Reports] India's PTC Industries wins 400-ton domestic defence titanium supply order - Yieh Corp.",
-        "[Corporate Filings & Reports] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
         "[Corporate Filings & Reports] PTC Industries promoter group sells 40,000 shares, stake drops to 56.19% - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -168,9 +170,11 @@
         "3.48+ GWp solar EPC order book & 1:5 split"
       ],
       "recent_headlines": [
+        "[Corporate Filings & Reports] Waaree Renewable incorporates AuroVault Data Centers unit - scanx.trade",
         "[Economic Times Markets] Waaree Energies among 3 stocks showing White Marubozu Pattern"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Economic Times Markets"
       ],
       "major_fall_alert": false,
@@ -190,8 +194,8 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.794,
-      "profit_score": 8.52,
+      "event_score": 0.747,
+      "profit_score": 8.24,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
       "surge_radar_score": 100.0,
@@ -206,31 +210,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 5.11,
-          "target_price": 493.49,
-          "downside_risk_pct": 10.6,
-          "confidence_pct": 90.0
+          "expected_return_pct": 4.79,
+          "target_price": 491.99,
+          "downside_risk_pct": 13.1,
+          "confidence_pct": 89.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 9.21,
-          "target_price": 512.74,
-          "downside_risk_pct": 16.5,
-          "confidence_pct": 87.3
+          "expected_return_pct": 8.73,
+          "target_price": 510.49,
+          "downside_risk_pct": 18.3,
+          "confidence_pct": 86.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.74,
-          "target_price": 524.62,
-          "downside_risk_pct": 27.2,
-          "confidence_pct": 80.1
+          "expected_return_pct": 11.54,
+          "target_price": 523.68,
+          "downside_risk_pct": 27.7,
+          "confidence_pct": 79.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.66,
-          "target_price": 547.72,
-          "downside_risk_pct": 28.3,
-          "confidence_pct": 79.4
+          "expected_return_pct": 16.42,
+          "target_price": 546.59,
+          "downside_risk_pct": 28.7,
+          "confidence_pct": 79.2
         }
       },
       "matched_analogs": [],
@@ -337,51 +341,50 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 3840.0,
+      "ltp": 3812.2,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 6.43,
-      "ret_1m_pct": 16.08,
+      "day_change_pct": 5.66,
+      "ret_1m_pct": 15.24,
       "vol_ratio": 1.73,
       "event_score": -0.034,
       "profit_score": 3.01,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 46.8,
+      "surge_radar_score": 36.8,
       "surge_level": "MODERATE",
       "rapid_rise_alert": false,
       "surge_reasons": [
-        "Volume breakout: +6.43% on 1.73x volume accumulation",
-        "Cleared 10-day resistance high (₹3824.00)",
-        "Momentum above 20-DMA (₹3465.48)"
+        "Volume breakout: +5.66% on 1.73x volume accumulation",
+        "Momentum above 20-DMA (₹3464.09)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.55,
-          "target_price": 3899.52,
+          "target_price": 3871.29,
           "downside_risk_pct": 41.1,
           "confidence_pct": 72.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.07,
-          "target_price": 3957.89,
+          "target_price": 3929.23,
           "downside_risk_pct": 41.9,
           "confidence_pct": 71.8
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 5.21,
-          "target_price": 4040.06,
+          "target_price": 4010.82,
           "downside_risk_pct": 42.8,
           "confidence_pct": 71.2
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 7.17,
-          "target_price": 4115.33,
+          "target_price": 4085.53,
           "downside_risk_pct": 43.6,
           "confidence_pct": 70.6
         }
@@ -474,7 +477,8 @@
       ],
       "recent_headlines": [
         "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
-        "[Corporate Filings & Reports] Lloyds Metals approves ₹2,250 crore NCD issuance at 9% coupon - scanx.trade",
+        "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+        "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
         "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
       ],
       "news_sources_checked": [
@@ -547,11 +551,11 @@
         "63.3x 10Y multiple (51% CAGR)",
         "1:1 bonus & multi-vertical wealth/NBFC/advisory scale"
       ],
-      "recent_headlines": [
-        "[Google News India] Bonus stock: Massive 245% multibagger returns in 3 years! Small-cap company to issue free shares - Do you own? | Details - Livemint"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -563,49 +567,49 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 477.0,
+      "ltp": 479.55,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 1.42,
-      "ret_1m_pct": -19.08,
+      "day_change_pct": 1.97,
+      "ret_1m_pct": -18.64,
       "vol_ratio": 1.39,
       "event_score": 0.216,
-      "profit_score": 1.77,
+      "profit_score": 1.88,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 7.1,
+      "surge_radar_score": 7.6,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.02,
-          "target_price": 477.1,
-          "downside_risk_pct": 53.3,
-          "confidence_pct": 64.1
+          "expected_return_pct": 0.11,
+          "target_price": 480.08,
+          "downside_risk_pct": 52.7,
+          "confidence_pct": 64.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.86,
-          "target_price": 481.1,
-          "downside_risk_pct": 50.2,
-          "confidence_pct": 66.2
+          "expected_return_pct": 1.0,
+          "target_price": 484.35,
+          "downside_risk_pct": 49.7,
+          "confidence_pct": 66.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 3.3,
-          "target_price": 492.74,
-          "downside_risk_pct": 46.7,
-          "confidence_pct": 68.5
+          "expected_return_pct": 3.48,
+          "target_price": 496.24,
+          "downside_risk_pct": 46.3,
+          "confidence_pct": 68.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 6.68,
-          "target_price": 508.86,
-          "downside_risk_pct": 44.3,
-          "confidence_pct": 70.2
+          "expected_return_pct": 6.85,
+          "target_price": 512.4,
+          "downside_risk_pct": 44.0,
+          "confidence_pct": 70.3
         }
       },
       "matched_analogs": [],
@@ -692,10 +696,10 @@
         "Waluj TPU extrusion line & high-margin specialty films"
       ],
       "recent_headlines": [
-        "[Google News India] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India"
+        "[Corporate Filings & Reports] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India"
       ],
       "news_sources_checked": [
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -983,16 +987,17 @@
         "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
       ],
       "recent_headlines": [
+        "[Google News India] Why Adani Power shares fell 9% in intraday today; buy or avoid? Stock up 33% in 1 year; know reason behind jump & slump - Livemint",
+        "[Google News India] Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4% - Business Standard",
+        "[Google News India] Adani Power Block Deal Sees 73.4 Crore Shares Worth ₹13,650 Crore Change Hands as Global Fund Likely Exits - Kotak Neo",
+        "[Google News India] Adani Power plunges 9% amid block deals; clocks ₹17,600 crore turnover - Business Standard",
         "[Corporate Filings & Reports] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade",
-        "[Corporate Filings & Reports] Adani Power best placed to benefit from ₹15/unit evening power prices in CY27: Bernstein - ET EnergyWorld",
-        "[Corporate Filings & Reports] GQG Partners' Adani Power Bet Delivers Rs 15,857 Cr Profit - Rediff MoneyWiz",
-        "[Corporate Filings & Reports] Adani Power Sinks 6% as Huge Share Sale Rattles Stock - Equitypandit",
-        "[Corporate Filings & Reports] Adani Power sets Aug 14 EGM to approve ₹15,000 crore QIP - scanx.trade",
-        "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
+        "[Corporate Filings & Reports] GQG Partners' Adani Power Bet Delivers Rs 15,857 Cr Profit - Rediff MoneyWiz"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
-        "Economic Times Markets"
+        "Economic Times Markets",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -1063,9 +1068,13 @@
         "Net-debt-free & 700,000+ MTPA global recycling roadmap"
       ],
       "recent_headlines": [
-        "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India"
+        "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India",
+        "[Corporate Filings & Reports] Gravita India Q2FY27 Results: Net profit up 6.3% YoY to ₹102 crore - scanx.trade",
+        "[Corporate Filings & Reports] Gravita India Schedules CLSA India One-On-One Plant Visit For December 17 2026 - Sahi",
+        "[Corporate Filings & Reports] Gravita India to host CLSA plant visit at Sarigam unit on December 17 - scanx.trade"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -1138,11 +1147,11 @@
         "39.8x 10Y multiple (45% CAGR)",
         "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
       ],
-      "recent_headlines": [],
+      "recent_headlines": [
+        "[Google News India] PG Electroplast (NSEI:PGEL) - Stock Analysis - Simply Wall St"
+      ],
       "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
-        "ET Markets"
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -1285,6 +1294,7 @@
         "Sitapur grain distillery & luxury spirits premiumization"
       ],
       "recent_headlines": [
+        "[Google News India] Radico Khaitan Share Price - Upstox",
         "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
         "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
         "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
@@ -1502,10 +1512,14 @@
         "Net-cash balance sheet & global OEM generator expansion"
       ],
       "recent_headlines": [
+        "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St",
+        "[Corporate Filings & Reports] Five Stocks To Buy Today December 9: GE Vernova T&D, Pace Digitek, South Indian Bank, And More - NDTV Profit",
         "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
       ],
       "news_sources_checked": [
-        "Economic Times Markets"
+        "Corporate Filings & Reports",
+        "Economic Times Markets",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1725,11 +1739,12 @@
         "32.3x 10Y multiple (42% CAGR)",
         "₹2,000 Cr QIP & >₹1,600 Cr net cash"
       ],
-      "recent_headlines": [],
+      "recent_headlines": [
+        "[Google News India] KEI INDUSTRIES Share Price Today Up 5% - Equitymaster",
+        "[Google News India] KEI Industries Share Price: Price Action and Fundamentals - Univest"
+      ],
       "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
-        "ET Markets"
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1804,9 +1819,11 @@
       ],
       "recent_headlines": [
         "[Corporate Filings & Reports] Adani Energy Solutions Slips 4% Despite Recent Buy Call - Equitypandit",
+        "[Corporate Filings & Reports] Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4% - Business Standard",
         "[Corporate Filings & Reports] ADANI ENERGY SOLUTIONS Share Price Today Down 4% - Equitymaster",
-        "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
-        "[Economic Times Markets] Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield"
+        "[Economic Times Markets] Investors pile into Adani’s latest retail bond sale on first day",
+        "[Economic Times Markets] Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%",
+        "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -2411,7 +2428,7 @@
       ],
       "recent_headlines": [
         "[Google News India] IDEA Futures – Live Price Quote, Chart, OI & Performance - Kotak Neo",
-        "[Corporate Filings & Reports] Vodafone Idea dispatches 31st AGM notice, sets Aug 27 date - scanx.trade"
+        "[Corporate Filings & Reports] Vodafone Idea receives ₹1.04 crore CGST penalty for FY21 ITC claim violation - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -2493,6 +2510,7 @@
         "SMBC 20% strategic stake deal (2025) & ₹48,000 Cr ARC cleanup (2022)"
       ],
       "recent_headlines": [
+        "[Economic Times Markets] Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
         "[Economic Times Markets] Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
         "[Economic Times Markets] Karur Vysya Bank among 3 stocks that closed above VWAP"
       ],
@@ -2565,11 +2583,11 @@
         "Jan 2024 Sony $10Bn merger termination (-33% crash)",
         "2019 promoter pledge crisis & governance overhang"
       ],
-      "recent_headlines": [],
+      "recent_headlines": [
+        "[Corporate Filings & Reports] Zee Entertainment turns profitable in Q1FY27; secures FIFA rights till 2034 - scanx.trade"
+      ],
       "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
-        "ET Markets"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -2641,10 +2659,12 @@
         "New MD & CEO transition (Jul 2024)"
       ],
       "recent_headlines": [
+        "[Google News India] Bandhan Bank (NSE:BANDHANBNK) Announces 3,03,200 ESOP Grants to Employees: Key Details and Implications - Kalkine Media",
         "[Corporate Filings & Reports] Bandhan Bank cuts Q4FY27 ROA guidance to 1.2-1.4% on cost pressures - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -2656,16 +2676,16 @@
       "cohort": "WEALTH_DESTROYER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 169.1,
+      "ltp": 168.5,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.21,
-      "ret_1m_pct": -10.36,
+      "day_change_pct": -0.15,
+      "ret_1m_pct": -10.68,
       "vol_ratio": 0.64,
       "event_score": -0.459,
-      "profit_score": -4.83,
-      "pre_fall_risk_score": 14.7,
+      "profit_score": -4.92,
+      "pre_fall_risk_score": 22.8,
       "fall_warning_level": "LOW",
       "surge_radar_score": 0.0,
       "surge_level": "LOW",
@@ -2674,31 +2694,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -2.02,
-          "target_price": 165.68,
-          "downside_risk_pct": 71.8,
-          "confidence_pct": 74.8
+          "expected_return_pct": -2.08,
+          "target_price": 165.0,
+          "downside_risk_pct": 72.2,
+          "confidence_pct": 75.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -4.29,
-          "target_price": 161.85,
-          "downside_risk_pct": 71.9,
-          "confidence_pct": 74.8
+          "expected_return_pct": -4.39,
+          "target_price": 161.1,
+          "downside_risk_pct": 72.2,
+          "confidence_pct": 75.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -7.95,
-          "target_price": 155.66,
-          "downside_risk_pct": 72.0,
-          "confidence_pct": 74.9
+          "expected_return_pct": -8.07,
+          "target_price": 154.9,
+          "downside_risk_pct": 72.2,
+          "confidence_pct": 75.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -11.87,
-          "target_price": 149.03,
-          "downside_risk_pct": 72.0,
-          "confidence_pct": 75.0
+          "expected_return_pct": -11.99,
+          "target_price": 148.3,
+          "downside_risk_pct": 72.2,
+          "confidence_pct": 75.1
         }
       },
       "matched_analogs": [
@@ -2712,6 +2732,7 @@
         "FY25 net loss -₹1,035 Cr & GNPA 5.63% on MFI stress"
       ],
       "recent_headlines": [
+        "[Corporate Filings & Reports] Spandana Sphoorty Q2FY27: Net profit turns positive at ₹18.24 crore - scanx.trade",
         "[Corporate Filings & Reports] Spandana Sphoorty posts ₹16 cr profit in Q1FY27, eyes ₹6,000 cr disbursements - scanx.trade",
         "[Corporate Filings & Reports] Compare RANDER CORP. with - Equitymaster",
         "[Corporate Filings & Reports] Markets Rally, But Spandana Sphoorty Financial Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo"
@@ -2720,7 +2741,9 @@
         "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
-      "fall_reasons": []
+      "fall_reasons": [
+        "Trading below 20-DMA (₹177.69)"
+      ]
     },
     {
       "symbol": "PVRINOX",
@@ -3000,6 +3023,7 @@
         "-15.37% 5Y CAGR; CERC coupling orders (Jun 2023 & Jul 2025)"
       ],
       "recent_headlines": [
+        "[Corporate Filings & Reports] Indian Energy Exchange to host investor meet in Mumbai on Dec 10 - scanx.trade",
         "[Corporate Filings & Reports] Indian Energy Exchange IEX Analyst Meet December 2026 - Kalkine India"
       ],
       "news_sources_checked": [
@@ -3069,13 +3093,11 @@
         "-11.57% 5Y CAGR; Oct 2021 convenience-fee shock",
         "Navratna CPSE status (Mar 2025)"
       ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Vande Bharat Meal Charges: Will Ticket Cost More? Here's What IRCTC Says On Catering Guidelines - NDTV Profit",
-        "[Corporate Filings & Reports] Vande Bharat mandatory food charges: Will your Vande Bharat Ticket cost more under Railways' new rule, IRC - The Economic Times",
-        "[Corporate Filings & Reports] IRCTC pilots compulsory meal charges on 39 Vande Bharat trains - The News Mill"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -3087,12 +3109,12 @@
       "name": "Tata Elxsi",
       "sector": "IT Services",
       "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": true,
+      "is_tagged": false,
       "is_custom_demat": false,
       "ltp": 4180.0,
-      "tagged_baseline_price": 4088.0,
-      "since_tagged_change_inr": 92.0,
-      "since_tagged_change_pct": 2.25,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
       "day_change_pct": 6.44,
       "ret_1m_pct": 7.46,
       "vol_ratio": 4.65,
@@ -3149,8 +3171,8 @@
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
+        "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -3254,13 +3276,13 @@
       "day_change_pct": 0.97,
       "ret_1m_pct": 8.79,
       "vol_ratio": 1.49,
-      "event_score": 0.164,
-      "profit_score": 4.97,
+      "event_score": 0.124,
+      "profit_score": 4.76,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.2,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
+      "surge_radar_score": 47.3,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": false,
       "surge_reasons": [
         "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
         "Momentum above 20-DMA (₹2512.02)"
@@ -3268,31 +3290,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.52,
-          "target_price": 2760.86,
-          "downside_risk_pct": 32.6,
-          "confidence_pct": 77.4
+          "expected_return_pct": 2.25,
+          "target_price": 2753.59,
+          "downside_risk_pct": 34.8,
+          "confidence_pct": 76.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.04,
-          "target_price": 2828.73,
-          "downside_risk_pct": 33.7,
-          "confidence_pct": 76.7
+          "expected_return_pct": 4.63,
+          "target_price": 2817.69,
+          "downside_risk_pct": 35.3,
+          "confidence_pct": 75.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.58,
-          "target_price": 2897.13,
-          "downside_risk_pct": 37.2,
-          "confidence_pct": 74.4
+          "expected_return_pct": 7.4,
+          "target_price": 2892.28,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 74.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.98,
-          "target_price": 3015.62,
-          "downside_risk_pct": 36.2,
-          "confidence_pct": 75.1
+          "expected_return_pct": 11.78,
+          "target_price": 3010.24,
+          "downside_risk_pct": 36.5,
+          "confidence_pct": 74.9
         }
       },
       "matched_analogs": [
@@ -3310,7 +3332,7 @@
       "recent_headlines": [
         "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
         "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+        "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
         "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
       ],
       "news_sources_checked": [
@@ -3327,16 +3349,16 @@
       "cohort": "LAGGARD_10Y_LOW",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 200.0,
+      "ltp": 200.9,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -2.82,
-      "ret_1m_pct": -2.79,
+      "day_change_pct": -2.38,
+      "ret_1m_pct": -2.36,
       "vol_ratio": 0.57,
       "event_score": -0.296,
-      "profit_score": -1.35,
-      "pre_fall_risk_score": 14.3,
+      "profit_score": -1.27,
+      "pre_fall_risk_score": 6.1,
       "fall_warning_level": "LOW",
       "surge_radar_score": 0.0,
       "surge_level": "LOW",
@@ -3345,31 +3367,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.93,
-          "target_price": 198.14,
-          "downside_risk_pct": 61.0,
-          "confidence_pct": 69.0
+          "expected_return_pct": -0.87,
+          "target_price": 199.15,
+          "downside_risk_pct": 60.5,
+          "confidence_pct": 68.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.67,
-          "target_price": 196.66,
-          "downside_risk_pct": 59.8,
-          "confidence_pct": 68.2
+          "expected_return_pct": -1.56,
+          "target_price": 197.77,
+          "downside_risk_pct": 59.4,
+          "confidence_pct": 68.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -2.4,
-          "target_price": 195.2,
-          "downside_risk_pct": 58.4,
-          "confidence_pct": 67.3
+          "expected_return_pct": -2.27,
+          "target_price": 196.34,
+          "downside_risk_pct": 58.2,
+          "confidence_pct": 67.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -2.98,
-          "target_price": 194.04,
-          "downside_risk_pct": 57.6,
-          "confidence_pct": 66.8
+          "expected_return_pct": -2.86,
+          "target_price": 195.15,
+          "downside_risk_pct": 57.5,
+          "confidence_pct": 66.6
         }
       },
       "matched_analogs": [],
@@ -3387,27 +3409,25 @@
         "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
-      "fall_reasons": [
-        "Trading below 20-DMA (₹203.30)"
-      ]
+      "fall_reasons": []
     },
     {
-      "symbol": "COALINDIA",
-      "name": "COAL INDIA LTD",
-      "sector": "Energy",
+      "symbol": "SRIT",
+      "name": "SRIT INDIA LIMITED",
+      "sector": "Technology",
       "cohort": "CUSTOM_DEMAT",
       "is_tagged": true,
       "is_custom_demat": true,
-      "ltp": 389.2,
-      "tagged_baseline_price": 390.5,
-      "since_tagged_change_inr": -1.3,
-      "since_tagged_change_pct": -0.33,
-      "day_change_pct": -0.49,
-      "ret_1m_pct": -3.06,
-      "vol_ratio": 0.98,
+      "ltp": 105.95,
+      "tagged_baseline_price": 106.07,
+      "since_tagged_change_inr": -0.12,
+      "since_tagged_change_pct": -0.11,
+      "day_change_pct": -2.58,
+      "ret_1m_pct": -12.29,
+      "vol_ratio": 0.38,
       "event_score": -0.063,
-      "profit_score": 0.23,
-      "pre_fall_risk_score": 4.0,
+      "profit_score": -0.43,
+      "pre_fall_risk_score": 25.8,
       "fall_warning_level": "LOW",
       "surge_radar_score": 1.2,
       "surge_level": "LOW",
@@ -3416,31 +3436,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.17,
-          "target_price": 388.54,
-          "downside_risk_pct": 54.9,
-          "confidence_pct": 64.9
+          "expected_return_pct": -0.76,
+          "target_price": 105.14,
+          "downside_risk_pct": 59.6,
+          "confidence_pct": 68.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.07,
-          "target_price": 388.93,
-          "downside_risk_pct": 53.8,
-          "confidence_pct": 64.2
+          "expected_return_pct": -1.05,
+          "target_price": 104.84,
+          "downside_risk_pct": 57.5,
+          "confidence_pct": 66.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 0.5,
-          "target_price": 391.15,
-          "downside_risk_pct": 52.5,
-          "confidence_pct": 64.7
+          "expected_return_pct": -0.73,
+          "target_price": 105.18,
+          "downside_risk_pct": 55.0,
+          "confidence_pct": 65.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.33,
-          "target_price": 394.38,
-          "downside_risk_pct": 51.7,
-          "confidence_pct": 65.2
+          "expected_return_pct": 0.11,
+          "target_price": 106.07,
+          "downside_risk_pct": 53.3,
+          "confidence_pct": 64.1
         }
       },
       "matched_analogs": [],
@@ -3449,11 +3469,83 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Weekly Recap: Production-offtake growth and gasification equity infusion - TradingView",
-        "[Corporate Filings & Reports] Coal India approves financial support for ₹25,016 cr gasification project - Business Standard"
+        "[Google News India] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": [
+        "Broke 10-day support low (₹107.99)",
+        "Trading below 20-DMA (₹122.63)"
+      ]
+    },
+    {
+      "symbol": "ZOMATO",
+      "name": "ZOMATO",
+      "sector": "Indian Equity",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 100.0,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.0,
+      "ret_1m_pct": 1.5,
+      "vol_ratio": 1.0,
+      "event_score": 0.211,
+      "profit_score": 1.68,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 43.0,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.01,
+          "target_price": 102.01,
+          "downside_risk_pct": 37.4,
+          "confidence_pct": 68.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.23,
+          "target_price": 103.23,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 66.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.33,
+          "target_price": 102.33,
+          "downside_risk_pct": 48.7,
+          "confidence_pct": 61.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.38,
+          "target_price": 103.38,
+          "downside_risk_pct": 48.8,
+          "confidence_pct": 61.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via multi-source news & technical radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
+        "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -3474,8 +3566,8 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.794,
-      "profit_score": 8.52,
+      "event_score": 0.747,
+      "profit_score": 8.24,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
       "surge_radar_score": 100.0,
@@ -3490,31 +3582,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 5.11,
-          "target_price": 493.49,
-          "downside_risk_pct": 10.6,
-          "confidence_pct": 90.0
+          "expected_return_pct": 4.79,
+          "target_price": 491.99,
+          "downside_risk_pct": 13.1,
+          "confidence_pct": 89.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 9.21,
-          "target_price": 512.74,
-          "downside_risk_pct": 16.5,
-          "confidence_pct": 87.3
+          "expected_return_pct": 8.73,
+          "target_price": 510.49,
+          "downside_risk_pct": 18.3,
+          "confidence_pct": 86.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.74,
-          "target_price": 524.62,
-          "downside_risk_pct": 27.2,
-          "confidence_pct": 80.1
+          "expected_return_pct": 11.54,
+          "target_price": 523.68,
+          "downside_risk_pct": 27.7,
+          "confidence_pct": 79.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.66,
-          "target_price": 547.72,
-          "downside_risk_pct": 28.3,
-          "confidence_pct": 79.4
+          "expected_return_pct": 16.42,
+          "target_price": 546.59,
+          "downside_risk_pct": 28.7,
+          "confidence_pct": 79.2
         }
       },
       "matched_analogs": [],
@@ -3848,86 +3940,6 @@
       "fall_reasons": []
     },
     {
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
-      "sector": "IT Services",
-      "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": true,
-      "is_custom_demat": false,
-      "ltp": 2693.0,
-      "tagged_baseline_price": 2693.6,
-      "since_tagged_change_inr": -0.6,
-      "since_tagged_change_pct": -0.02,
-      "day_change_pct": 0.97,
-      "ret_1m_pct": 8.79,
-      "vol_ratio": 1.49,
-      "event_score": 0.164,
-      "profit_score": 4.97,
-      "pre_fall_risk_score": 2.8,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 53.2,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
-        "Momentum above 20-DMA (₹2512.02)"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 2.52,
-          "target_price": 2760.86,
-          "downside_risk_pct": 32.6,
-          "confidence_pct": 77.4
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 5.04,
-          "target_price": 2828.73,
-          "downside_risk_pct": 33.7,
-          "confidence_pct": 76.7
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 7.58,
-          "target_price": 2897.13,
-          "downside_risk_pct": 37.2,
-          "confidence_pct": 74.4
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 11.98,
-          "target_price": 3015.62,
-          "downside_risk_pct": 36.2,
-          "confidence_pct": 75.1
-        }
-      },
-      "matched_analogs": [
-        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
-        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
-        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
-      ],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
-        "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
-      ],
-      "key_historical_events": [
-        "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
-      ],
-      "recent_headlines": [
-        "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
-        "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
-        "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
       "symbol": "TDPOWERSYS",
       "name": "TD Power Systems",
       "sector": "Heavy Electrical Equipment",
@@ -3989,10 +4001,94 @@
         "Net-cash balance sheet & global OEM generator expansion"
       ],
       "recent_headlines": [
+        "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St",
+        "[Corporate Filings & Reports] Five Stocks To Buy Today December 9: GE Vernova T&D, Pace Digitek, South Indian Bank, And More - NDTV Profit",
         "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
       ],
       "news_sources_checked": [
-        "Economic Times Markets"
+        "Corporate Filings & Reports",
+        "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT Services",
+      "cohort": "LAGGARD_10Y_LOW",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 2693.0,
+      "tagged_baseline_price": 2693.6,
+      "since_tagged_change_inr": -0.6,
+      "since_tagged_change_pct": -0.02,
+      "day_change_pct": 0.97,
+      "ret_1m_pct": 8.79,
+      "vol_ratio": 1.49,
+      "event_score": 0.124,
+      "profit_score": 4.76,
+      "pre_fall_risk_score": 2.8,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 47.3,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": false,
+      "surge_reasons": [
+        "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
+        "Momentum above 20-DMA (₹2512.02)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.25,
+          "target_price": 2753.59,
+          "downside_risk_pct": 34.8,
+          "confidence_pct": 76.0
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.63,
+          "target_price": 2817.69,
+          "downside_risk_pct": 35.3,
+          "confidence_pct": 75.7
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 7.4,
+          "target_price": 2892.28,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 74.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 11.78,
+          "target_price": 3010.24,
+          "downside_risk_pct": 36.5,
+          "confidence_pct": 74.9
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+        "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+      ],
+      "key_historical_events": [
+        "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+      ],
+      "recent_headlines": [
+        "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
+        "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
+        "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
+        "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -4139,7 +4235,8 @@
       ],
       "recent_headlines": [
         "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
-        "[Corporate Filings & Reports] Lloyds Metals approves ₹2,250 crore NCD issuance at 9% coupon - scanx.trade",
+        "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+        "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
         "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
       ],
       "news_sources_checked": [
@@ -4284,9 +4381,13 @@
         "Net-debt-free & 700,000+ MTPA global recycling roadmap"
       ],
       "recent_headlines": [
-        "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India"
+        "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India",
+        "[Corporate Filings & Reports] Gravita India Q2FY27 Results: Net profit up 6.3% YoY to ₹102 crore - scanx.trade",
+        "[Corporate Filings & Reports] Gravita India Schedules CLSA India One-On-One Plant Visit For December 17 2026 - Sahi",
+        "[Corporate Filings & Reports] Gravita India to host CLSA plant visit at Sarigam unit on December 17 - scanx.trade"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -4527,12 +4628,12 @@
       "name": "Tata Elxsi",
       "sector": "IT Services",
       "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": true,
+      "is_tagged": false,
       "is_custom_demat": false,
       "ltp": 4180.0,
-      "tagged_baseline_price": 4088.0,
-      "since_tagged_change_inr": 92.0,
-      "since_tagged_change_pct": 2.25,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
       "day_change_pct": 6.44,
       "ret_1m_pct": 7.46,
       "vol_ratio": 4.65,
@@ -4589,8 +4690,8 @@
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
+        "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -4605,51 +4706,50 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 3840.0,
+      "ltp": 3812.2,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 6.43,
-      "ret_1m_pct": 16.08,
+      "day_change_pct": 5.66,
+      "ret_1m_pct": 15.24,
       "vol_ratio": 1.73,
       "event_score": -0.034,
       "profit_score": 3.01,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 46.8,
+      "surge_radar_score": 36.8,
       "surge_level": "MODERATE",
       "rapid_rise_alert": false,
       "surge_reasons": [
-        "Volume breakout: +6.43% on 1.73x volume accumulation",
-        "Cleared 10-day resistance high (₹3824.00)",
-        "Momentum above 20-DMA (₹3465.48)"
+        "Volume breakout: +5.66% on 1.73x volume accumulation",
+        "Momentum above 20-DMA (₹3464.09)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.55,
-          "target_price": 3899.52,
+          "target_price": 3871.29,
           "downside_risk_pct": 41.1,
           "confidence_pct": 72.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.07,
-          "target_price": 3957.89,
+          "target_price": 3929.23,
           "downside_risk_pct": 41.9,
           "confidence_pct": 71.8
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 5.21,
-          "target_price": 4040.06,
+          "target_price": 4010.82,
           "downside_risk_pct": 42.8,
           "confidence_pct": 71.2
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 7.17,
-          "target_price": 4115.33,
+          "target_price": 4085.53,
           "downside_risk_pct": 43.6,
           "confidence_pct": 70.6
         }
@@ -4815,11 +4915,11 @@
         "39.8x 10Y multiple (45% CAGR)",
         "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
       ],
-      "recent_headlines": [],
+      "recent_headlines": [
+        "[Google News India] PG Electroplast (NSEI:PGEL) - Stock Analysis - Simply Wall St"
+      ],
       "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
-        "ET Markets"
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -4891,11 +4991,12 @@
         "32.3x 10Y multiple (42% CAGR)",
         "₹2,000 Cr QIP & >₹1,600 Cr net cash"
       ],
-      "recent_headlines": [],
+      "recent_headlines": [
+        "[Google News India] KEI INDUSTRIES Share Price Today Up 5% - Equitymaster",
+        "[Google News India] KEI Industries Share Price: Price Action and Fundamentals - Univest"
+      ],
       "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
-        "ET Markets"
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -4969,12 +5070,14 @@
         "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
       ],
       "recent_headlines": [
+        "[Google News India] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
+        "[Google News India] PTC Industries Share Price Fall Streak and Analysis - Univest",
         "[Corporate Filings & Reports] India's PTC Industries wins 400-ton domestic defence titanium supply order - Yieh Corp.",
-        "[Corporate Filings & Reports] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
         "[Corporate Filings & Reports] PTC Industries promoter group sells 40,000 shares, stake drops to 56.19% - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -5000,8 +5103,8 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.794,
-        "profit_score": 8.52,
+        "event_score": 0.747,
+        "profit_score": 8.24,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
         "surge_radar_score": 100.0,
@@ -5016,31 +5119,31 @@
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 5.11,
-            "target_price": 493.49,
-            "downside_risk_pct": 10.6,
-            "confidence_pct": 90.0
+            "expected_return_pct": 4.79,
+            "target_price": 491.99,
+            "downside_risk_pct": 13.1,
+            "confidence_pct": 89.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 9.21,
-            "target_price": 512.74,
-            "downside_risk_pct": 16.5,
-            "confidence_pct": 87.3
+            "expected_return_pct": 8.73,
+            "target_price": 510.49,
+            "downside_risk_pct": 18.3,
+            "confidence_pct": 86.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 11.74,
-            "target_price": 524.62,
-            "downside_risk_pct": 27.2,
-            "confidence_pct": 80.1
+            "expected_return_pct": 11.54,
+            "target_price": 523.68,
+            "downside_risk_pct": 27.7,
+            "confidence_pct": 79.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 16.66,
-            "target_price": 547.72,
-            "downside_risk_pct": 28.3,
-            "confidence_pct": 79.4
+            "expected_return_pct": 16.42,
+            "target_price": 546.59,
+            "downside_risk_pct": 28.7,
+            "confidence_pct": 79.2
           }
         },
         "matched_analogs": [],
@@ -5167,13 +5270,13 @@
         "day_change_pct": 0.97,
         "ret_1m_pct": 8.79,
         "vol_ratio": 1.49,
-        "event_score": 0.164,
-        "profit_score": 4.97,
+        "event_score": 0.124,
+        "profit_score": 4.76,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 53.2,
-        "surge_level": "HIGH",
-        "rapid_rise_alert": true,
+        "surge_radar_score": 47.3,
+        "surge_level": "MODERATE",
+        "rapid_rise_alert": false,
         "surge_reasons": [
           "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
           "Momentum above 20-DMA (₹2512.02)"
@@ -5181,31 +5284,31 @@
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.52,
-            "target_price": 2760.86,
-            "downside_risk_pct": 32.6,
-            "confidence_pct": 77.4
+            "expected_return_pct": 2.25,
+            "target_price": 2753.59,
+            "downside_risk_pct": 34.8,
+            "confidence_pct": 76.0
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 5.04,
-            "target_price": 2828.73,
-            "downside_risk_pct": 33.7,
-            "confidence_pct": 76.7
+            "expected_return_pct": 4.63,
+            "target_price": 2817.69,
+            "downside_risk_pct": 35.3,
+            "confidence_pct": 75.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.58,
-            "target_price": 2897.13,
-            "downside_risk_pct": 37.2,
-            "confidence_pct": 74.4
+            "expected_return_pct": 7.4,
+            "target_price": 2892.28,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.98,
-            "target_price": 3015.62,
-            "downside_risk_pct": 36.2,
-            "confidence_pct": 75.1
+            "expected_return_pct": 11.78,
+            "target_price": 3010.24,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 74.9
           }
         },
         "matched_analogs": [
@@ -5223,7 +5326,7 @@
         "recent_headlines": [
           "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
           "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-          "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+          "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
           "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -5295,10 +5398,14 @@
           "Net-cash balance sheet & global OEM generator expansion"
         ],
         "recent_headlines": [
+          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St",
+          "[Corporate Filings & Reports] Five Stocks To Buy Today December 9: GE Vernova T&D, Pace Digitek, South Indian Bank, And More - NDTV Profit",
           "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
         ],
         "news_sources_checked": [
-          "Economic Times Markets"
+          "Corporate Filings & Reports",
+          "Economic Times Markets",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -5532,51 +5639,50 @@
         "cohort": "TOP_25_WINNER",
         "is_tagged": false,
         "is_custom_demat": false,
-        "ltp": 3840.0,
+        "ltp": 3812.2,
         "tagged_baseline_price": null,
         "since_tagged_change_inr": null,
         "since_tagged_change_pct": null,
-        "day_change_pct": 6.43,
-        "ret_1m_pct": 16.08,
+        "day_change_pct": 5.66,
+        "ret_1m_pct": 15.24,
         "vol_ratio": 1.73,
         "event_score": -0.034,
         "profit_score": 3.01,
         "pre_fall_risk_score": 3.5,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 46.8,
+        "surge_radar_score": 36.8,
         "surge_level": "MODERATE",
         "rapid_rise_alert": false,
         "surge_reasons": [
-          "Volume breakout: +6.43% on 1.73x volume accumulation",
-          "Cleared 10-day resistance high (₹3824.00)",
-          "Momentum above 20-DMA (₹3465.48)"
+          "Volume breakout: +5.66% on 1.73x volume accumulation",
+          "Momentum above 20-DMA (₹3464.09)"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.55,
-            "target_price": 3899.52,
+            "target_price": 3871.29,
             "downside_risk_pct": 41.1,
             "confidence_pct": 72.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.07,
-            "target_price": 3957.89,
+            "target_price": 3929.23,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.8
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 5.21,
-            "target_price": 4040.06,
+            "target_price": 4010.82,
             "downside_risk_pct": 42.8,
             "confidence_pct": 71.2
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.17,
-            "target_price": 4115.33,
+            "target_price": 4085.53,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           }
@@ -5606,12 +5712,12 @@
         "name": "Tata Elxsi",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "is_tagged": true,
+        "is_tagged": false,
         "is_custom_demat": false,
         "ltp": 4180.0,
-        "tagged_baseline_price": 4088.0,
-        "since_tagged_change_inr": 92.0,
-        "since_tagged_change_pct": 2.25,
+        "tagged_baseline_price": null,
+        "since_tagged_change_inr": null,
+        "since_tagged_change_pct": null,
         "day_change_pct": 6.44,
         "ret_1m_pct": 7.46,
         "vol_ratio": 4.65,
@@ -5668,8 +5774,8 @@
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
         "recent_headlines": [
-          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
+          "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports"
@@ -6106,9 +6212,13 @@
           "Net-debt-free & 700,000+ MTPA global recycling roadmap"
         ],
         "recent_headlines": [
-          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India"
+          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India",
+          "[Corporate Filings & Reports] Gravita India Q2FY27 Results: Net profit up 6.3% YoY to ₹102 crore - scanx.trade",
+          "[Corporate Filings & Reports] Gravita India Schedules CLSA India One-On-One Plant Visit For December 17 2026 - Sahi",
+          "[Corporate Filings & Reports] Gravita India to host CLSA plant visit at Sarigam unit on December 17 - scanx.trade"
         ],
         "news_sources_checked": [
+          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -6264,7 +6374,8 @@
         ],
         "recent_headlines": [
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
-          "[Corporate Filings & Reports] Lloyds Metals approves ₹2,250 crore NCD issuance at 9% coupon - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
           "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -6341,11 +6452,11 @@
           "39.8x 10Y multiple (45% CAGR)",
           "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] PG Electroplast (NSEI:PGEL) - Stock Analysis - Simply Wall St"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -6490,11 +6601,11 @@
           "63.3x 10Y multiple (51% CAGR)",
           "1:1 bonus & multi-vertical wealth/NBFC/advisory scale"
         ],
-        "recent_headlines": [
-          "[Google News India] Bonus stock: Massive 245% multibagger returns in 3 years! Small-cap company to issue free shares - Do you own? | Details - Livemint"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -6515,8 +6626,8 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.794,
-        "profit_score": 8.52,
+        "event_score": 0.747,
+        "profit_score": 8.24,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
         "surge_radar_score": 100.0,
@@ -6531,31 +6642,31 @@
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 5.11,
-            "target_price": 493.49,
-            "downside_risk_pct": 10.6,
-            "confidence_pct": 90.0
+            "expected_return_pct": 4.79,
+            "target_price": 491.99,
+            "downside_risk_pct": 13.1,
+            "confidence_pct": 89.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 9.21,
-            "target_price": 512.74,
-            "downside_risk_pct": 16.5,
-            "confidence_pct": 87.3
+            "expected_return_pct": 8.73,
+            "target_price": 510.49,
+            "downside_risk_pct": 18.3,
+            "confidence_pct": 86.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 11.74,
-            "target_price": 524.62,
-            "downside_risk_pct": 27.2,
-            "confidence_pct": 80.1
+            "expected_return_pct": 11.54,
+            "target_price": 523.68,
+            "downside_risk_pct": 27.7,
+            "confidence_pct": 79.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 16.66,
-            "target_price": 547.72,
-            "downside_risk_pct": 28.3,
-            "confidence_pct": 79.4
+            "expected_return_pct": 16.42,
+            "target_price": 546.59,
+            "downside_risk_pct": 28.7,
+            "confidence_pct": 79.2
           }
         },
         "matched_analogs": [],
@@ -6682,13 +6793,13 @@
         "day_change_pct": 0.97,
         "ret_1m_pct": 8.79,
         "vol_ratio": 1.49,
-        "event_score": 0.164,
-        "profit_score": 4.97,
+        "event_score": 0.124,
+        "profit_score": 4.76,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 53.2,
-        "surge_level": "HIGH",
-        "rapid_rise_alert": true,
+        "surge_radar_score": 47.3,
+        "surge_level": "MODERATE",
+        "rapid_rise_alert": false,
         "surge_reasons": [
           "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
           "Momentum above 20-DMA (₹2512.02)"
@@ -6696,31 +6807,31 @@
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.52,
-            "target_price": 2760.86,
-            "downside_risk_pct": 32.6,
-            "confidence_pct": 77.4
+            "expected_return_pct": 2.25,
+            "target_price": 2753.59,
+            "downside_risk_pct": 34.8,
+            "confidence_pct": 76.0
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 5.04,
-            "target_price": 2828.73,
-            "downside_risk_pct": 33.7,
-            "confidence_pct": 76.7
+            "expected_return_pct": 4.63,
+            "target_price": 2817.69,
+            "downside_risk_pct": 35.3,
+            "confidence_pct": 75.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.58,
-            "target_price": 2897.13,
-            "downside_risk_pct": 37.2,
-            "confidence_pct": 74.4
+            "expected_return_pct": 7.4,
+            "target_price": 2892.28,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.98,
-            "target_price": 3015.62,
-            "downside_risk_pct": 36.2,
-            "confidence_pct": 75.1
+            "expected_return_pct": 11.78,
+            "target_price": 3010.24,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 74.9
           }
         },
         "matched_analogs": [
@@ -6738,7 +6849,7 @@
         "recent_headlines": [
           "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
           "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-          "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+          "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
           "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -6958,10 +7069,14 @@
           "Net-cash balance sheet & global OEM generator expansion"
         ],
         "recent_headlines": [
+          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St",
+          "[Corporate Filings & Reports] Five Stocks To Buy Today December 9: GE Vernova T&D, Pace Digitek, South Indian Bank, And More - NDTV Profit",
           "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
         ],
         "news_sources_checked": [
-          "Economic Times Markets"
+          "Corporate Filings & Reports",
+          "Economic Times Markets",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -7266,51 +7381,50 @@
         "cohort": "TOP_25_WINNER",
         "is_tagged": false,
         "is_custom_demat": false,
-        "ltp": 3840.0,
+        "ltp": 3812.2,
         "tagged_baseline_price": null,
         "since_tagged_change_inr": null,
         "since_tagged_change_pct": null,
-        "day_change_pct": 6.43,
-        "ret_1m_pct": 16.08,
+        "day_change_pct": 5.66,
+        "ret_1m_pct": 15.24,
         "vol_ratio": 1.73,
         "event_score": -0.034,
         "profit_score": 3.01,
         "pre_fall_risk_score": 3.5,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 46.8,
+        "surge_radar_score": 36.8,
         "surge_level": "MODERATE",
         "rapid_rise_alert": false,
         "surge_reasons": [
-          "Volume breakout: +6.43% on 1.73x volume accumulation",
-          "Cleared 10-day resistance high (₹3824.00)",
-          "Momentum above 20-DMA (₹3465.48)"
+          "Volume breakout: +5.66% on 1.73x volume accumulation",
+          "Momentum above 20-DMA (₹3464.09)"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.55,
-            "target_price": 3899.52,
+            "target_price": 3871.29,
             "downside_risk_pct": 41.1,
             "confidence_pct": 72.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.07,
-            "target_price": 3957.89,
+            "target_price": 3929.23,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.8
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 5.21,
-            "target_price": 4040.06,
+            "target_price": 4010.82,
             "downside_risk_pct": 42.8,
             "confidence_pct": 71.2
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.17,
-            "target_price": 4115.33,
+            "target_price": 4085.53,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           }
@@ -7340,12 +7454,12 @@
         "name": "Tata Elxsi",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "is_tagged": true,
+        "is_tagged": false,
         "is_custom_demat": false,
         "ltp": 4180.0,
-        "tagged_baseline_price": 4088.0,
-        "since_tagged_change_inr": 92.0,
-        "since_tagged_change_pct": 2.25,
+        "tagged_baseline_price": null,
+        "since_tagged_change_inr": null,
+        "since_tagged_change_pct": null,
         "day_change_pct": 6.44,
         "ret_1m_pct": 7.46,
         "vol_ratio": 4.65,
@@ -7402,8 +7516,8 @@
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
         "recent_headlines": [
-          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
+          "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports"
@@ -7475,9 +7589,13 @@
           "Net-debt-free & 700,000+ MTPA global recycling roadmap"
         ],
         "recent_headlines": [
-          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India"
+          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India",
+          "[Corporate Filings & Reports] Gravita India Q2FY27 Results: Net profit up 6.3% YoY to ₹102 crore - scanx.trade",
+          "[Corporate Filings & Reports] Gravita India Schedules CLSA India One-On-One Plant Visit For December 17 2026 - Sahi",
+          "[Corporate Filings & Reports] Gravita India to host CLSA plant visit at Sarigam unit on December 17 - scanx.trade"
         ],
         "news_sources_checked": [
+          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -7779,7 +7897,8 @@
         ],
         "recent_headlines": [
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
-          "[Corporate Filings & Reports] Lloyds Metals approves ₹2,250 crore NCD issuance at 9% coupon - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
           "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -7856,11 +7975,11 @@
           "39.8x 10Y multiple (45% CAGR)",
           "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] PG Electroplast (NSEI:PGEL) - Stock Analysis - Simply Wall St"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -7932,11 +8051,12 @@
           "32.3x 10Y multiple (42% CAGR)",
           "₹2,000 Cr QIP & >₹1,600 Cr net cash"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] KEI INDUSTRIES Share Price Today Up 5% - Equitymaster",
+          "[Google News India] KEI Industries Share Price: Price Action and Fundamentals - Univest"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -8003,6 +8123,7 @@
           "Sitapur grain distillery & luxury spirits premiumization"
         ],
         "recent_headlines": [
+          "[Google News India] Radico Khaitan Share Price - Upstox",
           "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
           "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
           "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
@@ -8017,88 +8138,6 @@
       }
     ],
     "3M": [
-      {
-        "symbol": "CUPID",
-        "name": "Cupid",
-        "sector": "Personal Care",
-        "cohort": "TOP_25_WINNER",
-        "is_tagged": true,
-        "is_custom_demat": false,
-        "ltp": 469.5,
-        "tagged_baseline_price": 459.0,
-        "since_tagged_change_inr": 10.5,
-        "since_tagged_change_pct": 2.29,
-        "day_change_pct": 5.86,
-        "ret_1m_pct": 36.94,
-        "vol_ratio": 1.87,
-        "event_score": 0.794,
-        "profit_score": 8.52,
-        "pre_fall_risk_score": 1.4,
-        "fall_warning_level": "LOW",
-        "surge_radar_score": 100.0,
-        "surge_level": "EXPLOSIVE",
-        "rapid_rise_alert": true,
-        "surge_reasons": [
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times\""
-        ],
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 5.11,
-            "target_price": 493.49,
-            "downside_risk_pct": 10.6,
-            "confidence_pct": 90.0
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 9.21,
-            "target_price": 512.74,
-            "downside_risk_pct": 16.5,
-            "confidence_pct": 87.3
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 11.74,
-            "target_price": 524.62,
-            "downside_risk_pct": 27.2,
-            "confidence_pct": 80.1
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 16.66,
-            "target_price": 547.72,
-            "downside_risk_pct": 28.3,
-            "confidence_pct": 79.4
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-        ],
-        "key_historical_events": [
-          "152.1x 10Y multiple (65% CAGR)",
-          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-        ],
-        "recent_headlines": [
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-          "[Corporate Filings & Reports] Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint",
-          "[Corporate Filings & Reports] 21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times",
-          "[Corporate Filings & Reports] Rs 2.85 To Rs 439.9/Share: Meet The 32-Year-Old Whose Cupid Stake Is Now Worth Rs 20,500 Crore - NDTV Profit"
-        ],
-        "news_sources_checked": [
-          "Corporate Filings & Reports",
-          "Economic Times Markets",
-          "Google News India"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
       {
         "symbol": "MCX",
         "name": "Multi Commodity Exchange",
@@ -8175,6 +8214,88 @@
           "[Corporate Filings & Reports] Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo",
           "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
           "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026"
+        ],
+        "news_sources_checked": [
+          "Corporate Filings & Reports",
+          "Economic Times Markets",
+          "Google News India"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "is_tagged": true,
+        "is_custom_demat": false,
+        "ltp": 469.5,
+        "tagged_baseline_price": 459.0,
+        "since_tagged_change_inr": 10.5,
+        "since_tagged_change_pct": 2.29,
+        "day_change_pct": 5.86,
+        "ret_1m_pct": 36.94,
+        "vol_ratio": 1.87,
+        "event_score": 0.747,
+        "profit_score": 8.24,
+        "pre_fall_risk_score": 1.4,
+        "fall_warning_level": "LOW",
+        "surge_radar_score": 100.0,
+        "surge_level": "EXPLOSIVE",
+        "rapid_rise_alert": true,
+        "surge_reasons": [
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times\""
+        ],
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 4.79,
+            "target_price": 491.99,
+            "downside_risk_pct": 13.1,
+            "confidence_pct": 89.5
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 8.73,
+            "target_price": 510.49,
+            "downside_risk_pct": 18.3,
+            "confidence_pct": 86.1
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 11.54,
+            "target_price": 523.68,
+            "downside_risk_pct": 27.7,
+            "confidence_pct": 79.8
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.42,
+            "target_price": 546.59,
+            "downside_risk_pct": 28.7,
+            "confidence_pct": 79.2
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "recent_headlines": [
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
+          "[Corporate Filings & Reports] Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint",
+          "[Corporate Filings & Reports] 21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times",
+          "[Corporate Filings & Reports] Rs 2.85 To Rs 439.9/Share: Meet The 32-Year-Old Whose Cupid Stake Is Now Worth Rs 20,500 Crore - NDTV Profit"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -8466,10 +8587,14 @@
           "Net-cash balance sheet & global OEM generator expansion"
         ],
         "recent_headlines": [
+          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St",
+          "[Corporate Filings & Reports] Five Stocks To Buy Today December 9: GE Vernova T&D, Pace Digitek, South Indian Bank, And More - NDTV Profit",
           "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
         ],
         "news_sources_checked": [
-          "Economic Times Markets"
+          "Corporate Filings & Reports",
+          "Economic Times Markets",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -8488,13 +8613,13 @@
         "day_change_pct": 0.97,
         "ret_1m_pct": 8.79,
         "vol_ratio": 1.49,
-        "event_score": 0.164,
-        "profit_score": 4.97,
+        "event_score": 0.124,
+        "profit_score": 4.76,
         "pre_fall_risk_score": 2.8,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 53.2,
-        "surge_level": "HIGH",
-        "rapid_rise_alert": true,
+        "surge_radar_score": 47.3,
+        "surge_level": "MODERATE",
+        "rapid_rise_alert": false,
         "surge_reasons": [
           "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
           "Momentum above 20-DMA (₹2512.02)"
@@ -8502,31 +8627,31 @@
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.52,
-            "target_price": 2760.86,
-            "downside_risk_pct": 32.6,
-            "confidence_pct": 77.4
+            "expected_return_pct": 2.25,
+            "target_price": 2753.59,
+            "downside_risk_pct": 34.8,
+            "confidence_pct": 76.0
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 5.04,
-            "target_price": 2828.73,
-            "downside_risk_pct": 33.7,
-            "confidence_pct": 76.7
+            "expected_return_pct": 4.63,
+            "target_price": 2817.69,
+            "downside_risk_pct": 35.3,
+            "confidence_pct": 75.7
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 7.58,
-            "target_price": 2897.13,
-            "downside_risk_pct": 37.2,
-            "confidence_pct": 74.4
+            "expected_return_pct": 7.4,
+            "target_price": 2892.28,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.2
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 11.98,
-            "target_price": 3015.62,
-            "downside_risk_pct": 36.2,
-            "confidence_pct": 75.1
+            "expected_return_pct": 11.78,
+            "target_price": 3010.24,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 74.9
           }
         },
         "matched_analogs": [
@@ -8544,7 +8669,7 @@
         "recent_headlines": [
           "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
           "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-          "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+          "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
           "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -8622,7 +8747,8 @@
         ],
         "recent_headlines": [
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
-          "[Corporate Filings & Reports] Lloyds Metals approves ₹2,250 crore NCD issuance at 9% coupon - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
           "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -8841,9 +8967,13 @@
           "Net-debt-free & 700,000+ MTPA global recycling roadmap"
         ],
         "recent_headlines": [
-          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India"
+          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India",
+          "[Corporate Filings & Reports] Gravita India Q2FY27 Results: Net profit up 6.3% YoY to ₹102 crore - scanx.trade",
+          "[Corporate Filings & Reports] Gravita India Schedules CLSA India One-On-One Plant Visit For December 17 2026 - Sahi",
+          "[Corporate Filings & Reports] Gravita India to host CLSA plant visit at Sarigam unit on December 17 - scanx.trade"
         ],
         "news_sources_checked": [
+          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -9084,12 +9214,12 @@
         "name": "Tata Elxsi",
         "sector": "IT Services",
         "cohort": "LAGGARD_10Y_LOW",
-        "is_tagged": true,
+        "is_tagged": false,
         "is_custom_demat": false,
         "ltp": 4180.0,
-        "tagged_baseline_price": 4088.0,
-        "since_tagged_change_inr": 92.0,
-        "since_tagged_change_pct": 2.25,
+        "tagged_baseline_price": null,
+        "since_tagged_change_inr": null,
+        "since_tagged_change_pct": null,
         "day_change_pct": 6.44,
         "ret_1m_pct": 7.46,
         "vol_ratio": 4.65,
@@ -9146,8 +9276,8 @@
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
         "recent_headlines": [
-          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
+          "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports"
@@ -9236,51 +9366,50 @@
         "cohort": "TOP_25_WINNER",
         "is_tagged": false,
         "is_custom_demat": false,
-        "ltp": 3840.0,
+        "ltp": 3812.2,
         "tagged_baseline_price": null,
         "since_tagged_change_inr": null,
         "since_tagged_change_pct": null,
-        "day_change_pct": 6.43,
-        "ret_1m_pct": 16.08,
+        "day_change_pct": 5.66,
+        "ret_1m_pct": 15.24,
         "vol_ratio": 1.73,
         "event_score": -0.034,
         "profit_score": 3.01,
         "pre_fall_risk_score": 3.5,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 46.8,
+        "surge_radar_score": 36.8,
         "surge_level": "MODERATE",
         "rapid_rise_alert": false,
         "surge_reasons": [
-          "Volume breakout: +6.43% on 1.73x volume accumulation",
-          "Cleared 10-day resistance high (₹3824.00)",
-          "Momentum above 20-DMA (₹3465.48)"
+          "Volume breakout: +5.66% on 1.73x volume accumulation",
+          "Momentum above 20-DMA (₹3464.09)"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
             "expected_return_pct": 1.55,
-            "target_price": 3899.52,
+            "target_price": 3871.29,
             "downside_risk_pct": 41.1,
             "confidence_pct": 72.3
           },
           "1M": {
             "trading_days": 21,
             "expected_return_pct": 3.07,
-            "target_price": 3957.89,
+            "target_price": 3929.23,
             "downside_risk_pct": 41.9,
             "confidence_pct": 71.8
           },
           "3M": {
             "trading_days": 63,
             "expected_return_pct": 5.21,
-            "target_price": 4040.06,
+            "target_price": 4010.82,
             "downside_risk_pct": 42.8,
             "confidence_pct": 71.2
           },
           "6M": {
             "trading_days": 126,
             "expected_return_pct": 7.17,
-            "target_price": 4115.33,
+            "target_price": 4085.53,
             "downside_risk_pct": 43.6,
             "confidence_pct": 70.6
           }
@@ -9372,11 +9501,11 @@
           "39.8x 10Y multiple (45% CAGR)",
           "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] PG Electroplast (NSEI:PGEL) - Stock Analysis - Simply Wall St"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -9448,11 +9577,12 @@
           "32.3x 10Y multiple (42% CAGR)",
           "₹2,000 Cr QIP & >₹1,600 Cr net cash"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] KEI INDUSTRIES Share Price Today Up 5% - Equitymaster",
+          "[Google News India] KEI Industries Share Price: Price Action and Fundamentals - Univest"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -9526,12 +9656,14 @@
           "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
         ],
         "recent_headlines": [
+          "[Google News India] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
+          "[Google News India] PTC Industries Share Price Fall Streak and Analysis - Univest",
           "[Corporate Filings & Reports] India's PTC Industries wins 400-ton domestic defence titanium supply order - Yieh Corp.",
-          "[Corporate Filings & Reports] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
           "[Corporate Filings & Reports] PTC Industries promoter group sells 40,000 shares, stake drops to 56.19% - scanx.trade"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -9641,8 +9773,8 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.794,
-        "profit_score": 8.52,
+        "event_score": 0.747,
+        "profit_score": 8.24,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
         "surge_radar_score": 100.0,
@@ -9657,31 +9789,31 @@
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 5.11,
-            "target_price": 493.49,
-            "downside_risk_pct": 10.6,
-            "confidence_pct": 90.0
+            "expected_return_pct": 4.79,
+            "target_price": 491.99,
+            "downside_risk_pct": 13.1,
+            "confidence_pct": 89.5
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 9.21,
-            "target_price": 512.74,
-            "downside_risk_pct": 16.5,
-            "confidence_pct": 87.3
+            "expected_return_pct": 8.73,
+            "target_price": 510.49,
+            "downside_risk_pct": 18.3,
+            "confidence_pct": 86.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 11.74,
-            "target_price": 524.62,
-            "downside_risk_pct": 27.2,
-            "confidence_pct": 80.1
+            "expected_return_pct": 11.54,
+            "target_price": 523.68,
+            "downside_risk_pct": 27.7,
+            "confidence_pct": 79.8
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 16.66,
-            "target_price": 547.72,
-            "downside_risk_pct": 28.3,
-            "confidence_pct": 79.4
+            "expected_return_pct": 16.42,
+            "target_price": 546.59,
+            "downside_risk_pct": 28.7,
+            "confidence_pct": 79.2
           }
         },
         "matched_analogs": [],
@@ -9930,86 +10062,6 @@
         "fall_reasons": []
       },
       {
-        "symbol": "TCS",
-        "name": "Tata Consultancy Services",
-        "sector": "IT Services",
-        "cohort": "LAGGARD_10Y_LOW",
-        "is_tagged": true,
-        "is_custom_demat": false,
-        "ltp": 2693.0,
-        "tagged_baseline_price": 2693.6,
-        "since_tagged_change_inr": -0.6,
-        "since_tagged_change_pct": -0.02,
-        "day_change_pct": 0.97,
-        "ret_1m_pct": 8.79,
-        "vol_ratio": 1.49,
-        "event_score": 0.164,
-        "profit_score": 4.97,
-        "pre_fall_risk_score": 2.8,
-        "fall_warning_level": "LOW",
-        "surge_radar_score": 53.2,
-        "surge_level": "HIGH",
-        "rapid_rise_alert": true,
-        "surge_reasons": [
-          "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
-          "Momentum above 20-DMA (₹2512.02)"
-        ],
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 2.52,
-            "target_price": 2760.86,
-            "downside_risk_pct": 32.6,
-            "confidence_pct": 77.4
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 5.04,
-            "target_price": 2828.73,
-            "downside_risk_pct": 33.7,
-            "confidence_pct": 76.7
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 7.58,
-            "target_price": 2897.13,
-            "downside_risk_pct": 37.2,
-            "confidence_pct": 74.4
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 11.98,
-            "target_price": 3015.62,
-            "downside_risk_pct": 36.2,
-            "confidence_pct": 75.1
-          }
-        },
-        "matched_analogs": [
-          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
-          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
-          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
-        ],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
-          "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
-        ],
-        "key_historical_events": [
-          "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
-        ],
-        "recent_headlines": [
-          "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
-          "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-          "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
-          "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
-        ],
-        "news_sources_checked": [
-          "Corporate Filings & Reports",
-          "Google News India"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "TDPOWERSYS",
         "name": "TD Power Systems",
         "sector": "Heavy Electrical Equipment",
@@ -10071,10 +10123,94 @@
           "Net-cash balance sheet & global OEM generator expansion"
         ],
         "recent_headlines": [
+          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St",
+          "[Corporate Filings & Reports] Five Stocks To Buy Today December 9: GE Vernova T&D, Pace Digitek, South Indian Bank, And More - NDTV Profit",
           "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
         ],
         "news_sources_checked": [
-          "Economic Times Markets"
+          "Corporate Filings & Reports",
+          "Economic Times Markets",
+          "Google News India"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "sector": "IT Services",
+        "cohort": "LAGGARD_10Y_LOW",
+        "is_tagged": true,
+        "is_custom_demat": false,
+        "ltp": 2693.0,
+        "tagged_baseline_price": 2693.6,
+        "since_tagged_change_inr": -0.6,
+        "since_tagged_change_pct": -0.02,
+        "day_change_pct": 0.97,
+        "ret_1m_pct": 8.79,
+        "vol_ratio": 1.49,
+        "event_score": 0.124,
+        "profit_score": 4.76,
+        "pre_fall_risk_score": 2.8,
+        "fall_warning_level": "LOW",
+        "surge_radar_score": 47.3,
+        "surge_level": "MODERATE",
+        "rapid_rise_alert": false,
+        "surge_reasons": [
+          "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
+          "Momentum above 20-DMA (₹2512.02)"
+        ],
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.25,
+            "target_price": 2753.59,
+            "downside_risk_pct": 34.8,
+            "confidence_pct": 76.0
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 4.63,
+            "target_price": 2817.69,
+            "downside_risk_pct": 35.3,
+            "confidence_pct": 75.7
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 7.4,
+            "target_price": 2892.28,
+            "downside_risk_pct": 37.6,
+            "confidence_pct": 74.2
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 11.78,
+            "target_price": 3010.24,
+            "downside_risk_pct": 36.5,
+            "confidence_pct": 74.9
+          }
+        },
+        "matched_analogs": [
+          "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+          "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+          "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+        ],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+          "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+        ],
+        "key_historical_events": [
+          "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+        ],
+        "recent_headlines": [
+          "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
+          "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
+          "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
+          "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
+        ],
+        "news_sources_checked": [
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10147,7 +10283,8 @@
         ],
         "recent_headlines": [
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
-          "[Corporate Filings & Reports] Lloyds Metals approves ₹2,250 crore NCD issuance at 9% coupon - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
           "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
@@ -10221,9 +10358,13 @@
           "Net-debt-free & 700,000+ MTPA global recycling roadmap"
         ],
         "recent_headlines": [
-          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India"
+          "[Google News India] Gravita India (NSE:GRAVITA): What Did Executives Discuss at the December 2026 Investor Meeting? - Kalkine India",
+          "[Corporate Filings & Reports] Gravita India Q2FY27 Results: Net profit up 6.3% YoY to ₹102 crore - scanx.trade",
+          "[Corporate Filings & Reports] Gravita India Schedules CLSA India One-On-One Plant Visit For December 17 2026 - Sahi",
+          "[Corporate Filings & Reports] Gravita India to host CLSA plant visit at Sarigam unit on December 17 - scanx.trade"
         ],
         "news_sources_checked": [
+          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -10365,11 +10506,12 @@
           "32.3x 10Y multiple (42% CAGR)",
           "₹2,000 Cr QIP & >₹1,600 Cr net cash"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] KEI INDUSTRIES Share Price Today Up 5% - Equitymaster",
+          "[Google News India] KEI Industries Share Price: Price Action and Fundamentals - Univest"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10591,11 +10733,11 @@
           "39.8x 10Y multiple (45% CAGR)",
           "1:10 split (Jul 2024), ₹1,500 Cr QIP & GST 2.0 AC rate cut"
         ],
-        "recent_headlines": [],
+        "recent_headlines": [
+          "[Google News India] PG Electroplast (NSEI:PGEL) - Stock Analysis - Simply Wall St"
+        ],
         "news_sources_checked": [
-          "Yahoo Finance",
-          "Google News India",
-          "ET Markets"
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -10671,12 +10813,14 @@
           "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
         ],
         "recent_headlines": [
+          "[Google News India] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
+          "[Google News India] PTC Industries Share Price Fall Streak and Analysis - Univest",
           "[Corporate Filings & Reports] India's PTC Industries wins 400-ton domestic defence titanium supply order - Yieh Corp.",
-          "[Corporate Filings & Reports] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
           "[Corporate Filings & Reports] PTC Industries promoter group sells 40,000 shares, stake drops to 56.19% - scanx.trade"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -10906,16 +11050,17 @@
           "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
         ],
         "recent_headlines": [
+          "[Google News India] Why Adani Power shares fell 9% in intraday today; buy or avoid? Stock up 33% in 1 year; know reason behind jump & slump - Livemint",
+          "[Google News India] Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4% - Business Standard",
+          "[Google News India] Adani Power Block Deal Sees 73.4 Crore Shares Worth ₹13,650 Crore Change Hands as Global Fund Likely Exits - Kotak Neo",
+          "[Google News India] Adani Power plunges 9% amid block deals; clocks ₹17,600 crore turnover - Business Standard",
           "[Corporate Filings & Reports] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade",
-          "[Corporate Filings & Reports] Adani Power best placed to benefit from ₹15/unit evening power prices in CY27: Bernstein - ET EnergyWorld",
-          "[Corporate Filings & Reports] GQG Partners' Adani Power Bet Delivers Rs 15,857 Cr Profit - Rediff MoneyWiz",
-          "[Corporate Filings & Reports] Adani Power Sinks 6% as Huge Share Sale Rattles Stock - Equitypandit",
-          "[Corporate Filings & Reports] Adani Power sets Aug 14 EGM to approve ₹15,000 crore QIP - scanx.trade",
-          "[Economic Times Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
+          "[Corporate Filings & Reports] GQG Partners' Adani Power Bet Delivers Rs 15,857 Cr Profit - Rediff MoneyWiz"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
-          "Economic Times Markets"
+          "Economic Times Markets",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": [
@@ -11057,10 +11202,10 @@
           "Waluj TPU extrusion line & high-margin specialty films"
         ],
         "recent_headlines": [
-          "[Google News India] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India"
+          "[Corporate Filings & Reports] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India"
         ],
         "news_sources_checked": [
-          "Google News India"
+          "Corporate Filings & Reports"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -11082,8 +11227,8 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.794,
-      "profit_score": 8.52,
+      "event_score": 0.747,
+      "profit_score": 8.24,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
       "surge_radar_score": 100.0,
@@ -11098,31 +11243,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 5.11,
-          "target_price": 493.49,
-          "downside_risk_pct": 10.6,
-          "confidence_pct": 90.0
+          "expected_return_pct": 4.79,
+          "target_price": 491.99,
+          "downside_risk_pct": 13.1,
+          "confidence_pct": 89.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 9.21,
-          "target_price": 512.74,
-          "downside_risk_pct": 16.5,
-          "confidence_pct": 87.3
+          "expected_return_pct": 8.73,
+          "target_price": 510.49,
+          "downside_risk_pct": 18.3,
+          "confidence_pct": 86.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.74,
-          "target_price": 524.62,
-          "downside_risk_pct": 27.2,
-          "confidence_pct": 80.1
+          "expected_return_pct": 11.54,
+          "target_price": 523.68,
+          "downside_risk_pct": 27.7,
+          "confidence_pct": 79.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.66,
-          "target_price": 547.72,
-          "downside_risk_pct": 28.3,
-          "confidence_pct": 79.4
+          "expected_return_pct": 16.42,
+          "target_price": 546.59,
+          "downside_risk_pct": 28.7,
+          "confidence_pct": 79.2
         }
       },
       "matched_analogs": [],
@@ -11249,13 +11394,13 @@
       "day_change_pct": 0.97,
       "ret_1m_pct": 8.79,
       "vol_ratio": 1.49,
-      "event_score": 0.164,
-      "profit_score": 4.97,
+      "event_score": 0.124,
+      "profit_score": 4.76,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.2,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
+      "surge_radar_score": 47.3,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": false,
       "surge_reasons": [
         "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
         "Momentum above 20-DMA (₹2512.02)"
@@ -11263,31 +11408,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.52,
-          "target_price": 2760.86,
-          "downside_risk_pct": 32.6,
-          "confidence_pct": 77.4
+          "expected_return_pct": 2.25,
+          "target_price": 2753.59,
+          "downside_risk_pct": 34.8,
+          "confidence_pct": 76.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.04,
-          "target_price": 2828.73,
-          "downside_risk_pct": 33.7,
-          "confidence_pct": 76.7
+          "expected_return_pct": 4.63,
+          "target_price": 2817.69,
+          "downside_risk_pct": 35.3,
+          "confidence_pct": 75.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.58,
-          "target_price": 2897.13,
-          "downside_risk_pct": 37.2,
-          "confidence_pct": 74.4
+          "expected_return_pct": 7.4,
+          "target_price": 2892.28,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 74.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.98,
-          "target_price": 3015.62,
-          "downside_risk_pct": 36.2,
-          "confidence_pct": 75.1
+          "expected_return_pct": 11.78,
+          "target_price": 3010.24,
+          "downside_risk_pct": 36.5,
+          "confidence_pct": 74.9
         }
       },
       "matched_analogs": [
@@ -11305,7 +11450,7 @@
       "recent_headlines": [
         "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
         "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+        "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
         "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
       ],
       "news_sources_checked": [
@@ -11320,12 +11465,12 @@
       "name": "Tata Elxsi",
       "sector": "IT Services",
       "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": true,
+      "is_tagged": false,
       "is_custom_demat": false,
       "ltp": 4180.0,
-      "tagged_baseline_price": 4088.0,
-      "since_tagged_change_inr": 92.0,
-      "since_tagged_change_pct": 2.25,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
       "day_change_pct": 6.44,
       "ret_1m_pct": 7.46,
       "vol_ratio": 4.65,
@@ -11382,8 +11527,8 @@
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
+        "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -11392,76 +11537,70 @@
       "fall_reasons": []
     },
     {
-      "symbol": "TANFACIND",
-      "name": "Tanfac Industries",
-      "sector": "Commodity Chemicals",
-      "cohort": "TOP_25_WINNER",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "ltp": 3840.0,
+      "symbol": "ZOMATO",
+      "name": "ZOMATO",
+      "sector": "Indian Equity",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 100.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 6.43,
-      "ret_1m_pct": 16.08,
-      "vol_ratio": 1.73,
-      "event_score": -0.034,
-      "profit_score": 3.01,
+      "day_change_pct": 0.0,
+      "ret_1m_pct": 1.5,
+      "vol_ratio": 1.0,
+      "event_score": 0.211,
+      "profit_score": 1.68,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 46.8,
+      "surge_radar_score": 43.0,
       "surge_level": "MODERATE",
-      "rapid_rise_alert": false,
+      "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +6.43% on 1.73x volume accumulation",
-        "Cleared 10-day resistance high (₹3824.00)",
-        "Momentum above 20-DMA (₹3465.48)"
+        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.55,
-          "target_price": 3899.52,
-          "downside_risk_pct": 41.1,
-          "confidence_pct": 72.3
+          "expected_return_pct": 2.01,
+          "target_price": 102.01,
+          "downside_risk_pct": 37.4,
+          "confidence_pct": 68.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.07,
-          "target_price": 3957.89,
-          "downside_risk_pct": 41.9,
-          "confidence_pct": 71.8
+          "expected_return_pct": 3.23,
+          "target_price": 103.23,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 66.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.21,
-          "target_price": 4040.06,
-          "downside_risk_pct": 42.8,
-          "confidence_pct": 71.2
+          "expected_return_pct": 2.33,
+          "target_price": 102.33,
+          "downside_risk_pct": 48.7,
+          "confidence_pct": 61.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.17,
-          "target_price": 4115.33,
-          "downside_risk_pct": 43.6,
-          "confidence_pct": 70.6
+          "expected_return_pct": 3.38,
+          "target_price": 103.38,
+          "downside_risk_pct": 48.8,
+          "confidence_pct": 61.1
         }
       },
-      "matched_analogs": [
-        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
-      ],
+      "matched_analogs": [],
       "key_2026_events": [
-        "Q2 FY27 record rev ₹230 Cr (+36.6% YoY), PAT ₹19 Cr (+10.6% YoY); gross margin 32.5% vs 39%",
-        "Solar DHF capacity +25% to 25,000 MTPA; ₹360 Cr HFC-32 plant 90% done; FY27 rev outlook 35-40%"
+        "Custom demat ticker monitored via multi-source news & technical radar"
       ],
-      "key_historical_events": [
-        "106.9x 10Y multiple (60% CAGR)",
-        "HF doubling to 29,700 MTPA & downstream fluorine capex"
-      ],
+      "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] Tanfac Industries 52 Week High Streak and Valuation View - Univest"
+        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
+        "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -11537,6 +11676,7 @@
         "SMBC 20% strategic stake deal (2025) & ₹48,000 Cr ARC cleanup (2022)"
       ],
       "recent_headlines": [
+        "[Economic Times Markets] Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
         "[Economic Times Markets] Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
         "[Economic Times Markets] Karur Vysya Bank among 3 stocks that closed above VWAP"
       ],
@@ -11545,26 +11685,101 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": []
+    },
+    {
+      "symbol": "TANFACIND",
+      "name": "Tanfac Industries",
+      "sector": "Commodity Chemicals",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 3812.2,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 5.66,
+      "ret_1m_pct": 15.24,
+      "vol_ratio": 1.73,
+      "event_score": -0.034,
+      "profit_score": 3.01,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 36.8,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": false,
+      "surge_reasons": [
+        "Volume breakout: +5.66% on 1.73x volume accumulation",
+        "Momentum above 20-DMA (₹3464.09)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.55,
+          "target_price": 3871.29,
+          "downside_risk_pct": 41.1,
+          "confidence_pct": 72.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.07,
+          "target_price": 3929.23,
+          "downside_risk_pct": 41.9,
+          "confidence_pct": 71.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.21,
+          "target_price": 4010.82,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 71.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 7.17,
+          "target_price": 4085.53,
+          "downside_risk_pct": 43.6,
+          "confidence_pct": 70.6
+        }
+      },
+      "matched_analogs": [
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 record rev ₹230 Cr (+36.6% YoY), PAT ₹19 Cr (+10.6% YoY); gross margin 32.5% vs 39%",
+        "Solar DHF capacity +25% to 25,000 MTPA; ₹360 Cr HFC-32 plant 90% done; FY27 rev outlook 35-40%"
+      ],
+      "key_historical_events": [
+        "106.9x 10Y multiple (60% CAGR)",
+        "HF doubling to 29,700 MTPA & downstream fluorine capex"
+      ],
+      "recent_headlines": [
+        "[Google News India] Tanfac Industries 52 Week High Streak and Valuation View - Univest"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
     }
   ],
   "custom_demat_stocks": [
     {
-      "symbol": "COALINDIA",
-      "name": "COAL INDIA LTD",
-      "sector": "Energy",
+      "symbol": "SRIT",
+      "name": "SRIT INDIA LIMITED",
+      "sector": "Technology",
       "cohort": "CUSTOM_DEMAT",
       "is_tagged": true,
       "is_custom_demat": true,
-      "ltp": 389.2,
-      "tagged_baseline_price": 390.5,
-      "since_tagged_change_inr": -1.3,
-      "since_tagged_change_pct": -0.33,
-      "day_change_pct": -0.49,
-      "ret_1m_pct": -3.06,
-      "vol_ratio": 0.98,
+      "ltp": 105.95,
+      "tagged_baseline_price": 106.07,
+      "since_tagged_change_inr": -0.12,
+      "since_tagged_change_pct": -0.11,
+      "day_change_pct": -2.58,
+      "ret_1m_pct": -12.29,
+      "vol_ratio": 0.38,
       "event_score": -0.063,
-      "profit_score": 0.23,
-      "pre_fall_risk_score": 4.0,
+      "profit_score": -0.43,
+      "pre_fall_risk_score": 25.8,
       "fall_warning_level": "LOW",
       "surge_radar_score": 1.2,
       "surge_level": "LOW",
@@ -11573,31 +11788,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.17,
-          "target_price": 388.54,
-          "downside_risk_pct": 54.9,
-          "confidence_pct": 64.9
+          "expected_return_pct": -0.76,
+          "target_price": 105.14,
+          "downside_risk_pct": 59.6,
+          "confidence_pct": 68.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.07,
-          "target_price": 388.93,
-          "downside_risk_pct": 53.8,
-          "confidence_pct": 64.2
+          "expected_return_pct": -1.05,
+          "target_price": 104.84,
+          "downside_risk_pct": 57.5,
+          "confidence_pct": 66.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 0.5,
-          "target_price": 391.15,
-          "downside_risk_pct": 52.5,
-          "confidence_pct": 64.7
+          "expected_return_pct": -0.73,
+          "target_price": 105.18,
+          "downside_risk_pct": 55.0,
+          "confidence_pct": 65.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.33,
-          "target_price": 394.38,
-          "downside_risk_pct": 51.7,
-          "confidence_pct": 65.2
+          "expected_return_pct": 0.11,
+          "target_price": 106.07,
+          "downside_risk_pct": 53.3,
+          "confidence_pct": 64.1
         }
       },
       "matched_analogs": [],
@@ -11606,11 +11821,83 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Weekly Recap: Production-offtake growth and gasification equity infusion - TradingView",
-        "[Corporate Filings & Reports] Coal India approves financial support for ₹25,016 cr gasification project - Business Standard"
+        "[Google News India] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": [
+        "Broke 10-day support low (₹107.99)",
+        "Trading below 20-DMA (₹122.63)"
+      ]
+    },
+    {
+      "symbol": "ZOMATO",
+      "name": "ZOMATO",
+      "sector": "Indian Equity",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 100.0,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.0,
+      "ret_1m_pct": 1.5,
+      "vol_ratio": 1.0,
+      "event_score": 0.211,
+      "profit_score": 1.68,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 43.0,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.01,
+          "target_price": 102.01,
+          "downside_risk_pct": 37.4,
+          "confidence_pct": 68.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.23,
+          "target_price": 103.23,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 66.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.33,
+          "target_price": 102.33,
+          "downside_risk_pct": 48.7,
+          "confidence_pct": 61.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.38,
+          "target_price": 103.38,
+          "downside_risk_pct": 48.8,
+          "confidence_pct": 61.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via multi-source news & technical radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
+        "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -11686,12 +11973,14 @@
         "Acquired Trac Precision Solutions & OEM deals with Safran/Dassault"
       ],
       "recent_headlines": [
+        "[Google News India] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
+        "[Google News India] PTC Industries Share Price Fall Streak and Analysis - Univest",
         "[Corporate Filings & Reports] India's PTC Industries wins 400-ton domestic defence titanium supply order - Yieh Corp.",
-        "[Corporate Filings & Reports] PTCIL Share Price Today - PTC Industries on NSE/BSE - scanx.trade",
         "[Corporate Filings & Reports] PTC Industries promoter group sells 40,000 shares, stake drops to 56.19% - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -11765,7 +12054,7 @@
       ],
       "recent_headlines": [
         "[Google News India] IDEA Futures – Live Price Quote, Chart, OI & Performance - Kotak Neo",
-        "[Corporate Filings & Reports] Vodafone Idea dispatches 31st AGM notice, sets Aug 27 date - scanx.trade"
+        "[Corporate Filings & Reports] Vodafone Idea receives ₹1.04 crore CGST penalty for FY21 ITC claim violation - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -11775,6 +12064,75 @@
       "fall_reasons": [
         "Trading below 20-DMA (₹12.06)",
         "High regulatory/policy overhang with negative near-term drift"
+      ]
+    },
+    {
+      "symbol": "SRIT",
+      "name": "SRIT INDIA LIMITED",
+      "sector": "Technology",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 105.95,
+      "tagged_baseline_price": 106.07,
+      "since_tagged_change_inr": -0.12,
+      "since_tagged_change_pct": -0.11,
+      "day_change_pct": -2.58,
+      "ret_1m_pct": -12.29,
+      "vol_ratio": 0.38,
+      "event_score": -0.063,
+      "profit_score": -0.43,
+      "pre_fall_risk_score": 25.8,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 1.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -0.76,
+          "target_price": 105.14,
+          "downside_risk_pct": 59.6,
+          "confidence_pct": 68.1
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -1.05,
+          "target_price": 104.84,
+          "downside_risk_pct": 57.5,
+          "confidence_pct": 66.7
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -0.73,
+          "target_price": 105.18,
+          "downside_risk_pct": 55.0,
+          "confidence_pct": 65.0
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 0.11,
+          "target_price": 106.07,
+          "downside_risk_pct": 53.3,
+          "confidence_pct": 64.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via multi-source news & technical radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "[Google News India] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": [
+        "Broke 10-day support low (₹107.99)",
+        "Trading below 20-DMA (₹122.63)"
       ]
     },
     {
@@ -11840,6 +12198,7 @@
         "-15.37% 5Y CAGR; CERC coupling orders (Jun 2023 & Jul 2025)"
       ],
       "recent_headlines": [
+        "[Corporate Filings & Reports] Indian Energy Exchange to host investor meet in Mumbai on Dec 10 - scanx.trade",
         "[Corporate Filings & Reports] Indian Energy Exchange IEX Analyst Meet December 2026 - Kalkine India"
       ],
       "news_sources_checked": [
@@ -11934,73 +12293,6 @@
       "fall_reasons": []
     },
     {
-      "symbol": "COALINDIA",
-      "name": "COAL INDIA LTD",
-      "sector": "Energy",
-      "cohort": "CUSTOM_DEMAT",
-      "is_tagged": true,
-      "is_custom_demat": true,
-      "ltp": 389.2,
-      "tagged_baseline_price": 390.5,
-      "since_tagged_change_inr": -1.3,
-      "since_tagged_change_pct": -0.33,
-      "day_change_pct": -0.49,
-      "ret_1m_pct": -3.06,
-      "vol_ratio": 0.98,
-      "event_score": -0.063,
-      "profit_score": 0.23,
-      "pre_fall_risk_score": 4.0,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 1.2,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -0.17,
-          "target_price": 388.54,
-          "downside_risk_pct": 54.9,
-          "confidence_pct": 64.9
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -0.07,
-          "target_price": 388.93,
-          "downside_risk_pct": 53.8,
-          "confidence_pct": 64.2
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 0.5,
-          "target_price": 391.15,
-          "downside_risk_pct": 52.5,
-          "confidence_pct": 64.7
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 1.33,
-          "target_price": 394.38,
-          "downside_risk_pct": 51.7,
-          "confidence_pct": 65.2
-        }
-      },
-      "matched_analogs": [],
-      "key_2026_events": [
-        "Custom demat ticker monitored via multi-source news & technical radar"
-      ],
-      "key_historical_events": [],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Weekly Recap: Production-offtake growth and gasification equity infusion - TradingView",
-        "[Corporate Filings & Reports] Coal India approves financial support for ₹25,016 cr gasification project - Business Standard"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
       "symbol": "YESBANK",
       "name": "YES Bank",
       "sector": "Private Banking",
@@ -12070,11 +12362,82 @@
         "SMBC 20% strategic stake deal (2025) & ₹48,000 Cr ARC cleanup (2022)"
       ],
       "recent_headlines": [
+        "[Economic Times Markets] Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
         "[Economic Times Markets] Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
         "[Economic Times Markets] Karur Vysya Bank among 3 stocks that closed above VWAP"
       ],
       "news_sources_checked": [
         "Economic Times Markets"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "ZOMATO",
+      "name": "ZOMATO",
+      "sector": "Indian Equity",
+      "cohort": "CUSTOM_DEMAT",
+      "is_tagged": true,
+      "is_custom_demat": true,
+      "ltp": 100.0,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.0,
+      "ret_1m_pct": 1.5,
+      "vol_ratio": 1.0,
+      "event_score": 0.211,
+      "profit_score": 1.68,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 43.0,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.01,
+          "target_price": 102.01,
+          "downside_risk_pct": 37.4,
+          "confidence_pct": 68.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 3.23,
+          "target_price": 103.23,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 66.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.33,
+          "target_price": 102.33,
+          "downside_risk_pct": 48.7,
+          "confidence_pct": 61.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.38,
+          "target_price": 103.38,
+          "downside_risk_pct": 48.8,
+          "confidence_pct": 61.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Custom demat ticker monitored via multi-source news & technical radar"
+      ],
+      "key_historical_events": [],
+      "recent_headlines": [
+        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
+        "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -12143,86 +12506,12 @@
         "3.48+ GWp solar EPC order book & 1:5 split"
       ],
       "recent_headlines": [
+        "[Corporate Filings & Reports] Waaree Renewable incorporates AuroVault Data Centers unit - scanx.trade",
         "[Economic Times Markets] Waaree Energies among 3 stocks showing White Marubozu Pattern"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Economic Times Markets"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
-      "symbol": "TATAELXSI",
-      "name": "Tata Elxsi",
-      "sector": "IT Services",
-      "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": true,
-      "is_custom_demat": false,
-      "ltp": 4180.0,
-      "tagged_baseline_price": 4088.0,
-      "since_tagged_change_inr": 92.0,
-      "since_tagged_change_pct": 2.25,
-      "day_change_pct": 6.44,
-      "ret_1m_pct": 7.46,
-      "vol_ratio": 4.65,
-      "event_score": -0.089,
-      "profit_score": 3.07,
-      "pre_fall_risk_score": 2.8,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 46.9,
-      "surge_level": "MODERATE",
-      "rapid_rise_alert": false,
-      "surge_reasons": [
-        "Volume breakout: +6.44% on 4.65x volume accumulation",
-        "Cleared 10-day resistance high (₹4155.00)",
-        "Momentum above 20-DMA (₹3849.48)"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 1.49,
-          "target_price": 4242.28,
-          "downside_risk_pct": 40.8,
-          "confidence_pct": 72.0
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 3.04,
-          "target_price": 4307.07,
-          "downside_risk_pct": 41.3,
-          "confidence_pct": 71.7
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 5.32,
-          "target_price": 4402.38,
-          "downside_risk_pct": 41.9,
-          "confidence_pct": 71.3
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 7.47,
-          "target_price": 4492.25,
-          "downside_risk_pct": 42.5,
-          "confidence_pct": 70.9
-        }
-      },
-      "matched_analogs": [
-        "[2025] US Reciprocal Tariffs & Global Trade Volatility"
-      ],
-      "key_2026_events": [
-        "FY26 operating rev ₹3,757.4 Cr, PBT margin 23.4%; Q2 FY27 operating rev ₹993.8 Cr (+4.2% QoQ)",
-        "Global auto R&D headwinds (-8.37% 5Y CAGR), but Q2 returned to +4.2% QoQ growth on GenAI & SDV wins"
-      ],
-      "key_historical_events": [
-        "Multiple compression from >75x P/E on auto ER&D slowdown"
-      ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -12241,13 +12530,13 @@
       "day_change_pct": 0.97,
       "ret_1m_pct": 8.79,
       "vol_ratio": 1.49,
-      "event_score": 0.164,
-      "profit_score": 4.97,
+      "event_score": 0.124,
+      "profit_score": 4.76,
       "pre_fall_risk_score": 2.8,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.2,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
+      "surge_radar_score": 47.3,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": false,
       "surge_reasons": [
         "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
         "Momentum above 20-DMA (₹2512.02)"
@@ -12255,31 +12544,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.52,
-          "target_price": 2760.86,
-          "downside_risk_pct": 32.6,
-          "confidence_pct": 77.4
+          "expected_return_pct": 2.25,
+          "target_price": 2753.59,
+          "downside_risk_pct": 34.8,
+          "confidence_pct": 76.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.04,
-          "target_price": 2828.73,
-          "downside_risk_pct": 33.7,
-          "confidence_pct": 76.7
+          "expected_return_pct": 4.63,
+          "target_price": 2817.69,
+          "downside_risk_pct": 35.3,
+          "confidence_pct": 75.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.58,
-          "target_price": 2897.13,
-          "downside_risk_pct": 37.2,
-          "confidence_pct": 74.4
+          "expected_return_pct": 7.4,
+          "target_price": 2892.28,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 74.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.98,
-          "target_price": 3015.62,
-          "downside_risk_pct": 36.2,
-          "confidence_pct": 75.1
+          "expected_return_pct": 11.78,
+          "target_price": 3010.24,
+          "downside_risk_pct": 36.5,
+          "confidence_pct": 74.9
         }
       },
       "matched_analogs": [
@@ -12297,7 +12586,7 @@
       "recent_headlines": [
         "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
         "[Corporate Filings & Reports] TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
-        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+        "[Corporate Filings & Reports] Tata Consultancy Services rallies Tuesday, outperforms market - MarketWatch",
         "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI"
       ],
       "news_sources_checked": [
@@ -12321,8 +12610,8 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.794,
-      "profit_score": 8.52,
+      "event_score": 0.747,
+      "profit_score": 8.24,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
       "surge_radar_score": 100.0,
@@ -12337,31 +12626,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 5.11,
-          "target_price": 493.49,
-          "downside_risk_pct": 10.6,
-          "confidence_pct": 90.0
+          "expected_return_pct": 4.79,
+          "target_price": 491.99,
+          "downside_risk_pct": 13.1,
+          "confidence_pct": 89.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 9.21,
-          "target_price": 512.74,
-          "downside_risk_pct": 16.5,
-          "confidence_pct": 87.3
+          "expected_return_pct": 8.73,
+          "target_price": 510.49,
+          "downside_risk_pct": 18.3,
+          "confidence_pct": 86.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.74,
-          "target_price": 524.62,
-          "downside_risk_pct": 27.2,
-          "confidence_pct": 80.1
+          "expected_return_pct": 11.54,
+          "target_price": 523.68,
+          "downside_risk_pct": 27.7,
+          "confidence_pct": 79.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.66,
-          "target_price": 547.72,
-          "downside_risk_pct": 28.3,
-          "confidence_pct": 79.4
+          "expected_return_pct": 16.42,
+          "target_price": 546.59,
+          "downside_risk_pct": 28.7,
+          "confidence_pct": 79.2
         }
       },
       "matched_analogs": [],
