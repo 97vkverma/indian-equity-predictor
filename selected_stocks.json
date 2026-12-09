@@ -2,10 +2,14 @@
   "max_stocks": 5,
   "symbols": [
     "COALINDIA",
-    "CUPID"
+    "CUPID",
+    "MCX",
+    "TCS"
   ],
   "baselines": {
     "COALINDIA": 390.5,
-    "CUPID": 459
+    "CUPID": 459,
+    "MCX": 4098.5,
+    "TCS": 2693.6
   }
 }
