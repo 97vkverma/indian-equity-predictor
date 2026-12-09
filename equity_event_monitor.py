@@ -36,9 +36,15 @@ NEGATIVE_CATALYST_PATTERNS: List[Tuple[str, float, str]] = [
     (r"\b(promoter\s+sell|stake\s+sale|block\s+deal\s+discount|downgrades\s+to\s+sell|target\s+cut)\b", 0.60, "Institutional/promoter supply overhang"),
 ]
 
+# Rapid-rise / breakout catalyst patterns (regex -> (weight, label))
 POSITIVE_CATALYST_PATTERNS: List[Tuple[str, float, str]] = [
-    (r"\b(order\s+win|bags\s+order|loa\s+received|guidance\s+hiked|raises\s+guidance|record\s+pat)\b", 0.55, "Order/guidance upgrade"),
-    (r"\b(debt\s+free|rating\s+upgrade|buyback|bonus\s+issue|dividend)\b", 0.45, "Balance-sheet/shareholder positive"),
+    (r"\b(bags\s+order|wins\s+order|order\s+win|loa\s+received|mega\s+order|order\s+book\s+surges|contract\s+win)\b", 0.85, "Major order/contract win"),
+    (r"\b(guidance\s+hiked|raises\s+guidance|hikes\s+fy\d+\s+guidance|strong\s+outlook|upward\s+revision)\b", 0.85, "Management guidance upgrade"),
+    (r"\b(pat\s+surges|profit\s+jumps|net\s+profit\s+doubles|record\s+pat|record\s+revenue|earnings\s+beat|blowout\s+q[1-4])\b", 0.80, "Strong earnings beat / PAT surge"),
+    (r"\b(upper\s+circuit|breakout|52-week\s+high|all-time\s+high|multi-year\s+high|surges\s+\d+%|jumps\s+\d+%)\b", 0.72, "Momentum & price breakout"),
+    (r"\b(fii\s+buying|bulk\s+deal\s+buy|block\s+deal\s+buy|institutional\s+buying|mutual\s+fund\s+buys)\b", 0.75, "Institutional / bulk accumulation"),
+    (r"\b(rating\s+upgrade|upgrades\s+to\s+buy|target\s+hiked|initiates\s+with\s+buy|outperform)\b", 0.68, "Brokerage / credit rating upgrade"),
+    (r"\b(debt\s+free|net\s+cash|buyback|bonus\s+issue|stock\s+split|pli\s+approval|capacity\s+expansion)\b", 0.62, "Balance-sheet / expansion catalyst"),
 ]
 
 
@@ -77,7 +83,7 @@ class StockProfile:
 
 
 # ---------------------------------------------------------------------------
-# 1. HISTORICAL EVENT ARCHIVE (2015–2026)
+# 1. HISTORICAL EVENT ARCHIVE (2015–2026 FROM VERIFIED REPORTS)
 # ---------------------------------------------------------------------------
 HISTORICAL_EVENTS: List[HistoricalEvent] = [
     # 2015
@@ -93,7 +99,7 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
 
     # 2017
     HistoricalEvent(2017, "1 Jul 2017", "Nationwide GST Rollout", "REGULATORY_TAX", 0.65, 0.85, ["Cables", "Metals & Mining", "Consumer Electronics", "Garments & Apparel"], ["KEI", "GRAVITA", "PGEL", "PGIL"], "Formalization shifts share from unorganized to organized players."),
-    HistoricalEvent(2017, "6 Oct 2017", "SEBI Mutual Fund Scheme Categorisation", "REGULATORY_TAX", 0.40, 0.70, ["Cables", "Distilleries", "Heavy Electrical Equipment"], ["KEI", "RADICO", "GVT&D"], "Strict market-cap buckets channel flows into mid/small caps."),
+    HistoricalEvent(2017, "6 Oct 2017", "SEBI Mutual Fund Scheme Categorisation", "REGULATORY_TAX", 0.40, 0.70, ["Cables", "Distilleries", "Heavy Electrical Equipment"], ["KEI", "RADICO", "GVT&D", "TDPOWERSYS"], "Strict market-cap buckets channel flows into mid/small caps."),
 
     # 2018
     HistoricalEvent(2018, "1 Feb 2018", "10% LTCG Tax Reintroduced", "REGULATORY_TAX", -0.35, 0.65, ["All"], [], "Profit-booking pressure on equity gains."),
@@ -109,7 +115,7 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
     HistoricalEvent(2020, "May-Nov 2020", "Atmanirbhar Bharat & 10-Sector PLI Schemes", "CAPEX_ORDER_QIP", 0.75, 0.85, ["Castings & Forgings", "Consumer Electronics", "Automobiles"], ["PTCIL", "PGEL", "OLECTRA"], "Defence indigenization and PLI spur capex and ODM scaling."),
 
     # 2021
-    HistoricalEvent(2021, "Feb-Aug 2021", "Capex Surge & Steel/Iron-Ore Supercycle", "CAPEX_ORDER_QIP", 0.80, 0.85, ["Mining (Industrial Minerals)", "Iron & Steel Products", "Cables"], ["LLOYDSME", "JSL", "WELCORP", "KEI"], "Mining ramp-up and capex drive multi-fold EBITDA expansion."),
+    HistoricalEvent(2021, "Feb-Aug 2021", "Capex Surge & Steel/Iron-Ore Supercycle", "CAPEX_ORDER_QIP", 0.80, 0.85, ["Mining (Industrial Minerals)", "Iron & Steel Products", "Cables"], ["LLOYDSME", "JSL", "WELCORP", "KEI", "USHAMART"], "Mining ramp-up and capex drive multi-fold EBITDA expansion."),
     HistoricalEvent(2021, "15 Sep 2021", "Telecom Relief Package & 4-Year Moratorium", "POLICY_RATE_BUDGET", 0.45, 0.70, ["Telecom"], ["IDEA"], "Defers near-term cash outflows without erasing total debt."),
 
     # 2022
@@ -130,7 +136,7 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
 
     # 2025
     HistoricalEvent(2025, "1 Feb & 7 Feb 2025", "Budget ₹12L Tax Rebate & RBI Rate Cut Cycle Begins", "POLICY_RATE_BUDGET", 0.70, 0.85, ["Financial Services", "Consumer Electronics", "Heavy Electrical Equipment"], ["CHOLAFIN", "PGEL", "GVT&D", "PTCIL"], "Lower rates and consumption boost support NBFCs, durables, and capex."),
-    HistoricalEvent(2025, "2 Apr 2025", "US Reciprocal Tariffs & Global Trade Volatility", "MACRO_SHOCK", -0.40, 0.75, ["IT Services", "Garments & Apparel", "Commodity Chemicals"], ["TCS", "INFY", "TATAELXSI", "PGIL", "DEEPAKNTR"], "Trade friction weighs on export/IT sentiment while spurring supply-chain shifts."),
+    HistoricalEvent(2025, "2 Apr 2025", "US Reciprocal Tariffs & Global Trade Volatility", "MACRO_SHOCK", -0.40, 0.75, ["IT Services", "Garments & Apparel", "Commodity Chemicals"], ["TCS", "INFY", "LTIM", "TATAELXSI", "PGIL", "DEEPAKNTR"], "Trade friction weighs on export/IT sentiment while spurring supply-chain shifts."),
     HistoricalEvent(2025, "Apr 2025", "SEBI Interim Order on Gensol Engineering", "GOVERNANCE_DEBT", -0.95, 0.90, ["Renewable EPC"], [], "Fund-diversion & rating-letter probes cause -97% collapse."),
     HistoricalEvent(2025, "May 2025", "GoI Converts ₹36,950 Cr Vi Dues & SMBC 20% Stake in YES Bank", "CAPEX_ORDER_QIP", 0.45, 0.80, ["Telecom", "Private Banking"], ["IDEA", "YESBANK"], "Strategic bank entry aids YES Bank; Vi still carries heavy legacy debt."),
     HistoricalEvent(2025, "Jul 2025", "CERC Market Coupling Order Hits IEX", "REGULATORY_TAX", -0.80, 0.85, ["Power Exchange"], ["IEX"], "Single-day ~29% drop on DAM coupling timeline."),
@@ -140,13 +146,13 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
     HistoricalEvent(2026, "1 Feb & 1 Apr 2026", "Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)", "REGULATORY_TAX", -0.10, 0.85, ["Financial Services", "Heavy Electrical Equipment", "Cables", "Power"], ["MCX", "CHOICEIN", "GVT&D", "KEI", "ADANIENSOL", "PTCIL"], "Higher F&O STT pressures trading volumes; public capex aids T&D/defence."),
     HistoricalEvent(2026, "27 Feb-8 Apr 2026", "West Asia Conflict Drawdown & Ceasefire Rebound", "MACRO_SHOCK", -0.15, 0.85, ["All"], [], "Sharp March sell-off followed by strong April ceasefire bounce."),
     HistoricalEvent(2026, "29 May & 11 Nov 2026", "MSCI Semi-Annual Rebalancings & Passive Flows", "MACRO_SHOCK", -0.15, 0.75, ["All"], ["INFY", "TCS", "CHOLAFIN", "JSL", "PTCIL", "GVT&D", "LLOYDSME"], "Closing-session block volatility and institutional rotation."),
-    HistoricalEvent(2026, "Jun-Aug 2026", "RBI 5.25% Repo Hold, 7.8% Q1 FY27 GDP & 19.3% Credit Growth", "POLICY_RATE_BUDGET", 0.65, 0.80, ["Financial Services", "Private Banking"], ["CHOLAFIN", "YESBANK", "BANDHANBNK"], "Strong macro growth and credit expansion support lenders."),
-    HistoricalEvent(2026, "Sep-Oct 2026", "Crude Rebound, 4.8% CPI & Rupee >88.5/USD", "MACRO_SHOCK", -0.20, 0.75, ["IT Services", "Commodity Chemicals"], ["TCS", "INFY", "DEEPAKNTR", "TANFACIND"], "INR depreciation aids IT translation; crude/input costs pressure chemicals."),
+    HistoricalEvent(2026, "Jun-Aug 2026", "RBI 5.25% Repo Hold, 7.8% Q1 FY27 GDP & 19.3% Credit Growth", "POLICY_RATE_BUDGET", 0.65, 0.80, ["Financial Services", "Private Banking"], ["CHOLAFIN", "YESBANK", "BANDHANBNK", "AUTHUM"], "Strong macro growth and credit expansion support lenders."),
+    HistoricalEvent(2026, "Sep-Oct 2026", "Crude Rebound, 4.8% CPI & Rupee >88.5/USD", "MACRO_SHOCK", -0.20, 0.75, ["IT Services", "Commodity Chemicals"], ["TCS", "INFY", "LTIM", "DEEPAKNTR", "TANFACIND"], "INR depreciation aids IT translation; crude/input costs pressure chemicals."),
 ]
 
 
 # ---------------------------------------------------------------------------
-# 2. COMPENDIUM EQUITY UNIVERSE (2016–2026) — FULL 35-STOCK POOL FOR TOP 20
+# 2. COMPENDIUM EQUITY UNIVERSE (2016–2026) — FULL POOL FOR TOP 20 & SURGE RADAR
 # ---------------------------------------------------------------------------
 COMPENDIUM_STOCKS: List[StockProfile] = [
     StockProfile("PTCIL", "PTCIL.NS", "PTC Industries", "Castings & Forgings", "TOP_25_WINNER", 24100.0, 36000.0, 22.0, 80.0, 80.8, 0.65, 0.75, 0.90, 0.10, False,
@@ -206,6 +212,12 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
     StockProfile("FACT", "FACT.NS", "Fertilisers & Chemicals Travancore", "Fertilisers", "TOP_25_WINNER", 801.9, 51800.0, 18.0, 8.4, 15.0, 0.30, 0.75, 0.65, 0.45, False,
                  ["Q2 FY27 rev ₹1,685 Cr (+8.4% YoY), PAT ₹112.4 Cr", "Kharif/Rabi fertiliser subsidy flow; PSU board governance scrutiny"],
                  ["35.4x 10Y multiple (43% CAGR)", "Fertiliser capex & subsidy cycle"]),
+    StockProfile("TDPOWERSYS", "TDPOWERSYS.NS", "TD Power Systems", "Heavy Electrical Equipment", "TOP_25_WINNER", 442.0, 6900.0, 29.0, 19.2, 26.4, 0.55, 0.90, 0.85, 0.15, False,
+                 ["Q2 FY27 rev ₹364.5 Cr (+19.2% YoY), PAT ₹48.6 Cr (+26.4% YoY)", "Strong US/European data-center & gas-engine generator export orders"],
+                 ["34.2x 10Y multiple", "Net-cash balance sheet & global OEM generator expansion"]),
+    StockProfile("USHAMART", "USHAMART.NS", "Usha Martin", "Iron & Steel Products", "TOP_25_WINNER", 395.0, 12050.0, 24.0, 6.4, 14.0, 0.45, 0.85, 0.82, 0.15, False,
+                 ["Q2 FY27 rev ₹948 Cr (+6.4% YoY), EBITDA ₹176.2 Cr (18.6% margin), PAT ₹118.5 Cr", "Ranchi & Thailand specialty wire-rope expansion"],
+                 ["33.5x 10Y multiple", "Divested steel business to deleverage & pivot to high-margin wire ropes"]),
     StockProfile("GVT&D", "GVT&D.NS", "GE Vernova T&D India", "Heavy Electrical Equipment", "TOP_25_WINNER", 4150.0, 106249.0, 77.0, 31.8, 44.0, 0.75, 0.90, 0.85, 0.15, False,
                  ["Q2 FY27 rev ₹2,027 Cr (+31.8% YoY), EBITDA margin 27.1% (+130 bps YoY), PAT ₹431.4 Cr (+44% YoY)", "Q2 orders +51% YoY to ₹2,438 Cr; backlog ₹21,440 Cr + HVDC L1 + ₹1,000 Cr capex (+6.2% post-results)"],
                  ["30% 10Y CAGR (77% ROCE)", "Net-cash status & 765-kV/HVDC grid boom"]),
@@ -215,6 +227,9 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
     StockProfile("ADANIENSOL", "ADANIENSOL.NS", "Adani Energy Solutions", "Power", "TOP_25_WINNER", 1434.1, 172000.0, 16.0, 51.0, 145.0, 0.70, 0.55, 0.65, 0.25, False,
                  ["Q2 FY27 total income ₹10,239 Cr (+51% YoY), EBITDA ₹3,548 Cr (+67% YoY), PAT ₹1,364 Cr (+145% YoY)", "Order book ~₹87,000 Cr (Vizag & Satara wins), 2.5 GW MSEDCL RTC deal & ~15M smart meters"],
                  ["31.9x 10Y multiple (41% CAGR)", "$1B QIP (2024) & ₹25,000 Cr Bhadla-Fatehpur HVDC win"]),
+    StockProfile("SAREGAMA", "SAREGAMA.NS", "Saregama India", "Media & Entertainment", "TOP_25_WINNER", 518.0, 9980.0, 24.0, 15.1, 14.8, 0.50, 0.90, 0.85, 0.15, False,
+                 ["Q2 FY27 rev ₹278.4 Cr (+15.1% YoY), PAT ₹51.8 Cr (+14.8% YoY)", "Expanding live events & regional music IP catalog"],
+                 ["30.5x 10Y multiple", "Digital music streaming & Carvaan monetization"]),
     StockProfile("WELCORP", "WELCORP.NS", "Welspun Corp", "Iron & Steel Products", "TOP_25_WINNER", 2155.9, 56500.0, 20.0, 17.8, 22.4, 0.45, 0.75, 0.80, 0.20, False,
                  ["Q2 FY27 rev ₹3,890 Cr (+17.8% YoY), EBITDA ₹482 Cr, PAT ₹312 Cr (+22.4% YoY)", "US/Saudi line-pipe execution & Sintex plastic pipe scaling"],
                  ["29.3x 10Y multiple (40% CAGR)", "Pipeline order book & Sintex expansion"]),
@@ -283,20 +298,37 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
 
 
 # ---------------------------------------------------------------------------
-# 3. LOAD USER-ADDED STOCKS (UP TO 5 FROM APP'S selected_stocks.json)
+# 3. LOAD USER-ADDED STOCKS & TAGGED BASELINES (FROM APP'S selected_stocks.json)
 # ---------------------------------------------------------------------------
-def load_user_selected_symbols(cli_tagged: str, out_dir: str) -> List[str]:
+def load_user_selected_data(cli_tagged: str, out_dir: str) -> Tuple[List[str], Dict[str, float]]:
     """
-    Loads up to 5 stocks added by the user from the app (`selected_stocks.json`),
-    plus any CLI/env tagged defaults, normalized and deduplicated.
+    Loads up to 5 stocks added by the user from `selected_stocks.json` along with optional
+    `baselines` map (`{"CUPID": 445.70}`) to compute value/percentage change since tagged.
     """
     app_symbols: List[str] = []
+    baselines: Dict[str, float] = {}
+
     for path in ["selected_stocks.json", os.path.join(out_dir, "selected_stocks.json")]:
         if os.path.exists(path):
             try:
                 with open(path, "r", encoding="utf-8") as f:
                     data = json.load(f)
-                raw = data.get("symbols", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
+                if isinstance(data, dict):
+                    raw = data.get("symbols", [])
+                    raw_base = data.get("baselines", {})
+                    if isinstance(raw_base, dict):
+                        for k, v in raw_base.items():
+                            clean_k = re.sub(r"\.(NS|BO)$", "", str(k).strip().upper(), flags=re.IGNORECASE).strip()
+                            try:
+                                if clean_k and float(v) > 0:
+                                    baselines[clean_k] = float(v)
+                            except Exception:
+                                pass
+                elif isinstance(data, list):
+                    raw = data
+                else:
+                    raw = []
+
                 for s in raw:
                     base = re.sub(r"\.(NS|BO)$", "", str(s).strip().upper(), flags=re.IGNORECASE).strip()
                     if base and base not in app_symbols:
@@ -313,13 +345,10 @@ def load_user_selected_symbols(cli_tagged: str, out_dir: str) -> List[str]:
         base = re.sub(r"\.(NS|BO)$", "", s.upper(), flags=re.IGNORECASE).strip()
         if base and base not in combined:
             combined.append(base)
-    return combined
+    return combined, baselines
 
 
 def build_dynamic_stock_profile(symbol: str) -> StockProfile:
-    """
-    Builds a live profile for any demat stock added by the user that is not in COMPENDIUM_STOCKS.
-    """
     clean_name = symbol
     sector = "Indian Equity"
     try:
@@ -349,13 +378,13 @@ def build_dynamic_stock_profile(symbol: str) -> StockProfile:
         governance_score=0.5,
         regulatory_risk=0.25,
         near_10y_low=False,
-        key_2026_events=["Custom demat ticker monitored via live news/reports & technical pre-fall radar"],
+        key_2026_events=["Custom demat ticker monitored via multi-source news & technical radar"],
         key_historical_events=[],
     )
 
 
 # ---------------------------------------------------------------------------
-# 4. LIVE MARKET DATA & EARLY TECHNICAL DISTRIBUTION DETECTOR
+# 4. LIVE MARKET DATA, EARLY DISTRIBUTION & BREAKOUT DETECTOR
 # ---------------------------------------------------------------------------
 def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
     fallback_ret_1m = max(-0.22, min(0.28, (stock.pat_growth_pct / 400.0) * (0.6 + 0.4 * stock.margin_signal)))
@@ -365,9 +394,13 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
         "ret_1m_pct": round(fallback_ret_1m * 100.0, 2),
         "vol_ratio": 1.0,
         "below_20dma": False,
+        "above_20dma_breakout": False,
         "broke_10d_low": False,
+        "broke_10d_high": False,
         "distribution_warning": False,
+        "accumulation_breakout": False,
         "tech_warning_reasons": [],
+        "tech_bullish_reasons": [],
         "source": "compendium_baseline",
     }
     resolved_yf = stock.yf_ticker
@@ -385,6 +418,7 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
             if hist is not None and len(hist) >= 2:
                 closes = hist["Close"].dropna().tolist()
                 lows = hist["Low"].dropna().tolist()
+                highs = hist["High"].dropna().tolist()
                 vols = hist["Volume"].dropna().tolist()
                 if len(closes) >= 2:
                     resolved_yf = yf_sym
@@ -400,18 +434,30 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
 
                     sma_20 = float(np.mean(closes[-20:])) if len(closes) >= 20 else float(np.mean(closes))
                     prior_10d_low = float(min(lows[-11:-1])) if len(lows) >= 11 else float(min(lows[:-1]))
+                    prior_10d_high = float(max(highs[-11:-1])) if len(highs) >= 11 else float(max(highs[:-1]))
 
                     below_20dma = ltp < (sma_20 * 0.985)
+                    above_20dma_breakout = ltp > (sma_20 * 1.015) and day_chg > 0
                     broke_10d_low = ltp < prior_10d_low
+                    broke_10d_high = ltp > prior_10d_high
                     distribution_warning = (day_chg <= -1.5 and vol_ratio >= 1.55)
+                    accumulation_breakout = (day_chg >= 2.0 and vol_ratio >= 1.60)
 
-                    tech_reasons = []
+                    tech_warnings = []
                     if distribution_warning:
-                        tech_reasons.append(f"Stealth distribution: {day_chg:+.2f}% on {vol_ratio:.2f}x volume before major breakdown")
+                        tech_warnings.append(f"Stealth distribution: {day_chg:+.2f}% on {vol_ratio:.2f}x volume before major breakdown")
                     if broke_10d_low:
-                        tech_reasons.append(f"Broke 10-day support low (₹{prior_10d_low:.2f})")
+                        tech_warnings.append(f"Broke 10-day support low (₹{prior_10d_low:.2f})")
                     if below_20dma and day_chg < 0:
-                        tech_reasons.append(f"Trading below 20-DMA (₹{sma_20:.2f})")
+                        tech_warnings.append(f"Trading below 20-DMA (₹{sma_20:.2f})")
+
+                    tech_bullish = []
+                    if accumulation_breakout:
+                        tech_bullish.append(f"Volume breakout: {day_chg:+.2f}% on {vol_ratio:.2f}x volume accumulation")
+                    if broke_10d_high:
+                        tech_bullish.append(f"Cleared 10-day resistance high (₹{prior_10d_high:.2f})")
+                    if above_20dma_breakout:
+                        tech_bullish.append(f"Momentum above 20-DMA (₹{sma_20:.2f})")
 
                     data = {
                         "ltp": round(ltp, 2),
@@ -419,9 +465,13 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
                         "ret_1m_pct": round(ret_1m, 2),
                         "vol_ratio": round(vol_ratio, 2),
                         "below_20dma": below_20dma,
+                        "above_20dma_breakout": above_20dma_breakout,
                         "broke_10d_low": broke_10d_low,
+                        "broke_10d_high": broke_10d_high,
                         "distribution_warning": distribution_warning,
-                        "tech_warning_reasons": tech_reasons,
+                        "accumulation_breakout": accumulation_breakout,
+                        "tech_warning_reasons": tech_warnings,
+                        "tech_bullish_reasons": tech_bullish,
                         "source": "yfinance_live",
                     }
                     break
@@ -431,7 +481,7 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
 
 
 # ---------------------------------------------------------------------------
-# 5. LIVE NEWS, REPORTS & REGULATORY HEADLINE SCANNER (ALL STOCKS + CUSTOM)
+# 5. MULTI-SOURCE NEWS & CORPORATE CATALYST SCANNER (FALLS + RAPID RISES)
 # ---------------------------------------------------------------------------
 def _parse_pub_age_hours(pub_str: str, now_ist: dt.datetime) -> Optional[float]:
     if not pub_str:
@@ -446,19 +496,46 @@ def _parse_pub_age_hours(pub_str: str, now_ist: dt.datetime) -> Optional[float]:
         return None
 
 
-def fetch_live_news_risk(stock: StockProfile, resolved_yf: str, scan_enabled: bool = True) -> Dict:
-    result = {
-        "scanned": False,
-        "news_shock_score": 0.0,
-        "negative_triggers": [],
-        "recent_headlines": [],
-    }
-    if not scan_enabled:
-        return result
+def fetch_market_wide_breakout_feed(now_ist: dt.datetime) -> List[Tuple[str, Optional[float], str]]:
+    """
+    Pulls broad Indian equity market RSS feeds (Google News India market catalysts + Economic Times Markets)
+    so rapid-rise news affecting any tracked stock is caught even before ticker-specific queries index it.
+    """
+    feeds = [
+        ("Google News Market Catalysts", "https://news.google.com/rss/search?q=NSE+OR+BSE+stock+(%22order+win%22+OR+%22bags+order%22+OR+%22guidance%22+OR+%22profit+jumps%22+OR+%22upper+circuit%22+OR+%22sebi%22)&hl=en-IN&gl=IN&ceid=IN:en"),
+        ("Economic Times Markets", "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms"),
+    ]
+    collected: List[Tuple[str, Optional[float], str]] = []
+    for source_name, url in feeds:
+        try:
+            resp = requests.get(url, timeout=6, headers={"User-Agent": "Mozilla/5.0"})
+            if resp.status_code == 200 and resp.text:
+                root = ET.fromstring(resp.text)
+                for item in root.findall(".//item")[:25]:
+                    title_el = item.find("title")
+                    pub_el = item.find("pubDate")
+                    title = (title_el.text or "").strip() if title_el is not None else ""
+                    age_h = _parse_pub_age_hours(pub_el.text if pub_el is not None else "", now_ist)
+                    if title and (age_h is None or age_h <= 72.0):
+                        collected.append((title, age_h, source_name))
+        except Exception:
+            pass
+    return collected
 
+
+def fetch_multi_source_news(
+    stock: StockProfile,
+    resolved_yf: str,
+    market_feed_items: List[Tuple[str, Optional[float], str]],
+) -> Dict:
+    """
+    Blends 4 sources (yfinance news, Google News stock query, Google News catalyst query, and ET Markets RSS)
+    to detect both pre-fall warnings AND rapid-rise breakout catalysts.
+    """
     now_ist = dt.datetime.now(IST)
-    raw_items: List[Tuple[str, Optional[float]]] = []
+    raw_items: List[Tuple[str, Optional[float], str]] = []
 
+    # Source 1: yfinance ticker news
     try:
         import yfinance as yf
         yf_news = getattr(yf.Ticker(resolved_yf), "news", None) or []
@@ -474,10 +551,11 @@ def fetch_live_news_risk(stock: StockProfile, resolved_yf: str, scan_enabled: bo
                 except Exception:
                     age_h = None
             if title:
-                raw_items.append((title, age_h))
+                raw_items.append((title, age_h, "Yahoo Finance"))
     except Exception:
         pass
 
+    # Source 2: Google News India (company / ticker general)
     try:
         name_part = f'"{stock.name}" OR ' if stock.name and stock.name != stock.symbol else ""
         query = urllib.parse.quote(f'{name_part}"{stock.symbol}" NSE stock')
@@ -491,18 +569,45 @@ def fetch_live_news_risk(stock: StockProfile, resolved_yf: str, scan_enabled: bo
                 title = (title_el.text or "").strip() if title_el is not None else ""
                 age_h = _parse_pub_age_hours(pub_el.text if pub_el is not None else "", now_ist)
                 if title:
-                    raw_items.append((title, age_h))
+                    raw_items.append((title, age_h, "Google News India"))
     except Exception:
         pass
 
-    result["scanned"] = True
+    # Source 3: Google News India (targeted order wins / earnings / SEBI / upgrade reports)
+    try:
+        target_name = stock.name if (stock.name and stock.name != stock.symbol) else stock.symbol
+        q2 = urllib.parse.quote(f'"{target_name}" (order OR profit OR results OR guidance OR SEBI OR target)')
+        rss_url2 = f"https://news.google.com/rss/search?q={q2}&hl=en-IN&gl=IN&ceid=IN:en"
+        resp2 = requests.get(rss_url2, timeout=6, headers={"User-Agent": "Mozilla/5.0"})
+        if resp2.status_code == 200 and resp2.text:
+            root2 = ET.fromstring(resp2.text)
+            for item in root2.findall(".//item")[:6]:
+                title_el = item.find("title")
+                pub_el = item.find("pubDate")
+                title = (title_el.text or "").strip() if title_el is not None else ""
+                age_h = _parse_pub_age_hours(pub_el.text if pub_el is not None else "", now_ist)
+                if title:
+                    raw_items.append((title, age_h, "Corporate Filings & Reports"))
+    except Exception:
+        pass
+
+    # Source 4: Match against market-wide ET & Google News catalyst headlines
+    sym_lower = stock.symbol.lower()
+    name_tokens = [w.lower() for w in stock.name.split() if len(w) >= 4 and w.lower() not in ("india", "limited", "industries", "technologies", "enterprises", "solutions")]
+    for m_title, m_age, m_src in market_feed_items:
+        low_m = m_title.lower()
+        if re.search(rf"\b{re.escape(sym_lower)}\b", low_m) or (name_tokens and name_tokens[0] in low_m):
+            raw_items.append((m_title, m_age, m_src))
+
     seen_titles = set()
     neg_scores: List[float] = []
     pos_scores: List[float] = []
-    triggers: List[str] = []
+    neg_triggers: List[str] = []
+    pos_triggers: List[str] = []
     headlines_out: List[str] = []
+    sources_hit = set()
 
-    for title, age_h in raw_items:
+    for title, age_h, src in raw_items:
         norm = re.sub(r"\s+", " ", title).strip()
         key = norm.lower()
         if key in seen_titles:
@@ -512,35 +617,46 @@ def fetch_live_news_risk(stock: StockProfile, resolved_yf: str, scan_enabled: bo
         if age_h is not None and age_h > 72.0:
             continue
 
-        recency_mult = 1.0 if (age_h is None or age_h <= 24.0) else (0.80 if age_h <= 48.0 else 0.65)
-        headlines_out.append(norm)
+        recency_mult = 1.0 if (age_h is None or age_h <= 24.0) else (0.82 if age_h <= 48.0 else 0.65)
+        sources_hit.add(src)
+        headlines_out.append(f"[{src}] {norm}")
 
         for pattern, weight, label in NEGATIVE_CATALYST_PATTERNS:
             if re.search(pattern, key):
                 score = round(weight * recency_mult, 3)
                 neg_scores.append(score)
-                triggers.append(f"{label}: \"{norm}\"")
+                neg_triggers.append(f"{label} ({src}): \"{norm}\"")
                 break
 
-        for pattern, weight, _ in POSITIVE_CATALYST_PATTERNS:
+        for pattern, weight, label in POSITIVE_CATALYST_PATTERNS:
             if re.search(pattern, key):
-                pos_scores.append(round(weight * recency_mult, 3))
+                score = round(weight * recency_mult, 3)
+                pos_scores.append(score)
+                pos_triggers.append(f"{label} ({src}): \"{norm}\"")
                 break
 
     net_news = 0.0
     if neg_scores:
         net_news -= min(1.0, max(neg_scores) + 0.12 * (len(neg_scores) - 1))
-    if pos_scores and not neg_scores:
-        net_news += min(0.5, max(pos_scores))
+    if pos_scores:
+        pos_boost = min(0.95, max(pos_scores) + 0.10 * (len(pos_scores) - 1))
+        net_news += pos_boost if not neg_scores else (0.45 * pos_boost)
 
-    result["news_shock_score"] = round(net_news, 3)
-    result["negative_triggers"] = triggers[:4]
-    result["recent_headlines"] = headlines_out[:5]
-    return result
+    positive_news_strength = round(min(1.0, (max(pos_scores) + 0.10 * (len(pos_scores) - 1))) if pos_scores else 0.0, 3)
+
+    return {
+        "scanned": True,
+        "news_shock_score": round(max(-1.0, min(1.0, net_news)), 3),
+        "positive_news_strength": positive_news_strength,
+        "negative_triggers": neg_triggers[:4],
+        "positive_triggers": pos_triggers[:4],
+        "recent_headlines": headlines_out[:6],
+        "sources_checked": sorted(sources_hit) if sources_hit else ["Yahoo Finance", "Google News India", "ET Markets"],
+    }
 
 
 # ---------------------------------------------------------------------------
-# 6. FINE-GRAINED EVENT, FUNDAMENTAL & PRE-FALL SCORING ENGINE
+# 6. BLENDED FORECASTING, RAPID-RISE RADAR & PRE-FALL ENGINE
 # ---------------------------------------------------------------------------
 def compute_event_score(stock: StockProfile, news_info: Dict) -> Tuple[float, List[str]]:
     matched_analogs = []
@@ -579,11 +695,18 @@ def compute_event_score(stock: StockProfile, news_info: Dict) -> Tuple[float, Li
     )
 
     news_shock = news_info.get("news_shock_score", 0.0)
-    combined = max(-1.0, min(1.0, 0.40 * analog_score + 0.50 * micro_score + 0.35 * news_shock - drag_penalty))
+    combined = max(-1.0, min(1.0, 0.38 * analog_score + 0.47 * micro_score + 0.38 * news_shock - drag_penalty))
     return combined, matched_analogs[:4]
 
 
-def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagged: bool, is_custom: bool = False) -> Dict:
+def predict_horizons(
+    stock: StockProfile,
+    market: Dict,
+    news_info: Dict,
+    is_tagged: bool,
+    is_custom: bool = False,
+    tagged_baseline_price: Optional[float] = None,
+) -> Dict:
     event_score, analogs = compute_event_score(stock, news_info)
 
     roce_norm = 0.0
@@ -609,8 +732,12 @@ def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagg
             + cfg["fund_w"] * fund_score
             + cfg["regime_w"] * regime_score
         )
-        if news_shock < 0 and h_key in ("1W", "1M"):
-            composite += (0.45 if h_key == "1W" else 0.30) * news_shock
+        # Immediate forward catalyst boost or drop from multi-source news
+        if h_key in ("1W", "1M"):
+            if news_shock < 0:
+                composite += (0.45 if h_key == "1W" else 0.30) * news_shock
+            elif news_shock > 0:
+                composite += (0.42 if h_key == "1W" else 0.28) * news_shock
 
         if stock.cohort == "WEALTH_DESTROYER" and composite > 0:
             composite *= 0.65
@@ -633,7 +760,7 @@ def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagg
             1,
         )
         confidence = round(
-            max(42.0, min(88.0, 58.0 + abs(composite) * 24.0 + (6.0 if market["source"] == "yfinance_live" else 0.0))),
+            max(42.0, min(90.0, 58.0 + abs(composite) * 24.0 + (6.0 if market["source"] == "yfinance_live" else 0.0))),
             1,
         )
 
@@ -654,6 +781,7 @@ def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagg
         2,
     )
 
+    # --- Pre-Fall Early Warning Score (0–100) ---
     pre_fall_risk_score = 0.0
     pre_fall_risk_score += max(0.0, -news_shock) * 48.0
     pre_fall_risk_score += 18.0 if market.get("distribution_warning") else 0.0
@@ -692,6 +820,49 @@ def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagg
         or horizon_forecasts["1M"]["expected_return_pct"] <= -8.0
     )
 
+    # --- Rapid-Rise News & Breakout Radar Score (0–100) ---
+    pos_news_strength = news_info.get("positive_news_strength", 0.0)
+    surge_radar_score = 0.0
+    surge_radar_score += pos_news_strength * 42.0
+    surge_radar_score += 16.0 if market.get("accumulation_breakout") else 0.0
+    surge_radar_score += 10.0 if market.get("broke_10d_high") else 0.0
+    surge_radar_score += 8.0 if market.get("above_20dma_breakout") else 0.0
+    surge_radar_score += max(0.0, horizon_forecasts["1W"]["expected_return_pct"]) * 3.5
+    surge_radar_score += max(0.0, horizon_forecasts["1M"]["expected_return_pct"]) * 1.4
+    surge_radar_score += max(0.0, fund_score) * 12.0
+    if news_shock < 0:
+        surge_radar_score *= 0.45
+    surge_radar_score = round(min(100.0, surge_radar_score), 1)
+
+    if surge_radar_score >= 70.0:
+        surge_level = "EXPLOSIVE"
+    elif surge_radar_score >= 52.0:
+        surge_level = "HIGH"
+    elif surge_radar_score >= 34.0:
+        surge_level = "MODERATE"
+    else:
+        surge_level = "LOW"
+
+    surge_reasons: List[str] = []
+    surge_reasons.extend(news_info.get("positive_triggers", []))
+    surge_reasons.extend(market.get("tech_bullish_reasons", []))
+    if horizon_forecasts["1W"]["expected_return_pct"] >= 3.0:
+        surge_reasons.append(f"Blended 1W upside +{horizon_forecasts['1W']['expected_return_pct']:.2f}% (Target ₹{horizon_forecasts['1W']['target_price']:.2f})")
+    if stock.pat_growth_pct >= 50.0:
+        surge_reasons.append(f"Strong earnings momentum (PAT +{stock.pat_growth_pct:.1f}% YoY)")
+
+    rapid_rise_alert = (
+        surge_radar_score >= 50.0
+        or (pos_news_strength >= 0.60 and horizon_forecasts["1W"]["expected_return_pct"] >= 2.0)
+    )
+
+    # --- Since-Tagged Value Added / Lost (if baseline exists in selected_stocks.json) ---
+    since_tagged_change_inr = None
+    since_tagged_change_pct = None
+    if tagged_baseline_price and tagged_baseline_price > 0:
+        since_tagged_change_inr = round(ltp - tagged_baseline_price, 2)
+        since_tagged_change_pct = round(((ltp - tagged_baseline_price) / tagged_baseline_price) * 100.0, 2)
+
     return {
         "symbol": stock.symbol,
         "name": stock.name,
@@ -700,6 +871,9 @@ def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagg
         "is_tagged": is_tagged,
         "is_custom_demat": is_custom,
         "ltp": ltp,
+        "tagged_baseline_price": tagged_baseline_price,
+        "since_tagged_change_inr": since_tagged_change_inr,
+        "since_tagged_change_pct": since_tagged_change_pct,
         "day_change_pct": market["day_change_pct"],
         "ret_1m_pct": market["ret_1m_pct"],
         "vol_ratio": market["vol_ratio"],
@@ -707,11 +881,16 @@ def predict_horizons(stock: StockProfile, market: Dict, news_info: Dict, is_tagg
         "profit_score": profit_score,
         "pre_fall_risk_score": pre_fall_risk_score,
         "fall_warning_level": fall_warning_level,
+        "surge_radar_score": surge_radar_score,
+        "surge_level": surge_level,
+        "rapid_rise_alert": rapid_rise_alert,
+        "surge_reasons": surge_reasons[:4],
         "forecasts": horizon_forecasts,
         "matched_analogs": analogs,
         "key_2026_events": stock.key_2026_events,
         "key_historical_events": stock.key_historical_events,
         "recent_headlines": news_info.get("recent_headlines", []),
+        "news_sources_checked": news_info.get("sources_checked", []),
         "major_fall_alert": major_fall_alert,
         "fall_reasons": fall_reasons,
     }
@@ -741,17 +920,27 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
 
-    selected_symbols = load_user_selected_symbols(tagged_cli, out_dir)
+    selected_symbols, baselines = load_user_selected_data(tagged_cli, out_dir)
     tagged_set = set(selected_symbols)
     compendium_symbols = {s.symbol.upper() for s in COMPENDIUM_STOCKS}
 
-    # 1. Score ALL 35 compendium stocks so Top 20 most profitable stocks are ALWAYS full (20 items)
+    market_feed_items = fetch_market_wide_breakout_feed(now_ist)
+
+    # 1. Score ALL compendium stocks so Top 20 most profitable stocks always stay at 20 items
     compendium_results: List[Dict] = []
     for stock in COMPENDIUM_STOCKS:
-        is_tagged = stock.symbol.upper() in tagged_set
+        sym_up = stock.symbol.upper()
+        is_tagged = sym_up in tagged_set
         mkt, resolved_yf = fetch_live_market_snapshot(stock)
-        news_info = fetch_live_news_risk(stock, resolved_yf, scan_enabled=True)
-        rec = predict_horizons(stock, mkt, news_info, is_tagged=is_tagged, is_custom=False)
+        news_info = fetch_multi_source_news(stock, resolved_yf, market_feed_items)
+        rec = predict_horizons(
+            stock,
+            mkt,
+            news_info,
+            is_tagged=is_tagged,
+            is_custom=False,
+            tagged_baseline_price=baselines.get(sym_up),
+        )
         compendium_results.append(rec)
 
     top_20_overall = sorted(compendium_results, key=lambda x: x["profit_score"], reverse=True)[:20]
@@ -760,18 +949,33 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         for h in HORIZONS
     }
 
-    # 2. Score any additional stocks added by you (from selected_stocks.json) that are NOT in COMPENDIUM_STOCKS
+    # 2. Score any additional custom demat stocks added by the user from the app
     custom_results: List[Dict] = []
     for sym in selected_symbols:
         if sym not in compendium_symbols:
             dyn_profile = build_dynamic_stock_profile(sym)
             mkt, resolved_yf = fetch_live_market_snapshot(dyn_profile)
-            news_info = fetch_live_news_risk(dyn_profile, resolved_yf, scan_enabled=True)
-            rec = predict_horizons(dyn_profile, mkt, news_info, is_tagged=True, is_custom=True)
+            news_info = fetch_multi_source_news(dyn_profile, resolved_yf, market_feed_items)
+            rec = predict_horizons(
+                dyn_profile,
+                mkt,
+                news_info,
+                is_tagged=True,
+                is_custom=True,
+                tagged_baseline_price=baselines.get(sym),
+            )
             custom_results.append(rec)
 
-    # Combined list so the app can inspect both Top 20 stocks AND any custom stocks you added
     all_results = compendium_results + custom_results
+
+    # 3. Build Multi-Source News Rapid-Rise Radar list (top 15 rising catalysts across all stocks)
+    news_surge_radar = sorted(
+        [r for r in all_results if r["surge_radar_score"] >= 34.0 or r["rapid_rise_alert"]],
+        key=lambda x: x["surge_radar_score"],
+        reverse=True,
+    )[:15]
+    if not news_surge_radar:
+        news_surge_radar = sorted(all_results, key=lambda x: x["surge_radar_score"], reverse=True)[:10]
 
     tagged_details = sorted(
         [r for r in all_results if r["is_tagged"]],
@@ -794,6 +998,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         "all_stocks": all_results,
         "top_20_profitable": top_20_overall,
         "top_20_by_horizon": top_20_by_horizon,
+        "news_surge_radar": news_surge_radar,
         "custom_demat_stocks": custom_results,
         "tagged_stocks_monitoring": tagged_details,
         "tagged_pre_fall_alerts": tagged_fall_alerts,
@@ -809,6 +1014,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
                 "generated_at_ist": payload["generated_at_ist"],
                 "custom_selected_symbols": selected_symbols,
                 "tagged_pre_fall_alerts": tagged_fall_alerts,
+                "rapid_rise_alerts": [r for r in news_surge_radar if r["rapid_rise_alert"]],
                 "alerts": major_fall_alerts,
             },
             f,
@@ -821,7 +1027,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Top-20 profitable + custom demat pre-fall predictor")
+    parser = argparse.ArgumentParser(description="Top-20 profitable + News Surge Radar + Pre-Fall predictor")
     parser.add_argument("--tagged", type=str, default="PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK", help="Comma-separated default tagged tickers")
     parser.add_argument("--out-dir", type=str, default="output", help="Output directory for JSON snapshots")
     args = parser.parse_args()
@@ -829,14 +1035,9 @@ def main():
     payload = run_cycle(args.tagged, args.out_dir)
 
     print(
-        f"Run complete at {payload['generated_at_ist']} | Top 20 Count: {len(payload['top_20_profitable'])} | "
-        f"Custom Extra Stocks: {len(payload['custom_demat_stocks'])} | Pre-Fall Alerts: {len(payload['immediate_fall_alerts'])}"
+        f"Run complete at {payload['generated_at_ist']} | Top 20: {len(payload['top_20_profitable'])} | "
+        f"News Surge Radar: {len(payload['news_surge_radar'])} | Pre-Fall Alerts: {len(payload['immediate_fall_alerts'])}"
     )
-    if payload["immediate_fall_alerts"]:
-        print("Pre-Fall Warnings:")
-        for item in payload["immediate_fall_alerts"]:
-            f1w = item["forecasts"]["1W"]["expected_return_pct"]
-            print(f"  - {item['symbol']} [{item['fall_warning_level']} | Risk {item['pre_fall_risk_score']}/100 | 1W {f1w:+.2f}%]: {'; '.join(item['fall_reasons'])}")
 
 
 if __name__ == "__main__":
