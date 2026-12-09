@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 10:30:47 IST",
+  "generated_at_ist": "2026-12-09 10:40:37 IST",
   "custom_selected_symbols": [
     "ZOMATO",
     "PTCIL",
@@ -18,54 +18,54 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 460.55,
+      "ltp": 459.35,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 3.84,
-      "ret_1m_pct": 34.33,
-      "vol_ratio": 0.71,
-      "event_score": 0.756,
-      "profit_score": 8.29,
+      "day_change_pct": 3.57,
+      "ret_1m_pct": 33.98,
+      "vol_ratio": 0.76,
+      "event_score": 0.794,
+      "profit_score": 8.52,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 88.5,
+      "surge_radar_score": 94.1,
       "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Cleared 10-day resistance high (₹459.25)"
+        "Momentum & price breakout (Corporate Filings & Reports): \"Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times\""
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 4.85,
-          "target_price": 482.89,
-          "downside_risk_pct": 12.6,
-          "confidence_pct": 89.8
+          "expected_return_pct": 5.11,
+          "target_price": 482.82,
+          "downside_risk_pct": 10.6,
+          "confidence_pct": 90.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 8.82,
-          "target_price": 501.17,
-          "downside_risk_pct": 18.0,
-          "confidence_pct": 86.3
+          "expected_return_pct": 9.21,
+          "target_price": 501.66,
+          "downside_risk_pct": 16.5,
+          "confidence_pct": 87.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.57,
-          "target_price": 513.84,
-          "downside_risk_pct": 27.6,
-          "confidence_pct": 79.9
+          "expected_return_pct": 11.74,
+          "target_price": 513.28,
+          "downside_risk_pct": 27.2,
+          "confidence_pct": 80.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.46,
-          "target_price": 536.36,
-          "downside_risk_pct": 28.6,
-          "confidence_pct": 79.2
+          "expected_return_pct": 16.66,
+          "target_price": 535.88,
+          "downside_risk_pct": 28.3,
+          "confidence_pct": 79.4
         }
       },
       "matched_analogs": [],
@@ -81,9 +81,9 @@
         "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
         "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
         "[Corporate Filings & Reports] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-        "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com",
-        "[Corporate Filings & Reports] Cupid Limited corrects typographical error in Q1FY27 audit report label - scanx.trade",
-        "[Corporate Filings & Reports] Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest"
+        "[Corporate Filings & Reports] Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch - Livemint",
+        "[Corporate Filings & Reports] 21,000% return in 5 years! Cupid shares hit fresh 52-week high, up 570% from January low - The Economic Times",
+        "[Corporate Filings & Reports] Rs 2.85 To Rs 439.9/Share: Meet The 32-Year-Old Whose Cupid Stake Is Now Worth Rs 20,500 Crore - NDTV Profit"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -91,7 +91,246 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": []
+    },
+    {
+      "symbol": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "Financial Services",
+      "cohort": "HIGH_CAGR_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 4102.1,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -0.34,
+      "ret_1m_pct": 15.72,
+      "vol_ratio": 0.56,
+      "event_score": 0.627,
+      "profit_score": 7.53,
+      "pre_fall_risk_score": 7.7,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 52.7,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Momentum & price breakout (Corporate Filings & Reports): \"Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo\"",
+        "Blended 1W upside +3.52% (Target ₹4246.49)",
+        "Strong earnings momentum (PAT +130.2% YoY)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 3.52,
+          "target_price": 4246.49,
+          "downside_risk_pct": 29.5,
+          "confidence_pct": 82.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 7.03,
+          "target_price": 4390.48,
+          "downside_risk_pct": 31.0,
+          "confidence_pct": 81.8
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 11.06,
+          "target_price": 4555.79,
+          "downside_risk_pct": 35.0,
+          "confidence_pct": 79.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 16.89,
+          "target_price": 4794.94,
+          "downside_risk_pct": 34.3,
+          "confidence_pct": 79.6
+        }
+      },
+      "matched_analogs": [
+        "[2024] Interim/Full Budgets: Capex, PM Surya Ghar & CGT/STT Hike",
+        "[2026] Budget 2026-27 Capex vs STT Hike (0.05% Fut / 0.15% Opt)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 operating income ₹799.66 Cr (+113.7% YoY), PAT ₹454.57 Cr (+130.2% YoY); H1 PAT ₹868.01 Cr",
+        "Bullion & energy derivatives surge; Apr 2026 F&O STT hike (0.05% fut / 0.15% opt) caused ~7% Nov profit-booking"
+      ],
+      "key_historical_events": [
+        "32% 10Y CAGR (71% ROCE)",
+        "Oct 2023 TCS platform migration removed legacy fee drag"
+      ],
+      "recent_headlines": [
+        "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
+        "[Corporate Filings & Reports] Multi Commodity Exchange of India Ltd Hits All-Time High of Rs 3,658.7 as Momentum Builds Across Timeframes - MarketsMojo",
+        "[Economic Times Markets] Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT Services",
+      "cohort": "LAGGARD_10Y_LOW",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 2686.9,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.74,
+      "ret_1m_pct": 8.54,
+      "vol_ratio": 0.39,
+      "event_score": 0.164,
+      "profit_score": 4.79,
+      "pre_fall_risk_score": 2.8,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 52.5,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Balance-sheet / expansion catalyst (Corporate Filings & Reports): \"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI\"",
+        "Momentum above 20-DMA (₹2511.72)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.4,
+          "target_price": 2751.39,
+          "downside_risk_pct": 33.6,
+          "confidence_pct": 76.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.84,
+          "target_price": 2816.95,
+          "downside_risk_pct": 34.5,
+          "confidence_pct": 76.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 7.32,
+          "target_price": 2883.58,
+          "downside_risk_pct": 37.7,
+          "confidence_pct": 74.0
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 11.73,
+          "target_price": 3002.07,
+          "downside_risk_pct": 36.6,
+          "confidence_pct": 74.8
+        }
+      },
+      "matched_analogs": [
+        "[2025] US Reciprocal Tariffs & Global Trade Volatility",
+        "[2026] MSCI Semi-Annual Rebalancings & Passive Flows",
+        "[2026] Crude Rebound, 4.8% CPI & Rupee >88.5/USD"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹73,188 Cr (+11.2% YoY, $7,642M), OPM 24.0%, PAT ₹13,884 Cr (+7.6% YoY), TCV $9.6B",
+        "Crossed $3.1B annualized AI revenue & ₹12/sh interim dividend (Oct 2026); -6.61% 5Y CAGR"
+      ],
+      "key_historical_events": [
+        "Crossed $30B FY25 revenue & ~2% workforce restructuring (Jul 2025)"
+      ],
+      "recent_headlines": [
+        "[Google News India] TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
+        "[Corporate Filings & Reports] Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing - TradingView",
+        "[Corporate Filings & Reports] Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10% - Multibagg AI",
+        "[Economic Times Markets] Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+        "[Economic Times Markets] Tata Motors among 5 stocks showing White Marubozu pattern"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 4692.0,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -0.55,
+      "ret_1m_pct": 2.88,
+      "vol_ratio": 0.28,
+      "event_score": 0.021,
+      "profit_score": 1.76,
+      "pre_fall_risk_score": 32.6,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 2.4,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -0.55,
+          "target_price": 4666.19,
+          "downside_risk_pct": 70.9,
+          "confidence_pct": 67.0
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.09,
+          "target_price": 4696.22,
+          "downside_risk_pct": 66.1,
+          "confidence_pct": 64.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 4.07,
+          "target_price": 4882.96,
+          "downside_risk_pct": 58.1,
+          "confidence_pct": 69.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 6.97,
+          "target_price": 5019.03,
+          "downside_risk_pct": 56.8,
+          "confidence_pct": 70.4
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+      ],
+      "key_historical_events": [
+        "37.1x 10Y multiple (44% CAGR)",
+        "Sitapur grain distillery & luxury spirits premiumization"
+      ],
+      "recent_headlines": [
+        "[Corporate Filings & Reports] Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit",
+        "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
+        "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "Operational/margin headwind (Corporate Filings & Reports): \"Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit\""
+      ]
+    }
+  ]
 }
