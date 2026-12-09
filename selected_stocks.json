@@ -1,7 +1,11 @@
 {
   "max_stocks": 5,
   "symbols": [
-    "COALINDIA"
+    "COALINDIA",
+    "CUPID"
   ],
-  "baselines": {}
+  "baselines": {
+    "COALINDIA": 390.5,
+    "CUPID": 459
+  }
 }
