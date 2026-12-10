@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-10 08:10:44 IST",
+  "generated_at_ist": "2026-12-10 08:20:36 IST",
   "horizons_supported": [
     "1W",
     "1M",
@@ -193,47 +193,47 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.709,
-      "profit_score": 8.01,
+      "event_score": 0.456,
+      "profit_score": 6.51,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 97.5,
-      "surge_level": "EXPLOSIVE",
+      "surge_radar_score": 59.7,
+      "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Volume breakout: +5.86% on 1.87x volume accumulation"
+        "Volume breakout: +5.86% on 1.87x volume accumulation",
+        "Cleared 10-day resistance high (₹459.25)",
+        "Momentum above 20-DMA (₹397.33)",
+        "Strong earnings momentum (PAT +135.1% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 4.53,
-          "target_price": 490.77,
-          "downside_risk_pct": 15.2,
-          "confidence_pct": 88.1
+          "expected_return_pct": 2.78,
+          "target_price": 482.55,
+          "downside_risk_pct": 29.1,
+          "confidence_pct": 78.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 8.34,
-          "target_price": 508.66,
-          "downside_risk_pct": 19.8,
-          "confidence_pct": 85.1
+          "expected_return_pct": 5.75,
+          "target_price": 496.5,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 78.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.37,
-          "target_price": 522.88,
-          "downside_risk_pct": 28.0,
-          "confidence_pct": 79.6
+          "expected_return_pct": 10.26,
+          "target_price": 517.67,
+          "downside_risk_pct": 30.3,
+          "confidence_pct": 78.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.22,
-          "target_price": 545.65,
-          "downside_risk_pct": 28.9,
-          "confidence_pct": 79.0
+          "expected_return_pct": 14.9,
+          "target_price": 539.46,
+          "downside_risk_pct": 30.8,
+          "confidence_pct": 77.8
         }
       },
       "matched_analogs": [],
@@ -248,13 +248,9 @@
       "recent_headlines": [
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-        "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -615,9 +611,11 @@
         "Premium alcobev & distillery expansion"
       ],
       "recent_headlines": [
-        "[Google News India] Piccadily Agro Industries Share Price Falls 1.18% Today - Univest"
+        "[Google News India] Piccadily Agro Industries Share Price Falls 1.18% Today - Univest",
+        "[Corporate Filings & Reports] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -688,9 +686,11 @@
         "Waluj TPU extrusion line & high-margin specialty films"
       ],
       "recent_headlines": [
-        "[Google News India] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India"
+        "[Google News India] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India",
+        "[Corporate Filings & Reports] Garware Hi Tech Films Ltd is Rated Hold by MarketsMOJO - MarketsMojo"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -833,10 +833,10 @@
         "Organized regional jewellery formalization"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Balusamy Silvears raises Thangamayil stake to 1.76% with new buy - scanx.trade"
+        "[Google News India] Balusamy Silvears raises Thangamayil stake to 1.76% with new buy - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -983,9 +983,10 @@
         "[Google News India] Adani Power Block Deal and Shareholding Structure - Kalkine India",
         "[Google News India] Adani Power Block Deal Sees 73.4 Crore Shares Worth ₹13,650 Crore Change Hands as Global Fund Likely Exits - Kotak Neo",
         "[Google News India] Adani Power plunges 9% amid block deals; clocks ₹17,600 crore turnover - Business Standard",
-        "[Economic Times Markets] Investors pile into Adani’s latest retail bond sale on first day"
+        "[Corporate Filings & Reports] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Economic Times Markets",
         "Google News India"
       ],
@@ -1285,12 +1286,15 @@
         "Sitapur grain distillery & luxury spirits premiumization"
       ],
       "recent_headlines": [
+        "[Google News India] Radico Khaitan Share Price - Upstox",
+        "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
         "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
         "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
         "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1956,7 +1960,8 @@
       ],
       "recent_headlines": [
         "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-        "[Corporate Filings & Reports] Welspun Corp: ₹50,000 Crore Order Book and the AI Power Link - Smartkarma"
+        "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
+        "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -2035,6 +2040,7 @@
       ],
       "recent_headlines": [
         "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+        "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
         "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
         "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
         "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -2569,7 +2575,8 @@
         "2019 promoter pledge crisis & governance overhang"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Zee Entertainment turns profitable in Q1FY27; secures FIFA rights till 2034 - scanx.trade"
+        "[Corporate Filings & Reports] Zee Entertainment turns profitable in Q1FY27; secures FIFA rights till 2034 - scanx.trade",
+        "[Corporate Filings & Reports] Zee Entertainment Q2FY27 Results: Net profit down 38% YoY to ₹478 million - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -3154,7 +3161,8 @@
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+        "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
+        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
         "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
       ],
       "news_sources_checked": [
@@ -3537,87 +3545,6 @@
   ],
   "top_20_profitable": [
     {
-      "symbol": "CUPID",
-      "name": "Cupid",
-      "sector": "Personal Care",
-      "cohort": "TOP_25_WINNER",
-      "is_tagged": true,
-      "is_custom_demat": false,
-      "ltp": 469.5,
-      "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 10.5,
-      "since_tagged_change_pct": 2.29,
-      "day_change_pct": 5.86,
-      "ret_1m_pct": 36.94,
-      "vol_ratio": 1.87,
-      "event_score": 0.709,
-      "profit_score": 8.01,
-      "pre_fall_risk_score": 1.4,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 97.5,
-      "surge_level": "EXPLOSIVE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Volume breakout: +5.86% on 1.87x volume accumulation"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 4.53,
-          "target_price": 490.77,
-          "downside_risk_pct": 15.2,
-          "confidence_pct": 88.1
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 8.34,
-          "target_price": 508.66,
-          "downside_risk_pct": 19.8,
-          "confidence_pct": 85.1
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 11.37,
-          "target_price": 522.88,
-          "downside_risk_pct": 28.0,
-          "confidence_pct": 79.6
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 16.22,
-          "target_price": 545.65,
-          "downside_risk_pct": 28.9,
-          "confidence_pct": 79.0
-        }
-      },
-      "matched_analogs": [],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-        "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-      ],
-      "key_historical_events": [
-        "152.1x 10Y multiple (65% CAGR)",
-        "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-      ],
-      "recent_headlines": [
-        "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
-        "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-        "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
       "symbol": "MCX",
       "name": "Multi Commodity Exchange",
       "sector": "Financial Services",
@@ -3687,6 +3614,7 @@
       ],
       "recent_headlines": [
         "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+        "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
         "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
         "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
         "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -3694,6 +3622,83 @@
       ],
       "news_sources_checked": [
         "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "CUPID",
+      "name": "Cupid",
+      "sector": "Personal Care",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 469.5,
+      "tagged_baseline_price": 459.0,
+      "since_tagged_change_inr": 10.5,
+      "since_tagged_change_pct": 2.29,
+      "day_change_pct": 5.86,
+      "ret_1m_pct": 36.94,
+      "vol_ratio": 1.87,
+      "event_score": 0.456,
+      "profit_score": 6.51,
+      "pre_fall_risk_score": 1.4,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 59.7,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Volume breakout: +5.86% on 1.87x volume accumulation",
+        "Cleared 10-day resistance high (₹459.25)",
+        "Momentum above 20-DMA (₹397.33)",
+        "Strong earnings momentum (PAT +135.1% YoY)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.78,
+          "target_price": 482.55,
+          "downside_risk_pct": 29.1,
+          "confidence_pct": 78.9
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 5.75,
+          "target_price": 496.5,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 78.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 10.26,
+          "target_price": 517.67,
+          "downside_risk_pct": 30.3,
+          "confidence_pct": 78.1
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 14.9,
+          "target_price": 539.46,
+          "downside_risk_pct": 30.8,
+          "confidence_pct": 77.8
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+        "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+      ],
+      "key_historical_events": [
+        "152.1x 10Y multiple (65% CAGR)",
+        "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+      ],
+      "recent_headlines": [
+        "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+        "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+      ],
+      "news_sources_checked": [
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -4663,12 +4668,15 @@
         "Sitapur grain distillery & luxury spirits premiumization"
       ],
       "recent_headlines": [
+        "[Google News India] Radico Khaitan Share Price - Upstox",
+        "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
         "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
         "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
         "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Corporate Filings & Reports",
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -4738,7 +4746,8 @@
       ],
       "recent_headlines": [
         "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-        "[Corporate Filings & Reports] Welspun Corp: ₹50,000 Crore Order Book and the AI Power Link - Smartkarma"
+        "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
+        "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -4896,7 +4905,8 @@
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+        "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
+        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
         "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
       ],
       "news_sources_checked": [
@@ -5078,47 +5088,47 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.709,
-        "profit_score": 8.01,
+        "event_score": 0.456,
+        "profit_score": 6.51,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 97.5,
-        "surge_level": "EXPLOSIVE",
+        "surge_radar_score": 59.7,
+        "surge_level": "HIGH",
         "rapid_rise_alert": true,
         "surge_reasons": [
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-          "Volume breakout: +5.86% on 1.87x volume accumulation"
+          "Volume breakout: +5.86% on 1.87x volume accumulation",
+          "Cleared 10-day resistance high (₹459.25)",
+          "Momentum above 20-DMA (₹397.33)",
+          "Strong earnings momentum (PAT +135.1% YoY)"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 4.53,
-            "target_price": 490.77,
-            "downside_risk_pct": 15.2,
-            "confidence_pct": 88.1
+            "expected_return_pct": 2.78,
+            "target_price": 482.55,
+            "downside_risk_pct": 29.1,
+            "confidence_pct": 78.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 8.34,
-            "target_price": 508.66,
-            "downside_risk_pct": 19.8,
-            "confidence_pct": 85.1
+            "expected_return_pct": 5.75,
+            "target_price": 496.5,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 11.37,
-            "target_price": 522.88,
-            "downside_risk_pct": 28.0,
-            "confidence_pct": 79.6
+            "expected_return_pct": 10.26,
+            "target_price": 517.67,
+            "downside_risk_pct": 30.3,
+            "confidence_pct": 78.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 16.22,
-            "target_price": 545.65,
-            "downside_risk_pct": 28.9,
-            "confidence_pct": 79.0
+            "expected_return_pct": 14.9,
+            "target_price": 539.46,
+            "downside_risk_pct": 30.8,
+            "confidence_pct": 77.8
           }
         },
         "matched_analogs": [],
@@ -5133,13 +5143,9 @@
         "recent_headlines": [
           "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
           "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-          "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -5215,6 +5221,7 @@
         ],
         "recent_headlines": [
           "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+          "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
           "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
           "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
           "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -5820,7 +5827,8 @@
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
         "recent_headlines": [
-          "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+          "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
+          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
           "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
         ],
         "news_sources_checked": [
@@ -6110,12 +6118,15 @@
           "Sitapur grain distillery & luxury spirits premiumization"
         ],
         "recent_headlines": [
+          "[Google News India] Radico Khaitan Share Price - Upstox",
+          "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
           "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
           "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
           "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -6185,7 +6196,8 @@
         ],
         "recent_headlines": [
           "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp: ₹50,000 Crore Order Book and the AI Power Link - Smartkarma"
+          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
+          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -6596,47 +6608,47 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.709,
-        "profit_score": 8.01,
+        "event_score": 0.456,
+        "profit_score": 6.51,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 97.5,
-        "surge_level": "EXPLOSIVE",
+        "surge_radar_score": 59.7,
+        "surge_level": "HIGH",
         "rapid_rise_alert": true,
         "surge_reasons": [
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-          "Volume breakout: +5.86% on 1.87x volume accumulation"
+          "Volume breakout: +5.86% on 1.87x volume accumulation",
+          "Cleared 10-day resistance high (₹459.25)",
+          "Momentum above 20-DMA (₹397.33)",
+          "Strong earnings momentum (PAT +135.1% YoY)"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 4.53,
-            "target_price": 490.77,
-            "downside_risk_pct": 15.2,
-            "confidence_pct": 88.1
+            "expected_return_pct": 2.78,
+            "target_price": 482.55,
+            "downside_risk_pct": 29.1,
+            "confidence_pct": 78.9
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 8.34,
-            "target_price": 508.66,
-            "downside_risk_pct": 19.8,
-            "confidence_pct": 85.1
+            "expected_return_pct": 5.75,
+            "target_price": 496.5,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.5
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 11.37,
-            "target_price": 522.88,
-            "downside_risk_pct": 28.0,
-            "confidence_pct": 79.6
+            "expected_return_pct": 10.26,
+            "target_price": 517.67,
+            "downside_risk_pct": 30.3,
+            "confidence_pct": 78.1
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 16.22,
-            "target_price": 545.65,
-            "downside_risk_pct": 28.9,
-            "confidence_pct": 79.0
+            "expected_return_pct": 14.9,
+            "target_price": 539.46,
+            "downside_risk_pct": 30.8,
+            "confidence_pct": 77.8
           }
         },
         "matched_analogs": [],
@@ -6651,13 +6663,9 @@
         "recent_headlines": [
           "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
           "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-          "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -6733,6 +6741,7 @@
         ],
         "recent_headlines": [
           "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+          "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
           "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
           "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
           "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -7555,7 +7564,8 @@
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
         "recent_headlines": [
-          "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+          "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
+          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
           "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
         ],
         "news_sources_checked": [
@@ -7706,12 +7716,15 @@
           "Sitapur grain distillery & luxury spirits premiumization"
         ],
         "recent_headlines": [
+          "[Google News India] Radico Khaitan Share Price - Upstox",
+          "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
           "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
           "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
           "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -7781,7 +7794,8 @@
         ],
         "recent_headlines": [
           "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp: ₹50,000 Crore Order Book and the AI Power Link - Smartkarma"
+          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
+          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -8101,87 +8115,6 @@
     ],
     "3M": [
       {
-        "symbol": "CUPID",
-        "name": "Cupid",
-        "sector": "Personal Care",
-        "cohort": "TOP_25_WINNER",
-        "is_tagged": true,
-        "is_custom_demat": false,
-        "ltp": 469.5,
-        "tagged_baseline_price": 459.0,
-        "since_tagged_change_inr": 10.5,
-        "since_tagged_change_pct": 2.29,
-        "day_change_pct": 5.86,
-        "ret_1m_pct": 36.94,
-        "vol_ratio": 1.87,
-        "event_score": 0.709,
-        "profit_score": 8.01,
-        "pre_fall_risk_score": 1.4,
-        "fall_warning_level": "LOW",
-        "surge_radar_score": 97.5,
-        "surge_level": "EXPLOSIVE",
-        "rapid_rise_alert": true,
-        "surge_reasons": [
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-          "Volume breakout: +5.86% on 1.87x volume accumulation"
-        ],
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 4.53,
-            "target_price": 490.77,
-            "downside_risk_pct": 15.2,
-            "confidence_pct": 88.1
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 8.34,
-            "target_price": 508.66,
-            "downside_risk_pct": 19.8,
-            "confidence_pct": 85.1
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 11.37,
-            "target_price": 522.88,
-            "downside_risk_pct": 28.0,
-            "confidence_pct": 79.6
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 16.22,
-            "target_price": 545.65,
-            "downside_risk_pct": 28.9,
-            "confidence_pct": 79.0
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-        ],
-        "key_historical_events": [
-          "152.1x 10Y multiple (65% CAGR)",
-          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-        ],
-        "recent_headlines": [
-          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
-          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-          "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
-        ],
-        "news_sources_checked": [
-          "Corporate Filings & Reports",
-          "Google News India"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
         "symbol": "MCX",
         "name": "Multi Commodity Exchange",
         "sector": "Financial Services",
@@ -8251,6 +8184,7 @@
         ],
         "recent_headlines": [
           "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+          "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
           "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
           "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
           "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -8258,6 +8192,83 @@
         ],
         "news_sources_checked": [
           "Economic Times Markets",
+          "Google News India"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "is_tagged": true,
+        "is_custom_demat": false,
+        "ltp": 469.5,
+        "tagged_baseline_price": 459.0,
+        "since_tagged_change_inr": 10.5,
+        "since_tagged_change_pct": 2.29,
+        "day_change_pct": 5.86,
+        "ret_1m_pct": 36.94,
+        "vol_ratio": 1.87,
+        "event_score": 0.456,
+        "profit_score": 6.51,
+        "pre_fall_risk_score": 1.4,
+        "fall_warning_level": "LOW",
+        "surge_radar_score": 59.7,
+        "surge_level": "HIGH",
+        "rapid_rise_alert": true,
+        "surge_reasons": [
+          "Volume breakout: +5.86% on 1.87x volume accumulation",
+          "Cleared 10-day resistance high (₹459.25)",
+          "Momentum above 20-DMA (₹397.33)",
+          "Strong earnings momentum (PAT +135.1% YoY)"
+        ],
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.78,
+            "target_price": 482.55,
+            "downside_risk_pct": 29.1,
+            "confidence_pct": 78.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 5.75,
+            "target_price": 496.5,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.5
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.26,
+            "target_price": 517.67,
+            "downside_risk_pct": 30.3,
+            "confidence_pct": 78.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.9,
+            "target_price": 539.46,
+            "downside_risk_pct": 30.8,
+            "confidence_pct": 77.8
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "recent_headlines": [
+          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+        ],
+        "news_sources_checked": [
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -9227,12 +9238,15 @@
           "Sitapur grain distillery & luxury spirits premiumization"
         ],
         "recent_headlines": [
+          "[Google News India] Radico Khaitan Share Price - Upstox",
+          "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
           "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
           "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
           "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -9302,7 +9316,8 @@
         ],
         "recent_headlines": [
           "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp: ₹50,000 Crore Order Book and the AI Power Link - Smartkarma"
+          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
+          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -9460,7 +9475,8 @@
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
         "recent_headlines": [
-          "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+          "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
+          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
           "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
         ],
         "news_sources_checked": [
@@ -9697,6 +9713,7 @@
         ],
         "recent_headlines": [
           "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+          "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
           "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
           "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
           "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -9704,87 +9721,6 @@
         ],
         "news_sources_checked": [
           "Economic Times Markets",
-          "Google News India"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
-        "symbol": "CUPID",
-        "name": "Cupid",
-        "sector": "Personal Care",
-        "cohort": "TOP_25_WINNER",
-        "is_tagged": true,
-        "is_custom_demat": false,
-        "ltp": 469.5,
-        "tagged_baseline_price": 459.0,
-        "since_tagged_change_inr": 10.5,
-        "since_tagged_change_pct": 2.29,
-        "day_change_pct": 5.86,
-        "ret_1m_pct": 36.94,
-        "vol_ratio": 1.87,
-        "event_score": 0.709,
-        "profit_score": 8.01,
-        "pre_fall_risk_score": 1.4,
-        "fall_warning_level": "LOW",
-        "surge_radar_score": 97.5,
-        "surge_level": "EXPLOSIVE",
-        "rapid_rise_alert": true,
-        "surge_reasons": [
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-          "Volume breakout: +5.86% on 1.87x volume accumulation"
-        ],
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 4.53,
-            "target_price": 490.77,
-            "downside_risk_pct": 15.2,
-            "confidence_pct": 88.1
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 8.34,
-            "target_price": 508.66,
-            "downside_risk_pct": 19.8,
-            "confidence_pct": 85.1
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 11.37,
-            "target_price": 522.88,
-            "downside_risk_pct": 28.0,
-            "confidence_pct": 79.6
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 16.22,
-            "target_price": 545.65,
-            "downside_risk_pct": 28.9,
-            "confidence_pct": 79.0
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-        ],
-        "key_historical_events": [
-          "152.1x 10Y multiple (65% CAGR)",
-          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-        ],
-        "recent_headlines": [
-          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
-          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-          "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
-        ],
-        "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -9863,6 +9799,83 @@
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "is_tagged": true,
+        "is_custom_demat": false,
+        "ltp": 469.5,
+        "tagged_baseline_price": 459.0,
+        "since_tagged_change_inr": 10.5,
+        "since_tagged_change_pct": 2.29,
+        "day_change_pct": 5.86,
+        "ret_1m_pct": 36.94,
+        "vol_ratio": 1.87,
+        "event_score": 0.456,
+        "profit_score": 6.51,
+        "pre_fall_risk_score": 1.4,
+        "fall_warning_level": "LOW",
+        "surge_radar_score": 59.7,
+        "surge_level": "HIGH",
+        "rapid_rise_alert": true,
+        "surge_reasons": [
+          "Volume breakout: +5.86% on 1.87x volume accumulation",
+          "Cleared 10-day resistance high (₹459.25)",
+          "Momentum above 20-DMA (₹397.33)",
+          "Strong earnings momentum (PAT +135.1% YoY)"
+        ],
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 2.78,
+            "target_price": 482.55,
+            "downside_risk_pct": 29.1,
+            "confidence_pct": 78.9
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 5.75,
+            "target_price": 496.5,
+            "downside_risk_pct": 29.6,
+            "confidence_pct": 78.5
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 10.26,
+            "target_price": 517.67,
+            "downside_risk_pct": 30.3,
+            "confidence_pct": 78.1
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 14.9,
+            "target_price": 539.46,
+            "downside_risk_pct": 30.8,
+            "confidence_pct": 77.8
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "recent_headlines": [
+          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+        ],
+        "news_sources_checked": [
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10838,12 +10851,15 @@
           "Sitapur grain distillery & luxury spirits premiumization"
         ],
         "recent_headlines": [
+          "[Google News India] Radico Khaitan Share Price - Upstox",
+          "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
           "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
           "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
           "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Corporate Filings & Reports",
+          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10913,7 +10929,8 @@
         ],
         "recent_headlines": [
           "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp: ₹50,000 Crore Order Book and the AI Power Link - Smartkarma"
+          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
+          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -11163,47 +11180,47 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.709,
-      "profit_score": 8.01,
+      "event_score": 0.456,
+      "profit_score": 6.51,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 97.5,
-      "surge_level": "EXPLOSIVE",
+      "surge_radar_score": 59.7,
+      "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Volume breakout: +5.86% on 1.87x volume accumulation"
+        "Volume breakout: +5.86% on 1.87x volume accumulation",
+        "Cleared 10-day resistance high (₹459.25)",
+        "Momentum above 20-DMA (₹397.33)",
+        "Strong earnings momentum (PAT +135.1% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 4.53,
-          "target_price": 490.77,
-          "downside_risk_pct": 15.2,
-          "confidence_pct": 88.1
+          "expected_return_pct": 2.78,
+          "target_price": 482.55,
+          "downside_risk_pct": 29.1,
+          "confidence_pct": 78.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 8.34,
-          "target_price": 508.66,
-          "downside_risk_pct": 19.8,
-          "confidence_pct": 85.1
+          "expected_return_pct": 5.75,
+          "target_price": 496.5,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 78.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.37,
-          "target_price": 522.88,
-          "downside_risk_pct": 28.0,
-          "confidence_pct": 79.6
+          "expected_return_pct": 10.26,
+          "target_price": 517.67,
+          "downside_risk_pct": 30.3,
+          "confidence_pct": 78.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.22,
-          "target_price": 545.65,
-          "downside_risk_pct": 28.9,
-          "confidence_pct": 79.0
+          "expected_return_pct": 14.9,
+          "target_price": 539.46,
+          "downside_risk_pct": 30.8,
+          "confidence_pct": 77.8
         }
       },
       "matched_analogs": [],
@@ -11218,13 +11235,9 @@
       "recent_headlines": [
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-        "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -11376,7 +11389,8 @@
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports] Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences, And More - NDTV Profit",
+        "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
+        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
         "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
       ],
       "news_sources_checked": [
@@ -11455,6 +11469,7 @@
       ],
       "recent_headlines": [
         "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+        "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
         "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
         "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
         "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -12215,6 +12230,7 @@
       ],
       "recent_headlines": [
         "[Google News India] MCX Share Price Today - MCX on NSE/BSE - scanx.trade",
+        "[Google News India] MCX Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
         "[Google News India] Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
         "[Economic Times Markets] These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
         "[Economic Times Markets] Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
@@ -12545,47 +12561,47 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.709,
-      "profit_score": 8.01,
+      "event_score": 0.456,
+      "profit_score": 6.51,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 97.5,
-      "surge_level": "EXPLOSIVE",
+      "surge_radar_score": 59.7,
+      "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Volume breakout: +5.86% on 1.87x volume accumulation"
+        "Volume breakout: +5.86% on 1.87x volume accumulation",
+        "Cleared 10-day resistance high (₹459.25)",
+        "Momentum above 20-DMA (₹397.33)",
+        "Strong earnings momentum (PAT +135.1% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 4.53,
-          "target_price": 490.77,
-          "downside_risk_pct": 15.2,
-          "confidence_pct": 88.1
+          "expected_return_pct": 2.78,
+          "target_price": 482.55,
+          "downside_risk_pct": 29.1,
+          "confidence_pct": 78.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 8.34,
-          "target_price": 508.66,
-          "downside_risk_pct": 19.8,
-          "confidence_pct": 85.1
+          "expected_return_pct": 5.75,
+          "target_price": 496.5,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 78.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.37,
-          "target_price": 522.88,
-          "downside_risk_pct": 28.0,
-          "confidence_pct": 79.6
+          "expected_return_pct": 10.26,
+          "target_price": 517.67,
+          "downside_risk_pct": 30.3,
+          "confidence_pct": 78.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 16.22,
-          "target_price": 545.65,
-          "downside_risk_pct": 28.9,
-          "confidence_pct": 79.0
+          "expected_return_pct": 14.9,
+          "target_price": 539.46,
+          "downside_risk_pct": 30.8,
+          "confidence_pct": 77.8
         }
       },
       "matched_analogs": [],
@@ -12600,13 +12616,9 @@
       "recent_headlines": [
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
-        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
-        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-        "[Corporate Filings & Reports] Rs 159-crore bet turns into Rs 20,000-crore stake in 3 years: How 32-year-old Aditya Halwasiya made a... - Moneycontrol.com"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
