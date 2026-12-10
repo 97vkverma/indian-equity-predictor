@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-10 11:30:53 IST",
+  "generated_at_ist": "2026-12-10 11:40:38 IST",
   "custom_selected_symbols": [
     "CUPID",
     "MCX",
@@ -20,12 +20,12 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 468.25,
+      "ltp": 468.3,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 9.25,
-      "since_tagged_change_pct": 2.02,
-      "day_change_pct": -0.27,
-      "ret_1m_pct": 32.27,
+      "since_tagged_change_inr": 9.3,
+      "since_tagged_change_pct": 2.03,
+      "day_change_pct": -0.26,
+      "ret_1m_pct": 32.29,
       "vol_ratio": 0.53,
       "event_score": 0.709,
       "profit_score": 8.01,
@@ -38,34 +38,34 @@
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Blended 1W upside +4.53% (Target ₹489.46)"
+        "Blended 1W upside +4.53% (Target ₹489.51)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 4.53,
-          "target_price": 489.46,
+          "target_price": 489.51,
           "downside_risk_pct": 15.2,
           "confidence_pct": 88.1
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 8.34,
-          "target_price": 507.3,
+          "target_price": 507.36,
           "downside_risk_pct": 19.8,
           "confidence_pct": 85.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 11.37,
-          "target_price": 521.49,
+          "target_price": 521.55,
           "downside_risk_pct": 28.0,
           "confidence_pct": 79.6
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 16.22,
-          "target_price": 544.2,
+          "target_price": 544.26,
           "downside_risk_pct": 28.9,
           "confidence_pct": 79.0
         }
@@ -95,5 +95,84 @@
       "fall_reasons": []
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 4671.9,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -0.98,
+      "ret_1m_pct": 5.22,
+      "vol_ratio": 0.54,
+      "event_score": 0.065,
+      "profit_score": 2.07,
+      "pre_fall_risk_score": 25.9,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 2.8,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -0.17,
+          "target_price": 4663.96,
+          "downside_risk_pct": 65.3,
+          "confidence_pct": 64.9
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.68,
+          "target_price": 4703.67,
+          "downside_risk_pct": 61.3,
+          "confidence_pct": 65.7
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 4.41,
+          "target_price": 4877.93,
+          "downside_risk_pct": 54.9,
+          "confidence_pct": 70.0
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 7.34,
+          "target_price": 5014.82,
+          "downside_risk_pct": 53.8,
+          "confidence_pct": 70.8
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+      ],
+      "key_historical_events": [
+        "37.1x 10Y multiple (44% CAGR)",
+        "Sitapur grain distillery & luxury spirits premiumization"
+      ],
+      "recent_headlines": [
+        "[Google News India] Radico Khaitan Share Price - Upstox",
+        "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
+        "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
+        "[Corporate Filings & Reports] Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit",
+        "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18",
+        "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "Operational/margin headwind (Corporate Filings & Reports): \"Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit\""
+      ]
+    }
+  ]
 }
