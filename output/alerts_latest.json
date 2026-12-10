@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-10 14:50:43 IST",
+  "generated_at_ist": "2026-12-10 15:00:48 IST",
   "custom_selected_symbols": [
     "CUPID",
     "MCX",
@@ -14,60 +14,144 @@
   "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [
     {
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power",
+      "sector": "Power",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 189.44,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 2.01,
+      "ret_1m_pct": -8.92,
+      "vol_ratio": 2.61,
+      "event_score": 0.513,
+      "profit_score": 4.23,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 66.5,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Brokerage / credit rating upgrade (Corporate Filings & Reports): \"Adani Power shares: Macquarie upgrades stock to 'Outperform' after correction; raises target price - Business Today\"",
+        "Volume breakout: +2.01% on 2.61x volume accumulation",
+        "Strong earnings momentum (PAT +141.5% YoY)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.49,
+          "target_price": 194.16,
+          "downside_risk_pct": 33.5,
+          "confidence_pct": 77.3
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.75,
+          "target_price": 198.44,
+          "downside_risk_pct": 35.5,
+          "confidence_pct": 76.0
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.24,
+          "target_price": 201.26,
+          "downside_risk_pct": 40.7,
+          "confidence_pct": 72.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 10.19,
+          "target_price": 208.74,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 73.4
+        }
+      },
+      "matched_analogs": [
+        "[2024] Lok Sabha Election Verdict Volatility",
+        "[2024] FII Outflows, MFI Stress & Adani US DoJ Volatility"
+      ],
+      "key_2026_events": [
+        "FY26 rev ₹57,865 Cr, PAT ₹12,971 Cr; Q2 FY27 continuing EBITDA ₹6,320.97 Cr (+18.5% YoY), PAT ₹7,019.32 Cr (+141.5% YoY)",
+        "Upgraded to AA credit rating in 2026; ₹2,422.25 Cr prior-period PPA recognition & finance cost down 9.7% YoY"
+      ],
+      "key_historical_events": [
+        "41.4x 10Y multiple (45% CAGR)",
+        "1:5 split (Sep 2025), NCLT power acquisitions & tariff recoveries"
+      ],
+      "recent_headlines": [
+        "[Google News India] Adani Power Share Price Recovers After 5.5% Fall as GQG-Linked Funds Sell Stake Worth ₹10,153 Crore - Kotak Neo",
+        "[Google News India] Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4% - Business Standard",
+        "[Google News India] Adani Power share price falls 5.5% after block deals; should you buy, sell or hold? Stock up 32% in 1 year - Livemint",
+        "[Google News India] Adani Power Block Deal Sees 73.4 Crore Shares Worth ₹13,650 Crore Change Hands as Global Fund Likely Exits - Kotak Neo",
+        "[Google News India] Adani Power Block Deal and Shareholding Structure - Kalkine India",
+        "[Google News India] Adani Power plunges 9% amid block deals; clocks ₹17,600 crore turnover - Business Standard"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
       "symbol": "CUPID",
       "name": "Cupid",
       "sector": "Personal Care",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 469.85,
+      "ltp": 469.7,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 10.85,
-      "since_tagged_change_pct": 2.36,
-      "day_change_pct": 0.07,
-      "ret_1m_pct": 32.73,
-      "vol_ratio": 0.73,
-      "event_score": 0.633,
-      "profit_score": 7.55,
+      "since_tagged_change_inr": 10.7,
+      "since_tagged_change_pct": 2.33,
+      "day_change_pct": 0.04,
+      "ret_1m_pct": 32.68,
+      "vol_ratio": 0.74,
+      "event_score": 0.671,
+      "profit_score": 7.78,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 60.2,
+      "surge_radar_score": 65.9,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Momentum above 20-DMA (₹403.13)",
-        "Blended 1W upside +4.01% (Target ₹488.69)",
-        "Strong earnings momentum (PAT +135.1% YoY)"
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+        "Momentum above 20-DMA (₹403.12)",
+        "Blended 1W upside +4.27% (Target ₹489.76)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 4.01,
-          "target_price": 488.69,
-          "downside_risk_pct": 19.4,
-          "confidence_pct": 85.4
+          "expected_return_pct": 4.27,
+          "target_price": 489.76,
+          "downside_risk_pct": 17.3,
+          "confidence_pct": 86.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 7.57,
-          "target_price": 505.42,
-          "downside_risk_pct": 22.7,
-          "confidence_pct": 83.1
+          "expected_return_pct": 7.95,
+          "target_price": 507.04,
+          "downside_risk_pct": 21.3,
+          "confidence_pct": 84.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 11.04,
-          "target_price": 521.72,
-          "downside_risk_pct": 28.7,
-          "confidence_pct": 79.1
+          "expected_return_pct": 11.2,
+          "target_price": 522.31,
+          "downside_risk_pct": 28.4,
+          "confidence_pct": 79.4
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 15.82,
-          "target_price": 544.18,
-          "downside_risk_pct": 29.5,
-          "confidence_pct": 78.6
+          "expected_return_pct": 16.02,
+          "target_price": 544.95,
+          "downside_risk_pct": 29.2,
+          "confidence_pct": 78.8
         }
       },
       "matched_analogs": [],
@@ -80,12 +164,12 @@
         "Palava FMCG/diagnostics expansion (+770M condom capacity)"
       ],
       "recent_headlines": [
-        "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+        "[Google News India] Cupid to join F&O segment after multibagger stock rallies 500% in one year: What this means for investors? - The Economic Times",
         "[Google News India] NSE to launch F&O contracts for Cupid, Groww, Lenskart and four more stocks - FlipItMoney",
-        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline",
-        "[Corporate Filings & Reports] Cupid Breweries Acquires United Spirits' Odisha Unit for ₹22.50 Crore - scanx.trade"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -95,5 +179,84 @@
       "fall_reasons": []
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "sector": "Distilleries",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 4655.5,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.67,
+      "ret_1m_pct": 4.85,
+      "vol_ratio": 0.89,
+      "event_score": 0.065,
+      "profit_score": 2.32,
+      "pre_fall_risk_score": 25.4,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 3.0,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.02,
+          "target_price": 4656.43,
+          "downside_risk_pct": 63.8,
+          "confidence_pct": 64.1
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.99,
+          "target_price": 4701.59,
+          "downside_risk_pct": 60.2,
+          "confidence_pct": 66.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 4.8,
+          "target_price": 4878.96,
+          "downside_risk_pct": 54.1,
+          "confidence_pct": 70.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 7.72,
+          "target_price": 5014.9,
+          "downside_risk_pct": 53.2,
+          "confidence_pct": 71.1
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
+        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
+      ],
+      "key_historical_events": [
+        "37.1x 10Y multiple (44% CAGR)",
+        "Sitapur grain distillery & luxury spirits premiumization"
+      ],
+      "recent_headlines": [
+        "[Google News India] Radico Khaitan Share Price - Upstox",
+        "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
+        "[Corporate Filings & Reports] Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit",
+        "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
+        "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times",
+        "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "Operational/margin headwind (Corporate Filings & Reports): \"Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit\""
+      ]
+    }
+  ]
 }
