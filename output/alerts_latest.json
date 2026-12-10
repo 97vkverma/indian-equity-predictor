@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-10 14:20:44 IST",
+  "generated_at_ist": "2026-12-10 14:30:58 IST",
   "custom_selected_symbols": [
     "CUPID",
     "MCX",
@@ -20,51 +20,52 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 469.2,
+      "ltp": 471.4,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 10.2,
-      "since_tagged_change_pct": 2.22,
-      "day_change_pct": -0.06,
-      "ret_1m_pct": 32.54,
-      "vol_ratio": 0.67,
+      "since_tagged_change_inr": 12.4,
+      "since_tagged_change_pct": 2.7,
+      "day_change_pct": 0.4,
+      "ret_1m_pct": 33.16,
+      "vol_ratio": 0.7,
       "event_score": 0.633,
       "profit_score": 7.55,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 52.2,
-      "surge_level": "HIGH",
+      "surge_radar_score": 70.2,
+      "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
-        "Blended 1W upside +4.01% (Target ₹488.01)",
-        "Strong earnings momentum (PAT +135.1% YoY)"
+        "Cleared 10-day resistance high (₹469.95)",
+        "Momentum above 20-DMA (₹403.20)",
+        "Blended 1W upside +4.01% (Target ₹490.30)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 4.01,
-          "target_price": 488.01,
+          "target_price": 490.3,
           "downside_risk_pct": 19.4,
           "confidence_pct": 85.4
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 7.57,
-          "target_price": 504.72,
+          "target_price": 507.08,
           "downside_risk_pct": 22.7,
           "confidence_pct": 83.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 11.04,
-          "target_price": 521.0,
+          "target_price": 523.44,
           "downside_risk_pct": 28.7,
           "confidence_pct": 79.1
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 15.82,
-          "target_price": 543.43,
+          "target_price": 545.98,
           "downside_risk_pct": 29.5,
           "confidence_pct": 78.6
         }
@@ -83,8 +84,8 @@
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] Cupid to join F&O segment after multibagger stock rallies 500% in one year: What this means for investors? - The Economic Times",
-        "[Google News India] NSE to launch F&O contracts for Cupid, Groww, Lenskart and four more stocks - FlipItMoney",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE to launch F&O contracts for Cupid, Groww, Lenskart and four more stocks - FlipItMoney"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -94,84 +95,5 @@
       "fall_reasons": []
     }
   ],
-  "alerts": [
-    {
-      "symbol": "RADICO",
-      "name": "Radico Khaitan",
-      "sector": "Distilleries",
-      "cohort": "TOP_25_WINNER",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "ltp": 4658.5,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 0.74,
-      "ret_1m_pct": 4.91,
-      "vol_ratio": 0.81,
-      "event_score": 0.065,
-      "profit_score": 2.33,
-      "pre_fall_risk_score": 25.4,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 3.0,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 0.03,
-          "target_price": 4659.9,
-          "downside_risk_pct": 63.7,
-          "confidence_pct": 64.2
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 1.01,
-          "target_price": 4705.55,
-          "downside_risk_pct": 60.1,
-          "confidence_pct": 66.6
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 4.82,
-          "target_price": 4883.04,
-          "downside_risk_pct": 54.0,
-          "confidence_pct": 70.6
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 7.75,
-          "target_price": 5019.53,
-          "downside_risk_pct": 53.2,
-          "confidence_pct": 71.2
-        }
-      },
-      "matched_analogs": [],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹1,746 Cr (+7% YoY), EBITDA margin 20.4% (+462 bps YoY), EPS ₹17.25",
-        "Raised FY27 Prestige & Above volume guidance to 30% (Q2 P&A +36% YoY, vodka +49% YoY)"
-      ],
-      "key_historical_events": [
-        "37.1x 10Y multiple (44% CAGR)",
-        "Sitapur grain distillery & luxury spirits premiumization"
-      ],
-      "recent_headlines": [
-        "[Google News India] Radico Khaitan Share Price - Upstox",
-        "[Google News India] Radico Khaitan, United Spirits among other liquor shares to remain in focus as Delhi govt approves new... - Moneycontrol.com",
-        "[Corporate Filings & Reports] Radico Khaitan Q2FY27 Results: Net profit rises to ₹232.4 crore, OPM at 20.47% - scanx.trade",
-        "[Corporate Filings & Reports] Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit",
-        "[Corporate Filings & Reports] Radico Khaitan sees strong festive demand for premium liquor, Magic Moments sales near record - CNBC TV18",
-        "[Corporate Filings & Reports] Radico Khaitan Reports 35% Premium Liquor Volume Growth in H1 FY27; Magic Moments Sales Near Record - Aabkari Times"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Google News India"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "Operational/margin headwind (Corporate Filings & Reports): \"Radico Khaitan Vs United Spirits Vs Allied Blenders: Jefferies Sees Q3 Margin Pressure; Here's Company-Wise Outlook - NDTV Profit\""
-      ]
-    }
-  ]
+  "alerts": []
 }
