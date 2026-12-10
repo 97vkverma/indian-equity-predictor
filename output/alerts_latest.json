@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-10 13:30:51 IST",
+  "generated_at_ist": "2026-12-10 13:40:40 IST",
   "custom_selected_symbols": [
     "CUPID",
     "MCX",
@@ -20,13 +20,13 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 467.05,
+      "ltp": 467.7,
       "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 8.05,
-      "since_tagged_change_pct": 1.75,
-      "day_change_pct": -0.52,
-      "ret_1m_pct": 31.94,
-      "vol_ratio": 0.61,
+      "since_tagged_change_inr": 8.7,
+      "since_tagged_change_pct": 1.9,
+      "day_change_pct": -0.38,
+      "ret_1m_pct": 32.12,
+      "vol_ratio": 0.62,
       "event_score": 0.671,
       "profit_score": 7.78,
       "pre_fall_risk_score": 1.4,
@@ -37,35 +37,35 @@
       "surge_reasons": [
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
         "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
-        "Blended 1W upside +4.27% (Target ₹486.99)",
+        "Blended 1W upside +4.27% (Target ₹487.67)",
         "Strong earnings momentum (PAT +135.1% YoY)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 4.27,
-          "target_price": 486.99,
+          "target_price": 487.67,
           "downside_risk_pct": 17.3,
           "confidence_pct": 86.8
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 7.95,
-          "target_price": 504.18,
+          "target_price": 504.88,
           "downside_risk_pct": 21.3,
           "confidence_pct": 84.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 11.2,
-          "target_price": 519.36,
+          "target_price": 520.08,
           "downside_risk_pct": 28.4,
           "confidence_pct": 79.4
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 16.02,
-          "target_price": 541.87,
+          "target_price": 542.63,
           "downside_risk_pct": 29.2,
           "confidence_pct": 78.8
         }
