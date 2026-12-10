@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-10 08:20:36 IST",
+  "generated_at_ist": "2026-12-10 08:30:49 IST",
   "horizons_supported": [
     "1W",
     "1M",
@@ -193,47 +193,47 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.456,
-      "profit_score": 6.51,
+      "event_score": 0.709,
+      "profit_score": 8.01,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 59.7,
-      "surge_level": "HIGH",
+      "surge_radar_score": 97.5,
+      "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +5.86% on 1.87x volume accumulation",
-        "Cleared 10-day resistance high (₹459.25)",
-        "Momentum above 20-DMA (₹397.33)",
-        "Strong earnings momentum (PAT +135.1% YoY)"
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+        "Volume breakout: +5.86% on 1.87x volume accumulation"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.78,
-          "target_price": 482.55,
-          "downside_risk_pct": 29.1,
-          "confidence_pct": 78.9
+          "expected_return_pct": 4.53,
+          "target_price": 490.77,
+          "downside_risk_pct": 15.2,
+          "confidence_pct": 88.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.75,
-          "target_price": 496.5,
-          "downside_risk_pct": 29.6,
-          "confidence_pct": 78.5
+          "expected_return_pct": 8.34,
+          "target_price": 508.66,
+          "downside_risk_pct": 19.8,
+          "confidence_pct": 85.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 10.26,
-          "target_price": 517.67,
-          "downside_risk_pct": 30.3,
-          "confidence_pct": 78.1
+          "expected_return_pct": 11.37,
+          "target_price": 522.88,
+          "downside_risk_pct": 28.0,
+          "confidence_pct": 79.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.9,
-          "target_price": 539.46,
-          "downside_risk_pct": 30.8,
-          "confidence_pct": 77.8
+          "expected_return_pct": 16.22,
+          "target_price": 545.65,
+          "downside_risk_pct": 28.9,
+          "confidence_pct": 79.0
         }
       },
       "matched_analogs": [],
@@ -248,9 +248,13 @@
       "recent_headlines": [
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -468,7 +472,8 @@
         "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
         "[Corporate Filings & Reports] Lloyds Metals Q2FY27 net profit up 84% YoY to ₹1,045 crore - scanx.trade",
         "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
-        "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade"
+        "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+        "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -686,11 +691,9 @@
         "Waluj TPU extrusion line & high-margin specialty films"
       ],
       "recent_headlines": [
-        "[Google News India] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India",
-        "[Corporate Filings & Reports] Garware Hi Tech Films Ltd is Rated Hold by MarketsMOJO - MarketsMojo"
+        "[Google News India] Garware Hi-Tech Films (NSE:GRWRHITECH) Files Report Under SEBI PIT Regulations - Kalkine India"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -1360,12 +1363,11 @@
         "36.6x 10Y multiple (43% CAGR)",
         "Debt-free turnaround on Mansion House Brandy"
       ],
-      "recent_headlines": [
-        "[Google News India] Tilaknagar Industries (NSE:TI) Allots 1,40,000 Shares Under ESOP Schemes - Kalkine India",
-        "[Google News India] Tilaknagar Industries Share Price: price action and value - Univest"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1503,11 +1505,11 @@
         "34.2x 10Y multiple",
         "Net-cash balance sheet & global OEM generator expansion"
       ],
-      "recent_headlines": [
-        "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1959,12 +1961,9 @@
         "Pipeline order book & Sintex expansion"
       ],
       "recent_headlines": [
-        "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-        "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
-        "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
+        "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ..."
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Yahoo Finance"
       ],
       "major_fall_alert": false,
@@ -2195,11 +2194,11 @@
         "26% 10Y CAGR",
         "Crossed ₹2L Cr AUM in FY26 & diversified loan book"
       ],
-      "recent_headlines": [
-        "[Google News India] Cholamandalam Finance (NSE:CHOLAFIN) NCD Allotment Dec 2026 - Kalkine India"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -2269,11 +2268,9 @@
       ],
       "recent_headlines": [
         "[Yahoo Finance] What Concor Doubters Saw Before The Drop",
-        "[Google News India] Jindal Stainless NSE:JSL Wins CII Diamond Award 2026 - Kalkine India",
-        "[Corporate Filings & Reports] Jindal Stainless secures Diamond recognition at CII Industry-Academia Awards 2026 - scanx.trade"
+        "[Google News India] Jindal Stainless NSE:JSL Wins CII Diamond Award 2026 - Kalkine India"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India",
         "Yahoo Finance"
       ],
@@ -2574,12 +2571,11 @@
         "Jan 2024 Sony $10Bn merger termination (-33% crash)",
         "2019 promoter pledge crisis & governance overhang"
       ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Zee Entertainment turns profitable in Q1FY27; secures FIFA rights till 2034 - scanx.trade",
-        "[Corporate Filings & Reports] Zee Entertainment Q2FY27 Results: Net profit down 38% YoY to ₹478 million - scanx.trade"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -3160,13 +3156,11 @@
       "key_historical_events": [
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -3243,11 +3237,10 @@
         "[Yahoo Finance] Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
         "[Yahoo Finance] Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
         "[Yahoo Finance] Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-        "[Google News India] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+        "[Corporate Filings & Reports] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
-        "Google News India",
         "Yahoo Finance"
       ],
       "major_fall_alert": false,
@@ -3459,11 +3452,10 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] SRIT India Ltd. Share Price Today - SRIT India Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "[Google News India] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
+        "[Corporate Filings & Reports] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
       ],
       "news_sources_checked": [
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -3485,44 +3477,42 @@
       "day_change_pct": 0.0,
       "ret_1m_pct": 1.5,
       "vol_ratio": 1.0,
-      "event_score": 0.211,
-      "profit_score": 1.68,
+      "event_score": -0.063,
+      "profit_score": 0.53,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 43.0,
-      "surge_level": "MODERATE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
-      ],
+      "surge_radar_score": 2.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.01,
-          "target_price": 102.01,
-          "downside_risk_pct": 37.4,
-          "confidence_pct": 68.7
+          "expected_return_pct": 0.13,
+          "target_price": 100.13,
+          "downside_risk_pct": 52.5,
+          "confidence_pct": 58.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.23,
-          "target_price": 103.23,
-          "downside_risk_pct": 41.3,
-          "confidence_pct": 66.2
+          "expected_return_pct": 0.43,
+          "target_price": 100.43,
+          "downside_risk_pct": 51.9,
+          "confidence_pct": 59.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.33,
-          "target_price": 102.33,
-          "downside_risk_pct": 48.7,
-          "confidence_pct": 61.2
+          "expected_return_pct": 1.13,
+          "target_price": 101.13,
+          "downside_risk_pct": 51.2,
+          "confidence_pct": 59.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 3.38,
-          "target_price": 103.38,
-          "downside_risk_pct": 48.8,
-          "confidence_pct": 61.1
+          "expected_return_pct": 1.96,
+          "target_price": 101.96,
+          "downside_risk_pct": 50.8,
+          "confidence_pct": 59.8
         }
       },
       "matched_analogs": [],
@@ -3531,9 +3521,90 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
         "[Corporate Filings & Reports] Why Are Kashmiris Paying More for Wazwan on Swiggy and Zomato? - Kashmir Observer",
         "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    }
+  ],
+  "top_20_profitable": [
+    {
+      "symbol": "CUPID",
+      "name": "Cupid",
+      "sector": "Personal Care",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 469.5,
+      "tagged_baseline_price": 459.0,
+      "since_tagged_change_inr": 10.5,
+      "since_tagged_change_pct": 2.29,
+      "day_change_pct": 5.86,
+      "ret_1m_pct": 36.94,
+      "vol_ratio": 1.87,
+      "event_score": 0.709,
+      "profit_score": 8.01,
+      "pre_fall_risk_score": 1.4,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 97.5,
+      "surge_level": "EXPLOSIVE",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+        "Volume breakout: +5.86% on 1.87x volume accumulation"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 4.53,
+          "target_price": 490.77,
+          "downside_risk_pct": 15.2,
+          "confidence_pct": 88.1
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 8.34,
+          "target_price": 508.66,
+          "downside_risk_pct": 19.8,
+          "confidence_pct": 85.1
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 11.37,
+          "target_price": 522.88,
+          "downside_risk_pct": 28.0,
+          "confidence_pct": 79.6
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 16.22,
+          "target_price": 545.65,
+          "downside_risk_pct": 28.9,
+          "confidence_pct": 79.0
+        }
+      },
+      "matched_analogs": [],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+        "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+      ],
+      "key_historical_events": [
+        "152.1x 10Y multiple (65% CAGR)",
+        "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+      ],
+      "recent_headlines": [
+        "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+        "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3541,9 +3612,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": []
-    }
-  ],
-  "top_20_profitable": [
+    },
     {
       "symbol": "MCX",
       "name": "Multi Commodity Exchange",
@@ -3622,83 +3691,6 @@
       ],
       "news_sources_checked": [
         "Economic Times Markets",
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
-      "symbol": "CUPID",
-      "name": "Cupid",
-      "sector": "Personal Care",
-      "cohort": "TOP_25_WINNER",
-      "is_tagged": true,
-      "is_custom_demat": false,
-      "ltp": 469.5,
-      "tagged_baseline_price": 459.0,
-      "since_tagged_change_inr": 10.5,
-      "since_tagged_change_pct": 2.29,
-      "day_change_pct": 5.86,
-      "ret_1m_pct": 36.94,
-      "vol_ratio": 1.87,
-      "event_score": 0.456,
-      "profit_score": 6.51,
-      "pre_fall_risk_score": 1.4,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 59.7,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Volume breakout: +5.86% on 1.87x volume accumulation",
-        "Cleared 10-day resistance high (₹459.25)",
-        "Momentum above 20-DMA (₹397.33)",
-        "Strong earnings momentum (PAT +135.1% YoY)"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 2.78,
-          "target_price": 482.55,
-          "downside_risk_pct": 29.1,
-          "confidence_pct": 78.9
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 5.75,
-          "target_price": 496.5,
-          "downside_risk_pct": 29.6,
-          "confidence_pct": 78.5
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 10.26,
-          "target_price": 517.67,
-          "downside_risk_pct": 30.3,
-          "confidence_pct": 78.1
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 14.9,
-          "target_price": 539.46,
-          "downside_risk_pct": 30.8,
-          "confidence_pct": 77.8
-        }
-      },
-      "matched_analogs": [],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-        "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-      ],
-      "key_historical_events": [
-        "152.1x 10Y multiple (65% CAGR)",
-        "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-      ],
-      "recent_headlines": [
-        "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
-        "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
-      ],
-      "news_sources_checked": [
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -3982,11 +3974,11 @@
         "34.2x 10Y multiple",
         "Net-cash balance sheet & global OEM generator expansion"
       ],
-      "recent_headlines": [
-        "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -4370,7 +4362,8 @@
         "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
         "[Corporate Filings & Reports] Lloyds Metals Q2FY27 net profit up 84% YoY to ₹1,045 crore - scanx.trade",
         "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
-        "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade"
+        "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+        "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -4440,12 +4433,11 @@
         "36.6x 10Y multiple (43% CAGR)",
         "Debt-free turnaround on Mansion House Brandy"
       ],
-      "recent_headlines": [
-        "[Google News India] Tilaknagar Industries (NSE:TI) Allots 1,40,000 Shares Under ESOP Schemes - Kalkine India",
-        "[Google News India] Tilaknagar Industries Share Price: price action and value - Univest"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -4745,12 +4737,9 @@
         "Pipeline order book & Sintex expansion"
       ],
       "recent_headlines": [
-        "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-        "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
-        "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
+        "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ..."
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Yahoo Finance"
       ],
       "major_fall_alert": false,
@@ -4828,11 +4817,10 @@
         "[Yahoo Finance] Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
         "[Yahoo Finance] Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
         "[Yahoo Finance] Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-        "[Google News India] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+        "[Corporate Filings & Reports] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
-        "Google News India",
         "Yahoo Finance"
       ],
       "major_fall_alert": false,
@@ -4904,13 +4892,11 @@
       "key_historical_events": [
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -5088,47 +5074,47 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.456,
-        "profit_score": 6.51,
+        "event_score": 0.709,
+        "profit_score": 8.01,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 59.7,
-        "surge_level": "HIGH",
+        "surge_radar_score": 97.5,
+        "surge_level": "EXPLOSIVE",
         "rapid_rise_alert": true,
         "surge_reasons": [
-          "Volume breakout: +5.86% on 1.87x volume accumulation",
-          "Cleared 10-day resistance high (₹459.25)",
-          "Momentum above 20-DMA (₹397.33)",
-          "Strong earnings momentum (PAT +135.1% YoY)"
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+          "Volume breakout: +5.86% on 1.87x volume accumulation"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.78,
-            "target_price": 482.55,
-            "downside_risk_pct": 29.1,
-            "confidence_pct": 78.9
+            "expected_return_pct": 4.53,
+            "target_price": 490.77,
+            "downside_risk_pct": 15.2,
+            "confidence_pct": 88.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 5.75,
-            "target_price": 496.5,
-            "downside_risk_pct": 29.6,
-            "confidence_pct": 78.5
+            "expected_return_pct": 8.34,
+            "target_price": 508.66,
+            "downside_risk_pct": 19.8,
+            "confidence_pct": 85.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 10.26,
-            "target_price": 517.67,
-            "downside_risk_pct": 30.3,
-            "confidence_pct": 78.1
+            "expected_return_pct": 11.37,
+            "target_price": 522.88,
+            "downside_risk_pct": 28.0,
+            "confidence_pct": 79.6
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.9,
-            "target_price": 539.46,
-            "downside_risk_pct": 30.8,
-            "confidence_pct": 77.8
+            "expected_return_pct": 16.22,
+            "target_price": 545.65,
+            "downside_risk_pct": 28.9,
+            "confidence_pct": 79.0
           }
         },
         "matched_analogs": [],
@@ -5143,9 +5129,13 @@
         "recent_headlines": [
           "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
           "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+          "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
         ],
         "news_sources_checked": [
+          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -5451,11 +5441,11 @@
           "34.2x 10Y multiple",
           "Net-cash balance sheet & global OEM generator expansion"
         ],
-        "recent_headlines": [
-          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -5826,13 +5816,11 @@
         "key_historical_events": [
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
-        "recent_headlines": [
-          "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
-          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
-          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -5974,12 +5962,11 @@
           "36.6x 10Y multiple (43% CAGR)",
           "Debt-free turnaround on Mansion House Brandy"
         ],
-        "recent_headlines": [
-          "[Google News India] Tilaknagar Industries (NSE:TI) Allots 1,40,000 Shares Under ESOP Schemes - Kalkine India",
-          "[Google News India] Tilaknagar Industries Share Price: price action and value - Univest"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -6195,12 +6182,9 @@
           "Pipeline order book & Sintex expansion"
         ],
         "recent_headlines": [
-          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
-          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
+          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ..."
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -6428,11 +6412,10 @@
           "[Yahoo Finance] Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "[Yahoo Finance] Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
           "[Yahoo Finance] Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-          "[Google News India] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+          "[Corporate Filings & Reports] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
-          "Google News India",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -6504,11 +6487,11 @@
           "26% 10Y CAGR",
           "Crossed ₹2L Cr AUM in FY26 & diversified loan book"
         ],
-        "recent_headlines": [
-          "[Google News India] Cholamandalam Finance (NSE:CHOLAFIN) NCD Allotment Dec 2026 - Kalkine India"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -6583,7 +6566,8 @@
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
           "[Corporate Filings & Reports] Lloyds Metals Q2FY27 net profit up 84% YoY to ₹1,045 crore - scanx.trade",
           "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
-          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade"
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -6608,47 +6592,47 @@
         "day_change_pct": 5.86,
         "ret_1m_pct": 36.94,
         "vol_ratio": 1.87,
-        "event_score": 0.456,
-        "profit_score": 6.51,
+        "event_score": 0.709,
+        "profit_score": 8.01,
         "pre_fall_risk_score": 1.4,
         "fall_warning_level": "LOW",
-        "surge_radar_score": 59.7,
-        "surge_level": "HIGH",
+        "surge_radar_score": 97.5,
+        "surge_level": "EXPLOSIVE",
         "rapid_rise_alert": true,
         "surge_reasons": [
-          "Volume breakout: +5.86% on 1.87x volume accumulation",
-          "Cleared 10-day resistance high (₹459.25)",
-          "Momentum above 20-DMA (₹397.33)",
-          "Strong earnings momentum (PAT +135.1% YoY)"
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+          "Volume breakout: +5.86% on 1.87x volume accumulation"
         ],
         "forecasts": {
           "1W": {
             "trading_days": 5,
-            "expected_return_pct": 2.78,
-            "target_price": 482.55,
-            "downside_risk_pct": 29.1,
-            "confidence_pct": 78.9
+            "expected_return_pct": 4.53,
+            "target_price": 490.77,
+            "downside_risk_pct": 15.2,
+            "confidence_pct": 88.1
           },
           "1M": {
             "trading_days": 21,
-            "expected_return_pct": 5.75,
-            "target_price": 496.5,
-            "downside_risk_pct": 29.6,
-            "confidence_pct": 78.5
+            "expected_return_pct": 8.34,
+            "target_price": 508.66,
+            "downside_risk_pct": 19.8,
+            "confidence_pct": 85.1
           },
           "3M": {
             "trading_days": 63,
-            "expected_return_pct": 10.26,
-            "target_price": 517.67,
-            "downside_risk_pct": 30.3,
-            "confidence_pct": 78.1
+            "expected_return_pct": 11.37,
+            "target_price": 522.88,
+            "downside_risk_pct": 28.0,
+            "confidence_pct": 79.6
           },
           "6M": {
             "trading_days": 126,
-            "expected_return_pct": 14.9,
-            "target_price": 539.46,
-            "downside_risk_pct": 30.8,
-            "confidence_pct": 77.8
+            "expected_return_pct": 16.22,
+            "target_price": 545.65,
+            "downside_risk_pct": 28.9,
+            "confidence_pct": 79.0
           }
         },
         "matched_analogs": [],
@@ -6663,9 +6647,13 @@
         "recent_headlines": [
           "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
           "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+          "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
         ],
         "news_sources_checked": [
+          "Corporate Filings & Reports",
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -7041,11 +7029,11 @@
           "34.2x 10Y multiple",
           "Net-cash balance sheet & global OEM generator expansion"
         ],
-        "recent_headlines": [
-          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -7411,12 +7399,11 @@
           "36.6x 10Y multiple (43% CAGR)",
           "Debt-free turnaround on Mansion House Brandy"
         ],
-        "recent_headlines": [
-          "[Google News India] Tilaknagar Industries (NSE:TI) Allots 1,40,000 Shares Under ESOP Schemes - Kalkine India",
-          "[Google News India] Tilaknagar Industries Share Price: price action and value - Univest"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -7563,13 +7550,11 @@
         "key_historical_events": [
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
-        "recent_headlines": [
-          "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
-          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
-          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -7793,12 +7778,9 @@
           "Pipeline order book & Sintex expansion"
         ],
         "recent_headlines": [
-          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
-          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
+          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ..."
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -7876,11 +7858,10 @@
           "[Yahoo Finance] Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "[Yahoo Finance] Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
           "[Yahoo Finance] Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-          "[Google News India] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+          "[Corporate Filings & Reports] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
-          "Google News India",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -7956,7 +7937,8 @@
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
           "[Corporate Filings & Reports] Lloyds Metals Q2FY27 net profit up 84% YoY to ₹1,045 crore - scanx.trade",
           "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
-          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade"
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -8103,17 +8085,98 @@
           "26% 10Y CAGR",
           "Crossed ₹2L Cr AUM in FY26 & diversified loan book"
         ],
-        "recent_headlines": [
-          "[Google News India] Cholamandalam Finance (NSE:CHOLAFIN) NCD Allotment Dec 2026 - Kalkine India"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
       }
     ],
     "3M": [
+      {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "is_tagged": true,
+        "is_custom_demat": false,
+        "ltp": 469.5,
+        "tagged_baseline_price": 459.0,
+        "since_tagged_change_inr": 10.5,
+        "since_tagged_change_pct": 2.29,
+        "day_change_pct": 5.86,
+        "ret_1m_pct": 36.94,
+        "vol_ratio": 1.87,
+        "event_score": 0.709,
+        "profit_score": 8.01,
+        "pre_fall_risk_score": 1.4,
+        "fall_warning_level": "LOW",
+        "surge_radar_score": 97.5,
+        "surge_level": "EXPLOSIVE",
+        "rapid_rise_alert": true,
+        "surge_reasons": [
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+          "Volume breakout: +5.86% on 1.87x volume accumulation"
+        ],
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 4.53,
+            "target_price": 490.77,
+            "downside_risk_pct": 15.2,
+            "confidence_pct": 88.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 8.34,
+            "target_price": 508.66,
+            "downside_risk_pct": 19.8,
+            "confidence_pct": 85.1
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 11.37,
+            "target_price": 522.88,
+            "downside_risk_pct": 28.0,
+            "confidence_pct": 79.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.22,
+            "target_price": 545.65,
+            "downside_risk_pct": 28.9,
+            "confidence_pct": 79.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "recent_headlines": [
+          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+          "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
+        ],
+        "news_sources_checked": [
+          "Corporate Filings & Reports",
+          "Google News India"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
       {
         "symbol": "MCX",
         "name": "Multi Commodity Exchange",
@@ -8192,83 +8255,6 @@
         ],
         "news_sources_checked": [
           "Economic Times Markets",
-          "Google News India"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
-        "symbol": "CUPID",
-        "name": "Cupid",
-        "sector": "Personal Care",
-        "cohort": "TOP_25_WINNER",
-        "is_tagged": true,
-        "is_custom_demat": false,
-        "ltp": 469.5,
-        "tagged_baseline_price": 459.0,
-        "since_tagged_change_inr": 10.5,
-        "since_tagged_change_pct": 2.29,
-        "day_change_pct": 5.86,
-        "ret_1m_pct": 36.94,
-        "vol_ratio": 1.87,
-        "event_score": 0.456,
-        "profit_score": 6.51,
-        "pre_fall_risk_score": 1.4,
-        "fall_warning_level": "LOW",
-        "surge_radar_score": 59.7,
-        "surge_level": "HIGH",
-        "rapid_rise_alert": true,
-        "surge_reasons": [
-          "Volume breakout: +5.86% on 1.87x volume accumulation",
-          "Cleared 10-day resistance high (₹459.25)",
-          "Momentum above 20-DMA (₹397.33)",
-          "Strong earnings momentum (PAT +135.1% YoY)"
-        ],
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 2.78,
-            "target_price": 482.55,
-            "downside_risk_pct": 29.1,
-            "confidence_pct": 78.9
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 5.75,
-            "target_price": 496.5,
-            "downside_risk_pct": 29.6,
-            "confidence_pct": 78.5
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 10.26,
-            "target_price": 517.67,
-            "downside_risk_pct": 30.3,
-            "confidence_pct": 78.1
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 14.9,
-            "target_price": 539.46,
-            "downside_risk_pct": 30.8,
-            "confidence_pct": 77.8
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-        ],
-        "key_historical_events": [
-          "152.1x 10Y multiple (65% CAGR)",
-          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-        ],
-        "recent_headlines": [
-          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
-          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
-        ],
-        "news_sources_checked": [
           "Google News India"
         ],
         "major_fall_alert": false,
@@ -8552,11 +8538,11 @@
           "34.2x 10Y multiple",
           "Net-cash balance sheet & global OEM generator expansion"
         ],
-        "recent_headlines": [
-          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -8865,7 +8851,8 @@
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
           "[Corporate Filings & Reports] Lloyds Metals Q2FY27 net profit up 84% YoY to ₹1,045 crore - scanx.trade",
           "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
-          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade"
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -9010,12 +8997,11 @@
           "36.6x 10Y multiple (43% CAGR)",
           "Debt-free turnaround on Mansion House Brandy"
         ],
-        "recent_headlines": [
-          "[Google News India] Tilaknagar Industries (NSE:TI) Allots 1,40,000 Shares Under ESOP Schemes - Kalkine India",
-          "[Google News India] Tilaknagar Industries Share Price: price action and value - Univest"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -9315,12 +9301,9 @@
           "Pipeline order book & Sintex expansion"
         ],
         "recent_headlines": [
-          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
-          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
+          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ..."
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -9398,11 +9381,10 @@
           "[Yahoo Finance] Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "[Yahoo Finance] Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
           "[Yahoo Finance] Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-          "[Google News India] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+          "[Corporate Filings & Reports] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
-          "Google News India",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -9474,13 +9456,11 @@
         "key_historical_events": [
           "Multiple compression from >75x P/E on auto ER&D slowdown"
         ],
-        "recent_headlines": [
-          "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
-          "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
-          "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Corporate Filings & Reports"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -9727,6 +9707,87 @@
         "fall_reasons": []
       },
       {
+        "symbol": "CUPID",
+        "name": "Cupid",
+        "sector": "Personal Care",
+        "cohort": "TOP_25_WINNER",
+        "is_tagged": true,
+        "is_custom_demat": false,
+        "ltp": 469.5,
+        "tagged_baseline_price": 459.0,
+        "since_tagged_change_inr": 10.5,
+        "since_tagged_change_pct": 2.29,
+        "day_change_pct": 5.86,
+        "ret_1m_pct": 36.94,
+        "vol_ratio": 1.87,
+        "event_score": 0.709,
+        "profit_score": 8.01,
+        "pre_fall_risk_score": 1.4,
+        "fall_warning_level": "LOW",
+        "surge_radar_score": 97.5,
+        "surge_level": "EXPLOSIVE",
+        "rapid_rise_alert": true,
+        "surge_reasons": [
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+          "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+          "Volume breakout: +5.86% on 1.87x volume accumulation"
+        ],
+        "forecasts": {
+          "1W": {
+            "trading_days": 5,
+            "expected_return_pct": 4.53,
+            "target_price": 490.77,
+            "downside_risk_pct": 15.2,
+            "confidence_pct": 88.1
+          },
+          "1M": {
+            "trading_days": 21,
+            "expected_return_pct": 8.34,
+            "target_price": 508.66,
+            "downside_risk_pct": 19.8,
+            "confidence_pct": 85.1
+          },
+          "3M": {
+            "trading_days": 63,
+            "expected_return_pct": 11.37,
+            "target_price": 522.88,
+            "downside_risk_pct": 28.0,
+            "confidence_pct": 79.6
+          },
+          "6M": {
+            "trading_days": 126,
+            "expected_return_pct": 16.22,
+            "target_price": 545.65,
+            "downside_risk_pct": 28.9,
+            "confidence_pct": 79.0
+          }
+        },
+        "matched_analogs": [],
+        "key_2026_events": [
+          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
+          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
+        ],
+        "key_historical_events": [
+          "152.1x 10Y multiple (65% CAGR)",
+          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
+        ],
+        "recent_headlines": [
+          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
+          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
+          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+          "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+          "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+          "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
+        ],
+        "news_sources_checked": [
+          "Corporate Filings & Reports",
+          "Google News India"
+        ],
+        "major_fall_alert": false,
+        "fall_reasons": []
+      },
+      {
         "symbol": "GVT&D",
         "name": "GE Vernova T&D India",
         "sector": "Heavy Electrical Equipment",
@@ -9799,83 +9860,6 @@
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports"
-        ],
-        "major_fall_alert": false,
-        "fall_reasons": []
-      },
-      {
-        "symbol": "CUPID",
-        "name": "Cupid",
-        "sector": "Personal Care",
-        "cohort": "TOP_25_WINNER",
-        "is_tagged": true,
-        "is_custom_demat": false,
-        "ltp": 469.5,
-        "tagged_baseline_price": 459.0,
-        "since_tagged_change_inr": 10.5,
-        "since_tagged_change_pct": 2.29,
-        "day_change_pct": 5.86,
-        "ret_1m_pct": 36.94,
-        "vol_ratio": 1.87,
-        "event_score": 0.456,
-        "profit_score": 6.51,
-        "pre_fall_risk_score": 1.4,
-        "fall_warning_level": "LOW",
-        "surge_radar_score": 59.7,
-        "surge_level": "HIGH",
-        "rapid_rise_alert": true,
-        "surge_reasons": [
-          "Volume breakout: +5.86% on 1.87x volume accumulation",
-          "Cleared 10-day resistance high (₹459.25)",
-          "Momentum above 20-DMA (₹397.33)",
-          "Strong earnings momentum (PAT +135.1% YoY)"
-        ],
-        "forecasts": {
-          "1W": {
-            "trading_days": 5,
-            "expected_return_pct": 2.78,
-            "target_price": 482.55,
-            "downside_risk_pct": 29.1,
-            "confidence_pct": 78.9
-          },
-          "1M": {
-            "trading_days": 21,
-            "expected_return_pct": 5.75,
-            "target_price": 496.5,
-            "downside_risk_pct": 29.6,
-            "confidence_pct": 78.5
-          },
-          "3M": {
-            "trading_days": 63,
-            "expected_return_pct": 10.26,
-            "target_price": 517.67,
-            "downside_risk_pct": 30.3,
-            "confidence_pct": 78.1
-          },
-          "6M": {
-            "trading_days": 126,
-            "expected_return_pct": 14.9,
-            "target_price": 539.46,
-            "downside_risk_pct": 30.8,
-            "confidence_pct": 77.8
-          }
-        },
-        "matched_analogs": [],
-        "key_2026_events": [
-          "Q2 FY27 rev ₹188 Cr (+122.5% YoY), PAT ₹56.2 Cr (+135.1% YoY, 30% margin)",
-          "Hiked FY27 guidance +47% to ₹800-880 Cr rev & ₹250-275 Cr PAT; V2 Retail & Style Baazar tie-ups"
-        ],
-        "key_historical_events": [
-          "152.1x 10Y multiple (65% CAGR)",
-          "Palava FMCG/diagnostics expansion (+770M condom capacity)"
-        ],
-        "recent_headlines": [
-          "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
-          "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-          "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
-        ],
-        "news_sources_checked": [
-          "Google News India"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10081,11 +10065,11 @@
           "34.2x 10Y multiple",
           "Net-cash balance sheet & global OEM generator expansion"
         ],
-        "recent_headlines": [
-          "[Google News India] TD Power Systems (NSEI:TDPOWERSYS) - Stock Analysis - Simply Wall St"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10239,7 +10223,8 @@
           "[Google News India] Lloyds Metals Energy NSE:LLOYDSME NCD Issue Rs 2250 Crore - Kalkine India",
           "[Corporate Filings & Reports] Lloyds Metals Q2FY27 net profit up 84% YoY to ₹1,045 crore - scanx.trade",
           "[Corporate Filings & Reports] Lloyds Metals and Energy Ltd Approves ₹2,250 Crore NCDs - Multibagg AI",
-          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade"
+          "[Corporate Filings & Reports] Lloyds Metals promoter Crosslink Food pledges 13.15 lakh shares - scanx.trade",
+          "[Corporate Filings & Reports] Lloyds Metals approves up to Rs 2,250 crore unsecured NCDs - Multibagg AI"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
@@ -10542,12 +10527,11 @@
           "36.6x 10Y multiple (43% CAGR)",
           "Debt-free turnaround on Mansion House Brandy"
         ],
-        "recent_headlines": [
-          "[Google News India] Tilaknagar Industries (NSE:TI) Allots 1,40,000 Shares Under ESOP Schemes - Kalkine India",
-          "[Google News India] Tilaknagar Industries Share Price: price action and value - Univest"
-        ],
+        "recent_headlines": [],
         "news_sources_checked": [
-          "Google News India"
+          "Yahoo Finance",
+          "Google News India",
+          "ET Markets"
         ],
         "major_fall_alert": false,
         "fall_reasons": []
@@ -10928,12 +10912,9 @@
           "Pipeline order book & Sintex expansion"
         ],
         "recent_headlines": [
-          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ...",
-          "[Corporate Filings & Reports] Welspun Corp US facility ready to handle ₹4,000 crore pipe orders - scanx.trade",
-          "[Corporate Filings & Reports] Welspun GCC secures first Smart Factory order from USA operations - The Textile Magazine"
+          "[Yahoo Finance] Perma-Pipe International Holdings Inc (PPIH) (Q3 2026) Earnings Call Highlights: 17% Sales ..."
         ],
         "news_sources_checked": [
-          "Corporate Filings & Reports",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -11011,11 +10992,10 @@
           "[Yahoo Finance] Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement",
           "[Yahoo Finance] Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
           "[Yahoo Finance] Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-          "[Google News India] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+          "[Corporate Filings & Reports] Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
         ],
         "news_sources_checked": [
           "Corporate Filings & Reports",
-          "Google News India",
           "Yahoo Finance"
         ],
         "major_fall_alert": false,
@@ -11180,47 +11160,47 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.456,
-      "profit_score": 6.51,
+      "event_score": 0.709,
+      "profit_score": 8.01,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 59.7,
-      "surge_level": "HIGH",
+      "surge_radar_score": 97.5,
+      "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +5.86% on 1.87x volume accumulation",
-        "Cleared 10-day resistance high (₹459.25)",
-        "Momentum above 20-DMA (₹397.33)",
-        "Strong earnings momentum (PAT +135.1% YoY)"
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+        "Volume breakout: +5.86% on 1.87x volume accumulation"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.78,
-          "target_price": 482.55,
-          "downside_risk_pct": 29.1,
-          "confidence_pct": 78.9
+          "expected_return_pct": 4.53,
+          "target_price": 490.77,
+          "downside_risk_pct": 15.2,
+          "confidence_pct": 88.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.75,
-          "target_price": 496.5,
-          "downside_risk_pct": 29.6,
-          "confidence_pct": 78.5
+          "expected_return_pct": 8.34,
+          "target_price": 508.66,
+          "downside_risk_pct": 19.8,
+          "confidence_pct": 85.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 10.26,
-          "target_price": 517.67,
-          "downside_risk_pct": 30.3,
-          "confidence_pct": 78.1
+          "expected_return_pct": 11.37,
+          "target_price": 522.88,
+          "downside_risk_pct": 28.0,
+          "confidence_pct": 79.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.9,
-          "target_price": 539.46,
-          "downside_risk_pct": 30.8,
-          "confidence_pct": 77.8
+          "expected_return_pct": 16.22,
+          "target_price": 545.65,
+          "downside_risk_pct": 28.9,
+          "confidence_pct": 79.0
         }
       },
       "matched_analogs": [],
@@ -11235,9 +11215,13 @@
       "recent_headlines": [
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -11388,13 +11372,11 @@
       "key_historical_events": [
         "Multiple compression from >75x P/E on auto ER&D slowdown"
       ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports] Tata Elxsi Q2FY27 results: Net profit flat YoY, utilization hits 78% - scanx.trade",
-        "[Corporate Filings & Reports] Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com",
-        "[Corporate Filings & Reports] Tata Elxsi Share Price Today Down 3% - Equitymaster"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Corporate Filings & Reports"
+        "Yahoo Finance",
+        "Google News India",
+        "ET Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -11477,77 +11459,6 @@
       ],
       "news_sources_checked": [
         "Economic Times Markets",
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
-      "symbol": "ZOMATO",
-      "name": "ZOMATO",
-      "sector": "Indian Equity",
-      "cohort": "CUSTOM_DEMAT",
-      "is_tagged": true,
-      "is_custom_demat": true,
-      "ltp": 100.0,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 0.0,
-      "ret_1m_pct": 1.5,
-      "vol_ratio": 1.0,
-      "event_score": 0.211,
-      "profit_score": 1.68,
-      "pre_fall_risk_score": 3.5,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 43.0,
-      "surge_level": "MODERATE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 2.01,
-          "target_price": 102.01,
-          "downside_risk_pct": 37.4,
-          "confidence_pct": 68.7
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 3.23,
-          "target_price": 103.23,
-          "downside_risk_pct": 41.3,
-          "confidence_pct": 66.2
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 2.33,
-          "target_price": 102.33,
-          "downside_risk_pct": 48.7,
-          "confidence_pct": 61.2
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 3.38,
-          "target_price": 103.38,
-          "downside_risk_pct": 48.8,
-          "confidence_pct": 61.1
-        }
-      },
-      "matched_analogs": [],
-      "key_2026_events": [
-        "Custom demat ticker monitored via multi-source news & technical radar"
-      ],
-      "key_historical_events": [],
-      "recent_headlines": [
-        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
-        "[Corporate Filings & Reports] Why Are Kashmiris Paying More for Wazwan on Swiggy and Zomato? - Kashmir Observer",
-        "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -11771,11 +11682,10 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] SRIT India Ltd. Share Price Today - SRIT India Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "[Google News India] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
+        "[Corporate Filings & Reports] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
       ],
       "news_sources_checked": [
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -11797,44 +11707,42 @@
       "day_change_pct": 0.0,
       "ret_1m_pct": 1.5,
       "vol_ratio": 1.0,
-      "event_score": 0.211,
-      "profit_score": 1.68,
+      "event_score": -0.063,
+      "profit_score": 0.53,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 43.0,
-      "surge_level": "MODERATE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
-      ],
+      "surge_radar_score": 2.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.01,
-          "target_price": 102.01,
-          "downside_risk_pct": 37.4,
-          "confidence_pct": 68.7
+          "expected_return_pct": 0.13,
+          "target_price": 100.13,
+          "downside_risk_pct": 52.5,
+          "confidence_pct": 58.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.23,
-          "target_price": 103.23,
-          "downside_risk_pct": 41.3,
-          "confidence_pct": 66.2
+          "expected_return_pct": 0.43,
+          "target_price": 100.43,
+          "downside_risk_pct": 51.9,
+          "confidence_pct": 59.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.33,
-          "target_price": 102.33,
-          "downside_risk_pct": 48.7,
-          "confidence_pct": 61.2
+          "expected_return_pct": 1.13,
+          "target_price": 101.13,
+          "downside_risk_pct": 51.2,
+          "confidence_pct": 59.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 3.38,
-          "target_price": 103.38,
-          "downside_risk_pct": 48.8,
-          "confidence_pct": 61.1
+          "expected_return_pct": 1.96,
+          "target_price": 101.96,
+          "downside_risk_pct": 50.8,
+          "confidence_pct": 59.8
         }
       },
       "matched_analogs": [],
@@ -11843,13 +11751,11 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
         "[Corporate Filings & Reports] Why Are Kashmiris Paying More for Wazwan on Swiggy and Zomato? - Kashmir Observer",
         "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -12076,11 +11982,10 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] SRIT India Ltd. Share Price Today - SRIT India Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "[Google News India] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
+        "[Corporate Filings & Reports] SRIT India Limited (NSE:SRIT) Makes RICT India a Wholly Owned Subsidiary - Kalkine India"
       ],
       "news_sources_checked": [
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": [
@@ -12337,44 +12242,42 @@
       "day_change_pct": 0.0,
       "ret_1m_pct": 1.5,
       "vol_ratio": 1.0,
-      "event_score": 0.211,
-      "profit_score": 1.68,
+      "event_score": -0.063,
+      "profit_score": 0.53,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 43.0,
-      "surge_level": "MODERATE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Momentum & price breakout (Google News India): \"Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline\""
-      ],
+      "surge_radar_score": 2.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.01,
-          "target_price": 102.01,
-          "downside_risk_pct": 37.4,
-          "confidence_pct": 68.7
+          "expected_return_pct": 0.13,
+          "target_price": 100.13,
+          "downside_risk_pct": 52.5,
+          "confidence_pct": 58.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.23,
-          "target_price": 103.23,
-          "downside_risk_pct": 41.3,
-          "confidence_pct": 66.2
+          "expected_return_pct": 0.43,
+          "target_price": 100.43,
+          "downside_risk_pct": 51.9,
+          "confidence_pct": 59.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.33,
-          "target_price": 102.33,
-          "downside_risk_pct": 48.7,
-          "confidence_pct": 61.2
+          "expected_return_pct": 1.13,
+          "target_price": 101.13,
+          "downside_risk_pct": 51.2,
+          "confidence_pct": 59.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 3.38,
-          "target_price": 103.38,
-          "downside_risk_pct": 48.8,
-          "confidence_pct": 61.1
+          "expected_return_pct": 1.96,
+          "target_price": 101.96,
+          "downside_risk_pct": 50.8,
+          "confidence_pct": 59.8
         }
       },
       "matched_analogs": [],
@@ -12383,13 +12286,11 @@
       ],
       "key_historical_events": [],
       "recent_headlines": [
-        "[Google News India] Zomato Parent Eternal Shares Hit 52-week High, Gains 6% on NSE. Reasons explained - India Infoline",
         "[Corporate Filings & Reports] Why Are Kashmiris Paying More for Wazwan on Swiggy and Zomato? - Kashmir Observer",
         "[Corporate Filings & Reports] He turned an IndiGo flight into a startup pitch room! Ex-Zomato employee Karan Singhania pitches his business idea mid-air, offers free snacks to passengers to get 1,000 pre-orders - Education Times"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -12561,47 +12462,47 @@
       "day_change_pct": 5.86,
       "ret_1m_pct": 36.94,
       "vol_ratio": 1.87,
-      "event_score": 0.456,
-      "profit_score": 6.51,
+      "event_score": 0.709,
+      "profit_score": 8.01,
       "pre_fall_risk_score": 1.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 59.7,
-      "surge_level": "HIGH",
+      "surge_radar_score": 97.5,
+      "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +5.86% on 1.87x volume accumulation",
-        "Cleared 10-day resistance high (₹459.25)",
-        "Momentum above 20-DMA (₹397.33)",
-        "Strong earnings momentum (PAT +135.1% YoY)"
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline\"",
+        "Momentum & price breakout (Corporate Filings & Reports): \"Cupid Shares Hit 52-Week High of Rs 453.90: Guidance, Valuation - Univest\"",
+        "Volume breakout: +5.86% on 1.87x volume accumulation"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.78,
-          "target_price": 482.55,
-          "downside_risk_pct": 29.1,
-          "confidence_pct": 78.9
+          "expected_return_pct": 4.53,
+          "target_price": 490.77,
+          "downside_risk_pct": 15.2,
+          "confidence_pct": 88.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.75,
-          "target_price": 496.5,
-          "downside_risk_pct": 29.6,
-          "confidence_pct": 78.5
+          "expected_return_pct": 8.34,
+          "target_price": 508.66,
+          "downside_risk_pct": 19.8,
+          "confidence_pct": 85.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 10.26,
-          "target_price": 517.67,
-          "downside_risk_pct": 30.3,
-          "confidence_pct": 78.1
+          "expected_return_pct": 11.37,
+          "target_price": 522.88,
+          "downside_risk_pct": 28.0,
+          "confidence_pct": 79.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.9,
-          "target_price": 539.46,
-          "downside_risk_pct": 30.8,
-          "confidence_pct": 77.8
+          "expected_return_pct": 16.22,
+          "target_price": 545.65,
+          "downside_risk_pct": 28.9,
+          "confidence_pct": 79.0
         }
       },
       "matched_analogs": [],
@@ -12616,9 +12517,13 @@
       "recent_headlines": [
         "[Google News India] NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
         "[Google News India] NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list - CNBC TV18",
-        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade"
+        "[Google News India] Cupid Limited Sets March 9 Record Date for 4:1 Bonus Share Allotment - scanx.trade",
+        "[Google News India] NSE adds 7 stocks to F&O segment from December 30. One stock rallied 300% - The Economic Times",
+        "[Corporate Filings & Reports] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue Guidance to ₹800 Crore - Kotak Neo",
+        "[Corporate Filings & Reports] Cupid Share Price Rallies 3% to Fresh 52-Week High - India Infoline"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
