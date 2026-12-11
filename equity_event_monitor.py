@@ -18,7 +18,7 @@ import requests
 
 IST = ZoneInfo("Asia/Kolkata")
 MAX_CUSTOM_SELECTED = 5
-MAX_DYNAMIC_DISCOVERY = 45  # Extra live NSE/BSE demat movers evaluated alongside core compendium
+MAX_DYNAMIC_DISCOVERY = 45
 
 HORIZONS = {
     "1W": {"days": 5,   "event_w": 0.42, "mom_w": 0.28, "fund_w": 0.15, "regime_w": 0.15, "scale": 0.045},
@@ -52,7 +52,7 @@ POSITIVE_CATALYST_PATTERNS: List[Tuple[str, float, str, str]] = [
     (r"\b(debt\s+free|net\s+cash|buyback|bonus\s+issue|stock\s+split|pli\s+approval|capacity\s+expansion|dividend)\b", 0.62, "Corporate Action/Capex", "Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst"),
 ]
 
-# Broad Nifty 500 / F&O / Demat seed tickers used if live exchange CSV is temporarily unreachable
+# Broad NSE/BSE seed directory used as baseline & merged with live NSE/BSE masters
 FALLBACK_NSE_UNIVERSE: Dict[str, str] = {
     "RELIANCE": "Reliance Industries", "HDFCBANK": "HDFC Bank", "ICICIBANK": "ICICI Bank",
     "SBIN": "State Bank of India", "BHARTIARTL": "Bharti Airtel", "ITC": "ITC",
@@ -88,7 +88,7 @@ FALLBACK_NSE_UNIVERSE: Dict[str, str] = {
     "AUBANK": "AU Small Finance Bank", "INDUSINDBK": "IndusInd Bank", "RBLBANK": "RBL Bank",
     "POLYCAB": "Polycab India", "HAVELLS": "Havells India", "CUMMINSIND": "Cummins India",
     "SIEMENS": "Siemens", "ABB": "ABB India", "CGPOWER": "CG Power and Industrial Solutions",
-    "SUZLON": "Suzlon Energy", "TATAPOWER": "Tata Power Company", "TORNTPOWER": "Torrent Power",
+    "TATAPOWER": "Tata Power Company", "TORNTPOWER": "Torrent Power",
     "JSWENERGY": "JSW Energy", "NHPC": "NHPC", "SJVN": "SJVN",
     "GAIL": "GAIL (India)", "IOC": "Indian Oil Corporation", "BPCL": "Bharat Petroleum",
     "HINDPETRO": "Hindustan Petroleum", "PETRONET": "Petronet LNG", "IGL": "Indraprastha Gas",
@@ -148,7 +148,6 @@ class StockProfile:
 # 1. GRANULAR HISTORICAL & 2026 EVENT ARCHIVE (2015–DEC 2026)
 # ---------------------------------------------------------------------------
 HISTORICAL_EVENTS: List[HistoricalEvent] = [
-    # 2015
     HistoricalEvent(2015, "Q1 2015", "RBI Surprise Repo Cuts (8.00% to 7.50%)", "POLICY_RATE_BUDGET", 0.55, 0.65, ["Financial Services", "Private Banking", "Financials"], ["CHOLAFIN", "YESBANK", "BAJFINANCE", "HDFCBANK", "ICICIBANK", "SBIN"],
                     "Two unscheduled 25 bps cuts in Jan & Mar 2015 as CPI cooled below 5.5%.",
                     ["Repo 8.00% -> 7.50%", "2x 25 bps cuts", "CPI < 5.5%", "Nifty > 9,100 intraday"],
@@ -173,8 +172,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "Brent <$38-$40/bbl expanded chemical margins; RBI AQR forced NPA recognition in stressed loans.",
                     ["Brent <$38-$40/bbl", "RBI AQR loan reclassification"],
                     ["Margin windfall for chemicals; NPA/provisioning pain in weak banks"]),
-
-    # 2016
     HistoricalEvent(2016, "11 May 2016", "Insolvency and Bankruptcy Code (IBC) Enacted", "REGULATORY_TAX", -0.65, 0.85, ["Financial Services", "Telecom"], ["IDEA"],
                     "Time-bound insolvency framework that later extinguished equity in distressed NCLT cases.",
                     ["IBC 2016 enacted", "180-day resolution timeline"],
@@ -187,8 +184,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "86% currency withdrawal hit cash/MFI briefly while accelerating formalization, SIPs & demat growth.",
                     ["86% currency note withdrawal", "11 Nov 2016 10Y study base", ">45% SIP inflow jump"],
                     ["Short-term cash friction; long-term formalization & SIP tailwind"]),
-
-    # 2017
     HistoricalEvent(2017, "1 Jul 2017", "Nationwide GST Rollout", "REGULATORY_TAX", 0.65, 0.85, ["Cables", "Metals & Mining", "Consumer Electronics", "Garments & Apparel"], ["KEI", "GRAVITA", "PGEL", "PGIL", "POLYCAB", "HAVELLS", "DIXON"],
                     "Unified GST shifted share from unorganized to organized/compliant players.",
                     ["17 central/state taxes merged", "1 Jul 2017 rollout"],
@@ -197,8 +192,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "Strict market-cap buckets (Large 1-100, Mid 101-250, Small 251+) channeled dedicated flows.",
                     ["Top 100 / 101-250 / 251+ cap rules"],
                     ["Dedicated institutional bucket demand for qualifying mid/small caps"]),
-
-    # 2018
     HistoricalEvent(2018, "1 Feb 2018", "10% LTCG Tax Reintroduced Above ₹1 Lakh", "REGULATORY_TAX", -0.35, 0.65, ["All"], [],
                     "Reintroduced 10% LTCG tax above ₹1 lakh (with 31 Jan 2018 grandfathering), sparking profit-booking.",
                     ["10% LTCG above ₹1 lakh", "31 Jan 2018 grandfathering"],
@@ -207,8 +200,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "IL&FS defaults froze CP markets; RBI cut Rana Kapoor's term (~29% single-day YES Bank drop).",
                     ["~29% YES Bank single-day drop", "IL&FS CP liquidity freeze"],
                     ["Funding squeeze for weak NBFCs/banks; share gain for strong NBFCs"]),
-
-    # 2019
     HistoricalEvent(2019, "25 Jan 2019", "Essel Group Promoter Pledge Crisis at ZEEL", "GOVERNANCE_DEBT", -0.85, 0.85, ["Media & Broadcasting", "Communication Services"], ["ZEEL"],
                     "Promoter pledge disclosures (~>60% pledges) triggered ~26% intraday plunge and de-rating.",
                     ["~26% intraday crash", ">60% promoter pledge overhang"],
@@ -221,8 +212,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "Upheld non-telecom AGR dues, triggering -₹50,921 Cr Q2 FY20 loss at Vodafone Idea.",
                     ["-₹50,921 Cr Q2 FY20 loss", ">₹50,000 Cr AGR liability"],
                     ["Heavy cash-flow & equity dilution overhang"]),
-
-    # 2020
     HistoricalEvent(2020, "5-25 Mar 2020", "YES Bank Moratorium & COVID-19 Lockdown Crash", "MACRO_SHOCK", -0.75, 0.90, ["Media & Multiplexes", "Private Banking", "Consumer Retail"], ["PVRINOX", "YESBANK", "ABFRL", "INDIGO", "INDHOTEL"],
                     "YES Bank moratorium (₹8,415 Cr AT-1 write-down, ₹10,000 Cr rescue at ₹10/sh) & Nifty drop to 7,511.",
                     ["Nifty down to 7,511 (-12.98% on 23 Mar)", "YES Bank ₹10 rescue / >90% dilution"],
@@ -231,14 +220,10 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "Defence indigenization & ₹1.46 Lakh Cr 10-sector PLI spurred capex, ODM & localization.",
                     ["₹1.46 Lakh Cr PLI across 10 sectors", "Defence indigenization push"],
                     ["Multi-year order & capacity scaling for compliant manufacturers"]),
-
-    # 2021
     HistoricalEvent(2021, "Feb-Aug 2021", "Budget Capex (+34.5%) & Steel/Iron-Ore Supercycle", "CAPEX_ORDER_QIP", 0.80, 0.85, ["Mining (Industrial Minerals)", "Iron & Steel Products", "Cables", "Basic Materials"], ["LLOYDSME", "JSL", "WELCORP", "KEI", "USHAMART", "TATASTEEL", "NMDC"],
                     "FY22 capex rose 34.5% to ₹5.54 Lakh Cr alongside global steel/iron-ore & mining expansion.",
                     ["Capex +34.5% to ₹5.54 Lakh Cr", "Surjagarh mining restart"],
                     ["Strong EBITDA expansion for miners, steel & infra suppliers"]),
-
-    # 2022
     HistoricalEvent(2022, "Feb-May 2022", "Budget ₹7.50L Cr Capex, Crude >$125 & RBI Hikes", "MACRO_SHOCK", -0.35, 0.80, ["Power", "IT Services", "Technology", "Iron & Steel Products"], ["ADANIPOWER", "ADANIENSOL", "INFY", "TCS", "JSL", "WIPRO", "HCLTECH"],
                     "Crude >$125/bbl, 15% steel export duty (May-Nov 2022), & 225 bps RBI rate hikes (to 6.25%).",
                     ["Capex ₹7.50 Lakh Cr (+35.4%)", "Brent >$125/bbl", "Repo +225 bps to 6.25%", "15% steel export duty"],
@@ -247,8 +232,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "YES Bank transferred ₹48,000 Cr NPAs to JC Flowers ARC + ₹8,900 Cr raise; Tips demerged film arm.",
                     ["₹48,000 Cr ARC transfer (GNPA ~13.4% -> ~2%)", "₹8,900 Cr equity raise"],
                     ["Cleanses legacy balance-sheet drag & sharpens pure-play focus"]),
-
-    # 2023
     HistoricalEvent(2023, "24 Jan 2023", "Hindenburg Report & GQG ₹15,446 Cr Recovery", "GOVERNANCE_DEBT", -0.55, 0.85, ["Power", "Utilities"], ["ADANIPOWER", "ADANIENSOL", "ADANIENT", "ADANIPORTS"],
                     "Sharp early-2023 sell-off followed by debt prepayments and GQG's ₹15,446 Cr investment.",
                     ["GQG ₹15,446 Cr investment (Mar 2023)"],
@@ -261,8 +244,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "Eliminated ~₹300+ Cr/yr legacy 63 Moons software royalty drag, unlocking operating leverage.",
                     ["~₹300+ Cr/yr legacy fee savings"],
                     ["Structural margin & earnings inflection"]),
-
-    # 2024
     HistoricalEvent(2024, "22 Jan 2024", "Sony Terminates $10 Bn ZEEL Merger", "GOVERNANCE_DEBT", -0.85, 0.85, ["Media & Broadcasting", "Communication Services"], ["ZEEL"],
                     "Merger termination & $90M fee demand caused ~33% single-day crash and de-rating.",
                     ["$10 Bn deal cancelled", "~33% single-day crash", "$90M fee claim"],
@@ -279,8 +260,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "Major QIPs (PTC ₹700 Cr, AESL $1 Bn, KEI ₹2,000 Cr, Gravita ₹1,000 Cr, PGEL ₹1,500 Cr, Lloyds ₹1,218 Cr).",
                     [">₹1.3 Lakh Cr CY24 QIPs", "KEI ₹2,000 Cr", "PGEL ₹1,500 Cr", "AESL $1 Bn"],
                     ["Strengthens balance sheets & funds greenfield/brownfield capex"]),
-
-    # 2025
     HistoricalEvent(2025, "1 Feb & 7 Feb 2025", "Budget ₹12L Tax Rebate & RBI Rate Cuts Start (6.50%->5.25%)", "POLICY_RATE_BUDGET", 0.70, 0.85, ["Financial Services", "Consumer Electronics", "Heavy Electrical Equipment", "Financials"], ["CHOLAFIN", "PGEL", "GVT&D", "PTCIL", "YESBANK", "BAJFINANCE"],
                     "₹12L zero-tax slab (₹12.75L salaried), ₹11.21L Cr capex, & 125 bps RBI repo cuts (to 5.25% by Dec 2025) + 100 bps CRR cut.",
                     ["₹12L tax-free slab", "₹11.21L Cr capex", "Repo 6.50% -> 5.25%", "CRR cut 100 bps to 3.00%"],
@@ -305,8 +284,6 @@ HISTORICAL_EVENTS: List[HistoricalEvent] = [
                     "56th GST Council cut AC/durable/entry-vehicle slabs from 28% to 18% ahead of festive demand.",
                     ["GST slab 28% -> 18% on ACs/durables", "56th GST Council (Sep 2025)"],
                     ["Supports unit volume growth in room ACs, durables & auto loans"]),
-
-    # 2026
     HistoricalEvent(2026, "1 Feb 2026", "Union Budget 2026-27: ₹17.2L Cr Borrowing & Capex Push", "POLICY_RATE_BUDGET", 0.45, 0.80, ["Heavy Electrical Equipment", "Cables", "Power", "Castings & Forgings", "Industrials"], ["GVT&D", "KEI", "ADANIENSOL", "PTCIL", "TDPOWERSYS", "HAL", "BEL", "SIEMENS", "ABB"],
                     "Expanded public capex for power transmission, defence indigenization, railways & renewables.",
                     ["₹17.2 Lakh Cr gross borrowing", "Power T&D, defence & rail capex"],
@@ -663,21 +640,21 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
 # ---------------------------------------------------------------------------
 def fetch_all_demat_equities_directory() -> Dict[str, str]:
     """
-    Fetches the full official NSE listed demat equity directory (`EQUITY_L.csv`, 2,000+ stocks)
-    and merges with core compendium + fallback NSE/BSE symbols so ANY demat share is recognized.
+    Fetches ALL demat-eligible equities from BOTH NSE (`EQUITY_L.csv`) and BSE
+    so every listed Indian stock (2,500+ NSE & BSE tickers) is searchable and resolvable.
     """
     directory: Dict[str, str] = dict(FALLBACK_NSE_UNIVERSE)
     for st in COMPENDIUM_STOCKS:
         directory[st.symbol.upper()] = st.name
 
     try:
-        url = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
+        nse_url = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
         headers = {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
             "Accept": "text/csv,*/*;q=0.8",
             "Referer": "https://www.nseindia.com/",
         }
-        resp = requests.get(url, timeout=8, headers=headers)
+        resp = requests.get(nse_url, timeout=8, headers=headers)
         if resp.status_code == 200 and "SYMBOL" in resp.text[:200].upper():
             reader = csv.DictReader(io.StringIO(resp.text))
             for row in reader:
@@ -689,6 +666,25 @@ def fetch_all_demat_equities_directory() -> Dict[str, str]:
     except Exception:
         pass
 
+    try:
+        bse_url = "https://api.bseindia.com/BseIndiaAPI/api/ListofScripData/w?Group=&Scripcode=&industry=&segment=Equity&status=Active"
+        bse_headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "Referer": "https://www.bseindia.com/",
+            "Accept": "application/json",
+        }
+        b_resp = requests.get(bse_url, timeout=8, headers=bse_headers)
+        if b_resp.status_code == 200:
+            items = b_resp.json()
+            if isinstance(items, list):
+                for row in items:
+                    sym = str(row.get("scrip_id") or "").strip().upper()
+                    name = str(row.get("Scrip_Name") or row.get("Issuer_Name") or "").strip()
+                    if sym and sym not in directory and re.match(r"^[A-Z0-9&-]{2,15}$", sym):
+                        directory[sym] = name or sym
+    except Exception:
+        pass
+
     return directory
 
 
@@ -697,11 +693,6 @@ def discover_live_demat_movers(
     market_feed_items: List[Tuple[str, Optional[float], str]],
     exclude_symbols: Set[str],
 ) -> List[str]:
-    """
-    Discovers active/breaking demat stocks across ALL Indian listed equities using:
-    1. Yahoo Finance India live screener movers (day_gainers, day_losers, most_actives)
-    2. Ticker/company matches in live Google News & ET Markets breaking headlines
-    """
     discovered: List[str] = []
 
     def _add(raw_sym: str):
@@ -714,7 +705,6 @@ def discover_live_demat_movers(
         ):
             discovered.append(clean)
 
-    # 1. Yahoo Finance India live screeners (gainers, losers, high-volume actives)
     screener_urls = [
         "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=25&region=IN&lang=en-IN",
         "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_losers&count=25&region=IN&lang=en-IN",
@@ -737,7 +727,6 @@ def discover_live_demat_movers(
         except Exception:
             pass
 
-    # 2. Extract uppercase NSE/BSE tickers & company names mentioned in breaking market headlines
     for title, _, _ in market_feed_items:
         for token in re.findall(r"\b[A-Z]{3,12}\b", title):
             if token in directory:
@@ -795,10 +784,6 @@ def build_dynamic_stock_profile(
     directory: Dict[str, str],
     cohort: str = "UNIVERSAL_DEMAT",
 ) -> StockProfile:
-    """
-    Builds a live fundamental + governance + sector profile for ANY NSE/BSE demat stock
-    using Yahoo Finance `info` metrics + official NSE/BSE company directory.
-    """
     clean_name = directory.get(symbol, symbol)
     sector = "Indian Equity"
     yf_ticker = f"{symbol}.NS"
@@ -1519,14 +1504,12 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
 
-    # 1. Load full NSE/BSE demat directory (2,000+ eligible equities)
     demat_directory = fetch_all_demat_equities_directory()
     selected_symbols, baselines = load_user_selected_data(tagged_cli, out_dir)
     tagged_set = set(selected_symbols)
 
     market_feed_items = fetch_market_wide_breakout_feed(now_ist)
 
-    # 2. Discover active NSE/BSE demat movers outside the core compendium
     core_symbols = {s.symbol.upper() for s in COMPENDIUM_STOCKS}
     dynamic_movers = discover_live_demat_movers(
         demat_directory,
@@ -1534,7 +1517,6 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         exclude_symbols=core_symbols | tagged_set,
     )
 
-    # Build profiles for user-tagged symbols outside core + discovered NSE/BSE movers
     extra_profiles: List[Tuple[StockProfile, bool]] = []
     for sym in selected_symbols:
         if sym not in core_symbols:
@@ -1542,7 +1524,6 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     for sym in dynamic_movers:
         extra_profiles.append((build_dynamic_stock_profile(sym, demat_directory, cohort="UNIVERSAL_DEMAT"), False))
 
-    # 3. Evaluate core compendium + all discovered/user demat stocks concurrently
     all_results: List[Dict] = []
     tasks: List[Tuple[StockProfile, bool]] = [(s, False) for s in COMPENDIUM_STOCKS] + extra_profiles
 
@@ -1557,7 +1538,6 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
             except Exception:
                 pass
 
-    # Rank Top 20 across ALL evaluated demat stocks (core + live NSE/BSE movers)
     top_20_overall = sorted(all_results, key=lambda x: x["profit_score"], reverse=True)[:20]
     top_20_by_horizon = {
         h: sorted(all_results, key=lambda x: x["forecasts"][h]["expected_return_pct"], reverse=True)[:20]
@@ -1585,7 +1565,6 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         reverse=True,
     )
 
-    # Write full NSE/BSE demat directory so the Android app can autocomplete ALL demat tickers
     nse_dir_list = [{"symbol": k, "name": v} for k, v in sorted(demat_directory.items())]
     with open(os.path.join(out_dir, "nse_universe.json"), "w", encoding="utf-8") as f:
         json.dump(
