@@ -1,11 +1,11 @@
 {
-  "generated_at_ist": "2026-12-14 05:48:46 IST",
+  "generated_at_ist": "2026-12-14 08:00:47 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "custom_selected_symbols": [
     "CUPID",
     "MCX",
+    "SHILCHAR",
     "SRIT",
-    "TCS",
     "PTCIL",
     "WAAREERTL",
     "IDEA",
@@ -106,7 +106,7 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 15.0h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Corporate Filings & Reports · 17.2h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -136,45 +136,46 @@
       "sma_20": 163.12,
       "support_10d": 152.81,
       "resistance_10d": 165.64,
-      "event_score": 0.237,
+      "event_score": 0.272,
       "cause_effect_score": 0.0,
-      "profit_score": -0.5,
-      "pre_fall_risk_score": 32.5,
+      "profit_score": -0.33,
+      "pre_fall_risk_score": 26.8,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 0.0,
+      "surge_radar_score": 14.4,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
+        "[Earnings Beat] \"Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView\" -> Impact: Strong PAT/revenue beat or margin expansion supports momentum",
         "PAT growth +319.8% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.0,
-          "target_price": 155.33,
-          "downside_risk_pct": 69.6,
-          "confidence_pct": 69.4
+          "expected_return_pct": -0.73,
+          "target_price": 155.75,
+          "downside_risk_pct": 65.1,
+          "confidence_pct": 67.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.41,
-          "target_price": 154.69,
-          "downside_risk_pct": 66.9,
-          "confidence_pct": 67.6
+          "expected_return_pct": -1.0,
+          "target_price": 155.33,
+          "downside_risk_pct": 63.0,
+          "confidence_pct": 66.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -0.35,
-          "target_price": 156.35,
-          "downside_risk_pct": 62.2,
-          "confidence_pct": 64.5
+          "expected_return_pct": -0.19,
+          "target_price": 156.6,
+          "downside_risk_pct": 59.6,
+          "confidence_pct": 64.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -0.26,
-          "target_price": 156.49,
-          "downside_risk_pct": 61.9,
-          "confidence_pct": 64.2
+          "expected_return_pct": -0.08,
+          "target_price": 156.77,
+          "downside_risk_pct": 59.4,
+          "confidence_pct": 64.1
         }
       },
       "matched_analogs": [
@@ -210,6 +211,7 @@
         "Debt/Equity: 50.3%",
         "P/E: 11.6x",
         "$1.9 B",
+        "$1.9 b",
         "16.5%",
         "ROCE/ROE: 9.3%",
         "Rev Growth: +19.8%",
@@ -219,12 +221,12 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 67.9h ago] The Call Steel Authority of India Bulls Got Right",
-        "[Google News India · 64.3h ago] SAIL Share Price - Upstox",
-        "[Google News India · 66.6h ago] MSCI Rejig: NSE, SAIL Likely To Be Included In India Standard Index In February Review; May See $1.9 Billion Inflows - NDTV Profit",
-        "[Google News India · 64.0h ago] MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
-        "[Google News India · 36.4h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
-        "[Corporate Filings & Reports · 67.9h ago] The Call Steel Authority of India Bulls Got Right - Yahoo Finance"
+        "[Yahoo Finance · 70.1h ago] The Call Steel Authority of India Bulls Got Right",
+        "[Google News India · 66.5h ago] SAIL Share Price - Upstox",
+        "[Google News India · 68.8h ago] MSCI Rejig: NSE, SAIL Likely To Be Included In India Standard Index In February Review; May See $1.9 Billion Inflows - NDTV Profit",
+        "[Google News India · 66.2h ago] MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
+        "[Google News India · 38.6h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
+        "[Google News India · 68.9h ago] NSE and SAIL likely to join MSCI India Standard in next review, could see flows of $1.9 billion - Moneycontrol.com"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -235,6 +237,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Supply/Rating] \"SAIL Retail OFS: Government Stake Sale Explained - Kalkine India\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
+        "[Supply/Rating] \"Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
         "Trading below 20-DMA (₹163.12)"
       ]
     }
