@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-14 11:10:36 IST",
+  "generated_at_ist": "2026-12-14 11:20:39 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "custom_selected_symbols": [
     "CUPID",
@@ -21,22 +21,22 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 4073.2,
+      "ltp": 4086.5,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -1.99,
-      "ret_1m_pct": -6.08,
-      "vol_ratio": 0.36,
-      "sma_20": 4272.87,
+      "day_change_pct": -1.67,
+      "ret_1m_pct": -5.78,
+      "vol_ratio": 0.45,
+      "sma_20": 4273.53,
       "support_10d": 4090.0,
       "resistance_10d": 4518.0,
       "event_score": 0.42,
       "cause_effect_score": 0.0,
-      "profit_score": 5.36,
+      "profit_score": 5.42,
       "pre_fall_risk_score": 22.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 49.7,
+      "surge_radar_score": 49.9,
       "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -45,31 +45,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.14,
-          "target_price": 4160.37,
-          "downside_risk_pct": 35.0,
-          "confidence_pct": 75.4
+          "expected_return_pct": 2.18,
+          "target_price": 4175.59,
+          "downside_risk_pct": 34.7,
+          "confidence_pct": 75.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.78,
-          "target_price": 4267.9,
-          "downside_risk_pct": 34.0,
-          "confidence_pct": 76.1
+          "expected_return_pct": 4.85,
+          "target_price": 4284.7,
+          "downside_risk_pct": 33.7,
+          "confidence_pct": 76.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 8.2,
-          "target_price": 4407.2,
-          "downside_risk_pct": 35.2,
-          "confidence_pct": 75.3
+          "expected_return_pct": 8.29,
+          "target_price": 4425.27,
+          "downside_risk_pct": 35.0,
+          "confidence_pct": 75.4
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 13.95,
-          "target_price": 4641.41,
-          "downside_risk_pct": 32.8,
-          "confidence_pct": 76.9
+          "expected_return_pct": 14.04,
+          "target_price": 4660.24,
+          "downside_risk_pct": 32.7,
+          "confidence_pct": 77.0
         }
       },
       "matched_analogs": [
@@ -106,8 +106,9 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 67.5h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "[Corporate Filings & Reports · 20.3h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 67.7h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "[Google News India · 69.8h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "[Corporate Filings & Reports · 20.5h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -116,7 +117,7 @@
       "major_fall_alert": false,
       "fall_reasons": [
         "Broke 10-day support low (₹4090.00)",
-        "Trading below 20-DMA (₹4272.87)"
+        "Trading below 20-DMA (₹4273.53)"
       ]
     }
   ],
@@ -128,19 +129,19 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 157.97,
+      "ltp": 157.78,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.68,
-      "ret_1m_pct": -6.39,
-      "vol_ratio": 0.86,
-      "sma_20": 162.21,
+      "day_change_pct": 0.56,
+      "ret_1m_pct": -6.5,
+      "vol_ratio": 0.9,
+      "sma_20": 162.2,
       "support_10d": 152.81,
       "resistance_10d": 165.09,
       "event_score": 0.272,
       "cause_effect_score": 0.0,
-      "profit_score": 0.24,
+      "profit_score": 0.22,
       "pre_fall_risk_score": 17.3,
       "fall_warning_level": "LOW",
       "surge_radar_score": 14.4,
@@ -153,30 +154,30 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.23,
-          "target_price": 157.61,
-          "downside_risk_pct": 61.1,
-          "confidence_pct": 65.2
+          "expected_return_pct": -0.24,
+          "target_price": 157.4,
+          "downside_risk_pct": 61.2,
+          "confidence_pct": 65.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.18,
-          "target_price": 157.69,
-          "downside_risk_pct": 60.0,
+          "expected_return_pct": -0.21,
+          "target_price": 157.45,
+          "downside_risk_pct": 60.1,
           "confidence_pct": 64.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 0.86,
-          "target_price": 159.33,
-          "downside_risk_pct": 57.5,
-          "confidence_pct": 65.2
+          "expected_return_pct": 0.82,
+          "target_price": 159.07,
+          "downside_risk_pct": 57.6,
+          "confidence_pct": 65.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.03,
-          "target_price": 159.6,
-          "downside_risk_pct": 57.8,
+          "expected_return_pct": 0.99,
+          "target_price": 159.34,
+          "downside_risk_pct": 57.9,
           "confidence_pct": 64.9
         }
       },
@@ -190,13 +191,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹65,249.91 Cr",
+        "Market Cap: ₹65,171.42 Cr",
         "ROE: 9.3%",
         "Rev Growth: +19.8% YoY",
         "Earnings Growth: +319.8% YoY",
         "OPM: 8.1%",
         "Debt/Equity: 50.3%",
-        "P/E: 11.6x"
+        "P/E: 11.7x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+319.8% YoY) supports upside momentum",
@@ -205,13 +206,13 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹65,249.91 Cr",
+        "Market Cap: ₹65,171.42 Cr",
         "ROE: 9.3%",
         "Rev Growth: +19.8% YoY",
         "Earnings Growth: +319.8% YoY",
         "OPM: 8.1%",
         "Debt/Equity: 50.3%",
-        "P/E: 11.6x",
+        "P/E: 11.7x",
         "$1.9 B",
         "16.5%",
         "ROCE/ROE: 9.3%",
@@ -222,12 +223,12 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 69.7h ago] SAIL Share Price - Upstox",
-        "[Google News India · 72.0h ago] MSCI Rejig: NSE, SAIL Likely To Be Included In India Standard Index In February Review; May See $1.9 Billion Inflows - NDTV Profit",
-        "[Google News India · 69.3h ago] MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
-        "[Google News India · 41.8h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
-        "[Corporate Filings & Reports · 4.7h ago] Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView",
-        "[Corporate Filings & Reports · 67.1h ago] SAIL appoints Pravin Kumar as Director (Finance) effective Dec 11, 2026 - scanx.trade"
+        "[Google News India · 69.8h ago] SAIL Share Price - Upstox",
+        "[Google News India · 69.5h ago] MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
+        "[Google News India · 41.9h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
+        "[Corporate Filings & Reports · 4.8h ago] Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView",
+        "[Corporate Filings & Reports · 67.3h ago] SAIL appoints Pravin Kumar as Director (Finance) effective Dec 11, 2026 - scanx.trade",
+        "[Economic Times Markets · 49.4h ago] Retail investors give SAIL OFS a miss; issue subscribed 16.5%"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
