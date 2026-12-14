@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-14 12:50:41 IST",
+  "generated_at_ist": "2026-12-14 13:00:45 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "custom_selected_symbols": [
     "CUPID",
@@ -21,14 +21,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 4091.0,
+      "ltp": 4092.1,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -1.56,
-      "ret_1m_pct": -5.67,
-      "vol_ratio": 0.56,
-      "sma_20": 4273.76,
+      "day_change_pct": -1.54,
+      "ret_1m_pct": -5.65,
+      "vol_ratio": 0.58,
+      "sma_20": 4273.81,
       "support_10d": 4090.0,
       "resistance_10d": 4518.0,
       "event_score": 0.42,
@@ -46,28 +46,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.19,
-          "target_price": 4180.59,
+          "target_price": 4181.72,
           "downside_risk_pct": 34.6,
           "confidence_pct": 75.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.87,
-          "target_price": 4290.23,
+          "expected_return_pct": 4.88,
+          "target_price": 4291.79,
           "downside_risk_pct": 33.6,
           "confidence_pct": 76.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 8.32,
-          "target_price": 4431.37,
+          "target_price": 4432.56,
           "downside_risk_pct": 35.0,
           "confidence_pct": 75.4
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.07,
-          "target_price": 4666.6,
+          "expected_return_pct": 14.08,
+          "target_price": 4668.27,
           "downside_risk_pct": 32.6,
           "confidence_pct": 77.0
         }
@@ -106,8 +106,8 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 69.2h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "[Corporate Filings & Reports · 22.0h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 69.4h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "[Corporate Filings & Reports · 22.2h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -115,7 +115,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Trading below 20-DMA (₹4273.76)"
+        "Trading below 20-DMA (₹4273.81)"
       ]
     }
   ],
@@ -127,22 +127,22 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 157.95,
+      "ltp": 157.62,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.67,
-      "ret_1m_pct": -6.4,
-      "vol_ratio": 1.06,
-      "sma_20": 162.21,
+      "day_change_pct": 0.46,
+      "ret_1m_pct": -6.6,
+      "vol_ratio": 1.08,
+      "sma_20": 162.19,
       "support_10d": 152.81,
       "resistance_10d": 165.09,
-      "event_score": 0.304,
+      "event_score": 0.272,
       "cause_effect_score": 0.0,
-      "profit_score": 0.39,
-      "pre_fall_risk_score": 12.1,
+      "profit_score": 0.2,
+      "pre_fall_risk_score": 17.3,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 14.6,
+      "surge_radar_score": 14.4,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
@@ -152,31 +152,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.03,
-          "target_price": 158.0,
-          "downside_risk_pct": 57.0,
-          "confidence_pct": 64.1
+          "expected_return_pct": -0.26,
+          "target_price": 157.21,
+          "downside_risk_pct": 61.3,
+          "confidence_pct": 65.4
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.19,
-          "target_price": 158.25,
-          "downside_risk_pct": 56.5,
-          "confidence_pct": 64.5
+          "expected_return_pct": -0.24,
+          "target_price": 157.24,
+          "downside_risk_pct": 60.2,
+          "confidence_pct": 64.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.0,
-          "target_price": 159.53,
-          "downside_risk_pct": 55.1,
-          "confidence_pct": 65.4
+          "expected_return_pct": 0.79,
+          "target_price": 158.87,
+          "downside_risk_pct": 57.6,
+          "confidence_pct": 65.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.19,
-          "target_price": 159.83,
-          "downside_risk_pct": 55.5,
-          "confidence_pct": 65.1
+          "expected_return_pct": 0.95,
+          "target_price": 159.12,
+          "downside_risk_pct": 57.9,
+          "confidence_pct": 64.9
         }
       },
       "matched_analogs": [
@@ -189,7 +189,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹65,241.65 Cr",
+        "Market Cap: ₹65,130.12 Cr",
         "ROE: 9.3%",
         "Rev Growth: +19.8% YoY",
         "Earnings Growth: +319.8% YoY",
@@ -204,7 +204,7 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹65,241.65 Cr",
+        "Market Cap: ₹65,130.12 Cr",
         "ROE: 9.3%",
         "Rev Growth: +19.8% YoY",
         "Earnings Growth: +319.8% YoY",
@@ -221,12 +221,12 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 71.3h ago] SAIL Share Price - Upstox",
-        "[Google News India · 69.0h ago] MSCI India rejig: NSE, SAIL among likely entrants; Waaree Energies, Page face exclusion risk - Business Today",
-        "[Google News India · 71.0h ago] MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
-        "[Corporate Filings & Reports · 6.3h ago] Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView",
-        "[Corporate Filings & Reports · 68.8h ago] SAIL appoints Pravin Kumar as Director (Finance) effective Dec 11, 2026 - scanx.trade",
-        "[Corporate Filings & Reports · 67.2h ago] SAIL Appoints Pravin Kumar as Director (Finance), Brings 26 Years of Experience in Steel and Finance - Indian Masterminds"
+        "[Google News India · 71.5h ago] SAIL Share Price - Upstox",
+        "[Google News India · 71.2h ago] MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
+        "[Google News India · 43.6h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
+        "[Corporate Filings & Reports · 6.5h ago] Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView",
+        "[Corporate Filings & Reports · 69.0h ago] SAIL appoints Pravin Kumar as Director (Finance) effective Dec 11, 2026 - scanx.trade",
+        "[Economic Times Markets · 51.1h ago] Retail investors give SAIL OFS a miss; issue subscribed 16.5%"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -235,6 +235,7 @@
       ],
       "major_fall_alert": true,
       "fall_reasons": [
+        "[Supply/Rating] \"SAIL Retail OFS: Government Stake Sale Explained - Kalkine India\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
         "[Supply/Rating] \"Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView\" -> Impact: Stake sale, block supply, or target cut adds selling pressure"
       ]
     }
