@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-14 14:00:50 IST",
+  "generated_at_ist": "2026-12-14 14:10:39 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "custom_selected_symbols": [
     "CUPID",
@@ -21,22 +21,22 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 4086.3,
+      "ltp": 4080.2,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -1.68,
-      "ret_1m_pct": -5.78,
+      "day_change_pct": -1.82,
+      "ret_1m_pct": -5.92,
       "vol_ratio": 0.67,
-      "sma_20": 4273.52,
+      "sma_20": 4273.22,
       "support_10d": 4090.0,
       "resistance_10d": 4518.0,
       "event_score": 0.42,
       "cause_effect_score": 0.0,
-      "profit_score": 5.31,
+      "profit_score": 5.28,
       "pre_fall_risk_score": 22.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 49.5,
+      "surge_radar_score": 49.4,
       "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -45,29 +45,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.11,
-          "target_price": 4172.52,
-          "downside_risk_pct": 35.3,
-          "confidence_pct": 75.2
+          "expected_return_pct": 2.08,
+          "target_price": 4165.07,
+          "downside_risk_pct": 35.4,
+          "confidence_pct": 75.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.74,
-          "target_price": 4279.99,
-          "downside_risk_pct": 34.2,
-          "confidence_pct": 76.0
+          "expected_return_pct": 4.7,
+          "target_price": 4271.97,
+          "downside_risk_pct": 34.3,
+          "confidence_pct": 75.9
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 8.14,
-          "target_price": 4418.92,
+          "expected_return_pct": 8.1,
+          "target_price": 4410.7,
           "downside_risk_pct": 35.4,
-          "confidence_pct": 75.2
+          "confidence_pct": 75.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 13.88,
-          "target_price": 4653.48,
+          "expected_return_pct": 13.84,
+          "target_price": 4644.9,
           "downside_risk_pct": 32.9,
           "confidence_pct": 76.8
         }
@@ -106,8 +106,8 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 70.4h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "[Corporate Filings & Reports · 23.2h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 70.5h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "[Corporate Filings & Reports · 23.3h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -116,7 +116,7 @@
       "major_fall_alert": false,
       "fall_reasons": [
         "Broke 10-day support low (₹4090.00)",
-        "Trading below 20-DMA (₹4273.52)"
+        "Trading below 20-DMA (₹4273.22)"
       ]
     }
   ],
@@ -128,55 +128,56 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 157.2,
+      "ltp": 157.3,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.19,
-      "ret_1m_pct": -6.84,
-      "vol_ratio": 1.21,
-      "sma_20": 162.17,
+      "day_change_pct": 0.25,
+      "ret_1m_pct": -6.79,
+      "vol_ratio": 1.22,
+      "sma_20": 162.18,
       "support_10d": 152.81,
       "resistance_10d": 165.09,
-      "event_score": 0.237,
+      "event_score": 0.272,
       "cause_effect_score": 0.0,
-      "profit_score": -0.02,
-      "pre_fall_risk_score": 23.3,
+      "profit_score": 0.16,
+      "pre_fall_risk_score": 17.4,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 0.0,
+      "surge_radar_score": 14.4,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
+        "[Earnings Beat] \"Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView\" -> Impact: Strong PAT/revenue beat or margin expansion supports momentum",
         "PAT growth +319.8% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.58,
-          "target_price": 156.29,
-          "downside_risk_pct": 66.1,
-          "confidence_pct": 67.1
+          "expected_return_pct": -0.29,
+          "target_price": 156.84,
+          "downside_risk_pct": 61.6,
+          "confidence_pct": 65.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.72,
-          "target_price": 156.07,
-          "downside_risk_pct": 64.2,
-          "confidence_pct": 65.8
+          "expected_return_pct": -0.29,
+          "target_price": 156.84,
+          "downside_risk_pct": 60.4,
+          "confidence_pct": 64.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 0.55,
-          "target_price": 158.06,
-          "downside_risk_pct": 60.4,
-          "confidence_pct": 64.8
+          "expected_return_pct": 0.73,
+          "target_price": 158.45,
+          "downside_risk_pct": 57.8,
+          "confidence_pct": 65.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 0.68,
-          "target_price": 158.27,
-          "downside_risk_pct": 60.6,
-          "confidence_pct": 64.6
+          "expected_return_pct": 0.88,
+          "target_price": 158.68,
+          "downside_risk_pct": 58.0,
+          "confidence_pct": 64.8
         }
       },
       "matched_analogs": [
@@ -189,7 +190,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹64,960.77 Cr",
+        "Market Cap: ₹64,973.16 Cr",
         "ROE: 9.3%",
         "Rev Growth: +19.8% YoY",
         "Earnings Growth: +319.8% YoY",
@@ -204,7 +205,7 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹64,960.77 Cr",
+        "Market Cap: ₹64,973.16 Cr",
         "ROE: 9.3%",
         "Rev Growth: +19.8% YoY",
         "Earnings Growth: +319.8% YoY",
@@ -220,16 +221,20 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 44.6h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
-        "[Economic Times Markets · 52.1h ago] Retail investors give SAIL OFS a miss; issue subscribed 16.5%"
+        "[Google News India · 44.8h ago] SAIL Retail OFS: Government Stake Sale Explained - Kalkine India",
+        "[Corporate Filings & Reports · 7.7h ago] Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView",
+        "[Corporate Filings & Reports · 70.1h ago] SAIL appoints Pravin Kumar as Director (Finance) effective Dec 11, 2026 - scanx.trade",
+        "[Economic Times Markets · 52.2h ago] Retail investors give SAIL OFS a miss; issue subscribed 16.5%"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Economic Times Markets",
         "Google News India"
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "[Supply/Rating] \"SAIL Retail OFS: Government Stake Sale Explained - Kalkine India\" -> Impact: Stake sale, block supply, or target cut adds selling pressure"
+        "[Supply/Rating] \"SAIL Retail OFS: Government Stake Sale Explained - Kalkine India\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
+        "[Supply/Rating] \"Weekly Recap: SAIL profit jumps and stake sale draws strong demand - TradingView\" -> Impact: Stake sale, block supply, or target cut adds selling pressure"
       ]
     }
   ]
