@@ -2,16 +2,16 @@
   "max_stocks": 5,
   "symbols": [
     "CUPID",
-    "IEX",
     "MCX",
     "PTCIL",
-    "SHILCHAR"
+    "SHILCHAR",
+    "SRIT"
   ],
   "baselines": {
     "CUPID": 459,
-    "IEX": 109.32,
     "MCX": 4098.5,
     "PTCIL": 24980,
-    "SHILCHAR": 3259
+    "SHILCHAR": 3259,
+    "SRIT": 106.07
   }
 }
