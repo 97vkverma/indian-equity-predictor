@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-16 14:40:41 IST",
+  "generated_at_ist": "2026-12-16 14:50:36 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -24,58 +24,59 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 793.65,
+      "ltp": 794.8,
       "tagged_baseline_price": 794.0,
-      "since_tagged_change_inr": -0.35,
-      "since_tagged_change_pct": -0.04,
-      "day_change_pct": 2.0,
-      "ret_1m_pct": 9.52,
-      "vol_ratio": 2.62,
-      "sma_20": 761.22,
+      "since_tagged_change_inr": 0.8,
+      "since_tagged_change_pct": 0.1,
+      "day_change_pct": 2.15,
+      "ret_1m_pct": 9.68,
+      "vol_ratio": 2.63,
+      "sma_20": 761.28,
       "support_10d": 759.0,
       "resistance_10d": 785.0,
       "event_score": 0.189,
       "cause_effect_score": -0.65,
-      "profit_score": 3.93,
+      "profit_score": 3.97,
       "pre_fall_risk_score": 4.9,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 66.3,
-      "surge_level": "HIGH",
+      "surge_radar_score": 82.5,
+      "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Corporate Action/Capex] \"1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
         "[Corporate Action/Capex] \"Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "Volume breakout: +2.15% on 2.63x volume accumulation",
         "Cleared 10-day resistance high (₹785.00)",
-        "Momentum above 20-DMA (₹761.22)"
+        "Momentum above 20-DMA (₹761.28)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.38,
-          "target_price": 812.54,
-          "downside_risk_pct": 35.9,
-          "confidence_pct": 76.7
+          "expected_return_pct": 2.41,
+          "target_price": 813.95,
+          "downside_risk_pct": 35.7,
+          "confidence_pct": 76.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.43,
-          "target_price": 828.81,
-          "downside_risk_pct": 38.1,
-          "confidence_pct": 75.2
+          "expected_return_pct": 4.47,
+          "target_price": 830.33,
+          "downside_risk_pct": 38.0,
+          "confidence_pct": 75.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.08,
-          "target_price": 841.9,
-          "downside_risk_pct": 42.4,
-          "confidence_pct": 72.3
+          "expected_return_pct": 6.14,
+          "target_price": 843.6,
+          "downside_risk_pct": 42.3,
+          "confidence_pct": 72.4
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 9.01,
-          "target_price": 865.16,
-          "downside_risk_pct": 42.4,
-          "confidence_pct": 72.3
+          "expected_return_pct": 9.07,
+          "target_price": 866.89,
+          "downside_risk_pct": 42.3,
+          "confidence_pct": 72.4
         }
       },
       "matched_analogs": [
@@ -117,8 +118,8 @@
         "Reg Risk: 0.35"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 15.9h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
-        "[Corporate Filings & Reports · 43.1h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade"
+        "[Corporate Filings & Reports · 16.1h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
+        "[Corporate Filings & Reports · 43.2h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -135,14 +136,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4175.9,
+      "ltp": 4175.0,
       "tagged_baseline_price": 4108.0,
-      "since_tagged_change_inr": 67.9,
-      "since_tagged_change_pct": 1.65,
-      "day_change_pct": 1.64,
-      "ret_1m_pct": -3.71,
-      "vol_ratio": 0.6,
-      "sma_20": 4255.98,
+      "since_tagged_change_inr": 67.0,
+      "since_tagged_change_pct": 1.63,
+      "day_change_pct": 1.62,
+      "ret_1m_pct": -3.74,
+      "vol_ratio": 0.62,
+      "sma_20": 4255.94,
       "support_10d": 4058.8,
       "resistance_10d": 4472.4,
       "event_score": 0.42,
@@ -160,28 +161,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.55,
-          "target_price": 4282.39,
+          "target_price": 4281.46,
           "downside_risk_pct": 31.7,
           "confidence_pct": 77.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.46,
-          "target_price": 4403.9,
+          "expected_return_pct": 5.45,
+          "target_price": 4402.54,
           "downside_risk_pct": 31.4,
           "confidence_pct": 77.8
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 9.07,
-          "target_price": 4554.65,
-          "downside_risk_pct": 33.4,
+          "target_price": 4553.67,
+          "downside_risk_pct": 33.5,
           "confidence_pct": 76.4
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.87,
-          "target_price": 4796.86,
+          "expected_return_pct": 14.86,
+          "target_price": 4795.41,
           "downside_risk_pct": 31.5,
           "confidence_pct": 77.7
         }
@@ -220,8 +221,8 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 20.6h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade",
-        "[Corporate Filings & Reports · 19.7h ago] Compare GE T&D with AUTOPAL IND. - Equitymaster"
+        "[Corporate Filings & Reports · 20.8h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade",
+        "[Corporate Filings & Reports · 19.8h ago] Compare GE T&D with AUTOPAL IND. - Equitymaster"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -236,13 +237,13 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 190.73,
+      "ltp": 190.76,
       "tagged_baseline_price": 190.43,
-      "since_tagged_change_inr": 0.3,
-      "since_tagged_change_pct": 0.16,
-      "day_change_pct": -0.86,
-      "ret_1m_pct": -7.09,
-      "vol_ratio": 0.45,
+      "since_tagged_change_inr": 0.33,
+      "since_tagged_change_pct": 0.17,
+      "day_change_pct": -0.85,
+      "ret_1m_pct": -7.08,
+      "vol_ratio": 0.46,
       "sma_20": 198.74,
       "support_10d": 180.2,
       "resistance_10d": 202.35,
@@ -262,28 +263,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.0,
-          "target_price": 194.54,
+          "target_price": 194.58,
           "downside_risk_pct": 37.5,
           "confidence_pct": 74.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.01,
-          "target_price": 198.38,
+          "expected_return_pct": 4.02,
+          "target_price": 198.43,
           "downside_risk_pct": 38.3,
           "confidence_pct": 74.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 5.69,
-          "target_price": 201.58,
+          "target_price": 201.61,
           "downside_risk_pct": 41.8,
           "confidence_pct": 71.8
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 9.42,
-          "target_price": 208.7,
+          "target_price": 208.73,
           "downside_risk_pct": 40.5,
           "confidence_pct": 72.7
         }
@@ -326,9 +327,9 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 70.4h ago] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade",
-        "[Corporate Filings & Reports · 44.5h ago] Raunaq Lnternational Receives Work Order From Adani Power For 3X800 MW Project - TradingView",
-        "[Economic Times Markets · 27.0h ago] Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?"
+        "[Corporate Filings & Reports · 70.6h ago] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade",
+        "[Corporate Filings & Reports · 44.6h ago] Raunaq Lnternational Receives Work Order From Adani Power For 3X800 MW Project - TradingView",
+        "[Economic Times Markets · 27.2h ago] Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
