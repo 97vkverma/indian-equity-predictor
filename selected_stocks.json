@@ -1,12 +1,14 @@
 {
   "max_stocks": 5,
   "symbols": [
+    "CHOICEIN",
     "CUPID",
     "GVT&D",
     "JPL",
     "SRIT"
   ],
   "baselines": {
+    "CHOICEIN": 794,
     "CUPID": 459,
     "GVT&D": 4108,
     "JPL": 1387.7,
