@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-16 10:00:45 IST",
+  "generated_at_ist": "2026-12-16 10:10:42 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "custom_selected_symbols": [
     "CUPID",
@@ -22,58 +22,58 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 779.9,
+      "ltp": 780.65,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.23,
-      "ret_1m_pct": 7.62,
-      "vol_ratio": 0.55,
-      "sma_20": 760.53,
+      "day_change_pct": 0.33,
+      "ret_1m_pct": 7.73,
+      "vol_ratio": 0.65,
+      "sma_20": 760.57,
       "support_10d": 759.0,
       "resistance_10d": 785.0,
       "event_score": 0.216,
       "cause_effect_score": -0.65,
-      "profit_score": 3.45,
+      "profit_score": 3.56,
       "pre_fall_risk_score": 4.9,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 58.9,
+      "surge_radar_score": 59.3,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Corporate Action/Capex] \"1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
         "[Corporate Action/Capex] \"Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
         "[Corporate Action/Capex] \"Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
-        "Momentum above 20-DMA (₹760.53)"
+        "Momentum above 20-DMA (₹760.57)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.14,
-          "target_price": 796.59,
-          "downside_risk_pct": 37.8,
-          "confidence_pct": 75.4
+          "expected_return_pct": 2.21,
+          "target_price": 797.9,
+          "downside_risk_pct": 37.2,
+          "confidence_pct": 75.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.01,
-          "target_price": 811.17,
-          "downside_risk_pct": 39.7,
-          "confidence_pct": 74.1
+          "expected_return_pct": 4.13,
+          "target_price": 812.89,
+          "downside_risk_pct": 39.2,
+          "confidence_pct": 74.4
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.28,
-          "target_price": 821.08,
-          "downside_risk_pct": 44.0,
-          "confidence_pct": 71.2
+          "expected_return_pct": 5.44,
+          "target_price": 823.12,
+          "downside_risk_pct": 43.7,
+          "confidence_pct": 71.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.17,
-          "target_price": 843.62,
-          "downside_risk_pct": 43.6,
-          "confidence_pct": 71.5
+          "expected_return_pct": 8.34,
+          "target_price": 845.76,
+          "downside_risk_pct": 43.4,
+          "confidence_pct": 71.7
         }
       },
       "matched_analogs": [
@@ -115,9 +115,9 @@
         "Reg Risk: 0.35"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 11.3h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
-        "[Corporate Filings & Reports · 38.4h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade",
-        "[Corporate Filings & Reports · 24.7h ago] Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade"
+        "[Corporate Filings & Reports · 11.4h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
+        "[Corporate Filings & Reports · 38.6h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade",
+        "[Corporate Filings & Reports · 24.9h ago] Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -134,23 +134,23 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4160.1,
+      "ltp": 4194.1,
       "tagged_baseline_price": 4108.0,
-      "since_tagged_change_inr": 52.1,
-      "since_tagged_change_pct": 1.27,
-      "day_change_pct": 1.25,
-      "ret_1m_pct": -4.08,
-      "vol_ratio": 0.16,
-      "sma_20": 4255.19,
+      "since_tagged_change_inr": 86.1,
+      "since_tagged_change_pct": 2.1,
+      "day_change_pct": 2.08,
+      "ret_1m_pct": -3.29,
+      "vol_ratio": 0.26,
+      "sma_20": 4256.89,
       "support_10d": 4058.8,
       "resistance_10d": 4472.4,
       "event_score": 0.42,
       "cause_effect_score": 0.0,
-      "profit_score": 5.92,
+      "profit_score": 6.09,
       "pre_fall_risk_score": 2.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 51.8,
-      "surge_level": "MODERATE",
+      "surge_radar_score": 52.4,
+      "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Corporate Action/Capex] \"GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst"
@@ -158,31 +158,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.5,
-          "target_price": 4264.1,
-          "downside_risk_pct": 32.1,
-          "confidence_pct": 77.4
+          "expected_return_pct": 2.61,
+          "target_price": 4303.57,
+          "downside_risk_pct": 31.2,
+          "confidence_pct": 77.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.38,
-          "target_price": 4383.91,
-          "downside_risk_pct": 31.7,
-          "confidence_pct": 77.6
+          "expected_return_pct": 5.56,
+          "target_price": 4427.29,
+          "downside_risk_pct": 31.0,
+          "confidence_pct": 78.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 8.97,
-          "target_price": 4533.26,
-          "downside_risk_pct": 33.6,
-          "confidence_pct": 76.3
+          "expected_return_pct": 9.2,
+          "target_price": 4579.96,
+          "downside_risk_pct": 33.2,
+          "confidence_pct": 76.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.77,
-          "target_price": 4774.55,
-          "downside_risk_pct": 31.7,
-          "confidence_pct": 77.6
+          "expected_return_pct": 15.0,
+          "target_price": 4823.22,
+          "downside_risk_pct": 31.3,
+          "confidence_pct": 77.8
         }
       },
       "matched_analogs": [
@@ -219,8 +219,8 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 15.9h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade",
-        "[Corporate Filings & Reports · 15.0h ago] Compare GE T&D with AUTOPAL IND. - Equitymaster"
+        "[Corporate Filings & Reports · 16.1h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade",
+        "[Corporate Filings & Reports · 15.2h ago] Compare GE T&D with AUTOPAL IND. - Equitymaster"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -235,19 +235,19 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 191.55,
+      "ltp": 191.33,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -0.44,
-      "ret_1m_pct": -6.69,
+      "day_change_pct": -0.55,
+      "ret_1m_pct": -6.8,
       "vol_ratio": 0.15,
-      "sma_20": 198.78,
+      "sma_20": 198.77,
       "support_10d": 180.2,
       "resistance_10d": 202.35,
       "event_score": 0.407,
       "cause_effect_score": 0.0,
-      "profit_score": 3.81,
+      "profit_score": 3.79,
       "pre_fall_risk_score": 11.5,
       "fall_warning_level": "LOW",
       "surge_radar_score": 47.3,
@@ -260,29 +260,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.05,
-          "target_price": 195.48,
-          "downside_risk_pct": 37.1,
+          "expected_return_pct": 2.04,
+          "target_price": 195.23,
+          "downside_risk_pct": 37.2,
           "confidence_pct": 74.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.1,
-          "target_price": 199.4,
+          "expected_return_pct": 4.08,
+          "target_price": 199.14,
           "downside_risk_pct": 38.0,
-          "confidence_pct": 74.4
+          "confidence_pct": 74.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.8,
-          "target_price": 202.66,
+          "expected_return_pct": 5.77,
+          "target_price": 202.37,
           "downside_risk_pct": 41.6,
-          "confidence_pct": 72.0
+          "confidence_pct": 71.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 9.54,
-          "target_price": 209.82,
+          "expected_return_pct": 9.51,
+          "target_price": 209.53,
           "downside_risk_pct": 40.3,
           "confidence_pct": 72.8
         }
@@ -325,9 +325,9 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 65.8h ago] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade",
-        "[Corporate Filings & Reports · 39.8h ago] Raunaq Lnternational Receives Work Order From Adani Power For 3X800 MW Project - TradingView",
-        "[Economic Times Markets · 22.4h ago] Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?"
+        "[Corporate Filings & Reports · 65.9h ago] Adani Power posts record ₹4,867 crore Q1FY27 profit on volume surge - scanx.trade",
+        "[Corporate Filings & Reports · 40.0h ago] Raunaq Lnternational Receives Work Order From Adani Power For 3X800 MW Project - TradingView",
+        "[Economic Times Markets · 22.5h ago] Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -335,7 +335,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Trading below 20-DMA (₹198.78)"
+        "Trading below 20-DMA (₹198.77)"
       ]
     }
   ],
@@ -347,22 +347,22 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 759.0,
+      "ltp": 760.05,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -2.68,
-      "ret_1m_pct": -5.97,
-      "vol_ratio": 0.81,
-      "sma_20": 787.97,
+      "day_change_pct": -2.55,
+      "ret_1m_pct": -5.84,
+      "vol_ratio": 0.86,
+      "sma_20": 788.03,
       "support_10d": 760.15,
       "resistance_10d": 849.9,
       "event_score": 0.246,
       "cause_effect_score": 0.0,
-      "profit_score": 3.99,
+      "profit_score": 4.02,
       "pre_fall_risk_score": 34.3,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 17.4,
+      "surge_radar_score": 17.5,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
@@ -372,31 +372,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.23,
-          "target_price": 760.75,
-          "downside_risk_pct": 55.8,
-          "confidence_pct": 65.2
+          "expected_return_pct": 0.25,
+          "target_price": 761.95,
+          "downside_risk_pct": 55.7,
+          "confidence_pct": 65.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.99,
-          "target_price": 774.1,
-          "downside_risk_pct": 50.2,
-          "confidence_pct": 69.0
+          "expected_return_pct": 2.02,
+          "target_price": 775.4,
+          "downside_risk_pct": 50.0,
+          "confidence_pct": 69.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.23,
-          "target_price": 813.88,
+          "expected_return_pct": 7.27,
+          "target_price": 815.31,
           "downside_risk_pct": 42.8,
-          "confidence_pct": 73.9
+          "confidence_pct": 74.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 12.93,
-          "target_price": 857.14,
+          "expected_return_pct": 12.97,
+          "target_price": 858.63,
           "downside_risk_pct": 39.8,
-          "confidence_pct": 75.9
+          "confidence_pct": 76.0
         }
       },
       "matched_analogs": [
@@ -423,10 +423,10 @@
         "Q2 FY27 rev: ₹120.1 Cr (+35% YoY)",
         "EBITDA margin: 71%",
         "Q2 PAT: ₹65.7 Cr (+24% YoY)",
-        "₹44.44 cr",
-        "₹661.30",
         "7.66%",
         "56.83%",
+        "₹44.44 cr",
+        "₹661.30",
         "7.63%",
         "₹6.50",
         "23.6%",
@@ -438,12 +438,12 @@
         "Gov Score: +0.85"
       ],
       "recent_headlines": [
-        "[Google News India · 24.2h ago] Tips Music completes ₹44.44 crore buyback at avg ₹661.30 - scanx.trade",
-        "[Google News India · 15.4h ago] Tips Music Promoters Disclose 7.66% Sale, Holding at 56.83% - Multibagg AI",
-        "[Google News India · 37.8h ago] Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63%... - Moneycontrol.com",
-        "[Corporate Filings & Reports · 30.2h ago] Tips Music Q2FY27 Results: Net profit up 23.6% YoY, ₹6.50 dividend declared - scanx.trade",
-        "[Corporate Filings & Reports · 47.7h ago] Tips Music shares surge 8% after Rs 723-crore block deal, 7.9% stake changes hands - Moneycontrol.com",
-        "[Corporate Filings & Reports · 13.5h ago] Tips Music promoters sell 7.66% stake via block deal, holding drops to 56.83% - scanx.trade"
+        "[Google News India · 15.5h ago] Tips Music Promoters Disclose 7.66% Sale, Holding at 56.83% - Multibagg AI",
+        "[Google News India · 24.3h ago] Tips Music completes ₹44.44 crore buyback at avg ₹661.30 - scanx.trade",
+        "[Google News India · 38.0h ago] Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63%... - Moneycontrol.com",
+        "[Corporate Filings & Reports · 30.3h ago] Tips Music Q2FY27 Results: Net profit up 23.6% YoY, ₹6.50 dividend declared - scanx.trade",
+        "[Corporate Filings & Reports · 47.9h ago] Tips Music shares surge 8% after Rs 723-crore block deal, 7.9% stake changes hands - Moneycontrol.com",
+        "[Corporate Filings & Reports · 13.7h ago] Tips Music promoters sell 7.66% stake via block deal, holding drops to 56.83% - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -453,7 +453,7 @@
       "fall_reasons": [
         "[Supply/Rating] \"Tips Music promoters retain 56.83% after 7.66% stake sale - Multibagg AI\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
         "Broke 10-day support low (₹760.15)",
-        "Trading below 20-DMA (₹787.97)"
+        "Trading below 20-DMA (₹788.03)"
       ]
     }
   ]
