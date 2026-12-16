@@ -1,13 +1,15 @@
 {
-  "max_stocks": 5,
+  "max_stocks": 25,
   "symbols": [
     "CHOICEIN",
     "GVT&D",
+    "SHILCHAR",
     "SRIT"
   ],
   "baselines": {
     "CHOICEIN": 794,
     "GVT&D": 4108,
+    "SHILCHAR": 3259,
     "SRIT": 106.07
   }
 }
