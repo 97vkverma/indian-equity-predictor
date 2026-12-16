@@ -17,7 +17,7 @@ import numpy as np
 import requests
 
 IST = ZoneInfo("Asia/Kolkata")
-MAX_CUSTOM_SELECTED = 5
+MAX_CUSTOM_SELECTED = 25
 MAX_DYNAMIC_DISCOVERY = 60
 
 HORIZONS = {
@@ -624,6 +624,10 @@ def discover_live_demat_movers(
 
 
 def load_user_selected_data(cli_tagged: str, out_dir: str) -> Tuple[List[str], Dict[str, float]]:
+    """
+    Loads up to 25 stocks tagged/selected by the user from `selected_stocks.json`
+    plus any CLI defaults, along with optional baseline prices for since-tagged P&L.
+    """
     app_symbols: List[str] = []
     baselines: Dict[str, float] = {}
 
@@ -664,7 +668,9 @@ def load_user_selected_data(cli_tagged: str, out_dir: str) -> Tuple[List[str], D
         base = re.sub(r"\.(NS|BO)$", "", s.upper(), flags=re.IGNORECASE).strip()
         if base and base not in combined:
             combined.append(base)
-    return combined, baselines
+        if len(combined) >= MAX_CUSTOM_SELECTED:
+            break
+    return combined[:MAX_CUSTOM_SELECTED], baselines
 
 
 def build_dynamic_stock_profile(
@@ -918,10 +924,6 @@ def _extract_numbers_from_text(text: str) -> List[str]:
 
 
 def fetch_market_wide_breakout_feed(now_ist: dt.datetime) -> List[Tuple[str, Optional[float], str]]:
-    """
-    Pulls broad Indian market, macro & corporate RSS feeds across multiple sources:
-    Google News Market Catalysts, Economic Times Markets, and Moneycontrol Business/Markets.
-    """
     feeds = [
         ("Google News Market Catalysts", "https://news.google.com/rss/search?q=NSE+OR+BSE+stock+(%22order+win%22+OR+%22bags+order%22+OR+%22guidance%22+OR+%22profit+jumps%22+OR+%22upper+circuit%22+OR+%22sebi%22+OR+%22rbi%22+OR+%22gst%22+OR+%22cpi%22)&hl=en-IN&gl=IN&ceid=IN:en"),
         ("Economic Times Markets", "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms"),
@@ -949,10 +951,6 @@ def evaluate_macro_cause_effect_signals(
     stock: StockProfile,
     market_feed_items: List[Tuple[str, Optional[float], str]],
 ) -> Tuple[float, List[str]]:
-    """
-    Applies the Cause-and-Effect rules from the 2015–2026 Compendium to live macro/policy headlines
-    and calculates sector-specific transmission impact for `stock`.
-    """
     sector_low = stock.sector.lower()
     net_ce = 0.0
     notes: List[str] = []
@@ -1461,7 +1459,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     all_results: List[Dict] = []
     tasks: List[Tuple[StockProfile, bool]] = [(s, False) for s in COMPENDIUM_STOCKS] + extra_profiles
 
-    with ThreadPoolExecutor(max_workers=10) as pool:
+    with ThreadPoolExecutor(max_workers=14) as pool:
         futures = {
             pool.submit(_evaluate_profile, prof, tagged_set, baselines, market_feed_items, is_cust): prof.symbol
             for prof, is_cust in tasks
@@ -1516,6 +1514,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         "generated_at_ist": now_ist.strftime("%Y-%m-%d %H:%M:%S %Z"),
         "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
         "demat_directory_count": len(nse_dir_list),
+        "max_tagged_stocks": MAX_CUSTOM_SELECTED,
         "horizons_supported": ["1W", "1M", "3M", "6M"],
         "historical_events_indexed": len(HISTORICAL_EVENTS),
         "tracked_stocks_count": len(all_results),
@@ -1538,6 +1537,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
             {
                 "generated_at_ist": payload["generated_at_ist"],
                 "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
+                "max_tagged_stocks": MAX_CUSTOM_SELECTED,
                 "custom_selected_symbols": selected_symbols,
                 "tagged_pre_fall_alerts": tagged_fall_alerts,
                 "rapid_rise_alerts": [r for r in news_surge_radar if r["rapid_rise_alert"]],
@@ -1553,16 +1553,16 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Universal NSE/BSE Demat Equity Cause-Effect Predictor")
-    parser.add_argument("--tagged", type=str, default="PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK", help="Comma-separated default tagged tickers")
+    parser = argparse.ArgumentParser(description="Universal NSE/BSE Demat Equity Cause-Effect Predictor (Up to 25 Tagged Stocks)")
+    parser.add_argument("--tagged", type=str, default="PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK", help="Comma-separated default tagged tickers (up to 25)")
     parser.add_argument("--out-dir", type=str, default="output", help="Output directory for JSON snapshots")
     args = parser.parse_args()
 
     payload = run_cycle(args.tagged, args.out_dir)
     print(
         f"Run complete at {payload['generated_at_ist']} | Demat Directory: {payload['demat_directory_count']} | "
-        f"Evaluated: {payload['tracked_stocks_count']} | Top 20: {len(payload['top_20_profitable'])} | "
-        f"Surge Radar: {len(payload['news_surge_radar'])} | Fall Alerts: {len(payload['immediate_fall_alerts'])}"
+        f"Evaluated: {payload['tracked_stocks_count']} | Tagged ({len(payload['tagged_stocks_monitoring'])}/{payload['max_tagged_stocks']}) | "
+        f"Top 20: {len(payload['top_20_profitable'])} | Surge Radar: {len(payload['news_surge_radar'])} | Fall Alerts: {len(payload['immediate_fall_alerts'])}"
     )
 
 
