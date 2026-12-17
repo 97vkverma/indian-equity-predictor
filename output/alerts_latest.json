@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-17 08:00:50 IST",
+  "generated_at_ist": "2026-12-17 08:10:37 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -16,6 +16,119 @@
     "YESBANK"
   ],
   "tagged_pre_fall_alerts": [],
-  "rapid_rise_alerts": [],
+  "rapid_rise_alerts": [
+    {
+      "symbol": "CHOICEIN",
+      "name": "Choice International",
+      "sector": "Financial Services",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 778.1,
+      "tagged_baseline_price": 794.0,
+      "since_tagged_change_inr": -15.9,
+      "since_tagged_change_pct": -2.0,
+      "day_change_pct": 1.32,
+      "ret_1m_pct": 7.38,
+      "vol_ratio": 2.96,
+      "sma_20": 757.86,
+      "support_10d": 759.0,
+      "resistance_10d": 785.0,
+      "event_score": 0.186,
+      "cause_effect_score": -0.65,
+      "profit_score": 3.62,
+      "pre_fall_risk_score": 4.9,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 54.5,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "[Corporate Action/Capex] \"Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "Momentum above 20-DMA (₹757.86)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.15,
+          "target_price": 794.83,
+          "downside_risk_pct": 37.7,
+          "confidence_pct": 75.5
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 4.06,
+          "target_price": 809.69,
+          "downside_risk_pct": 39.5,
+          "confidence_pct": 74.3
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.64,
+          "target_price": 821.98,
+          "downside_risk_pct": 43.3,
+          "confidence_pct": 71.7
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.54,
+          "target_price": 844.55,
+          "downside_risk_pct": 43.1,
+          "confidence_pct": 71.9
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
+        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)",
+        "[2023 · 16 Oct 2023] MCX Migrates to TCS Derivatives Platform (~₹300+ Cr/yr fee savings)",
+        "[2025 · Feb-Sep 2025] Budget ₹12L Tax Rebate, 125 bps Repo Cuts & GST 2.0 (28%->18%) (₹12L tax-free slab, Repo 6.50% -> 5.25%, GST 28% -> 18%)",
+        "[2026 · Feb-Apr 2026] Budget 2026 Capex vs. STT Hike (0.05% Fut / 0.15% Opt) & West Asia Shock (Futures STT 0.05%, Options 0.15%, Nifty 500 -11.36% -> +8.02%)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹339.4 Cr (+17.2% YoY), EBITDA margin 33.2%, PAT ₹68.5 Cr (+21.4% YoY); wealth AUM >₹12,500 Cr"
+      ],
+      "key_historical_events": [
+        "63.3x 10Y multiple (51% CAGR); wealth, NBFC & govt advisory diversification"
+      ],
+      "financial_numbers": [
+        "Q2 FY27 rev: ₹339.4 Cr (+17.2% YoY)",
+        "EBITDA margin: 33.2%",
+        "Q2 PAT: ₹68.5 Cr (+21.4% YoY)"
+      ],
+      "event_impacts": [
+        "+ Wealth AUM >₹12,500 Cr & advisory cushion F&O STT headwinds",
+        "Cause-Effect Headwind (Economic Times Markets): \"Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates\" -> Higher policy rates raise NBFC borrowing costs and temper leveraged auto/housing/durable demand",
+        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
+        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
+        "2023 CAPEX_ORDER_QIP: Structural EBITDA margin & PAT inflection",
+        "2025 POLICY_RATE_BUDGET: Lower rates & tax relief fuel consumption & credit",
+        "2026 REGULATORY_TAX: Capex beneficiaries lead; high-STT broking/exchange volumes face friction"
+      ],
+      "all_granular_numbers": [
+        "Q2 FY27 rev: ₹339.4 Cr (+17.2% YoY)",
+        "EBITDA margin: 33.2%",
+        "Q2 PAT: ₹68.5 Cr (+21.4% YoY)",
+        "ROCE/ROE: 22.0%",
+        "Rev Growth: +17.2%",
+        "PAT Growth: +21.4%",
+        "Gov Score: +0.80",
+        "Debt Health: +0.65",
+        "Reg Risk: 0.35"
+      ],
+      "recent_headlines": [
+        "[Corporate Filings & Reports · 60.6h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade",
+        "[Corporate Filings & Reports · 33.4h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
+        "[Corporate Filings & Reports · 46.9h ago] Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": [
+        "Cause-Effect Headwind (Economic Times Markets): \"Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates\" -> Higher policy rates raise NBFC borrowing costs and temper leveraged auto/housing/durable demand"
+      ]
+    }
+  ],
   "alerts": []
 }
