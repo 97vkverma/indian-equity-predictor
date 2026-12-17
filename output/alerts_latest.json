@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-17 09:00:52 IST",
+  "generated_at_ist": "2026-12-17 09:10:45 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -24,58 +24,59 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 778.1,
+      "ltp": 789.85,
       "tagged_baseline_price": 794.0,
-      "since_tagged_change_inr": -15.9,
-      "since_tagged_change_pct": -2.0,
-      "day_change_pct": 1.32,
-      "ret_1m_pct": 7.38,
-      "vol_ratio": 2.96,
-      "sma_20": 757.86,
+      "since_tagged_change_inr": -4.15,
+      "since_tagged_change_pct": -0.52,
+      "day_change_pct": 1.51,
+      "ret_1m_pct": 9.0,
+      "vol_ratio": 2.72,
+      "sma_20": 761.03,
       "support_10d": 759.0,
       "resistance_10d": 785.0,
       "event_score": 0.186,
       "cause_effect_score": -0.65,
-      "profit_score": 3.62,
+      "profit_score": 3.79,
       "pre_fall_risk_score": 4.9,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 54.5,
+      "surge_radar_score": 65.2,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "[Corporate Action/Capex] \"1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
         "[Corporate Action/Capex] \"Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
         "[Corporate Action/Capex] \"Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
-        "Momentum above 20-DMA (₹757.86)"
+        "Cleared 10-day resistance high (₹785.00)",
+        "Momentum above 20-DMA (₹761.03)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.15,
-          "target_price": 794.83,
-          "downside_risk_pct": 37.7,
-          "confidence_pct": 75.5
+          "expected_return_pct": 2.26,
+          "target_price": 807.7,
+          "downside_risk_pct": 36.8,
+          "confidence_pct": 76.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.06,
-          "target_price": 809.69,
-          "downside_risk_pct": 39.5,
-          "confidence_pct": 74.3
+          "expected_return_pct": 4.25,
+          "target_price": 823.42,
+          "downside_risk_pct": 38.8,
+          "confidence_pct": 74.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.64,
-          "target_price": 821.98,
-          "downside_risk_pct": 43.3,
-          "confidence_pct": 71.7
+          "expected_return_pct": 5.88,
+          "target_price": 836.29,
+          "downside_risk_pct": 42.8,
+          "confidence_pct": 72.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.54,
-          "target_price": 844.55,
-          "downside_risk_pct": 43.1,
-          "confidence_pct": 71.9
+          "expected_return_pct": 8.8,
+          "target_price": 859.36,
+          "downside_risk_pct": 42.7,
+          "confidence_pct": 72.1
         }
       },
       "matched_analogs": [
@@ -117,9 +118,9 @@
         "Reg Risk: 0.35"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 34.3h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
-        "[Corporate Filings & Reports · 61.4h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade",
-        "[Corporate Filings & Reports · 47.7h ago] Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade"
+        "[Corporate Filings & Reports · 61.6h ago] Choice International fixes Dec 18 record date for 1:1 bonus issue - scanx.trade",
+        "[Corporate Filings & Reports · 34.4h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit",
+        "[Corporate Filings & Reports · 47.9h ago] Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
