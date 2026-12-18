@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-18 09:40:44 IST",
+  "generated_at_ist": "2026-12-18 09:50:50 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -23,14 +23,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 1103.8,
+      "ltp": 1118.25,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 7.64,
-      "ret_1m_pct": 25.43,
-      "vol_ratio": 0.99,
-      "sma_20": 980.3,
+      "day_change_pct": 9.05,
+      "ret_1m_pct": 27.07,
+      "vol_ratio": 1.33,
+      "sma_20": 981.02,
       "support_10d": 899.0,
       "resistance_10d": 1165.0,
       "event_score": 0.294,
@@ -43,35 +43,35 @@
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Order/Contract] \"Black Box's Rs 1,400-crore order win brings stock into focus - Business Today\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
-        "Momentum above 20-DMA (₹980.30)",
-        "Blended 1W upside +3.43% (Target ₹1141.66) -> Impact: Short-term breakout upside"
+        "Momentum above 20-DMA (₹981.02)",
+        "Blended 1W upside +3.43% (Target ₹1156.61) -> Impact: Short-term breakout upside"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 3.43,
-          "target_price": 1141.66,
+          "target_price": 1156.61,
           "downside_risk_pct": 24.6,
           "confidence_pct": 82.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 6.03,
-          "target_price": 1170.36,
+          "target_price": 1185.68,
           "downside_risk_pct": 29.3,
           "confidence_pct": 79.2
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 7.24,
-          "target_price": 1183.72,
+          "target_price": 1199.21,
           "downside_risk_pct": 37.2,
           "confidence_pct": 73.9
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 10.16,
-          "target_price": 1215.95,
+          "target_price": 1231.86,
           "downside_risk_pct": 38.0,
           "confidence_pct": 73.4
         }
@@ -105,10 +105,10 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 0.3h ago] Black Box secures $140 million order for Texas data centre programme - Business Standard",
-        "[Corporate Filings & Reports · 1.9h ago] Black Box order lifts Texas engagement to Rs 2,700 crore - Multibagg AI",
-        "[Corporate Filings & Reports · 0.7h ago] Black Box bags $140 million data center order; here's what happens to its full-year guidance - CNBC TV18",
-        "[Corporate Filings & Reports · 0.9h ago] Black Box's Rs 1,400-crore order win brings stock into focus - Business Today"
+        "[Corporate Filings & Reports · 0.5h ago] Black Box secures $140 million order for Texas data centre programme - Business Standard",
+        "[Corporate Filings & Reports · 2.1h ago] Black Box order lifts Texas engagement to Rs 2,700 crore - Multibagg AI",
+        "[Corporate Filings & Reports · 0.8h ago] Black Box bags $140 million data center order; here's what happens to its full-year guidance - CNBC TV18",
+        "[Corporate Filings & Reports · 1.1h ago] Black Box's Rs 1,400-crore order win brings stock into focus - Business Today"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
