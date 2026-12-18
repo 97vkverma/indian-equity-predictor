@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-18 09:00:50 IST",
+  "generated_at_ist": "2026-12-18 09:10:57 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -17,6 +17,115 @@
   "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [
     {
+      "symbol": "CHOICEIN",
+      "name": "Choice International",
+      "sector": "Financial Services",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 773.25,
+      "tagged_baseline_price": 794.0,
+      "since_tagged_change_inr": -20.75,
+      "since_tagged_change_pct": -2.61,
+      "day_change_pct": 100.0,
+      "ret_1m_pct": 112.87,
+      "vol_ratio": 0.78,
+      "sma_20": 402.63,
+      "support_10d": 379.5,
+      "resistance_10d": 402.5,
+      "event_score": 0.284,
+      "cause_effect_score": 0.0,
+      "profit_score": 4.76,
+      "pre_fall_risk_score": 4.9,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 60.6,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "[Corporate Action/Capex] \"Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
+        "Cleared 10-day resistance high (₹402.50)",
+        "Momentum above 20-DMA (₹402.63)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 2.89,
+          "target_price": 795.6,
+          "downside_risk_pct": 31.7,
+          "confidence_pct": 79.4
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 5.3,
+          "target_price": 814.23,
+          "downside_risk_pct": 34.8,
+          "confidence_pct": 77.4
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 7.31,
+          "target_price": 829.77,
+          "downside_risk_pct": 39.9,
+          "confidence_pct": 74.0
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 10.35,
+          "target_price": 853.28,
+          "downside_risk_pct": 40.6,
+          "confidence_pct": 73.6
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
+        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)",
+        "[2023 · 16 Oct 2023] MCX Migrates to TCS Derivatives Platform (~₹300+ Cr/yr fee savings)",
+        "[2025 · Feb-Sep 2025] Budget ₹12L Tax Rebate, 125 bps Repo Cuts & GST 2.0 (28%->18%) (₹12L tax-free slab, Repo 6.50% -> 5.25%, GST 28% -> 18%)",
+        "[2026 · Feb-Apr 2026] Budget 2026 Capex vs. STT Hike (0.05% Fut / 0.15% Opt) & West Asia Shock (Futures STT 0.05%, Options 0.15%, Nifty 500 -11.36% -> +8.02%)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹339.4 Cr (+17.2% YoY), EBITDA margin 33.2%, PAT ₹68.5 Cr (+21.4% YoY); wealth AUM >₹12,500 Cr"
+      ],
+      "key_historical_events": [
+        "63.3x 10Y multiple (51% CAGR); wealth, NBFC & govt advisory diversification"
+      ],
+      "financial_numbers": [
+        "Q2 FY27 rev: ₹339.4 Cr (+17.2% YoY)",
+        "EBITDA margin: 33.2%",
+        "Q2 PAT: ₹68.5 Cr (+21.4% YoY)"
+      ],
+      "event_impacts": [
+        "+ Wealth AUM >₹12,500 Cr & advisory cushion F&O STT headwinds",
+        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
+        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
+        "2023 CAPEX_ORDER_QIP: Structural EBITDA margin & PAT inflection",
+        "2025 POLICY_RATE_BUDGET: Lower rates & tax relief fuel consumption & credit",
+        "2026 REGULATORY_TAX: Capex beneficiaries lead; high-STT broking/exchange volumes face friction",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Q2 FY27 rev: ₹339.4 Cr (+17.2% YoY)",
+        "EBITDA margin: 33.2%",
+        "Q2 PAT: ₹68.5 Cr (+21.4% YoY)",
+        "ROCE/ROE: 22.0%",
+        "Rev Growth: +17.2%",
+        "PAT Growth: +21.4%",
+        "Gov Score: +0.80",
+        "Debt Health: +0.65",
+        "Reg Risk: 0.35"
+      ],
+      "recent_headlines": [
+        "[Corporate Filings & Reports · 71.9h ago] Choice International sets EGM date Dec 5 to approve 1:1 bonus issue - scanx.trade",
+        "[Corporate Filings & Reports · 58.4h ago] 1:1 Bonus Issue Alert: Multibagger Small-Cap To Deliver One Share For Each Held; Check Last Date To Quality - NDTV Profit"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
       "symbol": "BBOX",
       "name": "Black Box",
       "sector": "IT-Enabled Services",
@@ -27,18 +136,18 @@
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -1.35,
+      "day_change_pct": 0.0,
       "ret_1m_pct": 15.24,
-      "vol_ratio": 0.22,
-      "sma_20": 970.48,
+      "vol_ratio": 0.23,
+      "sma_20": 976.38,
       "support_10d": 899.0,
       "resistance_10d": 1165.0,
       "event_score": 0.294,
       "cause_effect_score": 0.0,
-      "profit_score": 4.03,
+      "profit_score": 4.2,
       "pre_fall_risk_score": 2.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 55.2,
+      "surge_radar_score": 55.9,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -47,31 +156,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.8,
-          "target_price": 1054.16,
-          "downside_risk_pct": 29.7,
-          "confidence_pct": 78.9
+          "expected_return_pct": 2.92,
+          "target_price": 1055.39,
+          "downside_risk_pct": 28.7,
+          "confidence_pct": 79.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.0,
-          "target_price": 1076.72,
-          "downside_risk_pct": 33.1,
-          "confidence_pct": 76.6
+          "expected_return_pct": 5.19,
+          "target_price": 1078.67,
+          "downside_risk_pct": 32.4,
+          "confidence_pct": 77.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.92,
-          "target_price": 1086.16,
-          "downside_risk_pct": 39.9,
-          "confidence_pct": 72.1
+          "expected_return_pct": 6.17,
+          "target_price": 1088.72,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 72.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 8.76,
-          "target_price": 1115.28,
-          "downside_risk_pct": 40.0,
-          "confidence_pct": 72.1
+          "expected_return_pct": 9.02,
+          "target_price": 1117.95,
+          "downside_risk_pct": 39.6,
+          "confidence_pct": 72.3
         }
       },
       "matched_analogs": [
@@ -94,6 +203,7 @@
       "all_granular_numbers": [
         "Q2 FY27 rev: ₹1,612.0 Cr (+4.1% YoY)",
         "Q2 PAT: ₹58.6 Cr (+29.4% YoY)",
+        "$140 m",
         "ROCE/ROE: 18.0%",
         "Rev Growth: +4.1%",
         "PAT Growth: +29.4%",
@@ -102,8 +212,9 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 1.3h ago] Black Box order lifts Texas engagement to Rs 2,700 crore - Multibagg AI",
-        "[Corporate Filings & Reports · 0.2h ago] Black Box's Rs 1,400-crore order win brings stock into focus - Business Today"
+        "[Corporate Filings & Reports · 0.4h ago] Black Box's Rs 1,400-crore order win brings stock into focus - Business Today",
+        "[Corporate Filings & Reports · 1.4h ago] Black Box order lifts Texas engagement to Rs 2,700 crore - Multibagg AI",
+        "[Corporate Filings & Reports · 0.2h ago] Black Box bags $140 million data center order; here's what happens to its full-year guidance - CNBC TV18"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
