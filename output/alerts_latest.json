@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-18 12:50:41 IST",
+  "generated_at_ist": "2026-12-18 13:00:47 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -21,13 +21,13 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 4258.0,
+      "ltp": 4258.1,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
       "day_change_pct": 7.72,
-      "ret_1m_pct": 13.37,
-      "vol_ratio": 3.3,
+      "ret_1m_pct": 13.38,
+      "vol_ratio": 3.32,
       "sma_20": 4017.23,
       "support_10d": 3923.0,
       "resistance_10d": 4175.0,
@@ -40,7 +40,7 @@
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +7.72% on 3.30x volume accumulation",
+        "Volume breakout: +7.72% on 3.32x volume accumulation",
         "Cleared 10-day resistance high (₹4175.00)",
         "Momentum above 20-DMA (₹4017.23)"
       ],
@@ -48,28 +48,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.49,
-          "target_price": 4364.02,
+          "target_price": 4364.13,
           "downside_risk_pct": 33.2,
           "confidence_pct": 77.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 5.42,
-          "target_price": 4488.78,
+          "target_price": 4488.89,
           "downside_risk_pct": 32.5,
           "confidence_pct": 77.7
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.4,
-          "target_price": 4700.83,
+          "target_price": 4700.94,
           "downside_risk_pct": 31.7,
           "confidence_pct": 78.3
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 15.86,
-          "target_price": 4933.32,
+          "target_price": 4933.43,
           "downside_risk_pct": 31.1,
           "confidence_pct": 78.6
         }
@@ -86,7 +86,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹172,994.75 Cr",
+        "Market Cap: ₹172,950.07 Cr",
         "ROE: 38.7%",
         "Rev Growth: +35.9% YoY",
         "Earnings Growth: +44.8% YoY",
@@ -104,35 +104,26 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹172,994.75 Cr",
+        "Market Cap: ₹172,950.07 Cr",
         "ROE: 38.7%",
         "Rev Growth: +35.9% YoY",
         "Earnings Growth: +44.8% YoY",
         "OPM: 78.5%",
         "Debt/Equity: 0.0%",
         "P/E: 56.9x",
-        "6%",
-        "4%",
-        "31%",
-        "7%",
-        "29%",
         "2%",
         "ROCE/ROE: 38.7%",
         "Rev Growth: +35.9%",
-        "PAT Growth: +44.8%"
+        "PAT Growth: +44.8%",
+        "Gov Score: +0.65",
+        "Debt Health: +0.75",
+        "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 2.7h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
-        "[Google News India · 3.2h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
-        "[Google News India · 3.1h ago] OYO shares list at 4% premium on BSE, NSE — should you buy, sell or hold? - Moneycontrol.com",
-        "[Google News India · 3.3h ago] BSE shares rally 6% after raising option transaction charges in line with NSE; Motilal, Elara raise target - The Economic Times",
-        "[Google News India · 2.3h ago] Atomberg Technologies jumps 31%, Oyo parent Oravel Stays lists at 4% premium - BusinessLine",
-        "[Google News India · 4.2h ago] Zee Business. . STOCK OF THE DAY Buy BSE Futures: SL 3925 Tgt 4025, 4075, 4150 Changes in transaction charges is big positive BSE has shown competitive strength against NSE in F&O segment #StockOfTheDay #BSE #BSEShare #TransactionCharges #AnilSinghvi - Facebook"
+        "[Economic Times Markets · 30.0h ago] Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Economic Times Markets",
-        "Google News India"
+        "Economic Times Markets"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -144,56 +135,57 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 1301.4,
+      "ltp": 1300.5,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -1.94,
-      "ret_1m_pct": -12.66,
-      "vol_ratio": 0.34,
-      "sma_20": 1361.49,
+      "day_change_pct": -2.0,
+      "ret_1m_pct": -12.72,
+      "vol_ratio": 0.35,
+      "sma_20": 1361.45,
       "support_10d": 1286.3,
       "resistance_10d": 1366.0,
-      "event_score": 0.511,
+      "event_score": 0.537,
       "cause_effect_score": 0.0,
-      "profit_score": 2.99,
+      "profit_score": 3.11,
       "pre_fall_risk_score": 11.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 51.0,
-      "surge_level": "MODERATE",
+      "surge_radar_score": 56.0,
+      "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Order/Contract] \"Adani Energy Solutions Signs 410 MW Renewable PPAs - Construction World\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
+        "[Order/Contract] \"Adani Energy Solutions Signs 1,750 MW WBSEDCL PPA for 25 Years - Multibagg AI\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
         "PAT growth +145.0% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.97,
-          "target_price": 1327.04,
-          "downside_risk_pct": 37.8,
-          "confidence_pct": 74.5
+          "expected_return_pct": 2.16,
+          "target_price": 1328.59,
+          "downside_risk_pct": 36.2,
+          "confidence_pct": 75.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.72,
-          "target_price": 1349.81,
-          "downside_risk_pct": 39.4,
-          "confidence_pct": 73.4
+          "expected_return_pct": 4.0,
+          "target_price": 1352.52,
+          "downside_risk_pct": 38.3,
+          "confidence_pct": 74.1
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.35,
-          "target_price": 1358.01,
-          "downside_risk_pct": 44.6,
-          "confidence_pct": 70.0
+          "expected_return_pct": 4.45,
+          "target_price": 1358.37,
+          "downside_risk_pct": 44.3,
+          "confidence_pct": 70.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.25,
-          "target_price": 1395.75,
-          "downside_risk_pct": 43.5,
-          "confidence_pct": 70.7
+          "expected_return_pct": 7.38,
+          "target_price": 1396.48,
+          "downside_risk_pct": 43.3,
+          "confidence_pct": 70.8
         }
       },
       "matched_analogs": [
@@ -226,6 +218,7 @@
         "Q2 FY27 PAT: ₹1,364 Cr (+145% YoY)",
         "Order book: ~₹87,000 Cr",
         "410 MW",
+        "750 MW",
         "ROCE/ROE: 16.0%",
         "Rev Growth: +51.0%",
         "PAT Growth: +145.0%",
@@ -234,8 +227,9 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 0.2h ago] Adani Energy Solutions Signs 410 MW Renewable PPAs - Construction World",
-        "[Economic Times Markets · 26.7h ago] Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years"
+        "[Corporate Filings & Reports · 0.4h ago] Adani Energy Solutions Signs 410 MW Renewable PPAs - Construction World",
+        "[Corporate Filings & Reports · 0.3h ago] Adani Energy Solutions Signs 1,750 MW WBSEDCL PPA for 25 Years - Multibagg AI",
+        "[Economic Times Markets · 26.9h ago] Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -243,7 +237,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Trading below 20-DMA (₹1361.49)"
+        "Trading below 20-DMA (₹1361.45)"
       ]
     }
   ],
