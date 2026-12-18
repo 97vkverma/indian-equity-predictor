@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-18 10:31:02 IST",
+  "generated_at_ist": "2026-12-18 10:40:46 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -23,14 +23,14 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 4227.7,
+      "ltp": 4223.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 6.95,
-      "ret_1m_pct": 12.57,
-      "vol_ratio": 2.3,
-      "sma_20": 4015.72,
+      "day_change_pct": 6.83,
+      "ret_1m_pct": 12.44,
+      "vol_ratio": 2.39,
+      "sma_20": 4015.48,
       "support_10d": 3923.0,
       "resistance_10d": 4175.0,
       "event_score": 0.285,
@@ -42,36 +42,36 @@
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +6.95% on 2.30x volume accumulation",
+        "Volume breakout: +6.83% on 2.39x volume accumulation",
         "Cleared 10-day resistance high (₹4175.00)",
-        "Momentum above 20-DMA (₹4015.72)"
+        "Momentum above 20-DMA (₹4015.48)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.49,
-          "target_price": 4332.97,
+          "target_price": 4328.15,
           "downside_risk_pct": 33.2,
           "confidence_pct": 77.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 5.42,
-          "target_price": 4456.84,
+          "target_price": 4451.89,
           "downside_risk_pct": 32.5,
           "confidence_pct": 77.7
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.4,
-          "target_price": 4667.38,
+          "target_price": 4662.19,
           "downside_risk_pct": 31.7,
           "confidence_pct": 78.3
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 15.86,
-          "target_price": 4898.21,
+          "target_price": 4892.77,
           "downside_risk_pct": 31.1,
           "confidence_pct": 78.6
         }
@@ -88,13 +88,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹171,630.15 Cr",
+        "Market Cap: ₹171,528.62 Cr",
         "ROE: 38.7%",
         "Rev Growth: +35.9% YoY",
         "Earnings Growth: +44.8% YoY",
         "OPM: 78.5%",
         "Debt/Equity: 0.0%",
-        "P/E: 56.5x"
+        "P/E: 56.4x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+44.8% YoY) supports upside momentum",
@@ -106,32 +106,33 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹171,630.15 Cr",
+        "Market Cap: ₹171,528.62 Cr",
         "ROE: 38.7%",
         "Rev Growth: +35.9% YoY",
         "Earnings Growth: +44.8% YoY",
         "OPM: 78.5%",
         "Debt/Equity: 0.0%",
-        "P/E: 56.5x",
+        "P/E: 56.4x",
         "6%",
         "4%",
+        "5.5%",
         "2%",
         "ROCE/ROE: 38.7%",
         "Rev Growth: +35.9%",
         "PAT Growth: +44.8%",
         "Gov Score: +0.65",
-        "Debt Health: +0.75",
-        "Reg Risk: 0.22"
+        "Debt Health: +0.75"
       ],
       "recent_headlines": [
-        "[Google News India · 0.4h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
-        "[Google News India · 0.9h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
-        "[Google News India · 0.8h ago] OYO shares list at nearly 4% premium on NSE, BSE; here's how much investors made per lot - Upstox",
-        "[Google News India · 1.0h ago] BSE shares rally 6% after raising option transaction charges in line with NSE; Motilal, Elara raise target price - The Economic Times",
-        "[Google News India · 1.9h ago] Zee Business. . STOCK OF THE DAY Buy BSE Futures: SL 3925 Tgt 4025, 4075, 4150 Changes in transaction charges is big positive BSE has shown competitive strength against NSE in F&O segment #StockOfTheDay #BSE #BSEShare #TransactionCharges #AnilSinghvi - Facebook",
-        "[Google News India · 0.7h ago] OYO shares list at 4% premium on BSE, NSE — should you buy, sell or hold? - Moneycontrol.com"
+        "[Google News India · 0.6h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
+        "[Google News India · 1.0h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
+        "[Google News India · 0.9h ago] OYO shares list at nearly 4% premium on NSE, BSE; here's how much investors made per lot - Upstox",
+        "[Google News India · 1.2h ago] BSE shares rally 6% after raising option transaction charges in line with NSE; Motilal, Elara raise target price - The Economic Times",
+        "[Google News India · 1.3h ago] BSE shares jump 5.5% on higher options transaction charges; brokerages raise target prices, earnings estimates - Moneycontrol.com",
+        "[Google News India · 2.0h ago] Zee Business. . STOCK OF THE DAY Buy BSE Futures: SL 3925 Tgt 4025, 4075, 4150 Changes in transaction charges is big positive BSE has shown competitive strength against NSE in F&O segment #StockOfTheDay #BSE #BSEShare #TransactionCharges #AnilSinghvi - Facebook"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Economic Times Markets",
         "Google News India",
         "Google News Market Catalysts"
