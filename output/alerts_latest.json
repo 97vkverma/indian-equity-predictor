@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-18 14:40:37 IST",
+  "generated_at_ist": "2026-12-18 14:50:39 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -21,14 +21,14 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 4292.2,
+      "ltp": 4309.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 8.58,
-      "ret_1m_pct": 14.28,
-      "vol_ratio": 3.93,
-      "sma_20": 4018.94,
+      "day_change_pct": 9.01,
+      "ret_1m_pct": 14.73,
+      "vol_ratio": 4.05,
+      "sma_20": 4019.78,
       "support_10d": 3923.0,
       "resistance_10d": 4175.0,
       "event_score": 0.285,
@@ -40,36 +40,36 @@
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +8.58% on 3.93x volume accumulation",
+        "Volume breakout: +9.01% on 4.05x volume accumulation",
         "Cleared 10-day resistance high (₹4175.00)",
-        "Momentum above 20-DMA (₹4018.94)"
+        "Momentum above 20-DMA (₹4019.78)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.49,
-          "target_price": 4399.08,
+          "target_price": 4416.29,
           "downside_risk_pct": 33.2,
           "confidence_pct": 77.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 5.42,
-          "target_price": 4524.84,
+          "target_price": 4542.55,
           "downside_risk_pct": 32.5,
           "confidence_pct": 77.7
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 10.4,
-          "target_price": 4738.59,
+          "target_price": 4757.14,
           "downside_risk_pct": 31.7,
           "confidence_pct": 78.3
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 15.86,
-          "target_price": 4972.94,
+          "target_price": 4992.41,
           "downside_risk_pct": 31.1,
           "confidence_pct": 78.6
         }
@@ -86,13 +86,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹174,343.09 Cr",
+        "Market Cap: ₹174,931.97 Cr",
         "ROE: 38.7%",
         "Rev Growth: +35.9% YoY",
         "Earnings Growth: +44.8% YoY",
         "OPM: 78.5%",
         "Debt/Equity: 0.0%",
-        "P/E: 57.4x"
+        "P/E: 57.6x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+44.8% YoY) supports upside momentum",
@@ -104,17 +104,17 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹174,343.09 Cr",
+        "Market Cap: ₹174,931.97 Cr",
         "ROE: 38.7%",
         "Rev Growth: +35.9% YoY",
         "Earnings Growth: +44.8% YoY",
         "OPM: 78.5%",
         "Debt/Equity: 0.0%",
-        "P/E: 57.4x",
+        "P/E: 57.6x",
         "6%",
+        "7.5%",
         "31%",
         "4%",
-        "7.5%",
         "7%",
         "29%",
         "2%",
@@ -122,12 +122,12 @@
         "Rev Growth: +35.9%"
       ],
       "recent_headlines": [
-        "[Google News India · 4.6h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
-        "[Google News India · 0.3h ago] NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
-        "[Google News India · 5.0h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
-        "[Google News India · 5.2h ago] BSE shares rally 6% after raising option transaction charges in line with NSE; Motilal, Elara raise target - The Economic Times",
-        "[Google News India · 4.1h ago] Atomberg Technologies jumps 31%, Oyo parent Oravel Stays lists at 4% premium - BusinessLine",
-        "[Google News India · 5.3h ago] BSE shares jump 7.5% on higher options transaction charges; brokerages raise target prices, earnings estimates - Moneycontrol.com"
+        "[Google News India · 4.8h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
+        "[Google News India · 0.5h ago] NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
+        "[Google News India · 5.2h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
+        "[Google News India · 5.3h ago] BSE shares rally 6% after raising option transaction charges in line with NSE; Motilal, Elara raise target - The Economic Times",
+        "[Google News India · 5.5h ago] BSE shares jump 7.5% on higher options transaction charges; brokerages raise target prices, earnings estimates - Moneycontrol.com",
+        "[Google News India · 4.3h ago] Atomberg Technologies jumps 31%, Oyo parent Oravel Stays lists at 4% premium - BusinessLine"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -144,14 +144,14 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 2693.75,
+      "ltp": 2685.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 3.06,
-      "ret_1m_pct": 28.51,
-      "vol_ratio": 1.78,
-      "sma_20": 2391.66,
+      "day_change_pct": 2.73,
+      "ret_1m_pct": 28.09,
+      "vol_ratio": 1.83,
+      "sma_20": 2391.22,
       "support_10d": 2306.0,
       "resistance_10d": 2629.1,
       "event_score": 0.246,
@@ -163,36 +163,36 @@
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +3.06% on 1.78x volume accumulation",
+        "Volume breakout: +2.73% on 1.83x volume accumulation",
         "Cleared 10-day resistance high (₹2629.10)",
-        "Momentum above 20-DMA (₹2391.66)"
+        "Momentum above 20-DMA (₹2391.22)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.3,
-          "target_price": 2755.71,
+          "target_price": 2746.75,
           "downside_risk_pct": 34.6,
           "confidence_pct": 76.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 4.91,
-          "target_price": 2826.01,
+          "target_price": 2816.83,
           "downside_risk_pct": 34.5,
           "confidence_pct": 76.4
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 9.2,
-          "target_price": 2941.58,
+          "target_price": 2932.02,
           "downside_risk_pct": 34.2,
           "confidence_pct": 76.6
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 13.81,
-          "target_price": 3065.76,
+          "target_price": 3055.8,
           "downside_risk_pct": 34.0,
           "confidence_pct": 76.7
         }
@@ -209,13 +209,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹666,764.99 Cr",
+        "Market Cap: ₹664,537.50 Cr",
         "ROE: 26.7%",
         "Rev Growth: +9.5% YoY",
         "Earnings Growth: +22.8% YoY",
         "OPM: 86.2%",
         "Debt/Equity: 1.1%",
-        "P/E: 60.8x"
+        "P/E: 60.6x"
       ],
       "event_impacts": [
         "Evaluated across live technicals, 5-source news & 2015–2026 cause-and-effect rules",
@@ -227,13 +227,13 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹666,764.99 Cr",
+        "Market Cap: ₹664,537.50 Cr",
         "ROE: 26.7%",
         "Rev Growth: +9.5% YoY",
         "Earnings Growth: +22.8% YoY",
         "OPM: 86.2%",
         "Debt/Equity: 1.1%",
-        "P/E: 60.8x",
+        "P/E: 60.6x",
         "6%",
         "5%",
         "54%",
@@ -245,12 +245,12 @@
         "Debt Health: +0.75"
       ],
       "recent_headlines": [
-        "[Google News India · 4.6h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
-        "[Google News India · 3.4h ago] NSE shares jump 5%, hit fresh record high: Is there more steam left in the rally? - The Economic Times",
-        "[Google News India · 48.3h ago] National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
-        "[Google News India · 0.3h ago] NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
-        "[Google News India · 5.0h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
-        "[Google News India · 4.4h ago] Indian shares slip, on track for weekly loss as crude prices rise - Reuters"
+        "[Google News India · 4.8h ago] Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
+        "[Google News India · 48.5h ago] National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
+        "[Google News India · 3.5h ago] NSE shares jump 5%, hit fresh record high: Is there more steam left in the rally? - The Economic Times",
+        "[Google News India · 0.5h ago] NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
+        "[Google News India · 5.2h ago] BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook - NDTV Profit",
+        "[Google News India · 4.5h ago] Indian shares slip, on track for weekly loss as crude prices rise - Reuters"
       ],
       "news_sources_checked": [
         "Economic Times Markets",
@@ -266,19 +266,19 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 1304.8,
+      "ltp": 1305.8,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -0.62,
-      "ret_1m_pct": -12.43,
-      "vol_ratio": 0.46,
-      "sma_20": 1353.64,
+      "day_change_pct": -0.55,
+      "ret_1m_pct": -12.36,
+      "vol_ratio": 0.47,
+      "sma_20": 1353.69,
       "support_10d": 1286.3,
       "resistance_10d": 1366.0,
       "event_score": 0.537,
       "cause_effect_score": 0.0,
-      "profit_score": 3.3,
+      "profit_score": 3.31,
       "pre_fall_risk_score": 11.5,
       "fall_warning_level": "LOW",
       "surge_radar_score": 56.8,
@@ -292,29 +292,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.29,
-          "target_price": 1334.68,
-          "downside_risk_pct": 35.2,
-          "confidence_pct": 76.2
+          "expected_return_pct": 2.3,
+          "target_price": 1335.83,
+          "downside_risk_pct": 35.1,
+          "confidence_pct": 76.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.22,
-          "target_price": 1359.86,
+          "expected_return_pct": 4.23,
+          "target_price": 1361.04,
           "downside_risk_pct": 37.5,
           "confidence_pct": 74.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.73,
-          "target_price": 1366.52,
-          "downside_risk_pct": 43.8,
+          "expected_return_pct": 4.75,
+          "target_price": 1367.83,
+          "downside_risk_pct": 43.7,
           "confidence_pct": 70.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.67,
-          "target_price": 1404.88,
+          "expected_return_pct": 7.69,
+          "target_price": 1406.22,
           "downside_risk_pct": 42.9,
           "confidence_pct": 71.1
         }
@@ -358,9 +358,9 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 2.0h ago] Adani Energy Solutions Signs 410 MW Renewable PPAs - Construction World",
-        "[Corporate Filings & Reports · 1.9h ago] Adani Energy Solutions Signs 1,750 MW WBSEDCL PPA for 25 Years - Multibagg AI",
-        "[Economic Times Markets · 28.5h ago] Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years"
+        "[Corporate Filings & Reports · 2.2h ago] Adani Energy Solutions Signs 410 MW Renewable PPAs - Construction World",
+        "[Corporate Filings & Reports · 2.1h ago] Adani Energy Solutions Signs 1,750 MW WBSEDCL PPA for 25 Years - Multibagg AI",
+        "[Economic Times Markets · 28.7h ago] Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -368,7 +368,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Trading below 20-DMA (₹1353.64)"
+        "Trading below 20-DMA (₹1353.69)"
       ]
     }
   ],
