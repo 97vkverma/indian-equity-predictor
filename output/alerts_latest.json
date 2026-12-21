@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-21 09:20:38 IST",
+  "generated_at_ist": "2026-12-21 09:30:55 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -15,148 +15,28 @@
   "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [
     {
-      "symbol": "NSE",
-      "name": "National Stock Exchange of Ind",
-      "sector": "Financial Services",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "ltp": 2692.85,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 3.03,
-      "ret_1m_pct": 21.89,
-      "vol_ratio": 2.36,
-      "sma_20": 2400.63,
-      "support_10d": 2306.0,
-      "resistance_10d": 2629.1,
-      "event_score": 0.246,
-      "cause_effect_score": 0.0,
-      "profit_score": 5.71,
-      "pre_fall_risk_score": 3.1,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 57.2,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "Volume breakout: +3.03% on 2.36x volume accumulation",
-        "Cleared 10-day resistance high (₹2629.10)",
-        "Momentum above 20-DMA (₹2400.63)"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 2.3,
-          "target_price": 2754.79,
-          "downside_risk_pct": 34.6,
-          "confidence_pct": 76.3
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 4.91,
-          "target_price": 2825.07,
-          "downside_risk_pct": 34.5,
-          "confidence_pct": 76.4
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 9.2,
-          "target_price": 2940.59,
-          "downside_risk_pct": 34.2,
-          "confidence_pct": 76.6
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 13.81,
-          "target_price": 3064.73,
-          "downside_risk_pct": 34.0,
-          "confidence_pct": 76.7
-        }
-      },
-      "matched_analogs": [
-        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
-        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)",
-        "[2023 · 16 Oct 2023] MCX Migrates to TCS Derivatives Platform (~₹300+ Cr/yr fee savings)",
-        "[2025 · Feb-Sep 2025] Budget ₹12L Tax Rebate, 125 bps Repo Cuts & GST 2.0 (28%->18%) (₹12L tax-free slab, Repo 6.50% -> 5.25%, GST 28% -> 18%)",
-        "[2026 · Feb-Apr 2026] Budget 2026 Capex vs. STT Hike (0.05% Fut / 0.15% Opt) & West Asia Shock (Futures STT 0.05%, Options 0.15%, Nifty 500 -11.36% -> +8.02%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (NSE) evaluated via fundamentals, 5-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹666,480.41 Cr",
-        "ROE: 26.7%",
-        "Rev Growth: +9.5% YoY",
-        "Earnings Growth: +22.8% YoY",
-        "OPM: 86.2%",
-        "Debt/Equity: 1.1%",
-        "P/E: 59.0x"
-      ],
-      "event_impacts": [
-        "Evaluated across live technicals, 5-source news & 2015–2026 cause-and-effect rules",
-        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
-        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
-        "2023 CAPEX_ORDER_QIP: Structural EBITDA margin & PAT inflection",
-        "2025 POLICY_RATE_BUDGET: Lower rates & tax relief fuel consumption & credit",
-        "2026 REGULATORY_TAX: Capex beneficiaries lead; high-STT broking/exchange volumes face friction",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹666,480.41 Cr",
-        "ROE: 26.7%",
-        "Rev Growth: +9.5% YoY",
-        "Earnings Growth: +22.8% YoY",
-        "OPM: 86.2%",
-        "Debt/Equity: 1.1%",
-        "P/E: 59.0x",
-        "6%",
-        "ROCE/ROE: 26.7%",
-        "Rev Growth: +9.5%",
-        "PAT Growth: +22.8%",
-        "Gov Score: +0.65",
-        "Debt Health: +0.75",
-        "Reg Risk: 0.22"
-      ],
-      "recent_headlines": [
-        "[Google News India · 67.0h ago] NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
-        "[Google News India · 23.6h ago] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
-        "[Google News India · 67.8h ago] NSE IPO - What is NSE IPO and Why NSE is Listing? - ICICI Direct",
-        "[Google News India · 1.4h ago] Indian shares may rise early; analysts expect further consolidation - Reuters",
-        "[Google News India · 67.8h ago] Stock Market Holiday Next Week – NSE, BSE to Remain Closed on December 25 for Christmas; Check MCX and US Market Schedule - Kotak Neo",
-        "[Google News India · 1.5h ago] Sillverton Industries IPO allotment today: How to check status on BSE, NSE and registrar - The Economic Times"
-      ],
-      "news_sources_checked": [
-        "Economic Times Markets",
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
       "symbol": "GVT&D",
       "name": "GE Vernova T&D India",
       "sector": "Heavy Electrical Equipment",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4291.7,
+      "ltp": 4301.1,
       "tagged_baseline_price": 4108.0,
-      "since_tagged_change_inr": 183.7,
-      "since_tagged_change_pct": 4.47,
-      "day_change_pct": 1.29,
-      "ret_1m_pct": 2.31,
-      "vol_ratio": 0.07,
-      "sma_20": 4250.41,
+      "since_tagged_change_inr": 193.1,
+      "since_tagged_change_pct": 4.7,
+      "day_change_pct": 1.51,
+      "ret_1m_pct": 2.53,
+      "vol_ratio": 0.12,
+      "sma_20": 4250.88,
       "support_10d": 4058.8,
       "resistance_10d": 4472.4,
       "event_score": 0.42,
       "cause_effect_score": 0.0,
-      "profit_score": 6.36,
+      "profit_score": 6.41,
       "pre_fall_risk_score": 2.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.4,
+      "surge_radar_score": 53.6,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -165,31 +45,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.78,
-          "target_price": 4411.01,
-          "downside_risk_pct": 29.8,
-          "confidence_pct": 78.8
+          "expected_return_pct": 2.81,
+          "target_price": 4421.96,
+          "downside_risk_pct": 29.6,
+          "confidence_pct": 79.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.84,
-          "target_price": 4542.34,
-          "downside_risk_pct": 30.0,
-          "confidence_pct": 78.7
+          "expected_return_pct": 5.88,
+          "target_price": 4554.0,
+          "downside_risk_pct": 29.8,
+          "confidence_pct": 78.9
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 9.56,
-          "target_price": 4701.99,
-          "downside_risk_pct": 32.4,
-          "confidence_pct": 77.1
+          "expected_return_pct": 9.62,
+          "target_price": 4714.87,
+          "downside_risk_pct": 32.3,
+          "confidence_pct": 77.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 15.39,
-          "target_price": 4952.19,
-          "downside_risk_pct": 30.8,
-          "confidence_pct": 78.2
+          "expected_return_pct": 15.45,
+          "target_price": 4965.62,
+          "downside_risk_pct": 30.7,
+          "confidence_pct": 78.3
         }
       },
       "matched_analogs": [
@@ -228,12 +108,12 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 46.9h ago] GE Vernova T&D India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "[Google News India · 65.7h ago] GE Vernova T&D India Limited (GVT&D.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "[Google News India · 67.8h ago] GE Vernova T&D India (NSEI:GVT&D) - Stock Analysis - Simply Wall St",
-        "[Google News India · 67.8h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "[Google News India · 67.8h ago] GE Vernova T&D India (NSEI:GVT&D) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "[Corporate Filings & Reports · 16.2h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 47.1h ago] GE Vernova T&D India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News India · 68.0h ago] GE Vernova T&D India (NSEI:GVT&D) - Stock Analysis - Simply Wall St",
+        "[Google News India · 68.0h ago] GE Vernova T&D India (NSEI:GVT&D) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "[Corporate Filings & Reports · 16.4h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade",
+        "[Corporate Filings & Reports · 63.4h ago] Hitachi Energy vs GE Vernova T&D: margins, growth and valuation - Value Research",
+        "[Corporate Filings & Reports · 51.4h ago] GE Vernova T&D India Q1FY27 profit rises 25%, backlog hits ₹209.3B - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -251,20 +131,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 435.9,
+      "ltp": 434.2,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 2.02,
-      "ret_1m_pct": -18.8,
-      "vol_ratio": 1.23,
-      "sma_20": 483.09,
+      "day_change_pct": -0.39,
+      "ret_1m_pct": -19.12,
+      "vol_ratio": 0.0,
+      "sma_20": 480.64,
       "support_10d": 423.5,
-      "resistance_10d": 503.9,
+      "resistance_10d": 501.2,
       "event_score": 0.041,
       "cause_effect_score": 0.0,
-      "profit_score": 0.98,
-      "pre_fall_risk_score": 35.1,
+      "profit_score": 0.84,
+      "pre_fall_risk_score": 43.5,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -273,31 +153,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.33,
-          "target_price": 430.1,
-          "downside_risk_pct": 76.9,
-          "confidence_pct": 71.1
+          "expected_return_pct": -1.45,
+          "target_price": 427.9,
+          "downside_risk_pct": 77.7,
+          "confidence_pct": 71.7
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.08,
-          "target_price": 431.19,
-          "downside_risk_pct": 70.3,
-          "confidence_pct": 66.7
+          "expected_return_pct": -1.27,
+          "target_price": 428.69,
+          "downside_risk_pct": 71.0,
+          "confidence_pct": 67.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.82,
-          "target_price": 448.19,
-          "downside_risk_pct": 60.4,
-          "confidence_pct": 67.9
+          "expected_return_pct": 2.59,
+          "target_price": 445.45,
+          "downside_risk_pct": 60.8,
+          "confidence_pct": 67.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.94,
-          "target_price": 461.79,
-          "downside_risk_pct": 58.0,
-          "confidence_pct": 69.5
+          "expected_return_pct": 5.69,
+          "target_price": 458.91,
+          "downside_risk_pct": 58.3,
+          "confidence_pct": 69.2
         }
       },
       "matched_analogs": [
@@ -330,15 +210,16 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 46.9h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
-        "[Corporate Filings & Reports · 39.9h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Corporate Filings & Reports · 47.1h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
+        "[Corporate Filings & Reports · 40.0h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding"
+        "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
+        "Trading below 20-DMA (₹480.64)"
       ]
     }
   ]
