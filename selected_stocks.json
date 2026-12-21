@@ -2,10 +2,14 @@
   "max_stocks": 25,
   "symbols": [
     "ADANIPOWER",
-    "GVT&D"
+    "GVT&D",
+    "MCX",
+    "PICCADIL"
   ],
   "baselines": {
     "ADANIPOWER": 190.43,
-    "GVT&D": 4108
+    "GVT&D": 4108,
+    "MCX": 4096.6,
+    "PICCADIL": 425.95
   }
 }
