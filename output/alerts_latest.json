@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-21 13:10:42 IST",
+  "generated_at_ist": "2026-12-21 13:20:42 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -23,20 +23,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 427.9,
+      "ltp": 428.7,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": 1.95,
-      "since_tagged_change_pct": 0.46,
-      "day_change_pct": -1.84,
-      "ret_1m_pct": -20.29,
-      "vol_ratio": 0.32,
-      "sma_20": 480.33,
+      "since_tagged_change_inr": 2.75,
+      "since_tagged_change_pct": 0.65,
+      "day_change_pct": -1.65,
+      "ret_1m_pct": -20.15,
+      "vol_ratio": 0.33,
+      "sma_20": 480.37,
       "support_10d": 423.5,
       "resistance_10d": 501.2,
       "event_score": 0.041,
       "cause_effect_score": 0.0,
-      "profit_score": 0.63,
-      "pre_fall_risk_score": 44.0,
+      "profit_score": 0.65,
+      "pre_fall_risk_score": 43.9,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -45,29 +45,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.62,
-          "target_price": 420.97,
-          "downside_risk_pct": 79.2,
-          "confidence_pct": 72.7
+          "expected_return_pct": -1.6,
+          "target_price": 421.84,
+          "downside_risk_pct": 79.0,
+          "confidence_pct": 72.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.55,
-          "target_price": 421.27,
-          "downside_risk_pct": 72.1,
-          "confidence_pct": 67.9
+          "expected_return_pct": -1.52,
+          "target_price": 422.18,
+          "downside_risk_pct": 71.9,
+          "confidence_pct": 67.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.22,
-          "target_price": 437.4,
-          "downside_risk_pct": 61.6,
-          "confidence_pct": 67.0
+          "expected_return_pct": 2.27,
+          "target_price": 438.43,
+          "downside_risk_pct": 61.5,
+          "confidence_pct": 67.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.29,
-          "target_price": 450.54,
+          "expected_return_pct": 5.35,
+          "target_price": 451.64,
           "downside_risk_pct": 58.8,
           "confidence_pct": 68.9
         }
@@ -102,8 +102,8 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 50.7h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
-        "[Corporate Filings & Reports · 43.7h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Corporate Filings & Reports · 50.9h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
+        "[Corporate Filings & Reports · 43.9h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -111,7 +111,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Trading below 20-DMA (₹480.33)"
+        "Trading below 20-DMA (₹480.37)"
       ]
     }
   ],
@@ -124,20 +124,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 427.9,
+      "ltp": 428.7,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": 1.95,
-      "since_tagged_change_pct": 0.46,
-      "day_change_pct": -1.84,
-      "ret_1m_pct": -20.29,
-      "vol_ratio": 0.32,
-      "sma_20": 480.33,
+      "since_tagged_change_inr": 2.75,
+      "since_tagged_change_pct": 0.65,
+      "day_change_pct": -1.65,
+      "ret_1m_pct": -20.15,
+      "vol_ratio": 0.33,
+      "sma_20": 480.37,
       "support_10d": 423.5,
       "resistance_10d": 501.2,
       "event_score": 0.041,
       "cause_effect_score": 0.0,
-      "profit_score": 0.63,
-      "pre_fall_risk_score": 44.0,
+      "profit_score": 0.65,
+      "pre_fall_risk_score": 43.9,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -146,29 +146,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.62,
-          "target_price": 420.97,
-          "downside_risk_pct": 79.2,
-          "confidence_pct": 72.7
+          "expected_return_pct": -1.6,
+          "target_price": 421.84,
+          "downside_risk_pct": 79.0,
+          "confidence_pct": 72.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.55,
-          "target_price": 421.27,
-          "downside_risk_pct": 72.1,
-          "confidence_pct": 67.9
+          "expected_return_pct": -1.52,
+          "target_price": 422.18,
+          "downside_risk_pct": 71.9,
+          "confidence_pct": 67.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.22,
-          "target_price": 437.4,
-          "downside_risk_pct": 61.6,
-          "confidence_pct": 67.0
+          "expected_return_pct": 2.27,
+          "target_price": 438.43,
+          "downside_risk_pct": 61.5,
+          "confidence_pct": 67.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.29,
-          "target_price": 450.54,
+          "expected_return_pct": 5.35,
+          "target_price": 451.64,
           "downside_risk_pct": 58.8,
           "confidence_pct": 68.9
         }
@@ -203,8 +203,8 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 50.7h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
-        "[Corporate Filings & Reports · 43.7h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Corporate Filings & Reports · 50.9h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
+        "[Corporate Filings & Reports · 43.9h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -212,7 +212,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Trading below 20-DMA (₹480.33)"
+        "Trading below 20-DMA (₹480.37)"
       ]
     }
   ]
