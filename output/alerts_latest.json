@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-22 11:50:37 IST",
+  "generated_at_ist": "2026-12-22 12:00:53 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -23,20 +23,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 427.6,
+      "ltp": 428.45,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": 1.65,
-      "since_tagged_change_pct": 0.39,
-      "day_change_pct": -1.9,
-      "ret_1m_pct": -20.35,
-      "vol_ratio": 0.34,
-      "sma_20": 480.31,
+      "since_tagged_change_inr": 2.5,
+      "since_tagged_change_pct": 0.59,
+      "day_change_pct": -1.71,
+      "ret_1m_pct": -20.19,
+      "vol_ratio": 0.35,
+      "sma_20": 480.35,
       "support_10d": 423.5,
       "resistance_10d": 501.2,
       "event_score": 0.082,
       "cause_effect_score": 0.0,
-      "profit_score": 0.83,
-      "pre_fall_risk_score": 37.3,
+      "profit_score": 0.85,
+      "pre_fall_risk_score": 37.2,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -45,29 +45,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.31,
-          "target_price": 422.0,
-          "downside_risk_pct": 74.0,
-          "confidence_pct": 71.0
+          "expected_return_pct": -1.28,
+          "target_price": 422.97,
+          "downside_risk_pct": 73.8,
+          "confidence_pct": 70.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.08,
-          "target_price": 422.98,
-          "downside_risk_pct": 67.6,
-          "confidence_pct": 66.7
+          "expected_return_pct": -1.05,
+          "target_price": 423.95,
+          "downside_risk_pct": 67.5,
+          "confidence_pct": 66.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.39,
-          "target_price": 437.82,
-          "downside_risk_pct": 58.6,
+          "expected_return_pct": 2.44,
+          "target_price": 438.9,
+          "downside_risk_pct": 58.5,
           "confidence_pct": 67.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.49,
-          "target_price": 451.08,
+          "expected_return_pct": 5.54,
+          "target_price": 452.19,
           "downside_risk_pct": 55.9,
           "confidence_pct": 69.1
         }
@@ -100,8 +100,8 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 70.3h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
-        "[Corporate Filings & Reports · 66.4h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Google News India · 70.5h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
+        "[Corporate Filings & Reports · 66.5h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -110,7 +110,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Trading below 20-DMA (₹480.31)"
+        "Trading below 20-DMA (₹480.35)"
       ]
     }
   ],
@@ -123,20 +123,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 427.6,
+      "ltp": 428.45,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": 1.65,
-      "since_tagged_change_pct": 0.39,
-      "day_change_pct": -1.9,
-      "ret_1m_pct": -20.35,
-      "vol_ratio": 0.34,
-      "sma_20": 480.31,
+      "since_tagged_change_inr": 2.5,
+      "since_tagged_change_pct": 0.59,
+      "day_change_pct": -1.71,
+      "ret_1m_pct": -20.19,
+      "vol_ratio": 0.35,
+      "sma_20": 480.35,
       "support_10d": 423.5,
       "resistance_10d": 501.2,
       "event_score": 0.082,
       "cause_effect_score": 0.0,
-      "profit_score": 0.83,
-      "pre_fall_risk_score": 37.3,
+      "profit_score": 0.85,
+      "pre_fall_risk_score": 37.2,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -145,29 +145,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.31,
-          "target_price": 422.0,
-          "downside_risk_pct": 74.0,
-          "confidence_pct": 71.0
+          "expected_return_pct": -1.28,
+          "target_price": 422.97,
+          "downside_risk_pct": 73.8,
+          "confidence_pct": 70.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.08,
-          "target_price": 422.98,
-          "downside_risk_pct": 67.6,
-          "confidence_pct": 66.7
+          "expected_return_pct": -1.05,
+          "target_price": 423.95,
+          "downside_risk_pct": 67.5,
+          "confidence_pct": 66.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.39,
-          "target_price": 437.82,
-          "downside_risk_pct": 58.6,
+          "expected_return_pct": 2.44,
+          "target_price": 438.9,
+          "downside_risk_pct": 58.5,
           "confidence_pct": 67.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.49,
-          "target_price": 451.08,
+          "expected_return_pct": 5.54,
+          "target_price": 452.19,
           "downside_risk_pct": 55.9,
           "confidence_pct": 69.1
         }
@@ -200,8 +200,8 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 70.3h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
-        "[Corporate Filings & Reports · 66.4h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Google News India · 70.5h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
+        "[Corporate Filings & Reports · 66.5h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -210,7 +210,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Trading below 20-DMA (₹480.31)"
+        "Trading below 20-DMA (₹480.35)"
       ]
     }
   ]
