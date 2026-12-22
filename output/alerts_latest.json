@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-22 15:40:39 IST",
+  "generated_at_ist": "2026-12-22 15:50:42 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -23,20 +23,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 419.2,
+      "ltp": 423.25,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": -6.75,
-      "since_tagged_change_pct": -1.58,
-      "day_change_pct": -1.76,
-      "ret_1m_pct": -21.91,
-      "vol_ratio": 0.89,
-      "sma_20": 474.39,
+      "since_tagged_change_inr": -2.7,
+      "since_tagged_change_pct": -0.63,
+      "day_change_pct": -0.81,
+      "ret_1m_pct": -21.16,
+      "vol_ratio": 0.92,
+      "sma_20": 474.59,
       "support_10d": 422.7,
       "resistance_10d": 492.3,
       "event_score": 0.082,
       "cause_effect_score": 0.0,
-      "profit_score": 0.67,
-      "pre_fall_risk_score": 49.7,
+      "profit_score": 0.69,
+      "pre_fall_risk_score": 37.6,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -45,29 +45,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.43,
-          "target_price": 413.21,
-          "downside_risk_pct": 75.0,
-          "confidence_pct": 71.7
+          "expected_return_pct": -1.42,
+          "target_price": 417.24,
+          "downside_risk_pct": 74.9,
+          "confidence_pct": 71.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.29,
-          "target_price": 413.79,
-          "downside_risk_pct": 68.4,
-          "confidence_pct": 67.3
+          "expected_return_pct": -1.27,
+          "target_price": 417.87,
+          "downside_risk_pct": 68.3,
+          "confidence_pct": 67.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.12,
-          "target_price": 428.09,
-          "downside_risk_pct": 59.2,
+          "expected_return_pct": 2.15,
+          "target_price": 432.35,
+          "downside_risk_pct": 59.1,
           "confidence_pct": 66.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.21,
-          "target_price": 441.04,
+          "expected_return_pct": 5.24,
+          "target_price": 445.43,
           "downside_risk_pct": 56.3,
           "confidence_pct": 68.8
         }
@@ -100,7 +100,7 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 70.2h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Corporate Filings & Reports · 70.4h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -108,8 +108,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Broke 10-day support low (₹422.70)",
-        "Trading below 20-DMA (₹474.39)"
+        "Trading below 20-DMA (₹474.59)"
       ]
     }
   ],
@@ -122,20 +121,20 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 419.2,
+      "ltp": 423.25,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": -6.75,
-      "since_tagged_change_pct": -1.58,
-      "day_change_pct": -1.76,
-      "ret_1m_pct": -21.91,
-      "vol_ratio": 0.89,
-      "sma_20": 474.39,
+      "since_tagged_change_inr": -2.7,
+      "since_tagged_change_pct": -0.63,
+      "day_change_pct": -0.81,
+      "ret_1m_pct": -21.16,
+      "vol_ratio": 0.92,
+      "sma_20": 474.59,
       "support_10d": 422.7,
       "resistance_10d": 492.3,
       "event_score": 0.082,
       "cause_effect_score": 0.0,
-      "profit_score": 0.67,
-      "pre_fall_risk_score": 49.7,
+      "profit_score": 0.69,
+      "pre_fall_risk_score": 37.6,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 2.6,
       "surge_level": "LOW",
@@ -144,29 +143,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -1.43,
-          "target_price": 413.21,
-          "downside_risk_pct": 75.0,
-          "confidence_pct": 71.7
+          "expected_return_pct": -1.42,
+          "target_price": 417.24,
+          "downside_risk_pct": 74.9,
+          "confidence_pct": 71.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.29,
-          "target_price": 413.79,
-          "downside_risk_pct": 68.4,
-          "confidence_pct": 67.3
+          "expected_return_pct": -1.27,
+          "target_price": 417.87,
+          "downside_risk_pct": 68.3,
+          "confidence_pct": 67.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.12,
-          "target_price": 428.09,
-          "downside_risk_pct": 59.2,
+          "expected_return_pct": 2.15,
+          "target_price": 432.35,
+          "downside_risk_pct": 59.1,
           "confidence_pct": 66.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.21,
-          "target_price": 441.04,
+          "expected_return_pct": 5.24,
+          "target_price": 445.43,
           "downside_risk_pct": 56.3,
           "confidence_pct": 68.8
         }
@@ -199,7 +198,7 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 70.2h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Corporate Filings & Reports · 70.4h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -207,8 +206,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Broke 10-day support low (₹422.70)",
-        "Trading below 20-DMA (₹474.39)"
+        "Trading below 20-DMA (₹474.59)"
       ]
     }
   ]
