@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-22 09:50:37 IST",
+  "generated_at_ist": "2026-12-22 10:00:57 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -23,14 +23,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 428.2,
+      "ltp": 428.3,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": 2.25,
-      "since_tagged_change_pct": 0.53,
-      "day_change_pct": -1.77,
-      "ret_1m_pct": -20.24,
-      "vol_ratio": 0.16,
-      "sma_20": 480.34,
+      "since_tagged_change_inr": 2.35,
+      "since_tagged_change_pct": 0.55,
+      "day_change_pct": -1.74,
+      "ret_1m_pct": -20.22,
+      "vol_ratio": 0.22,
+      "sma_20": 480.35,
       "support_10d": 423.5,
       "resistance_10d": 501.2,
       "event_score": 0.082,
@@ -46,28 +46,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -1.29,
-          "target_price": 422.68,
-          "downside_risk_pct": 73.9,
+          "target_price": 422.77,
+          "downside_risk_pct": 73.8,
           "confidence_pct": 70.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.06,
-          "target_price": 423.66,
+          "expected_return_pct": -1.05,
+          "target_price": 423.8,
           "downside_risk_pct": 67.5,
           "confidence_pct": 66.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.42,
-          "target_price": 438.56,
-          "downside_risk_pct": 58.6,
+          "expected_return_pct": 2.43,
+          "target_price": 438.71,
+          "downside_risk_pct": 58.5,
           "confidence_pct": 67.3
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 5.53,
-          "target_price": 451.88,
+          "target_price": 451.98,
           "downside_risk_pct": 55.9,
           "confidence_pct": 69.1
         }
@@ -102,9 +102,9 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 68.3h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
-        "[Corporate Filings & Reports · 71.4h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
-        "[Corporate Filings & Reports · 64.4h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Google News India · 68.5h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
+        "[Corporate Filings & Reports · 71.6h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
+        "[Corporate Filings & Reports · 64.5h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -113,7 +113,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Trading below 20-DMA (₹480.34)"
+        "Trading below 20-DMA (₹480.35)"
       ]
     }
   ],
@@ -125,56 +125,56 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 2682.25,
+      "ltp": 2679.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -0.39,
-      "ret_1m_pct": 21.41,
-      "vol_ratio": 0.28,
-      "sma_20": 2414.71,
+      "day_change_pct": -0.51,
+      "ret_1m_pct": 21.27,
+      "vol_ratio": 0.37,
+      "sma_20": 2414.55,
       "support_10d": 2306.0,
       "resistance_10d": 2749.0,
       "event_score": 0.41,
       "cause_effect_score": 0.0,
-      "profit_score": 6.26,
+      "profit_score": 6.24,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 53.3,
+      "surge_radar_score": 53.2,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Corporate Action/Capex] \"NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own? - Livemint\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
-        "Blended 1W upside +3.26% (Target ₹2769.69) -> Impact: Short-term breakout upside"
+        "Blended 1W upside +3.25% (Target ₹2766.07) -> Impact: Short-term breakout upside"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 3.26,
-          "target_price": 2769.69,
-          "downside_risk_pct": 27.0,
-          "confidence_pct": 81.4
+          "expected_return_pct": 3.25,
+          "target_price": 2766.07,
+          "downside_risk_pct": 27.1,
+          "confidence_pct": 81.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 6.3,
-          "target_price": 2851.23,
-          "downside_risk_pct": 29.2,
-          "confidence_pct": 79.9
+          "expected_return_pct": 6.27,
+          "target_price": 2846.97,
+          "downside_risk_pct": 29.3,
+          "confidence_pct": 79.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 9.35,
-          "target_price": 2933.04,
-          "downside_risk_pct": 33.8,
+          "expected_return_pct": 9.32,
+          "target_price": 2928.68,
+          "downside_risk_pct": 33.9,
           "confidence_pct": 76.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.04,
-          "target_price": 3058.84,
-          "downside_risk_pct": 33.6,
-          "confidence_pct": 77.0
+          "expected_return_pct": 14.01,
+          "target_price": 3054.33,
+          "downside_risk_pct": 33.7,
+          "confidence_pct": 76.9
         }
       },
       "matched_analogs": [
@@ -189,13 +189,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹664,166.26 Cr",
+        "Market Cap: ₹663,052.51 Cr",
         "ROE: 26.7%",
         "Rev Growth: +9.5% YoY",
         "Earnings Growth: +22.8% YoY",
         "OPM: 86.2%",
         "Debt/Equity: 1.1%",
-        "P/E: 58.8x"
+        "P/E: 58.7x"
       ],
       "event_impacts": [
         "Evaluated across live technicals, 5-source news & 2015–2026 cause-and-effect rules",
@@ -207,13 +207,13 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹664,166.26 Cr",
+        "Market Cap: ₹663,052.51 Cr",
         "ROE: 26.7%",
         "Rev Growth: +9.5% YoY",
         "Earnings Growth: +22.8% YoY",
         "OPM: 86.2%",
         "Debt/Equity: 1.1%",
-        "P/E: 58.8x",
+        "P/E: 58.7x",
         "2%",
         "5%",
         "48%",
@@ -225,12 +225,12 @@
         "Debt Health: +0.75"
       ],
       "recent_headlines": [
-        "[Google News India · 20.5h ago] NSE Share Price Falls Over 2% as Lock-In Period for 1.9 Crore Shares Ends Today; BSE Shares Slip - Kotak Neo",
-        "[Google News India · 17.7h ago] Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag - Reuters",
-        "[Google News India · 17.6h ago] NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own? - Livemint",
-        "[Google News India · 22.7h ago] NSE shares fall after 9-day rally as IPO shareholder lock-in expiry frees 19 million shares - The Economic Times",
-        "[Google News India · 27.8h ago] NSE Shares Rally 48% Since Listing: Time to Book Profits or Stay Invested? - Equitymaster",
-        "[Google News India · 0.5h ago] NSE Shares: HDFC Sec Initiates Coverage With 'Buy'; Sees 15% Upside; Check Target Price - NDTV Profit"
+        "[Google News India · 20.7h ago] NSE Share Price Falls Over 2% as Lock-In Period for 1.9 Crore Shares Ends Today; BSE Shares Slip - Kotak Neo",
+        "[Google News India · 17.9h ago] Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag - Reuters",
+        "[Google News India · 17.7h ago] NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own? - Livemint",
+        "[Google News India · 28.0h ago] NSE Shares Rally 48% Since Listing: Time to Book Profits or Stay Invested? - Equitymaster",
+        "[Google News India · 22.9h ago] NSE shares fall after 9-day rally as IPO shareholder lock-in expiry frees 19 million shares - The Economic Times",
+        "[Google News India · 0.7h ago] NSE Shares: HDFC Sec Initiates Coverage With 'Buy'; Sees 15% Upside; Check Target Price - NDTV Profit"
       ],
       "news_sources_checked": [
         "Economic Times Markets",
@@ -248,14 +248,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 428.2,
+      "ltp": 428.3,
       "tagged_baseline_price": 425.95,
-      "since_tagged_change_inr": 2.25,
-      "since_tagged_change_pct": 0.53,
-      "day_change_pct": -1.77,
-      "ret_1m_pct": -20.24,
-      "vol_ratio": 0.16,
-      "sma_20": 480.34,
+      "since_tagged_change_inr": 2.35,
+      "since_tagged_change_pct": 0.55,
+      "day_change_pct": -1.74,
+      "ret_1m_pct": -20.22,
+      "vol_ratio": 0.22,
+      "sma_20": 480.35,
       "support_10d": 423.5,
       "resistance_10d": 501.2,
       "event_score": 0.082,
@@ -271,28 +271,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -1.29,
-          "target_price": 422.68,
-          "downside_risk_pct": 73.9,
+          "target_price": 422.77,
+          "downside_risk_pct": 73.8,
           "confidence_pct": 70.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -1.06,
-          "target_price": 423.66,
+          "expected_return_pct": -1.05,
+          "target_price": 423.8,
           "downside_risk_pct": 67.5,
           "confidence_pct": 66.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.42,
-          "target_price": 438.56,
-          "downside_risk_pct": 58.6,
+          "expected_return_pct": 2.43,
+          "target_price": 438.71,
+          "downside_risk_pct": 58.5,
           "confidence_pct": 67.3
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 5.53,
-          "target_price": 451.88,
+          "target_price": 451.98,
           "downside_risk_pct": 55.9,
           "confidence_pct": 69.1
         }
@@ -327,9 +327,9 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 68.3h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
-        "[Corporate Filings & Reports · 71.4h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
-        "[Corporate Filings & Reports · 64.4h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
+        "[Google News India · 68.5h ago] Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St",
+        "[Corporate Filings & Reports · 71.6h ago] Piccadily Agro Q1FY27 profit up 15% as branded alcobev revenue surges 47% - scanx.trade",
+        "[Corporate Filings & Reports · 64.5h ago] Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -338,7 +338,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Credit/Debt Stress] \"Piccadily Agro’s NCLT Demerger Application Moves Forward - Multibagg AI\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "Trading below 20-DMA (₹480.34)"
+        "Trading below 20-DMA (₹480.35)"
       ]
     }
   ]
