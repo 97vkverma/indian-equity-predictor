@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-23 13:30:52 IST",
+  "generated_at_ist": "2026-12-23 13:40:39 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -26,19 +26,19 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 2416.0,
+      "ltp": 2414.4,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -1.1,
-      "ret_1m_pct": 20.31,
+      "day_change_pct": -1.17,
+      "ret_1m_pct": 20.23,
       "vol_ratio": 0.12,
-      "sma_20": 2367.79,
+      "sma_20": 2367.71,
       "support_10d": 2256.1,
       "resistance_10d": 2533.3,
       "event_score": -0.204,
       "cause_effect_score": 0.0,
-      "profit_score": 0.27,
+      "profit_score": 0.26,
       "pre_fall_risk_score": 31.9,
       "fall_warning_level": "LOW",
       "surge_radar_score": 0.0,
@@ -48,31 +48,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.62,
-          "target_price": 2401.02,
-          "downside_risk_pct": 70.4,
+          "expected_return_pct": -0.63,
+          "target_price": 2399.19,
+          "downside_risk_pct": 70.5,
           "confidence_pct": 67.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.71,
-          "target_price": 2398.85,
-          "downside_risk_pct": 68.1,
+          "expected_return_pct": -0.72,
+          "target_price": 2397.02,
+          "downside_risk_pct": 68.2,
           "confidence_pct": 65.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.38,
-          "target_price": 2449.34,
+          "expected_return_pct": 1.36,
+          "target_price": 2447.24,
           "downside_risk_pct": 62.6,
           "confidence_pct": 65.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.7,
-          "target_price": 2457.07,
+          "expected_return_pct": 1.68,
+          "target_price": 2454.96,
           "downside_risk_pct": 63.1,
-          "confidence_pct": 65.6
+          "confidence_pct": 65.5
         }
       },
       "matched_analogs": [
@@ -85,7 +85,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹20,122.62 Cr",
+        "Market Cap: ₹20,109.30 Cr",
         "ROE: 5.8%",
         "Rev Growth: +42.0% YoY",
         "Earnings Growth: -30.6% YoY",
@@ -100,7 +100,7 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹20,122.62 Cr",
+        "Market Cap: ₹20,109.30 Cr",
         "ROE: 5.8%",
         "Rev Growth: +42.0% YoY",
         "Earnings Growth: -30.6% YoY",
@@ -118,11 +118,11 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 21.2h ago] BEML Land Assets Q1FY26 net loss widens to ₹47 lakh on tax hit - scanx.trade",
-        "[Corporate Filings & Reports · 42.4h ago] BEML Secures ₹284.17 Crore Defence Order from Ministry of Defence for HMV 8x8 Vehicles - Indian Masterminds",
-        "[Corporate Filings & Reports · 41.9h ago] BEML bags Rs 284.17 crore MoD order for indigenous 8x8 High Mobility Vehicles - PSU Watch",
-        "[Corporate Filings & Reports · 42.4h ago] BEML bags ₹284-crore Defence Ministry order for military vehicles - CNBC TV18",
-        "[Economic Times Markets · 16.7h ago] Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns"
+        "[Corporate Filings & Reports · 21.4h ago] BEML Land Assets Q1FY26 net loss widens to ₹47 lakh on tax hit - scanx.trade",
+        "[Corporate Filings & Reports · 42.5h ago] BEML Secures ₹284.17 Crore Defence Order from Ministry of Defence for HMV 8x8 Vehicles - Indian Masterminds",
+        "[Corporate Filings & Reports · 42.1h ago] BEML bags Rs 284.17 crore MoD order for indigenous 8x8 High Mobility Vehicles - PSU Watch",
+        "[Corporate Filings & Reports · 42.5h ago] BEML bags ₹284-crore Defence Ministry order for military vehicles - CNBC TV18",
+        "[Economic Times Markets · 16.8h ago] Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
