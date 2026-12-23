@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-23 14:31:05 IST",
+  "generated_at_ist": "2026-12-23 14:40:40 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -25,14 +25,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 1051.9,
+      "ltp": 1049.5,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 17.31,
-      "ret_1m_pct": 5.62,
-      "vol_ratio": 41.73,
-      "sma_20": 987.51,
+      "day_change_pct": 17.04,
+      "ret_1m_pct": 5.38,
+      "vol_ratio": 42.68,
+      "sma_20": 987.39,
       "support_10d": 890.0,
       "resistance_10d": 1028.65,
       "event_score": 0.153,
@@ -44,36 +44,36 @@
       "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +17.31% on 41.73x volume accumulation",
+        "Volume breakout: +17.04% on 42.68x volume accumulation",
         "Cleared 10-day resistance high (₹1028.65)",
-        "Momentum above 20-DMA (₹987.51)"
+        "Momentum above 20-DMA (₹987.39)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.9,
-          "target_price": 1071.89,
+          "target_price": 1069.44,
           "downside_risk_pct": 38.3,
           "confidence_pct": 74.1
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.81,
-          "target_price": 1091.98,
+          "target_price": 1089.49,
           "downside_risk_pct": 39.1,
           "confidence_pct": 73.6
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 6.69,
-          "target_price": 1122.27,
+          "target_price": 1119.71,
           "downside_risk_pct": 39.7,
           "confidence_pct": 73.2
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 9.6,
-          "target_price": 1152.88,
+          "target_price": 1150.25,
           "downside_risk_pct": 40.2,
           "confidence_pct": 72.9
         }
@@ -104,6 +104,7 @@
       "all_granular_numbers": [
         "Q2 FY27 rev: ₹687 Cr (+19.4% QoQ)",
         "Q2 PAT: ₹52.94 Cr (+104.0% QoQ)",
+        "19%",
         "ROCE/ROE: 19.0%",
         "Rev Growth: +4.6%",
         "PAT Growth: +6.8%",
@@ -111,13 +112,15 @@
         "Debt Health: +0.65",
         "Reg Risk: 0.25"
       ],
-      "recent_headlines": [],
+      "recent_headlines": [
+        "[Google News India · 49.2h ago] Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates - Livemint",
+        "[Corporate Filings & Reports · 0.5h ago] JBM Auto, Olectra Greentech shares rally up to 19% as Delhi govt plans to add over 6,000 electric buses in - The Economic Times",
+        "[Corporate Filings & Reports · 38.7h ago] Stocks To Watch Today: HCLTech, Atomberg, Lupin, Olectra Greentech, Poonawalla Fincorp & More - NDTV Profit",
+        "[Corporate Filings & Reports · 50.1h ago] Olectra wins Rs 62.8 crore order from Vasai Virar City Municipal Corporation - scanx.trade"
+      ],
       "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
         "Corporate Filings & Reports",
-        "ET Markets",
-        "Moneycontrol"
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
