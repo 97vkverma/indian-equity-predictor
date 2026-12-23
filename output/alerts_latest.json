@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-23 09:50:40 IST",
+  "generated_at_ist": "2026-12-23 10:00:50 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -18,150 +18,29 @@
   "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [
     {
-      "symbol": "NSE",
-      "name": "National Stock Exchange of Ind",
-      "sector": "Financial Services",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "ltp": 2622.2,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 0.02,
-      "ret_1m_pct": 18.69,
-      "vol_ratio": 0.12,
-      "sma_20": 2432.34,
-      "support_10d": 2316.05,
-      "resistance_10d": 2749.0,
-      "event_score": 0.38,
-      "cause_effect_score": 0.0,
-      "profit_score": 5.96,
-      "pre_fall_risk_score": 3.1,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 55.1,
-      "surge_level": "HIGH",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "[Corporate Action/Capex] \"NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own? - Livemint\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst",
-        "Momentum above 20-DMA (₹2432.34)"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 2.96,
-          "target_price": 2699.82,
-          "downside_risk_pct": 29.4,
-          "confidence_pct": 79.8
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 5.83,
-          "target_price": 2775.07,
-          "downside_risk_pct": 31.0,
-          "confidence_pct": 78.7
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 9.05,
-          "target_price": 2859.51,
-          "downside_risk_pct": 34.5,
-          "confidence_pct": 76.4
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 13.71,
-          "target_price": 2981.7,
-          "downside_risk_pct": 34.1,
-          "confidence_pct": 76.7
-        }
-      },
-      "matched_analogs": [
-        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
-        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)",
-        "[2023 · 16 Oct 2023] MCX Migrates to TCS Derivatives Platform (~₹300+ Cr/yr fee savings)",
-        "[2025 · Feb-Sep 2025] Budget ₹12L Tax Rebate, 125 bps Repo Cuts & GST 2.0 (28%->18%) (₹12L tax-free slab, Repo 6.50% -> 5.25%, GST 28% -> 18%)",
-        "[2026 · Feb-Apr 2026] Budget 2026 Capex vs. STT Hike (0.05% Fut / 0.15% Opt) & West Asia Shock (Futures STT 0.05%, Options 0.15%, Nifty 500 -11.36% -> +8.02%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (NSE) evaluated via fundamentals, 5-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹649,192.54 Cr",
-        "ROE: 26.7%",
-        "Rev Growth: +9.5% YoY",
-        "Earnings Growth: +22.8% YoY",
-        "OPM: 86.2%",
-        "Debt/Equity: 1.1%",
-        "P/E: 57.4x"
-      ],
-      "event_impacts": [
-        "Evaluated across live technicals, 5-source news & 2015–2026 cause-and-effect rules",
-        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
-        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
-        "2023 CAPEX_ORDER_QIP: Structural EBITDA margin & PAT inflection",
-        "2025 POLICY_RATE_BUDGET: Lower rates & tax relief fuel consumption & credit",
-        "2026 REGULATORY_TAX: Capex beneficiaries lead; high-STT broking/exchange volumes face friction",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹649,192.54 Cr",
-        "ROE: 26.7%",
-        "Rev Growth: +9.5% YoY",
-        "Earnings Growth: +22.8% YoY",
-        "OPM: 86.2%",
-        "Debt/Equity: 1.1%",
-        "P/E: 57.4x",
-        "2%",
-        "11%",
-        "48%",
-        "$93",
-        "5%",
-        "ROCE/ROE: 26.7%",
-        "Rev Growth: +9.5%",
-        "PAT Growth: +22.8%",
-        "Gov Score: +0.65"
-      ],
-      "recent_headlines": [
-        "[Google News India · 44.5h ago] NSE Share Price Falls Over 2% as Lock-In Period for 1.9 Crore Shares Ends Today; BSE Shares Slip - Kotak Neo",
-        "[Google News India · 19.8h ago] National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
-        "[Google News India · 4.0h ago] NSE emerges as BSE's most traded stock, accounts for over 11% of total turnover - The Economic Times",
-        "[Google News India · 51.8h ago] NSE Shares Rally 48% Since Listing: Time to Book Profits or Stay Invested? - Equitymaster",
-        "[Google News India · 0.5h ago] Indian shares open lower as oil above $93 dents sentiment - Reuters",
-        "[Google News India · 18.2h ago] Stock Market Holidays 2027: NSE, BSE Release Full List, Markets Shut On 10 Weekdays - NDTV Profit"
-      ],
-      "news_sources_checked": [
-        "Google News India",
-        "Google News Market Catalysts"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
       "symbol": "GVT&D",
       "name": "GE Vernova T&D India",
       "sector": "Heavy Electrical Equipment",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4146.3,
+      "ltp": 4127.6,
       "tagged_baseline_price": 4108.0,
-      "since_tagged_change_inr": 38.3,
-      "since_tagged_change_pct": 0.93,
-      "day_change_pct": 0.08,
-      "ret_1m_pct": -1.16,
-      "vol_ratio": 0.06,
-      "sma_20": 4249.31,
+      "since_tagged_change_inr": 19.6,
+      "since_tagged_change_pct": 0.48,
+      "day_change_pct": -0.37,
+      "ret_1m_pct": -1.61,
+      "vol_ratio": 0.07,
+      "sma_20": 4248.38,
       "support_10d": 4058.8,
       "resistance_10d": 4472.4,
       "event_score": 0.42,
       "cause_effect_score": 0.0,
-      "profit_score": 5.96,
-      "pre_fall_risk_score": 2.1,
+      "profit_score": 5.87,
+      "pre_fall_risk_score": 10.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 52.0,
-      "surge_level": "HIGH",
+      "surge_radar_score": 51.6,
+      "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Corporate Action/Capex] \"GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade\" -> Impact: Deleveraging, capacity expansion, dividend, buyback, split, or bonus acts as catalyst"
@@ -169,31 +48,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.53,
-          "target_price": 4251.2,
-          "downside_risk_pct": 31.9,
-          "confidence_pct": 77.5
+          "expected_return_pct": 2.47,
+          "target_price": 4229.55,
+          "downside_risk_pct": 32.3,
+          "confidence_pct": 77.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.42,
-          "target_price": 4371.03,
-          "downside_risk_pct": 31.6,
-          "confidence_pct": 77.7
+          "expected_return_pct": 5.33,
+          "target_price": 4347.6,
+          "downside_risk_pct": 31.9,
+          "confidence_pct": 77.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 9.03,
-          "target_price": 4520.71,
-          "downside_risk_pct": 33.5,
-          "confidence_pct": 76.4
+          "expected_return_pct": 8.9,
+          "target_price": 4494.96,
+          "downside_risk_pct": 33.8,
+          "confidence_pct": 76.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.82,
-          "target_price": 4760.78,
-          "downside_risk_pct": 31.6,
-          "confidence_pct": 77.7
+          "expected_return_pct": 14.69,
+          "target_price": 4733.94,
+          "downside_risk_pct": 31.8,
+          "confidence_pct": 77.6
         }
       },
       "matched_analogs": [
@@ -230,15 +109,17 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 23.3h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "[Corporate Filings & Reports · 20.7h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 23.5h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "[Corporate Filings & Reports · 20.9h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
-      "fall_reasons": []
+      "fall_reasons": [
+        "Trading below 20-DMA (₹4248.38)"
+      ]
     }
   ],
   "alerts": []
