@@ -1,10 +1,11 @@
 {
-  "generated_at_ist": "2026-12-23 12:00:45 IST",
+  "generated_at_ist": "2026-12-23 12:10:36 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
     "ADANIPOWER",
     "GVT&D",
+    "JPL",
     "MCX",
     "PICCADIL",
     "SHILCHAR",
@@ -24,22 +25,22 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4120.7,
+      "ltp": 4109.4,
       "tagged_baseline_price": 4108.0,
-      "since_tagged_change_inr": 12.7,
-      "since_tagged_change_pct": 0.31,
-      "day_change_pct": -0.54,
-      "ret_1m_pct": -1.77,
-      "vol_ratio": 0.21,
-      "sma_20": 4248.03,
+      "since_tagged_change_inr": 1.4,
+      "since_tagged_change_pct": 0.03,
+      "day_change_pct": -0.81,
+      "ret_1m_pct": -2.04,
+      "vol_ratio": 0.22,
+      "sma_20": 4247.46,
       "support_10d": 4058.8,
       "resistance_10d": 4472.4,
       "event_score": 0.42,
       "cause_effect_score": 0.0,
-      "profit_score": 5.83,
+      "profit_score": 5.77,
       "pre_fall_risk_score": 10.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 51.5,
+      "surge_radar_score": 51.3,
       "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -48,31 +49,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.45,
-          "target_price": 4221.66,
-          "downside_risk_pct": 32.5,
-          "confidence_pct": 77.1
+          "expected_return_pct": 2.41,
+          "target_price": 4208.44,
+          "downside_risk_pct": 32.8,
+          "confidence_pct": 76.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.29,
-          "target_price": 4338.69,
-          "downside_risk_pct": 32.0,
-          "confidence_pct": 77.4
+          "expected_return_pct": 5.23,
+          "target_price": 4324.32,
+          "downside_risk_pct": 32.3,
+          "confidence_pct": 77.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 8.86,
-          "target_price": 4485.79,
-          "downside_risk_pct": 33.9,
-          "confidence_pct": 76.1
+          "expected_return_pct": 8.78,
+          "target_price": 4470.21,
+          "downside_risk_pct": 34.0,
+          "confidence_pct": 76.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.64,
-          "target_price": 4723.97,
-          "downside_risk_pct": 31.8,
-          "confidence_pct": 77.5
+          "expected_return_pct": 14.56,
+          "target_price": 4707.73,
+          "downside_risk_pct": 31.9,
+          "confidence_pct": 77.4
         }
       },
       "matched_analogs": [
@@ -111,9 +112,9 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 25.5h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "[Corporate Filings & Reports · 21.9h ago] GE Vernova T&D India Q1FY27 profit rises 25%, backlog hits ₹209.3B - scanx.trade",
-        "[Corporate Filings & Reports · 22.9h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 25.6h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "[Corporate Filings & Reports · 22.0h ago] GE Vernova T&D India Q1FY27 profit rises 25%, backlog hits ₹209.3B - scanx.trade",
+        "[Corporate Filings & Reports · 23.1h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -121,7 +122,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Trading below 20-DMA (₹4248.03)"
+        "Trading below 20-DMA (₹4247.46)"
       ]
     }
   ],
