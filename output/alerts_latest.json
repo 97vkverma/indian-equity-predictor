@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-23 10:10:36 IST",
+  "generated_at_ist": "2026-12-23 10:21:00 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -24,14 +24,14 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 4135.0,
+      "ltp": 4132.7,
       "tagged_baseline_price": 4108.0,
-      "since_tagged_change_inr": 27.0,
-      "since_tagged_change_pct": 0.66,
-      "day_change_pct": -0.19,
-      "ret_1m_pct": -1.43,
-      "vol_ratio": 0.07,
-      "sma_20": 4248.74,
+      "since_tagged_change_inr": 24.7,
+      "since_tagged_change_pct": 0.6,
+      "day_change_pct": -0.25,
+      "ret_1m_pct": -1.49,
+      "vol_ratio": 0.09,
+      "sma_20": 4248.63,
       "support_10d": 4058.8,
       "resistance_10d": 4472.4,
       "event_score": 0.42,
@@ -49,28 +49,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.49,
-          "target_price": 4237.96,
+          "target_price": 4235.6,
           "downside_risk_pct": 32.2,
           "confidence_pct": 77.3
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.36,
-          "target_price": 4356.64,
+          "expected_return_pct": 5.35,
+          "target_price": 4353.8,
           "downside_risk_pct": 31.8,
-          "confidence_pct": 77.6
+          "confidence_pct": 77.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 8.95,
-          "target_price": 4505.08,
+          "expected_return_pct": 8.94,
+          "target_price": 4502.16,
           "downside_risk_pct": 33.7,
           "confidence_pct": 76.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 14.74,
-          "target_price": 4744.5,
+          "expected_return_pct": 14.73,
+          "target_price": 4741.45,
           "downside_risk_pct": 31.7,
           "confidence_pct": 77.6
         }
@@ -101,8 +101,6 @@
         "Q2 FY27 rev: ₹2,027 Cr (+31.8% YoY)",
         "Q2 PAT: ₹431.4 Cr (+44.0% YoY)",
         "Backlog: ₹21,440 Cr",
-        "₹209.3",
-        "25%",
         "ROCE/ROE: 77.0%",
         "Rev Growth: +31.8%",
         "PAT Growth: +44.0%",
@@ -111,9 +109,8 @@
         "Reg Risk: 0.15"
       ],
       "recent_headlines": [
-        "[Google News India · 23.6h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "[Corporate Filings & Reports · 20.0h ago] GE Vernova T&D India Q1FY27 profit rises 25%, backlog hits ₹209.3B - scanx.trade",
-        "[Corporate Filings & Reports · 21.1h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
+        "[Google News India · 23.8h ago] GVT&D Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "[Corporate Filings & Reports · 21.2h ago] GE Vernova T&D India AGM passes dividend, auditor re-appointment - scanx.trade"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -121,7 +118,7 @@
       ],
       "major_fall_alert": false,
       "fall_reasons": [
-        "Trading below 20-DMA (₹4248.74)"
+        "Trading below 20-DMA (₹4248.63)"
       ]
     }
   ],
