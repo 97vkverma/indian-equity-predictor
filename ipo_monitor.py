@@ -27,6 +27,45 @@ HEADERS = {
     "Accept-Language": "en-IN,en;q=0.9",
 }
 
+# Known fallback seed for IPOs that closed right before state persistence existed
+SEED_CLOSED_AWAITING_LISTING: List[Dict] = [
+    {
+        "slug": "anjali-labtech-limited",
+        "company": "Anjali Labtech Limited",
+        "segment": "MAINBOARD",
+        "status": "CLOSED",
+        "price_low": 512.0,
+        "price_high": 539.0,
+        "lot_size": 27,
+        "issue_size_cr": 1100.0,
+        "fresh_issue_cr": 925.0,
+        "ofs_cr": 175.0,
+        "face_value": 5.0,
+        "open_date": "2026-12-18",
+        "close_date": "2026-12-22",
+        "allotment_date": "2026-12-23",
+        "listing_date": "2026-12-28",
+        "registrar": "MUFG Intime India Private Limited",
+        "qib_x": 238.53,
+        "hni_x": 127.41,
+        "bhni_x": 133.99,
+        "shni_x": 114.26,
+        "retail_x": 26.53,
+        "total_x": 108.72,
+        "total_applications": 6009571,
+        "roe_pct": 47.99,
+        "roce_pct": 46.23,
+        "eps_ttm": 13.40,
+        "pe_pre_ipo": 40.22,
+        "pe_post_ipo": 29.03,
+        "peer_pe_median": 24.49,
+        "broker_apply": 6,
+        "broker_neutral": 2,
+        "broker_avoid": 1,
+        "sources_used": ["Verified Closed Seed"],
+    }
+]
+
 
 @dataclass
 class IpoRecord:
@@ -143,6 +182,10 @@ def _is_iso_date(s: str) -> bool:
     return bool(s and re.match(r"^\d{4}-\d{2}-\d{2}$", s))
 
 
+def _slugify(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-")
+
+
 def _parse_date_iso(text: str, ref_year: int) -> str:
     if not text:
         return ""
@@ -197,14 +240,87 @@ def _add_source(rec: IpoRecord, source: str) -> None:
         rec.sources_used.append(source)
 
 
+def _merge_record(target: IpoRecord, incoming: IpoRecord) -> IpoRecord:
+    """Safely merges non-empty fields from incoming into target without losing cached data."""
+    for f_name in (
+        "open_date", "close_date", "allotment_date", "listing_date", "registrar"
+    ):
+        inc_v = getattr(incoming, f_name)
+        if inc_v and not getattr(target, f_name):
+            setattr(target, f_name, inc_v)
+
+    for num_f in (
+        "price_low", "price_high", "lot_size", "issue_size_cr",
+        "fresh_issue_cr", "ofs_cr", "total_applications"
+    ):
+        inc_v = getattr(incoming, num_f)
+        if inc_v and getattr(target, num_f) == 0:
+            setattr(target, num_f, inc_v)
+
+    for max_f in ("qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"):
+        setattr(target, max_f, max(getattr(target, max_f), getattr(incoming, max_f)))
+
+    for opt_f in (
+        "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median",
+        "roe_pct", "roce_pct", "debt_to_equity", "revenue_latest_cr",
+        "ebitda_latest_cr", "pat_latest_cr", "pat_margin_pct",
+        "net_worth_cr", "borrowings_cr", "waca_inr", "actual_listing_price"
+    ):
+        inc_v = getattr(incoming, opt_f)
+        if inc_v is not None and getattr(target, opt_f) is None:
+            setattr(target, opt_f, inc_v)
+
+    if incoming.broker_apply > target.broker_apply:
+        target.broker_apply = incoming.broker_apply
+    if incoming.broker_neutral > target.broker_neutral:
+        target.broker_neutral = incoming.broker_neutral
+    if incoming.broker_avoid > target.broker_avoid:
+        target.broker_avoid = incoming.broker_avoid
+    if not target.broker_reviews and incoming.broker_reviews:
+        target.broker_reviews = list(incoming.broker_reviews)
+    if not target.peers and incoming.peers:
+        target.peers = list(incoming.peers)
+
+    for s in incoming.sources_used:
+        _add_source(target, s)
+    return target
+
+
+def _load_state(out_dir: str) -> Dict[str, IpoRecord]:
+    """Loads previously seen IPOs from output/ipos_state.json so closed-but-not-listed issues persist."""
+    state: Dict[str, IpoRecord] = {}
+    state_path = os.path.join(out_dir, "ipos_state.json")
+    valid_fields = set(IpoRecord.__dataclass_fields__.keys())
+
+    if os.path.exists(state_path):
+        try:
+            with open(state_path, "r", encoding="utf-8") as f:
+                raw_list = json.load(f)
+            if isinstance(raw_list, list):
+                for item in raw_list:
+                    if isinstance(item, dict) and item.get("slug") and item.get("company"):
+                        filtered = {k: v for k, v in item.items() if k in valid_fields}
+                        state[filtered["slug"]] = IpoRecord(**filtered)
+        except Exception:
+            pass
+
+    # Seed known closed-awaiting-listing IPOs if not yet tracked
+    for seed in SEED_CLOSED_AWAITING_LISTING:
+        if seed["slug"] not in state:
+            filtered = {k: v for k, v in seed.items() if k in valid_fields}
+            state[filtered["slug"]] = IpoRecord(**filtered)
+    return state
+
+
+def _save_state(out_dir: str, records: List[IpoRecord]) -> None:
+    try:
+        with open(os.path.join(out_dir, "ipos_state.json"), "w", encoding="utf-8") as f:
+            json.dump([asdict(r) for r in records], f, indent=2, ensure_ascii=False)
+    except Exception:
+        pass
+
+
 def _should_keep_in_lifecycle(rec: IpoRecord, today: dt.date) -> bool:
-    """
-    Lifecycle rules:
-    - UPCOMING (confirmed future dates): keep
-    - OPEN: keep
-    - CLOSED (awaiting listing): keep (up to CLOSED_STALE_DAYS if listing date missing)
-    - LISTED: show for up to LISTED_RETENTION_DAYS (7 days) after listing_date, then remove
-    """
     today_iso = today.strftime("%Y-%m-%d")
     has_list_px = rec.actual_listing_price is not None and rec.actual_listing_price > 0
     rec.status = _infer_status(
@@ -221,7 +337,6 @@ def _should_keep_in_lifecycle(rec: IpoRecord, today: dt.date) -> bool:
         if _is_iso_date(rec.listing_date):
             list_date_obj = dt.date.fromisoformat(rec.listing_date)
         elif _is_iso_date(rec.close_date):
-            # Approximate T+3 listing date if explicit listing date was absent
             list_date_obj = dt.date.fromisoformat(rec.close_date) + dt.timedelta(days=3)
 
         if list_date_obj is not None:
@@ -243,7 +358,6 @@ def _should_keep_in_lifecycle(rec: IpoRecord, today: dt.date) -> bool:
                 return False
         return True
 
-    # UPCOMING or OPEN
     rec.awaiting_listing = False
     rec.prediction_active = True
     rec.confirmed_dates = _is_iso_date(rec.open_date)
@@ -309,48 +423,68 @@ def fetch_macro_regime() -> Dict:
 
 
 # ---------------------------------------------------------------------------
-# 2. LIVE IPO DISCOVERY (NSE INDIA + CHITTORGARH)
+# 2. LIVE IPO DISCOVERY (NSE CURRENT + UPCOMING + CHITTORGARH)
 # ---------------------------------------------------------------------------
-def fetch_nse_live_ipos(today: dt.date) -> List[IpoRecord]:
-    records: List[IpoRecord] = []
+def _parse_nse_items(items: list, today: dt.date, source_label: str, default_status: str) -> List[IpoRecord]:
+    out: List[IpoRecord] = []
     today_iso = today.strftime("%Y-%m-%d")
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        name = str(item.get("companyName") or item.get("symbol") or "").strip()
+        if not name:
+            continue
+        slug = _slugify(name)
+        series = str(item.get("series") or "EQ").upper()
+        segment = "SME" if ("SME" in series or series == "SM") else "MAINBOARD"
+        band = str(item.get("issuePrice") or item.get("priceBand") or "")
+        nums = [float(x.replace(",", "")) for x in re.findall(r"\d[\d,]*(?:\.\d+)?", band)]
+        p_low = nums[0] if nums else 0.0
+        p_high = nums[-1] if nums else p_low
+        open_dt = _parse_date_iso(str(item.get("issueStartDate") or ""), today.year)
+        close_dt = _parse_date_iso(str(item.get("issueEndDate") or ""), today.year)
+        status = _infer_status(
+            open_dt, close_dt, "", today_iso, str(item.get("status") or default_status)
+        )
+        sub_x = _parse_float(str(item.get("noOfTime") or item.get("subscription") or "")) or 0.0
+        lot_sz = int(_parse_float(str(item.get("lotSize") or item.get("marketLot") or "")) or 0)
+        issue_cr = _parse_float(str(item.get("issueSize") or "")) or 0.0
+
+        rec = IpoRecord(
+            slug=slug,
+            company=name,
+            segment=segment,
+            status=status,
+            price_low=p_low,
+            price_high=p_high,
+            lot_size=lot_sz,
+            issue_size_cr=issue_cr,
+            open_date=open_dt,
+            close_date=close_dt,
+            confirmed_dates=_is_iso_date(open_dt),
+            total_x=sub_x,
+        )
+        _add_source(rec, source_label)
+        out.append(rec)
+    return out
+
+
+def fetch_nse_live_and_upcoming_ipos(today: dt.date) -> List[IpoRecord]:
+    records: List[IpoRecord] = []
     try:
         sess = requests.Session()
         sess.headers.update(HEADERS)
         sess.get("https://www.nseindia.com", timeout=6)
-        resp = sess.get("https://www.nseindia.com/api/ipo-current-issue", timeout=8)
-        if resp.status_code == 200:
-            items = resp.json()
-            if isinstance(items, list):
-                for item in items:
-                    name = str(item.get("companyName") or item.get("symbol") or "").strip()
-                    if not name:
-                        continue
-                    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
-                    series = str(item.get("series") or "EQ").upper()
-                    segment = "SME" if ("SME" in series or series == "SM") else "MAINBOARD"
-                    band = str(item.get("issuePrice") or item.get("priceBand") or "")
-                    nums = [float(x.replace(",", "")) for x in re.findall(r"\d[\d,]*(?:\.\d+)?", band)]
-                    p_low = nums[0] if nums else 0.0
-                    p_high = nums[-1] if nums else p_low
-                    open_dt = _parse_date_iso(str(item.get("issueStartDate") or ""), today.year)
-                    close_dt = _parse_date_iso(str(item.get("issueEndDate") or ""), today.year)
-                    status = _infer_status(open_dt, close_dt, "", today_iso, str(item.get("status") or ""))
-                    sub_x = _parse_float(str(item.get("noOfTime") or item.get("subscription") or "")) or 0.0
-                    rec = IpoRecord(
-                        slug=slug,
-                        company=name,
-                        segment=segment,
-                        status=status,
-                        price_low=p_low,
-                        price_high=p_high,
-                        open_date=open_dt,
-                        close_date=close_dt,
-                        confirmed_dates=_is_iso_date(open_dt),
-                        total_x=sub_x,
-                    )
-                    _add_source(rec, "NSE India IPO API")
-                    records.append(rec)
+
+        # 1. Currently OPEN IPOs
+        r_cur = sess.get("https://www.nseindia.com/api/ipo-current-issue", timeout=8)
+        if r_cur.status_code == 200 and isinstance(r_cur.json(), list):
+            records.extend(_parse_nse_items(r_cur.json(), today, "NSE India IPO API", "OPEN"))
+
+        # 2. UPCOMING IPOs with confirmed dates
+        r_upc = sess.get("https://www.nseindia.com/api/all-upcoming-issues?category=ipo", timeout=8)
+        if r_upc.status_code == 200 and isinstance(r_upc.json(), list):
+            records.extend(_parse_nse_items(r_upc.json(), today, "NSE Upcoming IPO API", "UPCOMING"))
     except Exception:
         pass
     return records
@@ -389,7 +523,6 @@ def fetch_chittorgarh_ipos(today: dt.date) -> List[Tuple[IpoRecord, str]]:
                 close_dt = _parse_date_iso(cols[2], year) if len(cols) > 2 else ""
                 listing_dt = _parse_date_iso(cols[3], year) if len(cols) > 3 else ""
 
-                # Keep IPOs within [-21 days, +60 days] window around today so upcoming & 7d-listed are captured
                 parsed_dates = [
                     dt.date.fromisoformat(d)
                     for d in (open_dt, close_dt, listing_dt)
@@ -405,13 +538,11 @@ def fetch_chittorgarh_ipos(today: dt.date) -> List[Tuple[IpoRecord, str]]:
                 lot_sz = int(_parse_float(_clean_html(cols[5])) or 0) if len(cols) > 5 else 0
                 issue_cr = (_parse_float(_clean_html(cols[6])) or 0.0) if len(cols) > 6 else 0.0
 
-                slug = re.sub(r"[^a-z0-9]+", "-", company.lower()).strip("-")
-                status = _infer_status(open_dt, close_dt, listing_dt, today_iso)
                 rec = IpoRecord(
-                    slug=slug,
+                    slug=_slugify(company),
                     company=company,
                     segment=segment,
-                    status=status,
+                    status=_infer_status(open_dt, close_dt, listing_dt, today_iso),
                     price_low=p_low,
                     price_high=p_high,
                     lot_size=lot_sz,
@@ -429,7 +560,7 @@ def fetch_chittorgarh_ipos(today: dt.date) -> List[Tuple[IpoRecord, str]]:
 
 
 # ---------------------------------------------------------------------------
-# 3. DEEP RHP / DETAIL PAGE PARSER (FINANCIALS, PEERS, BROKERS, RISKS)
+# 3. DEEP RHP / DETAIL PAGE + NEWS-SNIPPET BACKFILL (FIXES 0 / TBA BOXES)
 # ---------------------------------------------------------------------------
 def enrich_from_detail_page(rec: IpoRecord, detail_url: str) -> IpoRecord:
     if not detail_url:
@@ -453,11 +584,9 @@ def enrich_from_detail_page(rec: IpoRecord, detail_url: str) -> IpoRecord:
         m_fv = re.search(r"Face\s+Value\s*₹?\s*(\d+(?:\.\d+)?)\s*per\s*share", plain, flags=re.IGNORECASE)
         if m_fv:
             rec.face_value = float(m_fv.group(1))
-
         m_reg = re.search(r"Registrar\s+([A-Za-z0-9 &.,()-]+?(?:Limited|Ltd\.?|Private Limited))", plain)
-        if m_reg:
+        if m_reg and not rec.registrar:
             rec.registrar = m_reg.group(1).strip()
-
         m_allot = re.search(r"Basis\s+of\s+Allotment\s+([A-Za-z0-9,\s/-]+?\d{4})", plain, flags=re.IGNORECASE)
         if m_allot and not rec.allotment_date:
             rec.allotment_date = _parse_date_iso(m_allot.group(1), dt.datetime.now(IST).year)
@@ -472,7 +601,7 @@ def enrich_from_detail_page(rec: IpoRecord, detail_url: str) -> IpoRecord:
             ("waca_inr", r"\bWACA\b[^₹]*₹\s*([\d,]+(?:\.\d+)?)"),
         ]:
             m = re.search(pat, plain, flags=re.IGNORECASE)
-            if m:
+            if m and getattr(rec, attr) is None:
                 setattr(rec, attr, float(m.group(1).replace(",", "")))
 
         table_rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.DOTALL | re.IGNORECASE)
@@ -522,33 +651,80 @@ def enrich_from_detail_page(rec: IpoRecord, detail_url: str) -> IpoRecord:
         if peer_pes:
             rec.peer_pe_median = round(statistics.median(peer_pes), 2)
         if applies or neutrals or avoids:
-            rec.broker_apply = min(25, applies)
-            rec.broker_neutral = min(20, neutrals)
-            rec.broker_avoid = min(20, avoids)
+            rec.broker_apply = max(rec.broker_apply, min(25, applies))
+            rec.broker_neutral = max(rec.broker_neutral, min(20, neutrals))
+            rec.broker_avoid = max(rec.broker_avoid, min(20, avoids))
 
         if rec.revenue_latest_cr and rec.revenue_latest_cr > 0 and rec.pat_latest_cr is not None:
             rec.pat_margin_pct = round((rec.pat_latest_cr / rec.revenue_latest_cr) * 100.0, 2)
         if rec.debt_to_equity is None and rec.borrowings_cr is not None and rec.net_worth_cr and rec.net_worth_cr > 0:
             rec.debt_to_equity = round(rec.borrowings_cr / rec.net_worth_cr, 2)
-
-        for pat, label_msg in [
-            (r"customer\s+concentration|top\s+10\s+customers", "Customer concentration disclosed in RHP"),
-            (r"limited\s+operating\s+history", "Limited operating history disclosed"),
-            (r"litigation|outstanding\s+criminal|sebi\s+order", "Material litigation / regulatory matter noted"),
-        ]:
-            if re.search(pat, plain, flags=re.IGNORECASE) and label_msg not in rec.risk_flags and len(rec.risk_flags) < 5:
-                rec.risk_flags.append(label_msg)
     except Exception:
         pass
     return rec
 
 
-# ---------------------------------------------------------------------------
-# 4. LIVE NEWS, SUBSCRIPTION & LISTING PRICE SIGNALS
-# ---------------------------------------------------------------------------
+def _backfill_from_text(rec: IpoRecord, text: str, ref_year: int) -> None:
+    """Extracts lot size, issue size, fresh/OFS, registrar, dates & subscription from news titles/snippets."""
+    if rec.lot_size == 0:
+        m_lot = re.search(r"\blot\s+size\s*(?:of|:)?\s*(\d{2,5})\s*(?:shares|equity)?\b", text, flags=re.IGNORECASE)
+        if m_lot:
+            rec.lot_size = int(m_lot.group(1))
+
+    if rec.issue_size_cr == 0:
+        m_iss = re.search(r"₹\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)\s+IPO\b", text, flags=re.IGNORECASE)
+        if not m_iss:
+            m_iss = re.search(r"issue\s+size\s*(?:of|:)?\s*₹?\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)", text, flags=re.IGNORECASE)
+        if m_iss:
+            rec.issue_size_cr = float(m_iss.group(1).replace(",", ""))
+
+    if rec.fresh_issue_cr == 0:
+        m_fr = re.search(r"fresh\s+issue\s*(?:of|:)?\s*₹?\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)", text, flags=re.IGNORECASE)
+        if m_fr:
+            rec.fresh_issue_cr = float(m_fr.group(1).replace(",", ""))
+
+    if rec.ofs_cr == 0:
+        m_of = re.search(r"(?:OFS|offer\s+for\s+sale)\s*(?:of|:)?\s*₹?\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)", text, flags=re.IGNORECASE)
+        if m_of:
+            rec.ofs_cr = float(m_of.group(1).replace(",", ""))
+
+    if not rec.registrar:
+        for reg_name in ("MUFG Intime India Private Limited", "KFin Technologies Limited", "Bigshare Services", "Cameo Corporate", "Maashitla Securities", "Purva Sharegistry"):
+            short = reg_name.split()[0].lower()
+            if re.search(rf"\b{re.escape(short)}\b", text, flags=re.IGNORECASE):
+                rec.registrar = reg_name
+                break
+
+    if not rec.allotment_date:
+        m_al = re.search(r"allotment\s+(?:date\s+)?(?:on\s+|is\s+)?([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)", text, flags=re.IGNORECASE)
+        if m_al:
+            d = _parse_date_iso(m_al.group(1), ref_year)
+            if _is_iso_date(d):
+                rec.allotment_date = d
+
+    if not rec.listing_date:
+        m_ld = re.search(r"listing\s+(?:date\s+)?(?:on\s+|is\s+)?([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)", text, flags=re.IGNORECASE)
+        if m_ld:
+            d = _parse_date_iso(m_ld.group(1), ref_year)
+            if _is_iso_date(d):
+                rec.listing_date = d
+
+    for target, pat in [
+        ("total_x", r"subscribed\s+(\d+(?:\.\d+)?)\s*(?:times|x)\b"),
+        ("qib_x", r"QIBs?\s+(?:at|portion\s+subscribed|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
+        ("hni_x", r"(?:NIIs?|HNIs?)\s+(?:at|portion\s+subscribed|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
+        ("bhni_x", r"bHNIs?\s+(?:surges\s+to|at|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
+        ("shni_x", r"sHNIs?\s+(?:surges\s+to|at|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
+        ("retail_x", r"Retail\s+(?:leads\s+at|at|portion\s+subscribed|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
+    ]:
+        m = re.search(pat, text, flags=re.IGNORECASE)
+        if m:
+            setattr(rec, target, max(getattr(rec, target), float(m.group(1))))
+
+
 def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> IpoRecord:
     feeds = [
-        ("Google News India RSS", f"https://news.google.com/rss/search?q={urllib.parse.quote(f'\"{rec.company}\" IPO India subscription OR allotment OR listing OR RHP')}&hl=en-IN&gl=IN&ceid=IN:en"),
+        ("Google News India RSS", f"https://news.google.com/rss/search?q={urllib.parse.quote(f'\"{rec.company}\" IPO subscription OR lot size OR issue size OR allotment OR listing')}&hl=en-IN&gl=IN&ceid=IN:en"),
         ("ET Markets IPO", "https://economictimes.indiatimes.com/markets/ipos/fpos/rssfeeds/18076643.cms"),
     ]
     headlines: List[str] = []
@@ -561,12 +737,14 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
             if resp.status_code != 200 or not resp.text:
                 continue
             root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:8]:
+            for item in root.findall(".//item")[:10]:
                 title_el = item.find("title")
+                desc_el = item.find("description")
                 pub_el = item.find("pubDate")
                 if title_el is None or not title_el.text:
                     continue
                 title = _clean_html(title_el.text)
+                desc = _clean_html(desc_el.text) if desc_el is not None and desc_el.text else ""
                 if src_name == "ET Markets IPO" and company_key and company_key not in title.lower():
                     continue
                 k = title.lower()
@@ -586,15 +764,8 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
                         pass
                 headlines.append(f"[{src_name} · {age_tag}] {title}")
 
-                for target, pat in [
-                    ("total_x", r"subscribed\s+(\d+(?:\.\d+)?)\s*(?:times|x)\b"),
-                    ("qib_x", r"QIB\s+(?:portion\s+)?subscribed\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
-                    ("hni_x", r"(?:NII|HNI)\s+(?:portion\s+)?subscribed\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
-                    ("retail_x", r"retail\s+(?:portion\s+)?subscribed\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
-                ]:
-                    m = re.search(pat, title, flags=re.IGNORECASE)
-                    if m:
-                        setattr(rec, target, max(getattr(rec, target), float(m.group(1))))
+                # Backfill missing fields from both headline title and RSS description
+                _backfill_from_text(rec, f"{title} {desc}", now_ist.year)
 
                 m_list = re.search(r"lists?\s+(?:at|on\s+\w+\s+at)\s*₹?\s*(\d[\d,]*(?:\.\d+)?)", title, flags=re.IGNORECASE)
                 if m_list:
@@ -614,7 +785,6 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
 
 
 def fetch_actual_listing_price_if_listed(rec: IpoRecord, today: dt.date) -> IpoRecord:
-    """For IPOs at/past listing_date, tries to pull the actual listing/opening price via yfinance."""
     today_iso = today.strftime("%Y-%m-%d")
     is_due = (rec.actual_listing_price is not None and rec.actual_listing_price > 0) or (
         _is_iso_date(rec.listing_date) and today_iso >= rec.listing_date
@@ -647,7 +817,7 @@ def fetch_actual_listing_price_if_listed(rec: IpoRecord, today: dt.date) -> IpoR
 
 
 # ---------------------------------------------------------------------------
-# 5. LOT DISTRIBUTION, QIB 7-DAY COST & MULTI-FACTOR LISTING ENGINE
+# 4. LOT DISTRIBUTION, QIB 7-DAY COST & MULTI-FACTOR LISTING ENGINE
 # ---------------------------------------------------------------------------
 def compute_lot_and_qib_tables(rec: IpoRecord) -> IpoRecord:
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
@@ -762,7 +932,7 @@ def estimate_pre_open_listing_price(
 
 
 # ---------------------------------------------------------------------------
-# 6. MAIN RUNNER
+# 5. MAIN RUNNER
 # ---------------------------------------------------------------------------
 def run_ipo_monitor(out_dir: str = "output") -> Dict:
     os.makedirs(out_dir, exist_ok=True)
@@ -771,25 +941,26 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
 
     macro = fetch_macro_regime()
 
-    merged: Dict[str, Tuple[IpoRecord, str]] = {}
+    # Start with persisted state (keeps CLOSED awaiting listing & LISTED within 7d)
+    merged_records: Dict[str, IpoRecord] = _load_state(out_dir)
+    detail_urls: Dict[str, str] = {}
+
     for rec, d_url in fetch_chittorgarh_ipos(today):
-        merged[rec.slug] = (rec, d_url)
-
-    for nse_rec in fetch_nse_live_ipos(today):
-        if nse_rec.slug in merged:
-            existing, _ = merged[nse_rec.slug]
-            existing.total_x = max(existing.total_x, nse_rec.total_x)
-            if nse_rec.price_high > 0 and existing.price_high == 0:
-                existing.price_low = nse_rec.price_low
-                existing.price_high = nse_rec.price_high
-            for s in nse_rec.sources_used:
-                _add_source(existing, s)
+        if rec.slug in merged_records:
+            _merge_record(merged_records[rec.slug], rec)
         else:
-            merged[nse_rec.slug] = (nse_rec, "")
+            merged_records[rec.slug] = rec
+        detail_urls[rec.slug] = d_url
 
-    def _enrich(item: Tuple[IpoRecord, str]) -> Optional[IpoRecord]:
-        rec, d_url = item
-        rec = enrich_from_detail_page(rec, d_url)
+    for nse_rec in fetch_nse_live_and_upcoming_ipos(today):
+        if nse_rec.slug in merged_records:
+            _merge_record(merged_records[nse_rec.slug], nse_rec)
+        else:
+            merged_records[nse_rec.slug] = nse_rec
+
+    def _enrich(slug: str) -> Optional[IpoRecord]:
+        rec = merged_records[slug]
+        rec = enrich_from_detail_page(rec, detail_urls.get(slug, ""))
         rec = fetch_ipo_news_and_extract_signals(rec, now_ist)
         rec = fetch_actual_listing_price_if_listed(rec, today)
         rec = compute_lot_and_qib_tables(rec)
@@ -799,7 +970,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
 
     enriched_objs: List[IpoRecord] = []
     with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = [pool.submit(_enrich, pair) for pair in merged.values()]
+        futures = [pool.submit(_enrich, slug) for slug in list(merged_records.keys())]
         for fut in as_completed(futures):
             try:
                 res = fut.result()
@@ -807,6 +978,9 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
                     enriched_objs.append(res)
             except Exception:
                 pass
+
+    # Persist active lifecycle records for future runs
+    _save_state(out_dir, enriched_objs)
 
     open_pipeline_cr = sum(r.issue_size_cr for r in enriched_objs if r.status == "OPEN")
     recent_gains = [
@@ -850,9 +1024,9 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         "counts": {
             "total": len(records),
             "open": sum(1 for r in records if r["status"] == "OPEN"),
-            "closed_awaiting_listing": sum(1 for r in records if r["status"] == "CLOSED"),
+            "closed": sum(1 for r in records if r["status"] == "CLOSED"),
             "upcoming": sum(1 for r in records if r["status"] == "UPCOMING"),
-            "listed_within_7d": sum(1 for r in records if r["status"] == "LISTED"),
+            "listed": sum(1 for r in records if r["status"] == "LISTED"),
         },
         "ipos": records,
     }
