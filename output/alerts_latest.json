@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24 10:20:38 IST",
+  "generated_at_ist": "2026-12-24 10:30:53 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -25,22 +25,22 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 192.67,
+      "ltp": 191.94,
       "tagged_baseline_price": 190.43,
-      "since_tagged_change_inr": 2.24,
-      "since_tagged_change_pct": 1.18,
-      "day_change_pct": 1.8,
-      "ret_1m_pct": -6.47,
-      "vol_ratio": 0.68,
-      "sma_20": 193.14,
+      "since_tagged_change_inr": 1.51,
+      "since_tagged_change_pct": 0.79,
+      "day_change_pct": 1.42,
+      "ret_1m_pct": -6.83,
+      "vol_ratio": 0.7,
+      "sma_20": 193.1,
       "support_10d": 184.8,
       "resistance_10d": 194.52,
       "event_score": 0.447,
       "cause_effect_score": 0.0,
-      "profit_score": 4.29,
+      "profit_score": 4.21,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 56.2,
+      "surge_radar_score": 55.9,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -50,31 +50,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.54,
-          "target_price": 197.56,
-          "downside_risk_pct": 33.2,
-          "confidence_pct": 77.5
+          "expected_return_pct": 2.48,
+          "target_price": 196.7,
+          "downside_risk_pct": 33.6,
+          "confidence_pct": 77.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.85,
-          "target_price": 202.01,
-          "downside_risk_pct": 35.1,
-          "confidence_pct": 76.3
+          "expected_return_pct": 4.76,
+          "target_price": 201.08,
+          "downside_risk_pct": 35.5,
+          "confidence_pct": 76.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.37,
-          "target_price": 204.94,
-          "downside_risk_pct": 40.4,
-          "confidence_pct": 72.7
+          "expected_return_pct": 6.25,
+          "target_price": 203.94,
+          "downside_risk_pct": 40.6,
+          "confidence_pct": 72.6
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 10.16,
-          "target_price": 212.25,
-          "downside_risk_pct": 39.4,
-          "confidence_pct": 73.4
+          "expected_return_pct": 10.03,
+          "target_price": 211.19,
+          "downside_risk_pct": 39.6,
+          "confidence_pct": 73.3
         }
       },
       "matched_analogs": [
@@ -105,11 +105,11 @@
       "all_granular_numbers": [
         "Q2 continuing EBITDA: ₹6,320.97 Cr (+18.5% YoY)",
         "Q2 PAT: ₹7,019.32 Cr (+141.5% YoY)",
-        "₹199.20 Cr",
         "16%",
         "23.7 GW",
         "₹199 cr",
         "5%",
+        "37%",
         "ROCE/ROE: 25.0%",
         "Rev Growth: +18.5%",
         "PAT Growth: +141.5%",
@@ -118,15 +118,16 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 66.7h ago] Adani Power Ltd (ADANIPOWER: NSE) Stock price and news – Google Finance - Google",
-        "[Google News India · 44.0h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
-        "[Corporate Filings & Reports · 22.9h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
-        "[Corporate Filings & Reports · 0.6h ago] Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express",
-        "[Corporate Filings & Reports · 0.4h ago] Nuvama initiates Buy on Adani Power shares, sees 16% upside. Why is it bullish on multibagger that rallied - The Economic Times",
-        "[Corporate Filings & Reports · 22.0h ago] ION Exchange (India) gains after Adani Power order - TradingView"
+        "[Google News India · 66.9h ago] Adani Power Ltd (ADANIPOWER: NSE) Stock price and news – Google Finance - Google",
+        "[Google News India · 44.2h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
+        "[Corporate Filings & Reports · 0.7h ago] Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express",
+        "[Corporate Filings & Reports · 0.6h ago] Nuvama initiates Buy on Adani Power shares, sees 16% upside. Why is it bullish on multibagger that rallied - The Economic Times",
+        "[Corporate Filings & Reports · 22.2h ago] ION Exchange (India) gains after Adani Power order - TradingView",
+        "[Corporate Filings & Reports · 35.1h ago] Ion Exchange India bags ₹199 crore order from Adani Power - CNBC TV18"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
+        "Economic Times Markets",
         "Google News India"
       ],
       "major_fall_alert": false,
