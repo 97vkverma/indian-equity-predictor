@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24 12:30:53 IST",
+  "generated_at_ist": "2026-12-24 12:40:44 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -19,28 +19,145 @@
   "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [
     {
+      "symbol": "YESBANK",
+      "name": "YES Bank",
+      "sector": "Private Banking",
+      "cohort": "WEALTH_DESTROYER",
+      "is_tagged": true,
+      "is_custom_demat": false,
+      "ltp": 20.0,
+      "tagged_baseline_price": 18.01,
+      "since_tagged_change_inr": 1.99,
+      "since_tagged_change_pct": 11.05,
+      "day_change_pct": 8.28,
+      "ret_1m_pct": 12.93,
+      "vol_ratio": 2.09,
+      "sma_20": 18.05,
+      "support_10d": 17.56,
+      "resistance_10d": 19.07,
+      "event_score": 0.378,
+      "cause_effect_score": 0.0,
+      "profit_score": 1.88,
+      "pre_fall_risk_score": 3.5,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 68.3,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "[Order/Contract] \"YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
+        "Volume breakout: +8.28% on 2.09x volume accumulation",
+        "Cleared 10-day resistance high (₹19.07)",
+        "Momentum above 20-DMA (₹18.05)",
+        "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.76,
+          "target_price": 20.35,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 73.4
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.86,
+          "target_price": 20.57,
+          "downside_risk_pct": 42.7,
+          "confidence_pct": 71.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 2.91,
+          "target_price": 20.58,
+          "downside_risk_pct": 47.5,
+          "confidence_pct": 68.0
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.43,
+          "target_price": 20.69,
+          "downside_risk_pct": 48.8,
+          "confidence_pct": 67.2
+        }
+      },
+      "matched_analogs": [
+        "[2015 · Q1 2015] RBI Surprise Repo Cuts (8.00% to 7.50%) (Repo 8.00% -> 7.50%, CPI < 5.5%)",
+        "[2018 · Sep 2018] IL&FS Liquidity Freeze & YES Bank CEO Exit (~29% YES Bank crash, CP liquidity freeze)",
+        "[2020 · Jan-Feb 2020] 7.6% CPI Spike, DDT Abolition & COVID-19 Outbreak (CPI 7.6%, DDT 15%+ abolished, Autos -14.3%, Metals -13.2%)",
+        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
+        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 PAT ₹1,080 Cr (+65% YoY), GNPA 1.2%, NNPA 0.2%, CET-I 13.7%, advances ₹3,09,510 Cr (+23.7% YoY)"
+      ],
+      "key_historical_events": [
+        "SMBC 20%->24.2% strategic stake & 2022 ARC cleanup"
+      ],
+      "financial_numbers": [
+        "Q2 FY27 PAT: ₹1,080 Cr (+65.0% YoY)",
+        "GNPA: 1.2%, CET-I: 13.7%"
+      ],
+      "event_impacts": [
+        "+ +65% YoY PAT growth, 1.2% GNPA & SMBC backing",
+        "2015 POLICY_RATE_BUDGET: Lowers borrowing costs & supports NIMs",
+        "2018 GOVERNANCE_DEBT: Funding squeeze for leveraged NBFCs/banks",
+        "2020 MACRO_SHOCK: Defensive healthcare/IT rotation vs cyclical drawdown",
+        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
+        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout"
+      ],
+      "all_granular_numbers": [
+        "Q2 FY27 PAT: ₹1,080 Cr (+65.0% YoY)",
+        "GNPA: 1.2%, CET-I: 13.7%",
+        "₹5,217 Cr",
+        "25%",
+        "37%",
+        "ROCE/ROE: 6.0%",
+        "Rev Growth: +22.7%",
+        "PAT Growth: +65.0%",
+        "Gov Score: +0.60",
+        "Debt Health: +0.45",
+        "Reg Risk: 0.25"
+      ],
+      "recent_headlines": [
+        "[Google News India · 20.2h ago] YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart - Upstox",
+        "[Google News India · 50.2h ago] Yes Bank YESBANK ESOP Share Allotment December 2026 - Kalkine India",
+        "[Corporate Filings & Reports · 44.1h ago] Yes Bank Shares in Focus After Lender Informs Trustee About Supreme Court Review Petition on AT1 Bonds; ₹5,217 Crore Q2 Loss Estimated - Kotak Neo",
+        "[Corporate Filings & Reports · 69.6h ago] YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today",
+        "[Corporate Filings & Reports · 43.2h ago] Yes Bank AT1 Coupon Due Tomorrow, But Bank Points Trustee To Its Supreme Court Review Plea - NDTV Profit",
+        "[Corporate Filings & Reports · 51.6h ago] Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report - The Economic Times"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Economic Times Markets",
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
       "symbol": "ADANIPOWER",
       "name": "Adani Power",
       "sector": "Power",
       "cohort": "TOP_25_WINNER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 190.62,
+      "ltp": 190.24,
       "tagged_baseline_price": 190.43,
-      "since_tagged_change_inr": 0.19,
-      "since_tagged_change_pct": 0.1,
-      "day_change_pct": 0.72,
-      "ret_1m_pct": -7.47,
-      "vol_ratio": 0.94,
-      "sma_20": 193.04,
+      "since_tagged_change_inr": -0.19,
+      "since_tagged_change_pct": -0.1,
+      "day_change_pct": 0.52,
+      "ret_1m_pct": -7.65,
+      "vol_ratio": 0.96,
+      "sma_20": 193.02,
       "support_10d": 184.8,
       "resistance_10d": 194.52,
       "event_score": 0.447,
       "cause_effect_score": 0.0,
-      "profit_score": 4.06,
+      "profit_score": 4.02,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 55.3,
+      "surge_radar_score": 55.1,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -50,30 +167,30 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.38,
-          "target_price": 195.16,
-          "downside_risk_pct": 34.5,
-          "confidence_pct": 76.7
+          "expected_return_pct": 2.35,
+          "target_price": 194.71,
+          "downside_risk_pct": 34.7,
+          "confidence_pct": 76.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.59,
-          "target_price": 199.37,
-          "downside_risk_pct": 36.1,
-          "confidence_pct": 75.6
+          "expected_return_pct": 4.54,
+          "target_price": 198.88,
+          "downside_risk_pct": 36.3,
+          "confidence_pct": 75.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.03,
-          "target_price": 202.11,
-          "downside_risk_pct": 41.1,
-          "confidence_pct": 72.3
+          "expected_return_pct": 5.97,
+          "target_price": 201.6,
+          "downside_risk_pct": 41.2,
+          "confidence_pct": 72.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 9.8,
-          "target_price": 209.3,
-          "downside_risk_pct": 39.9,
+          "expected_return_pct": 9.73,
+          "target_price": 208.75,
+          "downside_risk_pct": 40.0,
           "confidence_pct": 73.0
         }
       },
@@ -119,12 +236,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 68.9h ago] Adani Power Ltd (ADANIPOWER: NSE) Stock price and news – Google Finance - Google",
-        "[Google News India · 1.3h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
-        "[Google News India · 46.2h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
-        "[Corporate Filings & Reports · 25.1h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
-        "[Corporate Filings & Reports · 2.7h ago] Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express",
-        "[Corporate Filings & Reports · 2.6h ago] Nuvama initiates Buy on Adani Power shares, sees 16% upside. Why is it bullish on multibagger that rallied - The Economic Times"
+        "[Google News India · 69.0h ago] Adani Power Ltd (ADANIPOWER: NSE) Stock price and news – Google Finance - Google",
+        "[Google News India · 1.4h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
+        "[Google News India · 46.3h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
+        "[Corporate Filings & Reports · 25.2h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
+        "[Corporate Filings & Reports · 2.9h ago] Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express",
+        "[Corporate Filings & Reports · 2.8h ago] Nuvama initiates Buy on Adani Power shares, sees 16% upside. Why is it bullish on multibagger that rallied - The Economic Times"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
