@@ -1,20 +1,14 @@
 {
-  "generated_at_ist": "2026-12-24 14:20:55 IST",
+  "generated_at_ist": "2026-12-24 14:30:50 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
-    "ADANIPOWER",
-    "GVT&D",
-    "JPL",
-    "MCX",
-    "PICCADIL",
-    "SHILCHAR",
-    "YESBANK",
     "PTCIL",
     "CUPID",
     "WAAREERTL",
     "IDEA",
-    "IEX"
+    "IEX",
+    "YESBANK"
   ],
   "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [
@@ -26,12 +20,12 @@
       "is_tagged": true,
       "is_custom_demat": false,
       "ltp": 19.71,
-      "tagged_baseline_price": 18.01,
-      "since_tagged_change_inr": 1.7,
-      "since_tagged_change_pct": 9.44,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
       "day_change_pct": 6.71,
       "ret_1m_pct": 11.29,
-      "vol_ratio": 4.25,
+      "vol_ratio": 4.32,
       "sma_20": 18.04,
       "support_10d": 17.56,
       "resistance_10d": 19.07,
@@ -45,7 +39,7 @@
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Order/Contract] \"YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
-        "Volume breakout: +6.71% on 4.25x volume accumulation",
+        "Volume breakout: +6.71% on 4.32x volume accumulation",
         "Cleared 10-day resistance high (₹19.07)",
         "Momentum above 20-DMA (₹18.04)",
         "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
@@ -120,12 +114,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 21.9h ago] YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart - Upstox",
-        "[Google News India · 51.8h ago] Yes Bank YESBANK ESOP Share Allotment December 2026 - Kalkine India",
-        "[Corporate Filings & Reports · 45.8h ago] Yes Bank Shares in Focus After Lender Informs Trustee About Supreme Court Review Petition on AT1 Bonds; ₹5,217 Crore Q2 Loss Estimated - Kotak Neo",
-        "[Corporate Filings & Reports · 71.3h ago] YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today",
-        "[Corporate Filings & Reports · 44.9h ago] Yes Bank AT1 Coupon Due Tomorrow, But Bank Points Trustee To Its Supreme Court Review Plea - NDTV Profit",
-        "[Corporate Filings & Reports · 53.3h ago] Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report - The Economic Times"
+        "[Google News India · 22.1h ago] YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart - Upstox",
+        "[Google News India · 52.0h ago] Yes Bank YESBANK ESOP Share Allotment December 2026 - Kalkine India",
+        "[Corporate Filings & Reports · 45.9h ago] Yes Bank Shares in Focus After Lender Informs Trustee About Supreme Court Review Petition on AT1 Bonds; ₹5,217 Crore Q2 Loss Estimated - Kotak Neo",
+        "[Corporate Filings & Reports · 71.4h ago] YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today",
+        "[Corporate Filings & Reports · 45.0h ago] Yes Bank AT1 Coupon Due Tomorrow, But Bank Points Trustee To Its Supreme Court Review Plea - NDTV Profit",
+        "[Corporate Filings & Reports · 53.5h ago] Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report - The Economic Times"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -140,15 +134,15 @@
       "name": "Adani Power",
       "sector": "Power",
       "cohort": "TOP_25_WINNER",
-      "is_tagged": true,
+      "is_tagged": false,
       "is_custom_demat": false,
       "ltp": 190.47,
-      "tagged_baseline_price": 190.43,
-      "since_tagged_change_inr": 0.04,
-      "since_tagged_change_pct": 0.02,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
       "day_change_pct": 0.64,
       "ret_1m_pct": -7.54,
-      "vol_ratio": 1.13,
+      "vol_ratio": 1.14,
       "sma_20": 193.03,
       "support_10d": 184.8,
       "resistance_10d": 194.52,
@@ -226,7 +220,6 @@
         "16%",
         "23.7 GW",
         "₹199 cr",
-        "5%",
         "37%",
         "ROCE/ROE: 25.0%",
         "Rev Growth: +18.5%",
@@ -236,12 +229,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 70.7h ago] Adani Power Ltd (ADANIPOWER: NSE) Stock price and news – Google Finance - Google",
-        "[Google News India · 3.1h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
-        "[Google News India · 48.0h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
-        "[Corporate Filings & Reports · 26.9h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
-        "[Corporate Filings & Reports · 4.6h ago] Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express",
-        "[Corporate Filings & Reports · 4.5h ago] Nuvama initiates Buy on Adani Power shares, sees 16% upside. Why is it bullish on multibagger that rallied - The Economic Times"
+        "[Google News India · 70.9h ago] Adani Power Ltd (ADANIPOWER: NSE) Stock price and news – Google Finance - Google",
+        "[Google News India · 3.3h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
+        "[Google News India · 48.2h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
+        "[Corporate Filings & Reports · 27.1h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
+        "[Corporate Filings & Reports · 4.7h ago] Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express",
+        "[Corporate Filings & Reports · 4.6h ago] Nuvama initiates Buy on Adani Power shares, sees 16% upside. Why is it bullish on multibagger that rallied - The Economic Times"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
