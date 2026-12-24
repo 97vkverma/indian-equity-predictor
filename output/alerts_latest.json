@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24 12:50:45 IST",
+  "generated_at_ist": "2026-12-24 13:01:07 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -25,14 +25,14 @@
       "cohort": "WEALTH_DESTROYER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 19.97,
+      "ltp": 20.17,
       "tagged_baseline_price": 18.01,
-      "since_tagged_change_inr": 1.96,
-      "since_tagged_change_pct": 10.88,
-      "day_change_pct": 8.12,
-      "ret_1m_pct": 12.76,
-      "vol_ratio": 2.66,
-      "sma_20": 18.05,
+      "since_tagged_change_inr": 2.16,
+      "since_tagged_change_pct": 11.99,
+      "day_change_pct": 9.2,
+      "ret_1m_pct": 13.89,
+      "vol_ratio": 3.04,
+      "sma_20": 18.06,
       "support_10d": 17.56,
       "resistance_10d": 19.07,
       "event_score": 0.378,
@@ -45,37 +45,37 @@
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Order/Contract] \"YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
-        "Volume breakout: +8.12% on 2.66x volume accumulation",
+        "Volume breakout: +9.20% on 3.04x volume accumulation",
         "Cleared 10-day resistance high (₹19.07)",
-        "Momentum above 20-DMA (₹18.05)",
+        "Momentum above 20-DMA (₹18.06)",
         "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.76,
-          "target_price": 20.32,
+          "target_price": 20.52,
           "downside_risk_pct": 39.4,
           "confidence_pct": 73.4
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 2.86,
-          "target_price": 20.54,
+          "target_price": 20.75,
           "downside_risk_pct": 42.7,
           "confidence_pct": 71.2
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 2.91,
-          "target_price": 20.55,
+          "target_price": 20.76,
           "downside_risk_pct": 47.5,
           "confidence_pct": 68.0
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 3.43,
-          "target_price": 20.65,
+          "target_price": 20.86,
           "downside_risk_pct": 48.8,
           "confidence_pct": 67.2
         }
@@ -119,12 +119,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 20.4h ago] YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart - Upstox",
-        "[Google News India · 50.3h ago] Yes Bank YESBANK ESOP Share Allotment December 2026 - Kalkine India",
-        "[Corporate Filings & Reports · 44.3h ago] Yes Bank Shares in Focus After Lender Informs Trustee About Supreme Court Review Petition on AT1 Bonds; ₹5,217 Crore Q2 Loss Estimated - Kotak Neo",
-        "[Corporate Filings & Reports · 69.8h ago] YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today",
-        "[Corporate Filings & Reports · 43.4h ago] Yes Bank AT1 Coupon Due Tomorrow, But Bank Points Trustee To Its Supreme Court Review Plea - NDTV Profit",
-        "[Economic Times Markets · 2.9h ago] Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential"
+        "[Google News India · 20.6h ago] YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart - Upstox",
+        "[Google News India · 50.5h ago] Yes Bank YESBANK ESOP Share Allotment December 2026 - Kalkine India",
+        "[Corporate Filings & Reports · 44.5h ago] Yes Bank Shares in Focus After Lender Informs Trustee About Supreme Court Review Petition on AT1 Bonds; ₹5,217 Crore Q2 Loss Estimated - Kotak Neo",
+        "[Corporate Filings & Reports · 69.9h ago] YES Bank news, GRSE order win, IRCON dividend, PVR Inox's weekend collection: Market@ 3 pm - Business Today",
+        "[Corporate Filings & Reports · 43.5h ago] Yes Bank AT1 Coupon Due Tomorrow, But Bank Points Trustee To Its Supreme Court Review Plea - NDTV Profit",
+        "[Economic Times Markets · 3.0h ago] Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
