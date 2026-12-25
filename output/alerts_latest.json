@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-25 09:40:40 IST",
+  "generated_at_ist": "2026-12-25 09:50:37 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -29,13 +29,13 @@
       "sma_20": 193.06,
       "support_10d": 184.8,
       "resistance_10d": 194.52,
-      "event_score": 0.447,
+      "event_score": 0.407,
       "cause_effect_score": 0.0,
-      "profit_score": 4.11,
+      "profit_score": 3.88,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 55.5,
-      "surge_level": "HIGH",
+      "surge_radar_score": 47.6,
+      "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Order/Contract] \"Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans - The Financial Express\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
@@ -44,31 +44,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.41,
-          "target_price": 195.6,
-          "downside_risk_pct": 34.2,
-          "confidence_pct": 76.8
+          "expected_return_pct": 2.1,
+          "target_price": 195.01,
+          "downside_risk_pct": 36.7,
+          "confidence_pct": 75.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.64,
-          "target_price": 199.86,
-          "downside_risk_pct": 35.9,
-          "confidence_pct": 75.7
+          "expected_return_pct": 4.19,
+          "target_price": 199.0,
+          "downside_risk_pct": 37.6,
+          "confidence_pct": 74.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.09,
-          "target_price": 202.63,
-          "downside_risk_pct": 41.0,
-          "confidence_pct": 72.4
+          "expected_return_pct": 5.91,
+          "target_price": 202.29,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 72.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 9.87,
-          "target_price": 209.85,
-          "downside_risk_pct": 39.8,
-          "confidence_pct": 73.1
+          "expected_return_pct": 9.66,
+          "target_price": 209.45,
+          "downside_risk_pct": 40.1,
+          "confidence_pct": 72.9
         }
       },
       "matched_analogs": [
@@ -113,12 +113,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 22.4h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
-        "[Google News India · 67.3h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
-        "[Corporate Filings & Reports · 12.2h ago] Ion Exchange Wins Rs 199 Cr Adani Power Order - TradingView",
-        "[Corporate Filings & Reports · 46.2h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
-        "[Corporate Filings & Reports · 18.2h ago] Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts - Livemint",
-        "[Corporate Filings & Reports · 58.3h ago] Ion Exchange India bags ₹199 crore order from Adani Power - CNBC TV18"
+        "[Google News India · 22.6h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
+        "[Google News India · 67.5h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
+        "[Corporate Filings & Reports · 12.3h ago] Ion Exchange Wins Rs 199 Cr Adani Power Order - TradingView",
+        "[Corporate Filings & Reports · 46.4h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
+        "[Corporate Filings & Reports · 58.4h ago] Ion Exchange India bags ₹199 crore order from Adani Power - CNBC TV18",
+        "[Corporate Filings & Reports · 18.4h ago] Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts - Livemint"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
