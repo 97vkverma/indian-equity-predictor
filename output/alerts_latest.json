@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-25 10:50:35 IST",
+  "generated_at_ist": "2026-12-25 11:00:47 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -113,12 +113,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 23.6h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
-        "[Google News India · 68.5h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
-        "[Corporate Filings & Reports · 13.3h ago] Ion Exchange Wins Rs 199 Cr Adani Power Order - TradingView",
-        "[Corporate Filings & Reports · 47.4h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
-        "[Corporate Filings & Reports · 59.4h ago] Ion Exchange India bags ₹199 crore order from Adani Power - CNBC TV18",
-        "[Corporate Filings & Reports · 19.4h ago] Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts - Livemint"
+        "[Google News India · 23.8h ago] Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick - Livemint",
+        "[Google News India · 68.7h ago] Adani Power Reschedules Q4FY26 Earnings Conference Call to April 30, 2026 - scanx.trade",
+        "[Corporate Filings & Reports · 13.5h ago] Ion Exchange Wins Rs 199 Cr Adani Power Order - TradingView",
+        "[Corporate Filings & Reports · 47.6h ago] Adani Power Stock Price Rises as Company Awards ₹199.20 Crore Order for Seven Upcoming Power Projects - Kotak Neo",
+        "[Corporate Filings & Reports · 59.6h ago] Ion Exchange India bags ₹199 crore order from Adani Power - CNBC TV18",
+        "[Corporate Filings & Reports · 19.6h ago] Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts - Livemint"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -129,5 +129,109 @@
       "fall_reasons": []
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "symbol": "WHIRLPOOL",
+      "name": "Whirlpool of India",
+      "sector": "Consumer Electronics",
+      "cohort": "LAGGARD_10Y_LOW",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "ltp": 749.5,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -1.25,
+      "ret_1m_pct": -5.26,
+      "vol_ratio": 1.07,
+      "sma_20": 801.34,
+      "support_10d": 752.0,
+      "resistance_10d": 834.65,
+      "event_score": -0.066,
+      "cause_effect_score": 0.0,
+      "profit_score": -0.59,
+      "pre_fall_risk_score": 49.2,
+      "fall_warning_level": "WATCH",
+      "surge_radar_score": 0.0,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -1.32,
+          "target_price": 739.61,
+          "downside_risk_pct": 73.6,
+          "confidence_pct": 71.0
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -1.83,
+          "target_price": 735.78,
+          "downside_risk_pct": 70.0,
+          "confidence_pct": 68.6
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -0.34,
+          "target_price": 746.95,
+          "downside_risk_pct": 63.8,
+          "confidence_pct": 64.5
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 0.01,
+          "target_price": 749.57,
+          "downside_risk_pct": 63.1,
+          "confidence_pct": 64.0
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
+        "[2025 · Feb-Sep 2025] Budget ₹12L Tax Rebate, 125 bps Repo Cuts & GST 2.0 (28%->18%) (₹12L tax-free slab, Repo 6.50% -> 5.25%, GST 28% -> 18%)",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 income ₹1,930.96 Cr (+13.8% YoY, -30.9% QoQ), PAT ₹25.08 Cr (-40% YoY, -75.6% QoQ); net margin 1.3%"
+      ],
+      "key_historical_events": [
+        "Parent stake sale overhang (75%->51% toward ~20%) & seasonal margin squeeze"
+      ],
+      "financial_numbers": [
+        "Q2 PAT: ₹25.08 Cr (-40.0% YoY, -75.6% QoQ)",
+        "Net margin: 1.3%"
+      ],
+      "event_impacts": [
+        "- -40% YoY / -75.6% QoQ PAT drop & 1.3% net margin",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
+        "2025 POLICY_RATE_BUDGET: Lower rates & tax relief fuel consumption & credit",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Q2 PAT: ₹25.08 Cr (-40.0% YoY, -75.6% QoQ)",
+        "Net margin: 1.3%",
+        "₹25 Cr",
+        "ROCE/ROE: 12.0%",
+        "Rev Growth: +13.8%",
+        "PAT Growth: -40.0%",
+        "Gov Score: +0.75",
+        "Debt Health: +0.70",
+        "Reg Risk: 0.20"
+      ],
+      "recent_headlines": [
+        "[Corporate Filings & Reports · 22.6h ago] Whirlpool of India Share Price Analysis 2027: The Promoter Stake Sale Story and a Q2 Profit Fall to ₹25 Crore - Univest",
+        "[Corporate Filings & Reports · 50.1h ago] Compare with WHIRLPOOL OF INDIA - Equitymaster",
+        "[Corporate Filings & Reports · 61.8h ago] Whirlpool Q3 net doubles to Rs 21.25 crore - NDTV Profit"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Supply/Rating] \"Whirlpool of India Share Price Analysis 2027: The Promoter Stake Sale Story and a Q2 Profit Fall to ₹25 Crore - Univest\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
+        "Broke 10-day support low (₹752.00)",
+        "Trading below 20-DMA (₹801.34)"
+      ]
+    }
+  ]
 }
