@@ -52,7 +52,7 @@ SEED_LIFECYCLE_IPOS: List[Dict] = [
         "bhni_x": 133.99,
         "shni_x": 114.26,
         "retail_x": 26.53,
-        "total_x": 103.03,
+        "total_x": 108.72,
         "roe_pct": 47.99,
         "roce_pct": 46.23,
         "eps_ttm": 13.40,
@@ -63,6 +63,31 @@ SEED_LIFECYCLE_IPOS: List[Dict] = [
         "broker_neutral": 2,
         "broker_avoid": 1,
         "sources_used": ["Verified Closed Seed"],
+    },
+    {
+        "slug": "carlsberg-india-limited",
+        "company": "Carlsberg India Limited",
+        "segment": "MAINBOARD",
+        "status": "LISTED",
+        "price_low": 404.0,
+        "price_high": 425.0,
+        "lot_size": 35,
+        "issue_size_cr": 3672.80,
+        "fresh_issue_cr": 0.0,
+        "ofs_cr": 3672.80,
+        "face_value": 1.0,
+        "open_date": "2026-12-17",
+        "close_date": "2026-12-21",
+        "allotment_date": "2026-12-22",
+        "listing_date": "2026-12-24",
+        "confirmed_dates": True,
+        "registrar": "MUFG Intime India Private Limited",
+        "qib_x": 178.0,
+        "hni_x": 46.57,
+        "retail_x": 7.84,
+        "total_x": 64.75,
+        "actual_listing_price": 509.0,
+        "sources_used": ["Verified Listed Seed"],
     },
     {
         "slug": "ndr-invit-trust",
@@ -209,7 +234,6 @@ class IpoRecord:
     headlines: List[str] = field(default_factory=list)
     sources_used: List[str] = field(default_factory=list)
 
-    # Override audit metadata
     override_applied: bool = False
     override_revision: int = 0
     override_by: str = ""
@@ -276,7 +300,6 @@ def _parse_float(text: Any) -> Optional[float]:
 
 
 def _parse_amount_cr(text: Any) -> Optional[float]:
-    """Parses ₹ Cr / Crore values and auto-converts million / Mn to Cr (÷ 10)."""
     if text is None or isinstance(text, bool):
         return None
     if isinstance(text, (int, float)):
@@ -306,7 +329,8 @@ def _parse_date_iso(text: str, ref_year: int) -> str:
     if not text or _is_placeholder(text):
         return ""
     s = _clean_html(text)
-    for fmt in ("%b %d, %Y", "%d %b %Y", "%d %b, %Y", "%d-%b-%Y", "%Y-%m-%d", "%d/%m/%Y"):
+    s = re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*", "", s, flags=re.IGNORECASE)
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%d %b, %Y", "%d-%b-%Y", "%Y-%m-%d", "%d/%m/%Y"):
         try:
             return dt.datetime.strptime(s, fmt).strftime("%Y-%m-%d")
         except Exception:
@@ -320,7 +344,7 @@ def _parse_date_iso(text: str, ref_year: int) -> str:
             return dt.datetime.strptime(f"{day} {mon_str} {yr}", "%d %b %Y").strftime("%Y-%m-%d")
         except Exception:
             pass
-    return s
+    return ""
 
 
 def _infer_status(
@@ -332,15 +356,19 @@ def _infer_status(
     has_listing_price: bool = False,
 ) -> str:
     rs = (raw_status or "").upper()
-    if has_listing_price or "LISTED" in rs:
-        return "LISTED"
     if _is_iso_date(listing_iso) and today_iso >= listing_iso:
+        return "LISTED"
+    if has_listing_price and (not _is_iso_date(listing_iso) or today_iso >= listing_iso):
+        return "LISTED"
+    if "LISTED" in rs and (not _is_iso_date(listing_iso) or today_iso >= listing_iso):
         return "LISTED"
     if _is_iso_date(open_iso) and _is_iso_date(close_iso):
         if today_iso < open_iso:
             return "UPCOMING"
         if open_iso <= today_iso <= close_iso:
             return "OPEN"
+        return "CLOSED"
+    if _is_iso_date(close_iso) and today_iso > close_iso:
         return "CLOSED"
     if _is_iso_date(open_iso) and today_iso < open_iso:
         return "UPCOMING"
@@ -359,14 +387,17 @@ def _add_source(rec: IpoRecord, source: str) -> None:
 def _merge_record(target: IpoRecord, incoming: IpoRecord) -> IpoRecord:
     for f_name in ("open_date", "close_date", "allotment_date", "listing_date", "registrar"):
         inc_v = getattr(incoming, f_name)
-        if inc_v and not getattr(target, f_name):
-            setattr(target, f_name, inc_v)
+        if _is_iso_date(inc_v) if "date" in f_name else bool(inc_v):
+            if not getattr(target, f_name):
+                setattr(target, f_name, inc_v)
     for num_f in ("price_low", "price_high", "lot_size", "issue_size_cr", "fresh_issue_cr", "ofs_cr"):
         inc_v = getattr(incoming, num_f)
         if inc_v and getattr(target, num_f) == 0:
             setattr(target, num_f, inc_v)
     for max_f in ("qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"):
-        setattr(target, max_f, max(getattr(target, max_f), getattr(incoming, max_f)))
+        inc_v = getattr(incoming, max_f)
+        if inc_v and inc_v < 5000:
+            setattr(target, max_f, max(getattr(target, max_f), inc_v))
     for opt_f in (
         "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
         "debt_to_equity", "revenue_latest_cr", "pat_latest_cr", "pat_margin_pct", "actual_listing_price",
@@ -413,9 +444,6 @@ def _save_state(out_dir: str, records: List[IpoRecord]) -> None:
         pass
 
 
-# ---------------------------------------------------------------------------
-# MANUAL FORM-TEXT / .DOCX OVERRIDES (output/ipo_overrides.json)
-# ---------------------------------------------------------------------------
 def load_ipo_overrides(out_dir: str) -> Dict:
     path = os.path.join(out_dir, "ipo_overrides.json")
     if not os.path.exists(path):
@@ -443,7 +471,6 @@ def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
     if not raw_text:
         return extracted
 
-    # Expanded label aliases matching IPO_Impact_Metrics_Checklist-v2.docx & app form text
     key_map = {
         "price_low": "price_low",
         "floor_price": "price_low",
@@ -478,12 +505,10 @@ def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
         "total_subscription_times": "total_x",
         "total_x": "total_x",
         "qib_x": "qib_x",
-        "qib_subscription_shares_amount_times": "qib_x",
         "hni_x": "hni_x",
         "bhni_x": "bhni_x",
         "shni_x": "shni_x",
         "retail_x": "retail_x",
-        "retail_subscription_shares_amount_times": "retail_x",
         "total_number_of_applications_received": "total_applications",
         "total_applications": "total_applications",
         "return_on_equity_roe": "roe_pct",
@@ -526,42 +551,6 @@ def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
             v_str = m.group(2).strip()
             if k in key_map and not _is_placeholder(v_str):
                 extracted[key_map[k]] = v_str
-
-    patterns = [
-        ("price_low", r"Price\s*Band[^0-9₹]*₹?\s*([\d,]+(?:\.\d+)?)"),
-        ("price_high", r"Price\s*Band[^0-9₹]*₹?\s*[\d,]+(?:\.\d+)?\s*[-–to]+\s*₹?\s*([\d,]+(?:\.\d+)?)"),
-        ("lot_size", r"Lot\s*Size[^0-9]*(\d{1,5})"),
-        ("issue_size_cr", r"Issue\s*Size[^0-9₹]*₹?\s*([\d,]+(?:\.\d+)?)\s*(?:Cr|Crore)?"),
-        ("fresh_issue_cr", r"Fresh\s*(?:Issue)?[^0-9₹]*₹?\s*([\d,]+(?:\.\d+)?)\s*(?:Cr|Crore)?"),
-        ("ofs_cr", r"OFS[^0-9₹]*₹?\s*([\d,]+(?:\.\d+)?)\s*(?:Cr|Crore)?"),
-        ("qib_x", r"\bQIB\b[^0-9]*([\d.]+)\s*x"),
-        ("hni_x", r"\b(?:HNI|NII)\b[^0-9]*([\d.]+)\s*x"),
-        ("retail_x", r"\bRetail\b[^0-9]*([\d.]+)\s*x"),
-        ("total_x", r"\bTotal\b[^0-9]*([\d.]+)\s*x"),
-        ("roe_pct", r"\bROE\b[^0-9-]*([-+]?\d+(?:\.\d+)?)\s*%"),
-        ("roce_pct", r"\bROCE\b[^0-9-]*([-+]?\d+(?:\.\d+)?)\s*%"),
-        ("eps_ttm", r"\bEPS\b[^0-9-]*([-+]?\d+(?:\.\d+)?)"),
-        ("peer_pe_median", r"Peer\s*P/?E[^0-9]*([\d.]+)"),
-        ("actual_listing_price", r"(?:Listed|Listing\s*Price)[^0-9₹]*₹?\s*([\d,]+(?:\.\d+)?)"),
-    ]
-    for field_name, pat in patterns:
-        if field_name not in extracted:
-            m = re.search(pat, raw_text, flags=re.IGNORECASE)
-            if m:
-                extracted[field_name] = m.group(1)
-
-    for date_field, pat in [
-        ("open_date", r"Open[^0-9]*([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)"),
-        ("close_date", r"Close[^0-9]*([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)"),
-        ("allotment_date", r"Allotment[^0-9]*([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)"),
-        ("listing_date", r"Listing[^0-9]*([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)"),
-    ]:
-        if date_field not in extracted:
-            m = re.search(pat, raw_text, flags=re.IGNORECASE)
-            if m:
-                iso = _parse_date_iso(m.group(1), ref_year)
-                if _is_iso_date(iso):
-                    extracted[date_field] = iso
     return extracted
 
 
@@ -572,10 +561,8 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
         "revenue_latest_cr", "ebitda_latest_cr", "pat_latest_cr",
         "net_worth_cr", "borrowings_cr",
     }
-    float_fields = {
-        "price_low", "price_high", "face_value",
-        "qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x", "day1_circuit_band_pct",
-    }
+    mult_fields = {"qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"}
+    float_fields = {"price_low", "price_high", "face_value", "day1_circuit_band_pct"}
     opt_float_fields = {
         "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
         "debt_to_equity", "pat_margin_pct", "waca_inr", "actual_listing_price",
@@ -585,11 +572,26 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
 
     if field_name in int_fields:
         parsed = _parse_float(val)
-        return int(round(parsed)) if parsed is not None else None
+        if parsed is None:
+            return None
+        iv = int(round(parsed))
+        if field_name == "lot_size" and not (1 <= iv <= 50000):
+            return None
+        return iv
     if field_name in cr_amount_fields:
         return _parse_amount_cr(val)
+    if field_name in mult_fields:
+        parsed = _parse_float(val)
+        if parsed is None or parsed < 0 or parsed > 5000:
+            return None
+        return parsed
     if field_name in float_fields:
-        return _parse_float(val)
+        parsed = _parse_float(val)
+        if parsed is None or parsed <= 0:
+            return None
+        if field_name in {"price_low", "price_high"} and parsed > 50000:
+            return None
+        return parsed
     if field_name in opt_float_fields:
         return _parse_float(val)
     if field_name in date_fields:
@@ -614,6 +616,7 @@ def apply_ipo_overrides(
     merged_records: Dict[str, IpoRecord],
     override_doc: Dict,
     ref_year: int,
+    today_iso: str = "",
 ) -> Dict[str, Any]:
     overrides_map = override_doc.get("overrides") or {}
     revision = int(override_doc.get("revision") or 0)
@@ -657,14 +660,12 @@ def apply_ipo_overrides(
         rec = merged_records[slug]
         used_keys: List[str] = []
 
-        # 1. Clear explicitly removed fields so recalculation reflects deletions
         for c_key in cleared_fields:
             ck = str(c_key).strip()
             if ck in reset_defaults:
                 setattr(rec, ck, reset_defaults[ck])
                 used_keys.append(f"cleared:{ck}")
 
-        # 2. Merge raw_form_text fallback first, then explicit fields on top
         combined: Dict[str, Any] = {**parsed_text_fields, **explicit_fields}
         for k, v in combined.items():
             if k not in allowed_fields:
@@ -679,10 +680,22 @@ def apply_ipo_overrides(
                 setattr(rec, k, coerced)
                 used_keys.append(k)
 
+        if rec.price_high > 0 and rec.price_low == 0:
+            rec.price_low = rec.price_high
         if rec.issue_size_cr == 0 and (rec.fresh_issue_cr > 0 or rec.ofs_cr > 0):
             rec.issue_size_cr = round(rec.fresh_issue_cr + rec.ofs_cr, 2)
         if rec.revenue_latest_cr and rec.revenue_latest_cr > 0 and rec.pat_latest_cr is not None:
             rec.pat_margin_pct = round((rec.pat_latest_cr / rec.revenue_latest_cr) * 100.0, 2)
+
+        if today_iso:
+            rec.status = _infer_status(
+                rec.open_date, rec.close_date, rec.listing_date, today_iso,
+                raw_status=rec.status,
+                has_listing_price=bool(rec.actual_listing_price and rec.actual_listing_price > 0),
+            )
+            if rec.status != "LISTED" and (not _is_iso_date(rec.listing_date) or today_iso < rec.listing_date):
+                rec.actual_listing_price = None
+                rec.actual_listing_gain_pct = None
 
         rec.override_applied = True
         rec.override_revision = revision
@@ -880,6 +893,7 @@ def fetch_rss_calendar_ipos(today: dt.date) -> List[IpoRecord]:
     today_iso = today.strftime("%Y-%m-%d")
     feeds = [
         ("ET Markets IPO RSS", "https://economictimes.indiatimes.com/markets/ipos/fpos/rssfeeds/18076643.cms"),
+        ("Chittorgarh IPO RSS", "https://www.chittorgarh.com/rss/ipo-rss.xml"),
         ("Google News IPO Calendar", f"https://news.google.com/rss/search?q={urllib.parse.quote('India IPO (opens OR closes OR allotment OR listing) December 2026')}&hl=en-IN&gl=IN&ceid=IN:en"),
     ]
     for src, url in feeds:
@@ -953,7 +967,9 @@ def _backfill_from_text(rec: IpoRecord, text: str, ref_year: int) -> None:
     ]:
         m = re.search(pat, text, flags=re.IGNORECASE)
         if m:
-            setattr(rec, target, max(getattr(rec, target), float(m.group(1))))
+            val = float(m.group(1))
+            if val <= 5000:
+                setattr(rec, target, max(getattr(rec, target), val))
 
 
 def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> IpoRecord:
@@ -985,7 +1001,7 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
                 headlines.append(f"[Google News · {age_tag}] {title}")
                 _backfill_from_text(rec, f"{title} {desc}", now_ist.year)
                 m_list = re.search(r"lists?\s+(?:at|on\s+\w+\s+at)\s*₹?\s*(\d[\d,]*(?:\.\d+)?)", title, flags=re.IGNORECASE)
-                if m_list and rec.actual_listing_price is None:
+                if m_list and rec.actual_listing_price is None and not rec.override_applied:
                     rec.actual_listing_price = float(m_list.group(1).replace(",", ""))
                     rec.status = "LISTED"
             _add_source(rec, "Google News India RSS")
@@ -1002,9 +1018,29 @@ def fetch_actual_listing_price_if_listed(rec: IpoRecord, today: dt.date) -> IpoR
     )
     if not is_due:
         return rec
+
+    if rec.actual_listing_price is None:
+        try:
+            import yfinance as yf
+            base_sym = re.sub(r"\b(limited|ltd|india|industries|technologies|systems)\b", "", rec.company.lower())
+            sym_clean = re.sub(r"[^a-z0-9]+", "", base_sym).upper()
+            for suffix in (".NS", ".BO"):
+                if not sym_clean:
+                    break
+                hist = yf.Ticker(f"{sym_clean}{suffix}").history(period="5d", interval="1d", timeout=5)
+                if hist is not None and len(hist) > 0:
+                    px = float(hist["Close"].dropna().iloc[-1])
+                    if px > 0:
+                        rec.actual_listing_price = round(px, 2)
+                        _add_source(rec, f"yfinance ({suffix})")
+                        break
+        except Exception:
+            pass
+
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
     if rec.actual_listing_price and upper > 0:
         rec.actual_listing_gain_pct = round(((rec.actual_listing_price - upper) / upper) * 100.0, 2)
+        rec.status = "LISTED"
     return rec
 
 
@@ -1019,7 +1055,7 @@ def compute_lot_and_qib_tables(rec: IpoRecord) -> IpoRecord:
             "shni_2l_to_10l": {"min_lots": shni_lots, "min_shares": shni_lots * rec.lot_size, "min_amount_inr": round(shni_lots * lot_amt, 2)},
             "bhni_10l_plus": {"min_lots": bhni_lots, "min_shares": bhni_lots * rec.lot_size, "min_amount_inr": round(bhni_lots * lot_amt, 2)},
         }
-        eff_qib_x = max(1.0, rec.qib_x)
+        eff_qib_x = max(1.0, min(rec.qib_x, 500.0))
         rec.qib_interest_cost_per_share = {
             f"{rate}%": round(upper * (rate / 100.0) * (7.0 / 365.0) * eff_qib_x, 2)
             for rate in (7, 8, 9, 10, 11, 12)
@@ -1050,6 +1086,8 @@ def estimate_pre_open_listing_price(
     if rec.issue_size_cr > 0 and rec.fresh_issue_cr > 0:
         fresh_ratio = rec.fresh_issue_cr / rec.issue_size_cr
         quality_adj += (fresh_ratio - 0.50) * 0.12
+    elif rec.issue_size_cr > 0 and rec.ofs_cr >= 0.95 * rec.issue_size_cr:
+        quality_adj -= 0.03
     if rec.roe_pct is not None:
         quality_adj += max(-0.08, min(0.10, (rec.roe_pct - 18.0) * 0.004))
     if rec.debt_to_equity is not None and rec.debt_to_equity > 1.5:
@@ -1099,6 +1137,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
     today = now_ist.date()
+    today_iso = today.strftime("%Y-%m-%d")
 
     macro = fetch_macro_regime()
     override_doc = load_ipo_overrides(out_dir)
@@ -1117,8 +1156,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
 
     def _enrich(slug: str) -> IpoRecord:
         rec = merged_records[slug]
-        rec = fetch_ipo_news_and_extract_signals(rec, now_ist)
-        return rec
+        return fetch_ipo_news_and_extract_signals(rec, now_ist)
 
     enriched_map: Dict[str, IpoRecord] = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -1130,8 +1168,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
             except Exception:
                 pass
 
-    # Merge manual / .docx overrides AFTER live discovery & news so user changes win and recalculate
-    override_summary = apply_ipo_overrides(enriched_map, override_doc, today.year)
+    override_summary = apply_ipo_overrides(enriched_map, override_doc, today.year, today_iso=today_iso)
 
     active_objs: List[IpoRecord] = []
     for rec in enriched_map.values():
