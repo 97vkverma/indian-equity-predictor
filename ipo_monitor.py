@@ -247,18 +247,50 @@ def _clean_html(raw: str) -> str:
     return re.sub(r"\s+", " ", txt).strip()
 
 
+def _is_placeholder(val: Any) -> bool:
+    if val is None:
+        return True
+    s = str(val).strip().lower()
+    if not s:
+        return True
+    return s in {"—", "-", "n/a", "na", "nil", "none", "tba", "tbd"} or any(
+        tok in s for tok in ("blank [", "not specified", "not explicitly", "not separately shown", "not in provided")
+    )
+
+
 def _parse_float(text: Any) -> Optional[float]:
     if text is None or isinstance(text, bool):
         return None
     if isinstance(text, (int, float)):
         return float(text)
-    m = re.search(r"[-+]?\d[\d,]*(?:\.\d+)?", str(text))
+    s = str(text).strip()
+    if _is_placeholder(s):
+        return None
+    m = re.search(r"[-+]?\d[\d,]*(?:\.\d+)?", s)
     if not m:
         return None
     try:
         return float(m.group(0).replace(",", ""))
     except Exception:
         return None
+
+
+def _parse_amount_cr(text: Any) -> Optional[float]:
+    """Parses ₹ Cr / Crore values and auto-converts million / Mn to Cr (÷ 10)."""
+    if text is None or isinstance(text, bool):
+        return None
+    if isinstance(text, (int, float)):
+        return float(text)
+    s = str(text).strip()
+    if _is_placeholder(s):
+        return None
+    m_cr = re.search(r"₹?\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)\b", s, flags=re.IGNORECASE)
+    if m_cr:
+        return float(m_cr.group(1).replace(",", ""))
+    m_mn = re.search(r"₹?\s*([\d,]+(?:\.\d+)?)\s*(?:mn|million)\b", s, flags=re.IGNORECASE)
+    if m_mn:
+        return round(float(m_mn.group(1).replace(",", "")) / 10.0, 2)
+    return _parse_float(s)
 
 
 def _is_iso_date(s: str) -> bool:
@@ -271,7 +303,7 @@ def _slugify(name: str) -> str:
 
 
 def _parse_date_iso(text: str, ref_year: int) -> str:
-    if not text:
+    if not text or _is_placeholder(text):
         return ""
     s = _clean_html(text)
     for fmt in ("%b %d, %Y", "%d %b %Y", "%d %b, %Y", "%d-%b-%Y", "%Y-%m-%d", "%d/%m/%Y"):
@@ -382,7 +414,7 @@ def _save_state(out_dir: str, records: List[IpoRecord]) -> None:
 
 
 # ---------------------------------------------------------------------------
-# MANUAL FORM-TEXT OVERRIDES (output/ipo_overrides.json)
+# MANUAL FORM-TEXT / .DOCX OVERRIDES (output/ipo_overrides.json)
 # ---------------------------------------------------------------------------
 def load_ipo_overrides(out_dir: str) -> Dict:
     path = os.path.join(out_dir, "ipo_overrides.json")
@@ -411,49 +443,90 @@ def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
     if not raw_text:
         return extracted
 
-    # Support explicit key: value or key=value lines first
+    # Expanded label aliases matching IPO_Impact_Metrics_Checklist-v2.docx & app form text
     key_map = {
         "price_low": "price_low",
         "floor_price": "price_low",
         "price_high": "price_high",
         "cap_price": "price_high",
+        "offer_price": "price_high",
+        "cut_off_price": "price_high",
+        "offer_price_cut_off_price": "price_high",
+        "anchor_investor_allocation_price": "price_high",
+        "minimum_bid_lot": "lot_size",
+        "minimum_bid_lot_lot_size": "lot_size",
         "lot_size": "lot_size",
+        "total_issue_size": "issue_size_cr",
+        "total_offer_size": "issue_size_cr",
+        "total_issue_size_total_offer_size": "issue_size_cr",
         "issue_size_cr": "issue_size_cr",
+        "fresh_issue_size": "fresh_issue_cr",
         "fresh_issue_cr": "fresh_issue_cr",
+        "offer_for_sale_ofs_size": "ofs_cr",
+        "ofs_size": "ofs_cr",
         "ofs_cr": "ofs_cr",
+        "face_value_per_equity_share": "face_value",
         "face_value": "face_value",
+        "bid_offer_opening_date": "open_date",
         "open_date": "open_date",
+        "bid_offer_closing_date": "close_date",
         "close_date": "close_date",
+        "basis_of_allotment_finalization_date": "allotment_date",
         "allotment_date": "allotment_date",
         "listing_date": "listing_date",
         "registrar": "registrar",
+        "total_subscription_times": "total_x",
+        "total_x": "total_x",
         "qib_x": "qib_x",
+        "qib_subscription_shares_amount_times": "qib_x",
         "hni_x": "hni_x",
         "bhni_x": "bhni_x",
         "shni_x": "shni_x",
         "retail_x": "retail_x",
-        "total_x": "total_x",
+        "retail_subscription_shares_amount_times": "retail_x",
+        "total_number_of_applications_received": "total_applications",
+        "total_applications": "total_applications",
+        "return_on_equity_roe": "roe_pct",
+        "return_on_net_worth_ronw": "roe_pct",
         "roe_pct": "roe_pct",
+        "return_on_capital_employed_roce": "roce_pct",
         "roce_pct": "roce_pct",
+        "basic_earnings_per_share_eps": "eps_ttm",
+        "diluted_earnings_per_share_eps": "eps_ttm",
         "eps_ttm": "eps_ttm",
+        "pre_ipo_price_to_earnings_p_e_ratio": "pe_pre_ipo",
+        "pe_pre_ipo": "pe_pre_ipo",
+        "post_ipo_price_to_earnings_p_e_ratio": "pe_post_ipo",
+        "pe_post_ipo": "pe_post_ipo",
+        "peer_group_p_e_ratio": "peer_pe_median",
         "peer_pe_median": "peer_pe_median",
+        "debt_to_equity_ratio_net_leverage": "debt_to_equity",
         "debt_to_equity": "debt_to_equity",
+        "total_income": "revenue_latest_cr",
+        "revenue_from_operations": "revenue_latest_cr",
         "revenue_latest_cr": "revenue_latest_cr",
+        "ebitda_ebitda_margin": "ebitda_latest_cr",
+        "ebitda_latest_cr": "ebitda_latest_cr",
+        "profit_after_tax_pat_pat_margin": "pat_latest_cr",
         "pat_latest_cr": "pat_latest_cr",
+        "net_worth": "net_worth_cr",
         "net_worth_cr": "net_worth_cr",
+        "total_borrowings_current_non_current": "borrowings_cr",
         "borrowings_cr": "borrowings_cr",
+        "weighted_average_cost_of_acquisition_waca": "waca_inr",
         "waca_inr": "waca_inr",
         "actual_listing_price": "actual_listing_price",
         "status": "status",
+        "segment": "segment",
     }
     for line in re.split(r"[\r\n]+", raw_text):
-        m = re.match(r"^\s*([a-zA-Z0-9_ -]{2,30})\s*[:=]\s*(.+?)\s*$", line)
+        m = re.match(r"^\s*([a-zA-Z0-9_()&.,/\s-]{2,60})\s*[:=]\s*(.+?)\s*$", line)
         if m:
             k = re.sub(r"[^a-z0-9]+", "_", m.group(1).strip().lower()).strip("_")
-            if k in key_map:
-                extracted[key_map[k]] = m.group(2).strip()
+            v_str = m.group(2).strip()
+            if k in key_map and not _is_placeholder(v_str):
+                extracted[key_map[k]] = v_str
 
-    # Regex patterns for pasted summary text
     patterns = [
         ("price_low", r"Price\s*Band[^0-9₹]*₹?\s*([\d,]+(?:\.\d+)?)"),
         ("price_high", r"Price\s*Band[^0-9₹]*₹?\s*[\d,]+(?:\.\d+)?\s*[-–to]+\s*₹?\s*([\d,]+(?:\.\d+)?)"),
@@ -494,14 +567,18 @@ def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
 
 def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
     int_fields = {"lot_size", "total_applications", "broker_apply", "broker_neutral", "broker_avoid"}
+    cr_amount_fields = {
+        "issue_size_cr", "fresh_issue_cr", "ofs_cr",
+        "revenue_latest_cr", "ebitda_latest_cr", "pat_latest_cr",
+        "net_worth_cr", "borrowings_cr",
+    }
     float_fields = {
-        "price_low", "price_high", "issue_size_cr", "fresh_issue_cr", "ofs_cr", "face_value",
+        "price_low", "price_high", "face_value",
         "qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x", "day1_circuit_band_pct",
     }
     opt_float_fields = {
         "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
-        "debt_to_equity", "revenue_latest_cr", "ebitda_latest_cr", "pat_latest_cr",
-        "pat_margin_pct", "net_worth_cr", "borrowings_cr", "waca_inr", "actual_listing_price",
+        "debt_to_equity", "pat_margin_pct", "waca_inr", "actual_listing_price",
     }
     date_fields = {"open_date", "close_date", "allotment_date", "listing_date"}
     list_fields = {"strengths", "risk_flags", "headlines", "lead_managers"}
@@ -509,13 +586,15 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
     if field_name in int_fields:
         parsed = _parse_float(val)
         return int(round(parsed)) if parsed is not None else None
+    if field_name in cr_amount_fields:
+        return _parse_amount_cr(val)
     if field_name in float_fields:
         return _parse_float(val)
     if field_name in opt_float_fields:
         return _parse_float(val)
     if field_name in date_fields:
         s = str(val or "").strip()
-        return _parse_date_iso(s, ref_year) if s else ""
+        return _parse_date_iso(s, ref_year) if s and not _is_placeholder(s) else ""
     if field_name in list_fields:
         if isinstance(val, list):
             return [str(x).strip() for x in val if str(x).strip()]
@@ -526,6 +605,8 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
     if field_name == "segment":
         s = str(val or "").strip().upper()
         return s if s in {"MAINBOARD", "SME"} else None
+    if _is_placeholder(val):
+        return None
     return str(val).strip() if val is not None else None
 
 
@@ -1049,7 +1130,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
             except Exception:
                 pass
 
-    # Merge manual overrides AFTER live discovery & news so user changes win and recalculate
+    # Merge manual / .docx overrides AFTER live discovery & news so user changes win and recalculate
     override_summary = apply_ipo_overrides(enriched_map, override_doc, today.year)
 
     active_objs: List[IpoRecord] = []
