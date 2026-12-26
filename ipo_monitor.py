@@ -225,6 +225,13 @@ class IpoRecord:
     total_applications: int = 0
     qib_interest_cost_per_share: Dict[str, float] = field(default_factory=dict)
 
+    # Separate unofficial Grey Market Premium (GMP) fields
+    gmp_inr: Optional[float] = None
+    gmp_pct: Optional[float] = None
+    gmp_implied_price: Optional[float] = None
+    gmp_source: str = ""
+    gmp_updated_at_ist: str = ""
+
     broker_apply: int = 0
     broker_neutral: int = 0
     broker_avoid: int = 0
@@ -400,11 +407,16 @@ def _merge_record(target: IpoRecord, incoming: IpoRecord) -> IpoRecord:
             setattr(target, max_f, max(getattr(target, max_f), inc_v))
     for opt_f in (
         "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
-        "debt_to_equity", "revenue_latest_cr", "pat_latest_cr", "pat_margin_pct", "actual_listing_price",
+        "debt_to_equity", "revenue_latest_cr", "pat_latest_cr", "pat_margin_pct",
+        "actual_listing_price", "gmp_inr", "gmp_pct", "gmp_implied_price",
     ):
         inc_v = getattr(incoming, opt_f)
         if inc_v is not None and getattr(target, opt_f) is None:
             setattr(target, opt_f, inc_v)
+    if incoming.gmp_source and not target.gmp_source:
+        target.gmp_source = incoming.gmp_source
+    if incoming.gmp_updated_at_ist and not target.gmp_updated_at_ist:
+        target.gmp_updated_at_ist = incoming.gmp_updated_at_ist
     if incoming.confirmed_dates:
         target.confirmed_dates = True
     for s in incoming.sources_used:
@@ -511,6 +523,12 @@ def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
         "retail_x": "retail_x",
         "total_number_of_applications_received": "total_applications",
         "total_applications": "total_applications",
+        "gmp": "gmp_inr",
+        "gmp_inr": "gmp_inr",
+        "grey_market_premium": "gmp_inr",
+        "gmp_pct": "gmp_pct",
+        "gmp_percent": "gmp_pct",
+        "gmp_source": "gmp_source",
         "return_on_equity_roe": "roe_pct",
         "return_on_net_worth_ronw": "roe_pct",
         "roe_pct": "roe_pct",
@@ -566,6 +584,7 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
     opt_float_fields = {
         "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
         "debt_to_equity", "pat_margin_pct", "waca_inr", "actual_listing_price",
+        "gmp_inr", "gmp_pct", "gmp_implied_price",
     }
     date_fields = {"open_date", "close_date", "allotment_date", "listing_date"}
     list_fields = {"strengths", "risk_flags", "headlines", "lead_managers"}
@@ -638,6 +657,8 @@ def apply_ipo_overrides(
         "qib_x": 0.0, "hni_x": 0.0, "bhni_x": 0.0, "shni_x": 0.0, "retail_x": 0.0,
         "total_x": 0.0, "total_applications": 0, "broker_apply": 0, "broker_neutral": 0,
         "broker_avoid": 0, "strengths": [], "risk_flags": [], "actual_listing_price": None,
+        "gmp_inr": None, "gmp_pct": None, "gmp_implied_price": None,
+        "gmp_source": "", "gmp_updated_at_ist": "",
     }
 
     applied_slugs: List[str] = []
@@ -1067,6 +1088,23 @@ def compute_lot_and_qib_tables(rec: IpoRecord) -> IpoRecord:
     return rec
 
 
+def sync_gmp_fields(rec: IpoRecord, updated_at_ist: str = "") -> IpoRecord:
+    """Compute derived unofficial GMP fields separately from Expected Listing Price."""
+    upper = rec.price_high if rec.price_high > 0 else rec.price_low
+    if rec.gmp_inr is not None and upper > 0:
+        rec.gmp_implied_price = round(upper + rec.gmp_inr, 2)
+        rec.gmp_pct = round((rec.gmp_inr / upper) * 100.0, 2)
+    elif rec.gmp_pct is not None and upper > 0:
+        rec.gmp_inr = round(upper * (rec.gmp_pct / 100.0), 2)
+        rec.gmp_implied_price = round(upper + rec.gmp_inr, 2)
+    if (rec.gmp_inr is not None or rec.gmp_pct is not None) and updated_at_ist:
+        if not rec.gmp_updated_at_ist:
+            rec.gmp_updated_at_ist = updated_at_ist
+        if not rec.gmp_source:
+            rec.gmp_source = "Override / Manual"
+    return rec
+
+
 def estimate_pre_open_listing_price(
     rec: IpoRecord, macro_bias_pct: float = 0.0, open_pipeline_cr: float = 0.0, recent_listing_avg_pct: float = 0.0
 ) -> IpoRecord:
@@ -1136,6 +1174,7 @@ def estimate_pre_open_listing_price(
 def run_ipo_monitor(out_dir: str = "output") -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M:%S %Z")
     today = now_ist.date()
     today_iso = today.strftime("%Y-%m-%d")
 
@@ -1174,6 +1213,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     for rec in enriched_map.values():
         rec = fetch_actual_listing_price_if_listed(rec, today)
         rec = compute_lot_and_qib_tables(rec)
+        rec = sync_gmp_fields(rec, now_ist_str)
         if _should_keep_in_lifecycle(rec, today):
             active_objs.append(rec)
 
@@ -1192,7 +1232,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     records.sort(key=lambda r: (order.get(r["status"], 9), r.get("open_date") or "9999-99-99"))
 
     payload = {
-        "generated_at_ist": now_ist.strftime("%Y-%m-%d %H:%M:%S %Z"),
+        "generated_at_ist": now_ist_str,
         "lifecycle_policy": {
             "predict_until_listed": True,
             "closed_awaiting_listing_included": True,
@@ -1202,7 +1242,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         "overrides_meta": override_summary,
         "market_bias_pct": macro["computed_macro_bias_pct"],
         "macro_regime": {**macro, "open_pipeline_cr": round(open_pipeline_cr, 2), "recent_listing_avg_pct": recent_listing_avg_pct},
-        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns.",
+        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial quotes/overrides.",
         "counts": {
             "total": len(records),
             "open": sum(1 for r in records if r["status"] == "OPEN"),
