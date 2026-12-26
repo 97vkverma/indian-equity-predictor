@@ -993,6 +993,97 @@ def _backfill_from_text(rec: IpoRecord, text: str, ref_year: int) -> None:
                 setattr(rec, target, max(getattr(rec, target), val))
 
 
+def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[float], Optional[float]]:
+    """Best-effort parser for explicit GMP mentions (INR and/or %) with sanity guards."""
+    if not text:
+        return None, None
+    gmp_inr: Optional[float] = None
+    gmp_pct: Optional[float] = None
+
+    m_inr = re.search(
+        r"(?:GMP|grey\s*market\s*premium)[^0-9+-₹\n]{0,20}([+-]?\s*₹?\s*\d[\d,]*(?:\.\d+)?)\s*(?:₹|rs\.?|inr)?",
+        text,
+        flags=re.IGNORECASE,
+    )
+    if m_inr:
+        parsed = _parse_float(m_inr.group(1))
+        if parsed is not None:
+            max_abs = max(2500.0, upper_price * 4.0) if upper_price > 0 else 5000.0
+            if -max_abs <= parsed <= max_abs:
+                gmp_inr = round(parsed, 2)
+
+    m_pct = re.search(
+        r"(?:GMP|grey\s*market\s*premium)[^%\n]{0,35}([+-]?\s*\d+(?:\.\d+)?)\s*%",
+        text,
+        flags=re.IGNORECASE,
+    )
+    if m_pct:
+        parsed_pct = _parse_float(m_pct.group(1))
+        if parsed_pct is not None and -90.0 <= parsed_pct <= 400.0:
+            gmp_pct = round(parsed_pct, 2)
+
+    if gmp_inr is None and gmp_pct is not None and upper_price > 0:
+        gmp_inr = round(upper_price * (gmp_pct / 100.0), 2)
+    return gmp_inr, gmp_pct
+
+
+def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str) -> IpoRecord:
+    """Option 2: Non-blocking, best-effort GMP RSS/web lookup (never overrides manual edits)."""
+    if rec.status == "LISTED":
+        return rec
+    upper = rec.price_high if rec.price_high > 0 else rec.price_low
+    q = urllib.parse.quote(f'"{rec.company}" IPO GMP OR "grey market premium"')
+    rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
+    try:
+        resp = requests.get(rss_url, timeout=6, headers=HEADERS)
+        if resp.status_code == 200 and resp.text:
+            root = ET.fromstring(resp.text)
+            for item in root.findall(".//item")[:6]:
+                t_el = item.find("title")
+                d_el = item.find("description")
+                title = _clean_html(t_el.text) if t_el is not None and t_el.text else ""
+                desc = _clean_html(d_el.text) if d_el is not None and d_el.text else ""
+                gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {desc}", upper)
+                if gmp_inr is not None or gmp_pct is not None:
+                    rec.gmp_inr = gmp_inr
+                    rec.gmp_pct = gmp_pct
+                    rec.gmp_source = "Google News GMP RSS (Unofficial)"
+                    rec.gmp_updated_at_ist = now_ist_str
+                    _add_source(rec, "Google News GMP RSS")
+                    return rec
+    except Exception:
+        pass
+
+    # Secondary public GMP tracker check (best-effort, ignored on block/timeout)
+    tracker_urls = [
+        ("Investorgain RSS", "https://www.investorgain.com/rss/ipo-gmp.xml"),
+        ("IPOWatch RSS", "https://ipowatch.in/feed/"),
+    ]
+    needle = re.sub(r"\b(limited|ltd)\b", "", rec.company.lower()).strip()
+    for src, url in tracker_urls:
+        try:
+            resp = requests.get(url, timeout=6, headers=HEADERS)
+            if resp.status_code != 200 or not resp.text:
+                continue
+            root = ET.fromstring(resp.text)
+            for item in root.findall(".//item")[:20]:
+                title = _clean_html(item.findtext("title") or "")
+                desc = _clean_html(item.findtext("description") or "")
+                blob = f"{title} {desc}"
+                if needle and needle in blob.lower():
+                    gmp_inr, gmp_pct = _extract_gmp_from_text(blob, upper)
+                    if gmp_inr is not None or gmp_pct is not None:
+                        rec.gmp_inr = gmp_inr
+                        rec.gmp_pct = gmp_pct
+                        rec.gmp_source = f"{src} (Unofficial)"
+                        rec.gmp_updated_at_ist = now_ist_str
+                        _add_source(rec, src)
+                        return rec
+        except Exception:
+            continue
+    return rec
+
+
 def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> IpoRecord:
     q = urllib.parse.quote(f'"{rec.company}" IPO subscription OR lot size OR allotment OR listing')
     url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
@@ -1195,7 +1286,8 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
 
     def _enrich(slug: str) -> IpoRecord:
         rec = merged_records[slug]
-        return fetch_ipo_news_and_extract_signals(rec, now_ist)
+        rec = fetch_ipo_news_and_extract_signals(rec, now_ist)
+        return fetch_gmp_signals(rec, now_ist_str)
 
     enriched_map: Dict[str, IpoRecord] = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -1207,6 +1299,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
             except Exception:
                 pass
 
+    # Re-apply manual overrides AFTER enrichment so explicit GMP/field overrides always win
     override_summary = apply_ipo_overrides(enriched_map, override_doc, today.year, today_iso=today_iso)
 
     active_objs: List[IpoRecord] = []
@@ -1242,7 +1335,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         "overrides_meta": override_summary,
         "market_bias_pct": macro["computed_macro_bias_pct"],
         "macro_regime": {**macro, "open_pipeline_cr": round(open_pipeline_cr, 2), "recent_listing_avg_pct": recent_listing_avg_pct},
-        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial quotes/overrides.",
+        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial RSS/tracker quotes or manual overrides.",
         "counts": {
             "total": len(records),
             "open": sum(1 for r in records if r["status"] == "OPEN"),
