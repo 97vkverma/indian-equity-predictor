@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-27 07:42:18 IST",
+  "generated_at_ist": "2026-12-27 07:47:09 IST",
   "official_sources_note": "NSE/BSE/SEBI filings publish issue price, subscription, and listing dates—not GMP. All GMP rows are unofficial dealer/tracker quotes or manual overrides.",
   "top_sources": [
     {
@@ -183,29 +183,6 @@
         "max_vs_retail_pct": null
       }
     },
-    "transline-technologies": {
-      "slug": "transline-technologies",
-      "company": "Transline Technologies Limited",
-      "status": "UPCOMING",
-      "price_high": 265.0,
-      "retail_cutoff_price": 265.0,
-      "model_base_price": 275.13,
-      "model_base_vs_retail_pct": 3.82,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
     "conceptia-technologies": {
       "slug": "conceptia-technologies",
       "company": "Conceptia Technologies Limited",
@@ -229,9 +206,55 @@
         "max_vs_retail_pct": null
       }
     },
+    "transline-technologies": {
+      "slug": "transline-technologies",
+      "company": "Transline Technologies Limited",
+      "status": "UPCOMING",
+      "price_high": 265.0,
+      "retail_cutoff_price": 265.0,
+      "model_base_price": 275.13,
+      "model_base_vs_retail_pct": 3.82,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
     "sebi-restricts": {
       "slug": "sebi-restricts",
       "company": "SEBI Restricts Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "tmc-transformers": {
+      "slug": "tmc-transformers",
+      "company": "TMC Transformers Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -286,52 +309,6 @@
         "max_vs_retail_pct": 571.76
       }
     },
-    "turborg-maker-carlsberg-india": {
-      "slug": "turborg-maker-carlsberg-india",
-      "company": "Turborg maker Carlsberg India Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
-    "tmc-transformers": {
-      "slug": "tmc-transformers",
-      "company": "TMC Transformers Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
     "carlsberg": {
       "slug": "carlsberg",
       "company": "Carlsberg Limited",
@@ -349,7 +326,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -359,7 +336,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         }
       ],
       "stats": {
@@ -368,6 +345,29 @@
         "median_gmp_inr": 425.0,
         "min_gmp_inr": 425.0,
         "max_gmp_inr": 425.0,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "turborg-maker-carlsberg-india": {
+      "slug": "turborg-maker-carlsberg-india",
+      "company": "Turborg maker Carlsberg India Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -399,40 +399,6 @@
         "max_vs_retail_pct": null
       }
     },
-    "maharaja-polyfab": {
-      "slug": "maharaja-polyfab",
-      "company": "Maharaja Polyfab Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [
-        {
-          "source": "Investorgain Live GMP (Unofficial)",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 84.0,
-          "gmp_pct": null,
-          "implied_price": null,
-          "vs_retail_pct": null,
-          "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
-        }
-      ],
-      "stats": {
-        "quote_count": 1,
-        "avg_gmp_inr": 84.0,
-        "median_gmp_inr": 84.0,
-        "min_gmp_inr": 84.0,
-        "max_gmp_inr": 84.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
     "atomberg": {
       "slug": "atomberg",
       "company": "Atomberg Limited",
@@ -450,7 +416,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         }
       ],
       "stats": {
@@ -467,21 +433,32 @@
         "max_vs_retail_pct": null
       }
     },
-    "monomark-engineering": {
-      "slug": "monomark-engineering",
-      "company": "Monomark Engineering Limited",
+    "maharaja-polyfab": {
+      "slug": "maharaja-polyfab",
+      "company": "Maharaja Polyfab Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
       "model_base_price": 0.0,
       "model_base_vs_retail_pct": null,
-      "quotes": [],
+      "quotes": [
+        {
+          "source": "Investorgain Live GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 84.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
+          "as_of_ist": "2026-12-27 07:47:09 IST"
+        }
+      ],
       "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
+        "quote_count": 1,
+        "avg_gmp_inr": 84.0,
+        "median_gmp_inr": 84.0,
+        "min_gmp_inr": 84.0,
+        "max_gmp_inr": 84.0,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -530,7 +507,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -540,7 +517,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         }
       ],
       "stats": {
@@ -549,6 +526,29 @@
         "median_gmp_inr": 108.0,
         "min_gmp_inr": 108.0,
         "max_gmp_inr": 108.0,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "monomark-engineering": {
+      "slug": "monomark-engineering",
+      "company": "Monomark Engineering Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -574,7 +574,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -584,7 +584,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         }
       ],
       "stats": {
@@ -641,7 +641,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -651,7 +651,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         }
       ],
       "stats": {
@@ -685,7 +685,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -695,7 +695,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:42:18 IST"
+          "as_of_ist": "2026-12-27 07:47:09 IST"
         }
       ],
       "stats": {
