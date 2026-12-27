@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-27 07:22:08 IST",
+  "generated_at_ist": "2026-12-27 07:35:44 IST",
   "official_sources_note": "NSE/BSE/SEBI filings publish issue price, subscription, and listing dates—not GMP. All GMP rows are unofficial dealer/tracker quotes or manual overrides.",
   "top_sources": [
     {
@@ -388,9 +388,9 @@
         "max_vs_retail_pct": 100.0
       }
     },
-    "tmc-transformers": {
-      "slug": "tmc-transformers",
-      "company": "TMC Transformers Limited",
+    "sebi-restricts": {
+      "slug": "sebi-restricts",
+      "company": "SEBI Restricts Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -414,29 +414,6 @@
     "turborg-maker-carlsberg-india": {
       "slug": "turborg-maker-carlsberg-india",
       "company": "Turborg maker Carlsberg India Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
-    "sebi-restricts": {
-      "slug": "sebi-restricts",
-      "company": "SEBI Restricts Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -491,6 +468,29 @@
         "max_vs_retail_pct": 571.76
       }
     },
+    "tmc-transformers": {
+      "slug": "tmc-transformers",
+      "company": "TMC Transformers Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
     "eco-fuel-systems-india": {
       "slug": "eco-fuel-systems-india",
       "company": "Eco Fuel Systems (India) Limited",
@@ -531,7 +531,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
@@ -540,29 +540,6 @@
         "median_gmp_inr": 84.0,
         "min_gmp_inr": 84.0,
         "max_gmp_inr": 84.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
-    "monomark-engineering": {
-      "slug": "monomark-engineering",
-      "company": "Monomark Engineering Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -588,7 +565,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -598,7 +575,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
@@ -632,7 +609,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
@@ -649,9 +626,9 @@
         "max_vs_retail_pct": null
       }
     },
-    "smaller-issues-and-a-changing-indian": {
-      "slug": "smaller-issues-and-a-changing-indian",
-      "company": "Smaller Issues And A Changing Indian Limited",
+    "monomark-engineering": {
+      "slug": "monomark-engineering",
+      "company": "Monomark Engineering Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -672,9 +649,9 @@
         "max_vs_retail_pct": null
       }
     },
-    "airpro-technology-india": {
-      "slug": "airpro-technology-india",
-      "company": "Airpro Technology India Limited",
+    "smaller-issues-and-a-changing-indian": {
+      "slug": "smaller-issues-and-a-changing-indian",
+      "company": "Smaller Issues And A Changing Indian Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -712,7 +689,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -722,7 +699,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
@@ -756,7 +733,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -766,7 +743,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
@@ -775,6 +752,29 @@
         "median_gmp_inr": 72.0,
         "min_gmp_inr": 72.0,
         "max_gmp_inr": 72.0,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "airpro-technology-india": {
+      "slug": "airpro-technology-india",
+      "company": "Airpro Technology India Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -800,7 +800,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -810,7 +810,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
@@ -844,7 +844,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -854,7 +854,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 07:22:08 IST"
+          "as_of_ist": "2026-12-27 07:35:44 IST"
         }
       ],
       "stats": {
