@@ -1027,9 +1027,19 @@ def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[floa
     return gmp_inr, gmp_pct
 
 
-def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str) -> IpoRecord:
+def _company_matches_feed(company: str, blob_lower: str) -> bool:
+    cleaned = re.sub(r"\b(limited|ltd|india|industries|technologies|systems)\b", " ", company.lower())
+    tokens = [t for t in re.findall(r"[a-z0-9]+", cleaned) if len(t) >= 3]
+    if not tokens:
+        return False
+    if len(tokens) >= 2:
+        return tokens[0] in blob_lower and tokens[1] in blob_lower
+    return len(tokens[0]) >= 6 and tokens[0] in blob_lower
+
+
+def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str, has_manual_gmp_override: bool = False) -> IpoRecord:
     """Option 2: Non-blocking, best-effort GMP RSS/web lookup (never overrides manual edits)."""
-    if rec.status == "LISTED":
+    if rec.status == "LISTED" or has_manual_gmp_override:
         return rec
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
     q = urllib.parse.quote(f'"{rec.company}" IPO GMP OR "grey market premium"')
@@ -1054,12 +1064,10 @@ def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str) -> IpoRecord:
     except Exception:
         pass
 
-    # Secondary public GMP tracker check (best-effort, ignored on block/timeout)
     tracker_urls = [
         ("Investorgain RSS", "https://www.investorgain.com/rss/ipo-gmp.xml"),
         ("IPOWatch RSS", "https://ipowatch.in/feed/"),
     ]
-    needle = re.sub(r"\b(limited|ltd)\b", "", rec.company.lower()).strip()
     for src, url in tracker_urls:
         try:
             resp = requests.get(url, timeout=6, headers=HEADERS)
@@ -1070,7 +1078,7 @@ def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str) -> IpoRecord:
                 title = _clean_html(item.findtext("title") or "")
                 desc = _clean_html(item.findtext("description") or "")
                 blob = f"{title} {desc}"
-                if needle and needle in blob.lower():
+                if _company_matches_feed(rec.company, blob.lower()):
                     gmp_inr, gmp_pct = _extract_gmp_from_text(blob, upper)
                     if gmp_inr is not None or gmp_pct is not None:
                         rec.gmp_inr = gmp_inr
@@ -1262,6 +1270,18 @@ def estimate_pre_open_listing_price(
     return rec
 
 
+def _has_manual_gmp_override(override_doc: Dict, slug: str) -> bool:
+    overrides = override_doc.get("overrides") or {}
+    entry = overrides.get(slug)
+    if not isinstance(entry, dict):
+        return False
+    fields = entry.get("fields") or {}
+    cleared = set(entry.get("cleared_fields") or [])
+    if {"gmp_inr", "gmp_pct", "gmp_source"} & cleared:
+        return True
+    return any(fields.get(k) not in (None, "") for k in ("gmp_inr", "gmp_pct", "gmp_source"))
+
+
 def run_ipo_monitor(out_dir: str = "output") -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
@@ -1287,7 +1307,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     def _enrich(slug: str) -> IpoRecord:
         rec = merged_records[slug]
         rec = fetch_ipo_news_and_extract_signals(rec, now_ist)
-        return fetch_gmp_signals(rec, now_ist_str)
+        return fetch_gmp_signals(rec, now_ist_str, has_manual_gmp_override=_has_manual_gmp_override(override_doc, slug))
 
     enriched_map: Dict[str, IpoRecord] = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
