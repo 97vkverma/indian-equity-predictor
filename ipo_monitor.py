@@ -284,6 +284,13 @@ class IpoRecord:
     gmp_source: str = ""
     gmp_updated_at_ist: str = ""
     gmp_quotes: List[Dict[str, Any]] = field(default_factory=list)
+    newest_gmp_inr: Optional[float] = None
+    newest_gmp_pct: Optional[float] = None
+    newest_gmp_implied_price: Optional[float] = None
+    newest_gmp_source: str = ""
+    newest_gmp_updated_at_ist: str = ""
+    newest_gmp_url: str = ""
+    newest_gmp_vs_retail_pct: Optional[float] = None
 
     broker_apply: int = 0
     broker_neutral: int = 0
@@ -1648,6 +1655,74 @@ def _has_manual_gmp_override(override_doc: Dict, slug: str) -> bool:
     return any(fields.get(k) not in (None, "") for k in ("gmp_inr", "gmp_pct", "gmp_source"))
 
 
+
+
+def _parse_ist_timestamp(ts_str: str) -> float:
+    """Parse an IST/HTTP timestamp string to epoch seconds for newest-GMP selection."""
+    if not ts_str:
+        return 0.0
+    s = str(ts_str).strip()
+    s_clean = re.sub(r"\s+IST$", "", s, flags=re.IGNORECASE).strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            dt_obj = dt.datetime.strptime(s_clean, fmt).replace(tzinfo=IST)
+            return dt_obj.timestamp()
+        except Exception:
+            pass
+    try:
+        parsed = email.utils.parsedate_to_datetime(s)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.timestamp()
+    except Exception:
+        return 0.0
+
+
+def _select_newest_gmp_quote(
+    quotes: List[Dict[str, Any]],
+    upper_price: float,
+    fallback_ts: str = "",
+) -> Optional[Dict[str, Any]]:
+    """Return the freshest quote using tier priority + parsed timestamp as tiebreaker."""
+    if not quotes:
+        return None
+    tier_rank = {
+        "manual_override": 4,
+        "ai_web_reader": 3,
+        "rss_news": 2,
+        "unofficial_tracker": 1,
+    }
+    best: Optional[Dict[str, Any]] = None
+    best_key: Tuple[float, int, int] = (-1.0, -1, -1)
+    for idx, q in enumerate(quotes):
+        has_val = 1 if (q.get("gmp_inr") is not None or q.get("gmp_pct") is not None) else 0
+        if not has_val:
+            continue
+        ts_val = _parse_ist_timestamp(q.get("as_of_ist") or fallback_ts)
+        t_rank = tier_rank.get(str(q.get("tier") or ""), 0)
+        key = (ts_val, t_rank, -idx)
+        if key > best_key:
+            best_key = key
+            best = q
+    if best is None:
+        return None
+    q_inr = best.get("gmp_inr")
+    q_pct = best.get("gmp_pct")
+    q_imp = best.get("implied_price")
+    if q_imp is None and q_inr is not None and upper_price > 0:
+        q_imp = round(upper_price + float(q_inr), 2)
+    return {
+        "source": best.get("source") or "Unofficial GMP",
+        "tier": best.get("tier") or "unofficial_tracker",
+        "gmp_inr": q_inr,
+        "gmp_pct": q_pct if q_pct is not None else _pct_delta(q_inr, upper_price),
+        "implied_price": q_imp,
+        "vs_retail_pct": _pct_delta(q_imp, upper_price),
+        "url": best.get("url") or "",
+        "as_of_ist": best.get("as_of_ist") or fallback_ts,
+    }
+
+
 def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) -> Dict[str, Any]:
     by_ipo: Dict[str, Dict[str, Any]] = {}
     source_rollup: Dict[str, Dict[str, Any]] = {}
@@ -1701,6 +1776,8 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
         imp_vals = [float(q["implied_price"]) for q in quotes if q.get("implied_price") is not None]
         avg_imp = round(statistics.mean(imp_vals), 2) if imp_vals else None
 
+        newest_quote = _select_newest_gmp_quote(quotes, upper, now_ist_str)
+
         by_ipo[canon_slug] = {
             "slug": canon_slug,
             "company": rec["company"],
@@ -1709,6 +1786,7 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
             "retail_cutoff_price": upper if upper > 0 else None,
             "model_base_price": rec.get("expected_listing_base"),
             "model_base_vs_retail_pct": _pct_delta(rec.get("expected_listing_base"), upper),
+            "newest": newest_quote,
             "quotes": quotes,
             "stats": {
                 "quote_count": len(quotes),
@@ -1738,10 +1816,29 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
         key=lambda x: (-x["ipos_covered"], x["source"]),
     )
 
+    newest_feed = sorted(
+        [
+            {
+                "slug": entry["slug"],
+                "company": entry["company"],
+                "status": entry["status"],
+                "retail_cutoff_price": entry["retail_cutoff_price"],
+                "newest": entry["newest"],
+            }
+            for entry in by_ipo.values()
+            if entry.get("newest") is not None
+        ],
+        key=lambda x: (
+            -_parse_ist_timestamp((x.get("newest") or {}).get("as_of_ist") or ""),
+            x["company"],
+        ),
+    )
+
     return {
         "generated_at_ist": now_ist_str,
         "official_sources_note": "NSE/BSE/SEBI filings publish issue price, subscription, and listing dates—not GMP. All GMP rows are unofficial dealer/tracker quotes or manual overrides.",
         "top_sources": top_sources[:15],
+        "newest_gmp": newest_feed[:20],
         "by_ipo": by_ipo,
     }
 
@@ -1823,7 +1920,33 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     records: List[Dict] = []
     for rec in active_objs:
         rec = estimate_pre_open_listing_price(rec, macro["computed_macro_bias_pct"], open_pipeline_cr, recent_listing_avg_pct)
-        records.append(_attach_retail_deltas(asdict(rec)))
+        rec_dict = _attach_retail_deltas(asdict(rec))
+        retail_px = float(rec_dict.get("retail_cutoff_price") or 0.0)
+        newest_q = _select_newest_gmp_quote(rec_dict.get("gmp_quotes") or [], retail_px, now_ist_str)
+        if newest_q is None and (rec_dict.get("gmp_inr") is not None or rec_dict.get("gmp_pct") is not None):
+            n_inr = rec_dict.get("gmp_inr")
+            n_imp = rec_dict.get("gmp_implied_price")
+            if n_imp is None and n_inr is not None and retail_px > 0:
+                n_imp = round(retail_px + float(n_inr), 2)
+            newest_q = {
+                "source": rec_dict.get("gmp_source") or "Unofficial GMP",
+                "tier": "manual_override" if rec_dict.get("override_applied") else "unofficial_tracker",
+                "gmp_inr": n_inr,
+                "gmp_pct": rec_dict.get("gmp_pct"),
+                "implied_price": n_imp,
+                "vs_retail_pct": _pct_delta(n_imp, retail_px),
+                "url": "",
+                "as_of_ist": rec_dict.get("gmp_updated_at_ist") or now_ist_str,
+            }
+        if newest_q:
+            rec_dict["newest_gmp_inr"] = newest_q.get("gmp_inr")
+            rec_dict["newest_gmp_pct"] = newest_q.get("gmp_pct")
+            rec_dict["newest_gmp_implied_price"] = newest_q.get("implied_price")
+            rec_dict["newest_gmp_source"] = newest_q.get("source") or ""
+            rec_dict["newest_gmp_updated_at_ist"] = newest_q.get("as_of_ist") or ""
+            rec_dict["newest_gmp_url"] = newest_q.get("url") or ""
+            rec_dict["newest_gmp_vs_retail_pct"] = newest_q.get("vs_retail_pct")
+        records.append(rec_dict)
 
     order = {"OPEN": 0, "CLOSED": 1, "UPCOMING": 2, "LISTED": 3}
     records.sort(key=lambda r: (order.get(r["status"], 9), r.get("open_date") or "9999-99-99"))
