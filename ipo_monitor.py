@@ -3,6 +3,7 @@ import email.utils
 import json
 import math
 import os
+import random
 import re
 import statistics
 import urllib.parse
@@ -17,15 +18,55 @@ import requests
 IST = ZoneInfo("Asia/Kolkata")
 LISTED_RETENTION_DAYS = 7
 CLOSED_STALE_DAYS = 25
+MAX_WEB_PAGES_PER_IPO = 5
+
+USER_AGENTS = [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0",
+]
 
 HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-    ),
+    "User-Agent": USER_AGENTS[0],
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json,*/*;q=0.8",
     "Accept-Language": "en-IN,en;q=0.9",
 }
+
+
+def _browser_headers(referer: str = "https://www.google.com/") -> Dict[str, str]:
+    return {
+        "User-Agent": random.choice(USER_AGENTS),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+        "Accept-Language": "en-IN,en-GB;q=0.9,en;q=0.8",
+        "Accept-Encoding": "gzip, deflate",
+        "Referer": referer,
+        "Upgrade-Insecure-Requests": "1",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
+    }
+
+
+def _safe_get(
+    url: str,
+    timeout: int = 8,
+    referer: str = "https://www.google.com/",
+    session: Optional[requests.Session] = None,
+) -> Optional[requests.Response]:
+    """Best-effort HTTP GET with browser-like headers and one retry on soft failures."""
+    client = session or requests
+    for attempt in range(2):
+        try:
+            resp = client.get(url, timeout=timeout, headers=_browser_headers(referer), allow_redirects=True)
+            if resp.status_code == 200 and resp.text:
+                return resp
+            if resp.status_code in (403, 429, 503) and attempt == 0:
+                continue
+        except Exception:
+            if attempt == 1:
+                return None
+    return None
+
 
 # Verified Dec 2026 seed so CLOSED awaiting-listing & UPCOMING IPOs are never empty on cold start
 SEED_LIFECYCLE_IPOS: List[Dict] = [
@@ -225,12 +266,13 @@ class IpoRecord:
     total_applications: int = 0
     qib_interest_cost_per_share: Dict[str, float] = field(default_factory=dict)
 
-    # Separate unofficial Grey Market Premium (GMP) fields
+    # Separate unofficial Grey Market Premium (GMP) fields + multi-source quotes
     gmp_inr: Optional[float] = None
     gmp_pct: Optional[float] = None
     gmp_implied_price: Optional[float] = None
     gmp_source: str = ""
     gmp_updated_at_ist: str = ""
+    gmp_quotes: List[Dict[str, Any]] = field(default_factory=list)
 
     broker_apply: int = 0
     broker_neutral: int = 0
@@ -267,7 +309,9 @@ class IpoRecord:
 
 
 def _clean_html(raw: str) -> str:
-    txt = re.sub(r"<[^>]+>", " ", raw or "")
+    txt = re.sub(r"<script[^>]*>.*?</script>", " ", raw or "", flags=re.IGNORECASE | re.DOTALL)
+    txt = re.sub(r"<style[^>]*>.*?</style>", " ", txt, flags=re.IGNORECASE | re.DOTALL)
+    txt = re.sub(r"<[^>]+>", " ", txt)
     txt = (
         txt.replace("&amp;", "&")
         .replace("&nbsp;", " ")
@@ -644,7 +688,7 @@ def apply_ipo_overrides(
 
     allowed_fields = set(IpoRecord.__dataclass_fields__.keys()) - {
         "slug", "override_applied", "override_revision", "override_by",
-        "override_updated_at_ist", "override_fields_used", "sources_used",
+        "override_updated_at_ist", "override_fields_used", "sources_used", "gmp_quotes",
     }
     reset_defaults = {
         "price_low": 0.0, "price_high": 0.0, "lot_size": 0, "issue_size_cr": 0.0,
@@ -835,7 +879,7 @@ def fetch_nse_live_and_upcoming_ipos(today: dt.date) -> List[IpoRecord]:
     today_iso = today.strftime("%Y-%m-%d")
     try:
         sess = requests.Session()
-        sess.headers.update(HEADERS)
+        sess.headers.update(_browser_headers("https://www.nseindia.com/"))
         sess.get("https://www.nseindia.com", timeout=6)
         for url, src, default_st in [
             ("https://www.nseindia.com/api/ipo-current-issue", "NSE India IPO API", "OPEN"),
@@ -873,10 +917,10 @@ def fetch_nse_live_and_upcoming_ipos(today: dt.date) -> List[IpoRecord]:
 def fetch_groww_dashboard_ipos(today: dt.date) -> List[IpoRecord]:
     records: List[IpoRecord] = []
     today_iso = today.strftime("%Y-%m-%d")
+    resp = _safe_get("https://groww.in/ipo", timeout=10, referer="https://groww.in/")
+    if resp is None:
+        return records
     try:
-        resp = requests.get("https://groww.in/ipo", timeout=10, headers=HEADERS)
-        if resp.status_code != 200:
-            return records
         plain = _clean_html(resp.text)
         pattern = re.compile(
             r"([A-Z][A-Za-z0-9&().\s-]{2,55}?)\s+Type\s+(Mainboard|SME)\s+"
@@ -915,13 +959,16 @@ def fetch_rss_calendar_ipos(today: dt.date) -> List[IpoRecord]:
     feeds = [
         ("ET Markets IPO RSS", "https://economictimes.indiatimes.com/markets/ipos/fpos/rssfeeds/18076643.cms"),
         ("Chittorgarh IPO RSS", "https://www.chittorgarh.com/rss/ipo-rss.xml"),
-        ("Google News IPO Calendar", f"https://news.google.com/rss/search?q={urllib.parse.quote('India IPO (opens OR closes OR allotment OR listing) December 2026')}&hl=en-IN&gl=IN&ceid=IN:en"),
+        (
+            "Google News IPO Calendar",
+            f"https://news.google.com/rss/search?q={urllib.parse.quote('India IPO (opens OR closes OR allotment OR listing) December 2026')}&hl=en-IN&gl=IN&ceid=IN:en",
+        ),
     ]
     for src, url in feeds:
+        resp = _safe_get(url, timeout=8)
+        if resp is None:
+            continue
         try:
-            resp = requests.get(url, timeout=8, headers=HEADERS)
-            if resp.status_code != 200 or not resp.text:
-                continue
             root = ET.fromstring(resp.text)
             for item in root.findall(".//item")[:25]:
                 t_el = item.find("title")
@@ -1037,6 +1084,108 @@ def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[floa
     return gmp_inr, gmp_pct
 
 
+def _domain_label(url: str) -> str:
+    try:
+        host = urllib.parse.urlparse(url).netloc.lower()
+        return re.sub(r"^www\.", "", host) or "web"
+    except Exception:
+        return "web"
+
+
+def _search_gmp_web_and_read_pages(
+    company: str,
+    upper_price: float,
+    now_ist_str: str,
+    max_pages: int = MAX_WEB_PAGES_PER_IPO,
+) -> List[Dict[str, Any]]:
+    """Discovers up to 5 web pages via Google News RSS / DuckDuckGo-lite search and reads them."""
+    quotes: List[Dict[str, Any]] = []
+    candidate_urls: List[Tuple[str, str]] = []
+    seen_urls = set()
+
+    query = f'"{company}" IPO GMP today grey market premium'
+    # 1. Google News RSS search (yields titles/descriptions + outbound links)
+    gn_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
+    gn_resp = _safe_get(gn_url, timeout=6)
+    if gn_resp is not None:
+        try:
+            root = ET.fromstring(gn_resp.text)
+            for item in root.findall(".//item")[:8]:
+                title = _clean_html(item.findtext("title") or "")
+                desc = _clean_html(item.findtext("description") or "")
+                link = (item.findtext("link") or "").strip()
+                gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {desc}", upper_price)
+                if gmp_inr is not None or gmp_pct is not None:
+                    quotes.append({
+                        "source": f"Google News RSS ({_domain_label(link)})",
+                        "tier": "rss_news",
+                        "gmp_inr": gmp_inr,
+                        "gmp_pct": gmp_pct,
+                        "implied_price": round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None,
+                        "url": link,
+                        "as_of_ist": now_ist_str,
+                    })
+                if link and link not in seen_urls and len(candidate_urls) < max_pages:
+                    seen_urls.add(link)
+                    candidate_urls.append((link, "Google News Link"))
+        except Exception:
+            pass
+
+    # 2. DuckDuckGo HTML search fallback for direct tracker pages (ipomaster, investorgain, ipowatch, etc.)
+    if len(candidate_urls) < max_pages:
+        ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(query)}"
+        ddg_resp = _safe_get(ddg_url, timeout=7, referer="https://duckduckgo.com/")
+        if ddg_resp is not None:
+            try:
+                for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', ddg_resp.text, flags=re.IGNORECASE | re.DOTALL):
+                    raw_href = m.group(1)
+                    if "uddg=" in raw_href:
+                        qs = urllib.parse.parse_qs(urllib.parse.urlparse(raw_href).query)
+                        target_url = qs.get("uddg", [""])[0]
+                    else:
+                        target_url = raw_href
+                    if not target_url.startswith("http") or target_url in seen_urls:
+                        continue
+                    seen_urls.add(target_url)
+                    candidate_urls.append((target_url, _domain_label(target_url)))
+                    if len(candidate_urls) >= max_pages:
+                        break
+            except Exception:
+                pass
+
+    # 3. Read up to max_pages (5) discovered pages with browser-like headers
+    sess = requests.Session()
+    for page_url, src_label in candidate_urls[:max_pages]:
+        page_resp = _safe_get(page_url, timeout=6, session=sess)
+        if page_resp is None:
+            continue
+        plain = _clean_html(page_resp.text)[:120000]
+        tokens = _norm_tokens(company)
+        if tokens and not any(t in plain.lower() for t in tokens[:2]):
+            continue
+        gmp_inr, gmp_pct = _extract_gmp_from_text(plain, upper_price)
+        if gmp_inr is not None or gmp_pct is not None:
+            quotes.append({
+                "source": f"{src_label} (Web Page)",
+                "tier": "unofficial_tracker",
+                "gmp_inr": gmp_inr,
+                "gmp_pct": gmp_pct,
+                "implied_price": round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None,
+                "url": page_url,
+                "as_of_ist": now_ist_str,
+            })
+
+    # Deduplicate by (source, gmp_inr, gmp_pct)
+    dedup: List[Dict[str, Any]] = []
+    seen_q = set()
+    for q_row in quotes:
+        k = (q_row["source"], q_row.get("gmp_inr"), q_row.get("gmp_pct"))
+        if k not in seen_q:
+            seen_q.add(k)
+            dedup.append(q_row)
+    return dedup
+
+
 def _build_gmp_lookup_table() -> List[Dict[str, Any]]:
     """Parses <tr> rows from public GMP tracker tables into isolated per-IPO entries."""
     entries: List[Dict[str, Any]] = []
@@ -1047,10 +1196,10 @@ def _build_gmp_lookup_table() -> List[Dict[str, Any]]:
         ("Chittorgarh GMP", "https://www.chittorgarh.com/report/ipo-gmp-grey-market-premium/109/"),
     ]
     for src_name, url in sources:
+        resp = _safe_get(url, timeout=8)
+        if resp is None:
+            continue
         try:
-            resp = requests.get(url, timeout=8, headers=HEADERS)
-            if resp.status_code != 200 or not resp.text:
-                continue
             rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.IGNORECASE | re.DOTALL)
             for row_html in rows:
                 cells = [
@@ -1098,25 +1247,24 @@ def _build_gmp_lookup_table() -> List[Dict[str, Any]]:
                             "gmp_inr": gmp_inr,
                             "gmp_pct": gmp_pct,
                             "source": f"{src_name} (Unofficial)",
+                            "url": url,
                         })
         except Exception:
             continue
     return entries
 
 
-def _match_gmp_entry(company: str, entries: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+def _match_gmp_entries(company: str, entries: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     rec_tokens = set(_norm_tokens(company))
     if not rec_tokens:
-        return None
-    best_entry: Optional[Dict[str, Any]] = None
-    best_score = 0
+        return []
+    matches: List[Dict[str, Any]] = []
     for entry in entries:
         overlap = len(rec_tokens & entry["tokens"])
         needed = min(2, len(rec_tokens))
-        if overlap >= needed and overlap > best_score:
-            best_score = overlap
-            best_entry = entry
-    return best_entry
+        if overlap >= needed:
+            matches.append(entry)
+    return matches
 
 
 def fetch_gmp_signals(
@@ -1126,7 +1274,7 @@ def fetch_gmp_signals(
     gmp_entries: Optional[List[Dict[str, Any]]] = None,
     diag: Optional[Dict[str, int]] = None,
 ) -> Tuple[IpoRecord, str]:
-    """Row-aware GMP lookup with Google News RSS fallback (never overrides manual edits)."""
+    """Row-aware tracker table + up to 5-page web search/read GMP discovery."""
     if diag is not None:
         diag["candidates_checked"] = diag.get("candidates_checked", 0) + 1
     if rec.status == "LISTED":
@@ -1139,46 +1287,46 @@ def fetch_gmp_signals(
         return rec, "skipped_manual_override"
 
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
+    collected_quotes: List[Dict[str, Any]] = []
 
-    matched = _match_gmp_entry(rec.company, gmp_entries or [])
-    if matched is not None:
+    for matched in _match_gmp_entries(rec.company, gmp_entries or []):
         gmp_inr = matched.get("gmp_inr")
         gmp_pct = matched.get("gmp_pct")
         if gmp_inr is None and gmp_pct is not None and upper > 0:
             gmp_inr = round(upper * (gmp_pct / 100.0), 2)
         if gmp_inr is not None or gmp_pct is not None:
-            rec.gmp_inr = gmp_inr
-            rec.gmp_pct = gmp_pct
-            rec.gmp_source = str(matched.get("source") or "GMP Table (Unofficial)")
-            rec.gmp_updated_at_ist = now_ist_str
-            _add_source(rec, rec.gmp_source)
-            if diag is not None:
-                diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
-            return rec, "tracker_table_hit"
+            collected_quotes.append({
+                "source": str(matched.get("source") or "GMP Table (Unofficial)"),
+                "tier": "unofficial_tracker",
+                "gmp_inr": gmp_inr,
+                "gmp_pct": gmp_pct,
+                "implied_price": round(upper + gmp_inr, 2) if (gmp_inr is not None and upper > 0) else None,
+                "url": str(matched.get("url") or ""),
+                "as_of_ist": now_ist_str,
+            })
 
-    q = urllib.parse.quote(f'"{rec.company}" IPO (GMP OR "grey market premium" OR kostak OR sauda)')
-    rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
-    try:
-        resp = requests.get(rss_url, timeout=6, headers=HEADERS)
-        if resp.status_code == 200 and resp.text:
-            root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:8]:
-                t_el = item.find("title")
-                d_el = item.find("description")
-                title = _clean_html(t_el.text) if t_el is not None and t_el.text else ""
-                desc = _clean_html(d_el.text) if d_el is not None and d_el.text else ""
-                gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {desc}", upper)
-                if gmp_inr is not None or gmp_pct is not None:
-                    rec.gmp_inr = gmp_inr
-                    rec.gmp_pct = gmp_pct
-                    rec.gmp_source = "Google News GMP RSS (Unofficial)"
-                    rec.gmp_updated_at_ist = now_ist_str
-                    _add_source(rec, "Google News GMP RSS")
-                    if diag is not None:
-                        diag["rss_hits"] = diag.get("rss_hits", 0) + 1
-                    return rec, "rss_hit"
-    except Exception:
-        pass
+    # Discover & read up to 5 web pages / RSS hits for additional GMP rumours
+    web_quotes = _search_gmp_web_and_read_pages(rec.company, upper, now_ist_str, max_pages=MAX_WEB_PAGES_PER_IPO)
+    collected_quotes.extend(web_quotes)
+
+    if collected_quotes:
+        rec.gmp_quotes = collected_quotes
+        inr_vals = [float(q["gmp_inr"]) for q in collected_quotes if q.get("gmp_inr") is not None]
+        pct_vals = [float(q["gmp_pct"]) for q in collected_quotes if q.get("gmp_pct") is not None]
+        if inr_vals:
+            rec.gmp_inr = round(statistics.mean(inr_vals), 2)
+        if pct_vals:
+            rec.gmp_pct = round(statistics.mean(pct_vals), 2)
+        rec.gmp_source = f"Avg of {len(collected_quotes)} unofficial source(s)"
+        rec.gmp_updated_at_ist = now_ist_str
+        for q in collected_quotes:
+            _add_source(rec, q["source"])
+        if diag is not None:
+            if web_quotes:
+                diag["web_search_hits"] = diag.get("web_search_hits", 0) + 1
+            if len(collected_quotes) > len(web_quotes):
+                diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
+        return rec, "multi_source_hit"
 
     if diag is not None:
         diag["unresolved_count"] = diag.get("unresolved_count", 0) + 1
@@ -1189,9 +1337,9 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
     q = urllib.parse.quote(f'"{rec.company}" IPO subscription OR lot size OR allotment OR listing')
     url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
     headlines: List[str] = []
-    try:
-        resp = requests.get(url, timeout=7, headers=HEADERS)
-        if resp.status_code == 200 and resp.text:
+    resp = _safe_get(url, timeout=7)
+    if resp is not None:
+        try:
             root = ET.fromstring(resp.text)
             for item in root.findall(".//item")[:8]:
                 t_el = item.find("title")
@@ -1218,8 +1366,8 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
                     rec.actual_listing_price = float(m_list.group(1).replace(",", ""))
                     rec.status = "LISTED"
             _add_source(rec, "Google News India RSS")
-    except Exception:
-        pass
+        except Exception:
+            pass
     rec.headlines = headlines[:6]
     return rec
 
@@ -1375,6 +1523,81 @@ def _has_manual_gmp_override(override_doc: Dict, slug: str) -> bool:
     return any(fields.get(k) not in (None, "") for k in ("gmp_inr", "gmp_pct", "gmp_source"))
 
 
+def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) -> Dict[str, Any]:
+    by_ipo: Dict[str, Dict[str, Any]] = {}
+    source_rollup: Dict[str, Dict[str, Any]] = {}
+
+    for rec in records:
+        slug = rec["slug"]
+        upper = float(rec.get("price_high") or rec.get("price_low") or 0.0)
+        quotes: List[Dict[str, Any]] = list(rec.get("gmp_quotes") or [])
+
+        # Include manual override or single-value GMP when no quote list exists
+        if not quotes and (rec.get("gmp_inr") is not None or rec.get("gmp_pct") is not None):
+            gmp_inr = rec.get("gmp_inr")
+            gmp_pct = rec.get("gmp_pct")
+            implied = round(upper + float(gmp_inr), 2) if (gmp_inr is not None and upper > 0) else None
+            quotes.append({
+                "source": rec.get("gmp_source") or "Override / Manual",
+                "tier": "manual_override" if rec.get("override_applied") else "unofficial_tracker",
+                "gmp_inr": gmp_inr,
+                "gmp_pct": gmp_pct,
+                "implied_price": implied,
+                "url": "",
+                "as_of_ist": rec.get("gmp_updated_at_ist") or now_ist_str,
+            })
+
+        for q in quotes:
+            src_name = q["source"]
+            bucket = source_rollup.setdefault(src_name, {"source": src_name, "tier": q.get("tier", "unofficial_tracker"), "count": 0, "gmp_values": []})
+            bucket["count"] += 1
+            if q.get("gmp_inr") is not None:
+                bucket["gmp_values"].append(float(q["gmp_inr"]))
+
+        inr_vals = [float(q["gmp_inr"]) for q in quotes if q.get("gmp_inr") is not None]
+        pct_vals = [float(q["gmp_pct"]) for q in quotes if q.get("gmp_pct") is not None]
+        imp_vals = [float(q["implied_price"]) for q in quotes if q.get("implied_price") is not None]
+
+        by_ipo[slug] = {
+            "slug": slug,
+            "company": rec["company"],
+            "status": rec["status"],
+            "price_high": upper,
+            "model_base_price": rec.get("expected_listing_base"),
+            "quotes": quotes,
+            "stats": {
+                "quote_count": len(quotes),
+                "avg_gmp_inr": round(statistics.mean(inr_vals), 2) if inr_vals else None,
+                "median_gmp_inr": round(statistics.median(inr_vals), 2) if inr_vals else None,
+                "min_gmp_inr": round(min(inr_vals), 2) if inr_vals else None,
+                "max_gmp_inr": round(max(inr_vals), 2) if inr_vals else None,
+                "spread_inr": round(max(inr_vals) - min(inr_vals), 2) if len(inr_vals) >= 2 else 0.0,
+                "avg_gmp_pct": round(statistics.mean(pct_vals), 2) if pct_vals else None,
+                "avg_implied_price": round(statistics.mean(imp_vals), 2) if imp_vals else None,
+            },
+        }
+
+    top_sources = sorted(
+        [
+            {
+                "source": b["source"],
+                "tier": b["tier"],
+                "ipos_covered": b["count"],
+                "avg_gmp_inr": round(statistics.mean(b["gmp_values"]), 2) if b["gmp_values"] else None,
+            }
+            for b in source_rollup.values()
+        ],
+        key=lambda x: (-x["ipos_covered"], x["source"]),
+    )
+
+    return {
+        "generated_at_ist": now_ist_str,
+        "official_sources_note": "NSE/BSE/SEBI filings publish issue price, subscription, and listing dates—not GMP. All GMP rows are unofficial dealer/tracker quotes or manual overrides.",
+        "top_sources": top_sources[:15],
+        "by_ipo": by_ipo,
+    }
+
+
 def run_ipo_monitor(out_dir: str = "output") -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
@@ -1400,7 +1623,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     gmp_entries = _build_gmp_lookup_table()
     gmp_diag: Dict[str, int] = {
         "candidates_checked": 0,
-        "rss_hits": 0,
+        "web_search_hits": 0,
         "tracker_hits": 0,
         "skipped_listed": 0,
         "skipped_manual_override": 0,
@@ -1466,7 +1689,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         "gmp_diagnostics": gmp_diag,
         "market_bias_pct": macro["computed_macro_bias_pct"],
         "macro_regime": {**macro, "open_pipeline_cr": round(open_pipeline_cr, 2), "recent_listing_avg_pct": recent_listing_avg_pct},
-        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial RSS/tracker quotes or manual overrides.",
+        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial tracker/search quotes or manual overrides.",
         "counts": {
             "total": len(records),
             "open": sum(1 for r in records if r["status"] == "OPEN"),
@@ -1479,6 +1702,11 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
 
     with open(os.path.join(out_dir, "ipos_latest.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
+
+    rumours_payload = _build_gmp_rumours_payload(records, now_ist_str)
+    with open(os.path.join(out_dir, "gmp_rumours.json"), "w", encoding="utf-8") as f:
+        json.dump(rumours_payload, f, indent=2, ensure_ascii=False)
+
     return payload
 
 
