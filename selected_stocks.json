@@ -1,5 +1,21 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "CUPID",
+    "IDEA",
+    "IEX",
+    "PTCIL",
+    "WAAREERTL",
+    "WHIRLPOOL",
+    "YESBANK"
+  ],
+  "baselines": {
+    "CUPID": 405.35,
+    "IDEA": 10.83,
+    "IEX": 107.18,
+    "PTCIL": 25465,
+    "WAAREERTL": 616.8,
+    "WHIRLPOOL": 750.4,
+    "YESBANK": 19.69
+  }
 }
