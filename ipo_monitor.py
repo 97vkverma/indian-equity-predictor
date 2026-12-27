@@ -387,65 +387,6 @@ def _pct_delta(target: Optional[float], anchor: float) -> Optional[float]:
     return round(((float(target) - anchor) / anchor) * 100.0, 2)
 
 
-def _is_shifted_cap_echo(gmp_inr: Optional[float], upper_price: float) -> bool:
-    if gmp_inr is None or upper_price <= 0:
-        return False
-    return abs(float(gmp_inr) - upper_price) < 0.01
-
-
-def _sanitize_gmp_record(rec: IpoRecord, now_ist_str: str = "") -> IpoRecord:
-    """Purge shifted cap-price echoes and keep gmp_inr/gmp_pct/implied consistent."""
-    upper = rec.price_high if rec.price_high > 0 else rec.price_low
-    has_explicit_gmp_override = rec.override_applied and any(
-        k in (rec.override_fields_used or []) for k in ("gmp_inr", "gmp_pct")
-    )
-
-    cleaned_quotes: List[Dict[str, Any]] = []
-    for q in (rec.gmp_quotes or []):
-        if not isinstance(q, dict):
-            continue
-        tier = str(q.get("tier") or "")
-        q_inr = q.get("gmp_inr")
-        q_pct = q.get("gmp_pct")
-        if tier != "manual_override":
-            if q_inr is not None and _is_shifted_cap_echo(float(q_inr), upper):
-                continue
-            if q_pct is not None and abs(float(q_pct)) > 400.0:
-                continue
-        q_imp = round(upper + float(q_inr), 2) if (q_inr is not None and upper > 0) else q.get("implied_price")
-        cleaned_quotes.append({
-            **q,
-            "implied_price": q_imp,
-            "vs_retail_pct": _pct_delta(q_imp, upper),
-        })
-
-    rec.gmp_quotes = cleaned_quotes
-
-    if cleaned_quotes:
-        inr_vals = [float(q["gmp_inr"]) for q in cleaned_quotes if q.get("gmp_inr") is not None]
-        pct_vals = [float(q["gmp_pct"]) for q in cleaned_quotes if q.get("gmp_pct") is not None]
-        if not has_explicit_gmp_override:
-            rec.gmp_inr = round(statistics.mean(inr_vals), 2) if inr_vals else None
-            if pct_vals:
-                rec.gmp_pct = round(statistics.mean(pct_vals), 2)
-            elif rec.gmp_inr is not None and upper > 0:
-                rec.gmp_pct = round((rec.gmp_inr / upper) * 100.0, 2)
-            else:
-                rec.gmp_pct = None
-            rec.gmp_source = f"Avg of {len(cleaned_quotes)} unofficial source(s)"
-            if now_ist_str:
-                rec.gmp_updated_at_ist = now_ist_str
-    elif not has_explicit_gmp_override:
-        if rec.gmp_inr is not None and _is_shifted_cap_echo(rec.gmp_inr, upper):
-            rec.gmp_inr = None
-            rec.gmp_pct = None
-            rec.gmp_implied_price = None
-            rec.gmp_source = ""
-            rec.gmp_updated_at_ist = ""
-
-    return rec
-
-
 def _parse_date_iso(text: str, ref_year: int) -> str:
     if not text or _is_placeholder(text):
         return ""
@@ -554,7 +495,7 @@ def _load_state(out_dir: str) -> Dict[str, IpoRecord]:
                         c_slug = _canonical_slug(filtered["slug"], filtered["company"])
                         filtered["slug"] = c_slug
                         if c_slug not in state:
-                            state[c_slug] = _sanitize_gmp_record(IpoRecord(**filtered))
+                            state[c_slug] = IpoRecord(**filtered)
         except Exception:
             pass
 
@@ -563,7 +504,7 @@ def _load_state(out_dir: str) -> Dict[str, IpoRecord]:
         if c_slug not in state:
             filtered = {k: v for k, v in seed.items() if k in valid_fields}
             filtered["slug"] = c_slug
-            state[c_slug] = _sanitize_gmp_record(IpoRecord(**filtered))
+            state[c_slug] = IpoRecord(**filtered)
     return state
 
 
@@ -1371,7 +1312,7 @@ def fetch_gmp_signals(
         gmp_inr = matched.get("gmp_inr")
         gmp_pct = matched.get("gmp_pct")
         # Guard against table column shifts where cap price was copied into GMP
-        if _is_shifted_cap_echo(gmp_inr, upper):
+        if gmp_inr is not None and upper > 0 and abs(float(gmp_inr) - upper) < 0.01:
             continue
         if gmp_inr is None and gmp_pct is not None and upper > 0:
             gmp_inr = round(upper * (float(gmp_pct) / 100.0), 2)
@@ -1626,9 +1567,9 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
         quotes: List[Dict[str, Any]] = []
         for q in (rec.get("gmp_quotes") or []):
             q_inr = q.get("gmp_inr")
-            if str(q.get("tier") or "") != "manual_override" and q_inr is not None and _is_shifted_cap_echo(float(q_inr), upper):
-                continue
-            q_imp = round(upper + float(q_inr), 2) if (q_inr is not None and upper > 0) else q.get("implied_price")
+            q_imp = q.get("implied_price")
+            if q_imp is None and q_inr is not None and upper > 0:
+                q_imp = round(upper + float(q_inr), 2)
             quotes.append({
                 **q,
                 "implied_price": q_imp,
@@ -1638,25 +1579,21 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
         if not quotes and (rec.get("gmp_inr") is not None or rec.get("gmp_pct") is not None):
             gmp_inr = rec.get("gmp_inr")
             gmp_pct = rec.get("gmp_pct")
-            if not (rec.get("override_applied") and _is_shifted_cap_echo(gmp_inr, upper)):
-                implied = round(upper + float(gmp_inr), 2) if (gmp_inr is not None and upper > 0) else None
-                quotes.append({
-                    "source": rec.get("gmp_source") or "Override / Manual",
-                    "tier": "manual_override" if rec.get("override_applied") else "unofficial_tracker",
-                    "gmp_inr": gmp_inr,
-                    "gmp_pct": gmp_pct,
-                    "implied_price": implied,
-                    "vs_retail_pct": _pct_delta(implied, upper),
-                    "url": "",
-                    "as_of_ist": rec.get("gmp_updated_at_ist") or now_ist_str,
-                })
+            implied = round(upper + float(gmp_inr), 2) if (gmp_inr is not None and upper > 0) else None
+            quotes.append({
+                "source": rec.get("gmp_source") or "Override / Manual",
+                "tier": "manual_override" if rec.get("override_applied") else "unofficial_tracker",
+                "gmp_inr": gmp_inr,
+                "gmp_pct": gmp_pct,
+                "implied_price": implied,
+                "vs_retail_pct": _pct_delta(implied, upper),
+                "url": "",
+                "as_of_ist": rec.get("gmp_updated_at_ist") or now_ist_str,
+            })
 
         existing = by_ipo.get(canon_slug)
-        if existing:
-            existing_quotes = existing.get("quotes") or []
-            existing_has_px = float(existing.get("price_high") or 0) > 0
-            if existing_has_px and len(existing_quotes) >= len(quotes):
-                continue
+        if existing and len(existing.get("quotes") or []) >= len(quotes) and float(existing.get("price_high") or 0) > 0:
+            continue
 
         for q in quotes:
             src_name = q["source"]
@@ -1778,7 +1715,6 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     for rec in enriched_map.values():
         rec = fetch_actual_listing_price_if_listed(rec, today)
         rec = compute_lot_and_qib_tables(rec)
-        rec = _sanitize_gmp_record(rec, now_ist_str)
         rec = sync_gmp_fields(rec, now_ist_str)
         if _should_keep_in_lifecycle(rec, today):
             active_objs.append(rec)
