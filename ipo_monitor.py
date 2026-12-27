@@ -18,7 +18,7 @@ import requests
 IST = ZoneInfo("Asia/Kolkata")
 LISTED_RETENTION_DAYS = 7
 CLOSED_STALE_DAYS = 25
-MAX_WEB_PAGES_PER_IPO = 5
+MAX_WEB_PAGES_PER_IPO = 8
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
@@ -32,6 +32,17 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json,*/*;q=0.8",
     "Accept-Language": "en-IN,en;q=0.9",
 }
+
+TARGET_GMP_DOMAINS = [
+    "ipomaster.net",
+    "ipo4u.in",
+    "alphave.in",
+    "chittorgarh.com",
+    "investorgain.com",
+    "ipowatch.in",
+    "gmpipowatch.in",
+    "ipocentral.in",
+]
 
 
 def _browser_headers(referer: str = "https://www.google.com/") -> Dict[str, str]:
@@ -1109,21 +1120,91 @@ def _domain_label(url: str) -> str:
         return "web"
 
 
+def _extract_gmp_with_gemini(
+    company: str,
+    upper_price: float,
+    excerpts: List[Tuple[str, str, str]],
+    now_ist_str: str,
+) -> List[Dict[str, Any]]:
+    """Optional AI reader over fetched pages/reports (requires GEMINI_API_KEY)."""
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if not api_key or not excerpts:
+        return []
+
+    combined = "\n\n".join(
+        f"[{label} | {url}]\n{text[:2500]}" for label, url, text in excerpts[:MAX_WEB_PAGES_PER_IPO]
+    )
+    prompt = (
+        f"Extract unofficial Grey Market Premium (GMP) quotes for '{company}' "
+        f"(upper price band: {upper_price}). Return ONLY JSON: "
+        '{"quotes":[{"source":"...","gmp_inr":0.0,"gmp_pct":0.0,"as_of":"..."}]}. '
+        "Ignore issue price/cap price if not explicitly labeled GMP.\n\n" + combined
+    )
+    try:
+        resp = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}",
+            json={
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1},
+            },
+            timeout=12,
+        )
+        if resp.status_code != 200:
+            return []
+        raw_txt = (
+            resp.json()
+            .get("candidates", [{}])[0]
+            .get("content", {})
+            .get("parts", [{}])[0]
+            .get("text", "")
+        )
+        parsed = json.loads(raw_txt)
+        out: List[Dict[str, Any]] = []
+        for q in (parsed.get("quotes") or [])[:5]:
+            gmp_inr = _parse_float(q.get("gmp_inr"))
+            gmp_pct = _parse_float(q.get("gmp_pct"))
+            if gmp_inr is None and gmp_pct is None:
+                continue
+            if gmp_inr is None and gmp_pct is not None and upper_price > 0:
+                gmp_inr = round(upper_price * (gmp_pct / 100.0), 2)
+            implied = round(upper_price + float(gmp_inr), 2) if (gmp_inr is not None and upper_price > 0) else None
+            out.append({
+                "source": f"AI Reader · {str(q.get('source') or 'Web Report').strip()} (Unofficial)",
+                "tier": "ai_web_reader",
+                "gmp_inr": gmp_inr,
+                "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
+                "implied_price": implied,
+                "vs_retail_pct": _pct_delta(implied, upper_price),
+                "url": "",
+                "as_of_ist": str(q.get("as_of") or now_ist_str),
+            })
+        return out
+    except Exception:
+        return []
+
+
 def _search_gmp_web_and_read_pages(
     company: str,
     upper_price: float,
     now_ist_str: str,
     max_pages: int = MAX_WEB_PAGES_PER_IPO,
 ) -> List[Dict[str, Any]]:
-    """Discovers up to 5 web pages via Google News RSS / DuckDuckGo-lite search and reads them."""
+    """Discovers up to max_pages web pages across Google News RSS + DuckDuckGo (with targeted GMP domains), reads them, and runs optional AI extraction."""
     quotes: List[Dict[str, Any]] = []
     candidate_urls: List[Tuple[str, str]] = []
     seen_urls = set()
+    page_excerpts: List[Tuple[str, str, str]] = []
 
-    query = f'"{company}" IPO GMP today grey market premium'
-    gn_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
-    gn_resp = _safe_get(gn_url, timeout=6)
-    if gn_resp is not None:
+    broad_query = f'"{company}" IPO GMP today grey market premium'
+    site_filter = " OR ".join(f"site:{d}" for d in TARGET_GMP_DOMAINS[:6])
+    targeted_query = f'"{company}" IPO GMP ({site_filter})'
+
+    # 1. Google News RSS search (yields titles/descriptions + outbound links)
+    for query in (broad_query, targeted_query):
+        gn_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
+        gn_resp = _safe_get(gn_url, timeout=6)
+        if gn_resp is None:
+            continue
         try:
             root = ET.fromstring(gn_resp.text)
             for item in root.findall(".//item")[:8]:
@@ -1145,11 +1226,14 @@ def _search_gmp_web_and_read_pages(
                     })
                 if link and link not in seen_urls and len(candidate_urls) < max_pages:
                     seen_urls.add(link)
-                    candidate_urls.append((link, "Google News Link"))
+                    candidate_urls.append((link, _domain_label(link)))
         except Exception:
             pass
 
-    if len(candidate_urls) < max_pages:
+    # 2. DuckDuckGo HTML search fallback for direct tracker pages (ipomaster, ipo4u, alphave, investorgain, ipowatch, etc.)
+    for query in (targeted_query, broad_query):
+        if len(candidate_urls) >= max_pages:
+            break
         ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(query)}"
         ddg_resp = _safe_get(ddg_url, timeout=7, referer="https://duckduckgo.com/")
         if ddg_resp is not None:
@@ -1170,6 +1254,7 @@ def _search_gmp_web_and_read_pages(
             except Exception:
                 pass
 
+    # 3. Read up to max_pages discovered pages with browser-like headers
     sess = requests.Session()
     tokens = _norm_tokens(company)
     for page_url, src_label in candidate_urls[:max_pages]:
@@ -1179,6 +1264,7 @@ def _search_gmp_web_and_read_pages(
         plain = _clean_html(page_resp.text)[:120000]
         if tokens and not any(t in plain.lower() for t in tokens[:2]):
             continue
+        page_excerpts.append((src_label, page_url, plain))
         gmp_inr, gmp_pct = _extract_gmp_from_text(plain, upper_price)
         if gmp_inr is not None or gmp_pct is not None:
             implied = round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None
@@ -1193,6 +1279,12 @@ def _search_gmp_web_and_read_pages(
                 "as_of_ist": now_ist_str,
             })
 
+    # 4. Optional AI extraction over fetched page excerpts when regex missed or GEMINI_API_KEY is configured
+    if page_excerpts and os.environ.get("GEMINI_API_KEY"):
+        ai_quotes = _extract_gmp_with_gemini(company, upper_price, page_excerpts, now_ist_str)
+        quotes.extend(ai_quotes)
+
+    # Deduplicate by (source, gmp_inr, gmp_pct)
     dedup: List[Dict[str, Any]] = []
     seen_q = set()
     for q_row in quotes:
@@ -1211,6 +1303,8 @@ def _build_gmp_lookup_table() -> List[Dict[str, Any]]:
         ("Investorgain Live GMP", "https://www.investorgain.com/report/live-ipo-gmp/331/"),
         ("IPOWatch GMP Table", "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"),
         ("Chittorgarh GMP", "https://www.chittorgarh.com/report/ipo-gmp-grey-market-premium/109/"),
+        ("IPO Master GMP", "https://ipomaster.net/"),
+        ("IPO4U GMP", "https://ipo4u.in/"),
     ]
     for src_name, url in sources:
         resp = _safe_get(url, timeout=8)
@@ -1291,7 +1385,7 @@ def fetch_gmp_signals(
     gmp_entries: Optional[List[Dict[str, Any]]] = None,
     diag: Optional[Dict[str, int]] = None,
 ) -> Tuple[IpoRecord, str]:
-    """Row-aware tracker table + up to 5-page web search/read GMP discovery."""
+    """Row-aware tracker table + extended web search/read + optional AI GMP discovery."""
     if diag is not None:
         diag["candidates_checked"] = diag.get("candidates_checked", 0) + 1
     if rec.status == "LISTED":
@@ -1340,6 +1434,8 @@ def fetch_gmp_signals(
         for q in collected_quotes:
             _add_source(rec, q["source"])
         if diag is not None:
+            if any(q.get("tier") == "ai_web_reader" for q in web_quotes):
+                diag["ai_reader_hits"] = diag.get("ai_reader_hits", 0) + 1
             if web_quotes:
                 diag["web_search_hits"] = diag.get("web_search_hits", 0) + 1
             if len(collected_quotes) > len(web_quotes):
@@ -1678,6 +1774,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
     gmp_diag: Dict[str, int] = {
         "candidates_checked": 0,
         "web_search_hits": 0,
+        "ai_reader_hits": 0,
         "tracker_hits": 0,
         "skipped_listed": 0,
         "skipped_manual_override": 0,
