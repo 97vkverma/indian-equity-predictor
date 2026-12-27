@@ -1082,10 +1082,8 @@ def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[floa
     if m_inr:
         parsed = _parse_float(m_inr.group(1))
         if parsed is not None:
-            if upper_price > 0 and abs(parsed - upper_price) < 0.01:
-                parsed = None
             max_abs = max(2500.0, upper_price * 2.0) if upper_price > 0 else 5000.0
-            if parsed is not None and -max_abs <= parsed <= max_abs:
+            if -max_abs <= parsed <= max_abs:
                 gmp_inr = round(parsed, 2)
 
     m_pct = re.search(
