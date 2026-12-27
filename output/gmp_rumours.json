@@ -1,7 +1,13 @@
 {
-  "generated_at_ist": "2026-12-27 08:03:10 IST",
+  "generated_at_ist": "2026-12-27 13:55:38 IST",
   "official_sources_note": "NSE/BSE/SEBI filings publish issue price, subscription, and listing dates—not GMP. All GMP rows are unofficial dealer/tracker quotes or manual overrides.",
   "top_sources": [
+    {
+      "source": "IPO Master GMP (Unofficial)",
+      "tier": "unofficial_tracker",
+      "ipos_covered": 21,
+      "avg_gmp_inr": 109.61
+    },
     {
       "source": "Investorgain Live GMP (Unofficial)",
       "tier": "unofficial_tracker",
@@ -15,10 +21,10 @@
       "avg_gmp_inr": 196.36
     },
     {
-      "source": "Public GMP Tracker HTML (Unofficial)",
+      "source": "IPO4U GMP (Unofficial)",
       "tier": "unofficial_tracker",
-      "ipos_covered": 1,
-      "avg_gmp_inr": 100.0
+      "ipos_covered": 7,
+      "avg_gmp_inr": 31.29
     }
   ],
   "by_ipo": {
@@ -39,21 +45,41 @@
           "implied_price": 114.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 260.0,
+          "gmp_pct": 356.14,
+          "implied_price": 317.0,
+          "vs_retail_pct": 456.14,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO4U GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 28.0,
+          "gmp_pct": -50.88,
+          "implied_price": 85.0,
+          "vs_retail_pct": 49.12,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 1,
-        "avg_gmp_inr": 57.0,
+        "quote_count": 3,
+        "avg_gmp_inr": 115.0,
         "median_gmp_inr": 57.0,
-        "min_gmp_inr": 57.0,
-        "max_gmp_inr": 57.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 114.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
-        "max_vs_retail_pct": 100.0
+        "min_gmp_inr": 28.0,
+        "max_gmp_inr": 260.0,
+        "spread_inr": 232.0,
+        "avg_gmp_pct": 101.75,
+        "avg_implied_price": 172.0,
+        "avg_vs_retail_pct": 201.75,
+        "min_vs_retail_pct": 49.12,
+        "max_vs_retail_pct": 456.14
       }
     },
     "oswal-cables": {
@@ -73,21 +99,51 @@
           "implied_price": 212.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 141.0,
+          "gmp_pct": 33.02,
+          "implied_price": 247.0,
+          "vs_retail_pct": 133.02,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 106.0,
+          "gmp_pct": 5.7,
+          "implied_price": 212.0,
+          "vs_retail_pct": 100.0,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO4U GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 28.0,
+          "gmp_pct": -73.58,
+          "implied_price": 134.0,
+          "vs_retail_pct": 26.42,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 1,
-        "avg_gmp_inr": 106.0,
+        "quote_count": 4,
+        "avg_gmp_inr": 95.25,
         "median_gmp_inr": 106.0,
-        "min_gmp_inr": 106.0,
-        "max_gmp_inr": 106.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 212.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
-        "max_vs_retail_pct": 100.0
+        "min_gmp_inr": 28.0,
+        "max_gmp_inr": 141.0,
+        "spread_inr": 113.0,
+        "avg_gmp_pct": -8.71,
+        "avg_implied_price": 201.25,
+        "avg_vs_retail_pct": 89.86,
+        "min_vs_retail_pct": 26.42,
+        "max_vs_retail_pct": 133.02
       }
     },
     "ndr-invit-trust": {
@@ -107,7 +163,7 @@
           "implied_price": 290.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -117,7 +173,7 @@
           "implied_price": 290.0,
           "vs_retail_pct": 100.0,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
@@ -195,7 +251,7 @@
           "implied_price": 196.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -205,21 +261,41 @@
           "implied_price": 196.0,
           "vs_retail_pct": 100.0,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 153.0,
+          "gmp_pct": 56.12,
+          "implied_price": 251.0,
+          "vs_retail_pct": 156.12,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO4U GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 22.0,
+          "gmp_pct": -77.55,
+          "implied_price": 120.0,
+          "vs_retail_pct": 22.45,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 98.0,
+        "quote_count": 4,
+        "avg_gmp_inr": 92.75,
         "median_gmp_inr": 98.0,
-        "min_gmp_inr": 98.0,
-        "max_gmp_inr": 98.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 196.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
-        "max_vs_retail_pct": 100.0
+        "min_gmp_inr": 22.0,
+        "max_gmp_inr": 153.0,
+        "spread_inr": 131.0,
+        "avg_gmp_pct": -5.36,
+        "avg_implied_price": 190.75,
+        "avg_vs_retail_pct": 94.64,
+        "min_vs_retail_pct": 22.45,
+        "max_vs_retail_pct": 156.12
       }
     },
     "krishna-buildspace": {
@@ -239,7 +315,7 @@
           "implied_price": 272.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -249,20 +325,50 @@
           "implied_price": 272.0,
           "vs_retail_pct": 100.0,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 110.0,
+          "gmp_pct": -19.12,
+          "implied_price": 246.0,
+          "vs_retail_pct": 80.88,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 136.0,
+          "gmp_pct": 2.6,
+          "implied_price": 272.0,
+          "vs_retail_pct": 100.0,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO4U GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 22.0,
+          "gmp_pct": -83.82,
+          "implied_price": 158.0,
+          "vs_retail_pct": 16.18,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 136.0,
+        "quote_count": 5,
+        "avg_gmp_inr": 108.0,
         "median_gmp_inr": 136.0,
-        "min_gmp_inr": 136.0,
+        "min_gmp_inr": 22.0,
         "max_gmp_inr": 136.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 272.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
+        "spread_inr": 114.0,
+        "avg_gmp_pct": -20.07,
+        "avg_implied_price": 244.0,
+        "avg_vs_retail_pct": 79.41,
+        "min_vs_retail_pct": 16.18,
         "max_vs_retail_pct": 100.0
       }
     },
@@ -283,7 +389,7 @@
           "implied_price": 284.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -293,20 +399,40 @@
           "implied_price": 284.0,
           "vs_retail_pct": 100.0,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 105.0,
+          "gmp_pct": -26.06,
+          "implied_price": 247.0,
+          "vs_retail_pct": 73.94,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 142.0,
+          "gmp_pct": 4.2,
+          "implied_price": 284.0,
+          "vs_retail_pct": 100.0,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 142.0,
+        "quote_count": 4,
+        "avg_gmp_inr": 132.75,
         "median_gmp_inr": 142.0,
-        "min_gmp_inr": 142.0,
+        "min_gmp_inr": 105.0,
         "max_gmp_inr": 142.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 284.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
+        "spread_inr": 37.0,
+        "avg_gmp_pct": -5.46,
+        "avg_implied_price": 274.75,
+        "avg_vs_retail_pct": 93.49,
+        "min_vs_retail_pct": 73.94,
         "max_vs_retail_pct": 100.0
       }
     },
@@ -327,20 +453,50 @@
           "implied_price": 162.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 28.0,
+          "gmp_pct": -65.43,
+          "implied_price": 109.0,
+          "vs_retail_pct": 34.57,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 81.0,
+          "gmp_pct": 61.7,
+          "implied_price": 162.0,
+          "vs_retail_pct": 100.0,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO4U GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 28.0,
+          "gmp_pct": -65.43,
+          "implied_price": 109.0,
+          "vs_retail_pct": 34.57,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 1,
-        "avg_gmp_inr": 81.0,
-        "median_gmp_inr": 81.0,
-        "min_gmp_inr": 81.0,
+        "quote_count": 4,
+        "avg_gmp_inr": 54.5,
+        "median_gmp_inr": 54.5,
+        "min_gmp_inr": 28.0,
         "max_gmp_inr": 81.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 162.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
+        "spread_inr": 53.0,
+        "avg_gmp_pct": -17.29,
+        "avg_implied_price": 135.5,
+        "avg_vs_retail_pct": 67.28,
+        "min_vs_retail_pct": 34.57,
         "max_vs_retail_pct": 100.0
       }
     },
@@ -361,7 +517,7 @@
           "implied_price": 530.0,
           "vs_retail_pct": 100.0,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -371,21 +527,74 @@
           "implied_price": 530.0,
           "vs_retail_pct": 100.0,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 56.0,
+          "gmp_pct": -78.87,
+          "implied_price": 321.0,
+          "vs_retail_pct": 21.13,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 265.0,
+          "gmp_pct": 6.8,
+          "implied_price": 530.0,
+          "vs_retail_pct": 100.0,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO4U GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 28.0,
+          "gmp_pct": -89.43,
+          "implied_price": 293.0,
+          "vs_retail_pct": 10.57,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 265.0,
+        "quote_count": 5,
+        "avg_gmp_inr": 175.8,
         "median_gmp_inr": 265.0,
-        "min_gmp_inr": 265.0,
+        "min_gmp_inr": 28.0,
         "max_gmp_inr": 265.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": 0.0,
-        "avg_implied_price": 530.0,
-        "avg_vs_retail_pct": 100.0,
-        "min_vs_retail_pct": 100.0,
+        "spread_inr": 237.0,
+        "avg_gmp_pct": -32.3,
+        "avg_implied_price": 440.8,
+        "avg_vs_retail_pct": 66.34,
+        "min_vs_retail_pct": 10.57,
         "max_vs_retail_pct": 100.0
+      }
+    },
+    "tmc-transformers": {
+      "slug": "tmc-transformers",
+      "company": "TMC Transformers Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": null,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
       }
     },
     "atomberg": {
@@ -405,7 +614,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
@@ -414,29 +623,6 @@
         "median_gmp_inr": 127.0,
         "min_gmp_inr": 127.0,
         "max_gmp_inr": 127.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
-    "tmc-transformers": {
-      "slug": "tmc-transformers",
-      "company": "TMC Transformers Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -478,28 +664,28 @@
       "model_base_vs_retail_pct": 3.83,
       "quotes": [
         {
-          "source": "Public GMP Tracker HTML (Unofficial)",
+          "source": "IPO4U GMP (Unofficial)",
           "tier": "unofficial_tracker",
-          "gmp_inr": 100.0,
-          "gmp_pct": 571.76,
-          "implied_price": 117.49,
-          "vs_retail_pct": 571.76,
-          "url": "",
-          "as_of_ist": "2026-12-27 06:27:57 IST"
+          "gmp_inr": 63.0,
+          "gmp_pct": 260.21,
+          "implied_price": 80.49,
+          "vs_retail_pct": 360.21,
+          "url": "https://ipo4u.in/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
         "quote_count": 1,
-        "avg_gmp_inr": 100.0,
-        "median_gmp_inr": 100.0,
-        "min_gmp_inr": 100.0,
-        "max_gmp_inr": 100.0,
+        "avg_gmp_inr": 63.0,
+        "median_gmp_inr": 63.0,
+        "min_gmp_inr": 63.0,
+        "max_gmp_inr": 63.0,
         "spread_inr": 0.0,
-        "avg_gmp_pct": 571.76,
-        "avg_implied_price": 117.49,
-        "avg_vs_retail_pct": 571.76,
-        "min_vs_retail_pct": 571.76,
-        "max_vs_retail_pct": 571.76
+        "avg_gmp_pct": 260.21,
+        "avg_implied_price": 80.49,
+        "avg_vs_retail_pct": 360.21,
+        "min_vs_retail_pct": 360.21,
+        "max_vs_retail_pct": 360.21
       }
     },
     "turborg-maker-carlsberg-india": {
@@ -525,50 +711,6 @@
         "max_vs_retail_pct": null
       }
     },
-    "carlsberg": {
-      "slug": "carlsberg",
-      "company": "Carlsberg Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [
-        {
-          "source": "Investorgain Live GMP (Unofficial)",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 425.0,
-          "gmp_pct": null,
-          "implied_price": null,
-          "vs_retail_pct": null,
-          "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
-        },
-        {
-          "source": "IPOWatch GMP Table (Unofficial)",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 425.0,
-          "gmp_pct": null,
-          "implied_price": null,
-          "vs_retail_pct": null,
-          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
-        }
-      ],
-      "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 425.0,
-        "median_gmp_inr": 425.0,
-        "min_gmp_inr": 425.0,
-        "max_gmp_inr": 425.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
     "ecofuel-systems-india": {
       "slug": "ecofuel-systems-india",
       "company": "Ecofuel Systems India Limited",
@@ -586,7 +728,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -596,26 +738,100 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 21.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 108.0,
+          "gmp_pct": 10.2,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 108.0,
+        "quote_count": 4,
+        "avg_gmp_inr": 86.25,
         "median_gmp_inr": 108.0,
-        "min_gmp_inr": 108.0,
+        "min_gmp_inr": 21.0,
         "max_gmp_inr": 108.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
+        "spread_inr": 87.0,
+        "avg_gmp_pct": 10.2,
         "avg_implied_price": null,
         "avg_vs_retail_pct": null,
         "min_vs_retail_pct": null,
         "max_vs_retail_pct": null
       }
     },
-    "eco-fuel-systems-india": {
-      "slug": "eco-fuel-systems-india",
-      "company": "Eco Fuel Systems (India) Limited",
+    "carlsberg": {
+      "slug": "carlsberg",
+      "company": "Carlsberg Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [
+        {
+          "source": "Investorgain Live GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 425.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPOWatch GMP Table (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 425.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": null,
+          "gmp_pct": 24.2,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        }
+      ],
+      "stats": {
+        "quote_count": 3,
+        "avg_gmp_inr": 425.0,
+        "median_gmp_inr": 425.0,
+        "min_gmp_inr": 425.0,
+        "max_gmp_inr": 425.0,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": 24.2,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "monomark-engineering": {
+      "slug": "monomark-engineering",
+      "company": "Monomark Engineering Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -659,9 +875,9 @@
         "max_vs_retail_pct": null
       }
     },
-    "monomark-engineering": {
-      "slug": "monomark-engineering",
-      "company": "Monomark Engineering Limited",
+    "eco-fuel-systems-india": {
+      "slug": "eco-fuel-systems-india",
+      "company": "Eco Fuel Systems (India) Limited",
       "status": "UPCOMING",
       "price_high": 0.0,
       "retail_cutoff_price": null,
@@ -699,7 +915,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -709,17 +925,37 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 21.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 72.0,
+          "gmp_pct": 0.0,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 72.0,
+        "quote_count": 4,
+        "avg_gmp_inr": 59.25,
         "median_gmp_inr": 72.0,
-        "min_gmp_inr": 72.0,
+        "min_gmp_inr": 21.0,
         "max_gmp_inr": 72.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
+        "spread_inr": 51.0,
+        "avg_gmp_pct": 0.0,
         "avg_implied_price": null,
         "avg_vs_retail_pct": null,
         "min_vs_retail_pct": null,
@@ -743,15 +979,112 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 84.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 84.0,
+          "gmp_pct": 0.0,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 1,
+        "quote_count": 3,
         "avg_gmp_inr": 84.0,
         "median_gmp_inr": 84.0,
         "min_gmp_inr": 84.0,
         "max_gmp_inr": 84.0,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": 0.0,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "harit-industries": {
+      "slug": "harit-industries",
+      "company": "Harit Industries Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [
+        {
+          "source": "Investorgain Live GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 120.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPOWatch GMP Table (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 120.0,
+          "gmp_pct": null,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": null,
+          "gmp_pct": 0.0,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        }
+      ],
+      "stats": {
+        "quote_count": 3,
+        "avg_gmp_inr": 120.0,
+        "median_gmp_inr": 120.0,
+        "min_gmp_inr": 120.0,
+        "max_gmp_inr": 120.0,
+        "spread_inr": 0.0,
+        "avg_gmp_pct": 0.0,
+        "avg_implied_price": null,
+        "avg_vs_retail_pct": null,
+        "min_vs_retail_pct": null,
+        "max_vs_retail_pct": null
+      }
+    },
+    "foodlink-f-b-holdings-india": {
+      "slug": "foodlink-f-b-holdings-india",
+      "company": "Foodlink F&B Holdings (India) Limited",
+      "status": "UPCOMING",
+      "price_high": 0.0,
+      "retail_cutoff_price": null,
+      "model_base_price": 0.0,
+      "model_base_vs_retail_pct": null,
+      "quotes": [],
+      "stats": {
+        "quote_count": 0,
+        "avg_gmp_inr": null,
+        "median_gmp_inr": null,
+        "min_gmp_inr": null,
+        "max_gmp_inr": null,
         "spread_inr": 0.0,
         "avg_gmp_pct": null,
         "avg_implied_price": null,
@@ -800,7 +1133,7 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         },
         {
           "source": "IPOWatch GMP Table (Unofficial)",
@@ -810,84 +1143,27 @@
           "implied_price": null,
           "vs_retail_pct": null,
           "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
+          "as_of_ist": "2026-12-27 13:55:38 IST"
+        },
+        {
+          "source": "IPO Master GMP (Unofficial)",
+          "tier": "unofficial_tracker",
+          "gmp_inr": null,
+          "gmp_pct": 1.4,
+          "implied_price": null,
+          "vs_retail_pct": null,
+          "url": "https://ipomaster.net/",
+          "as_of_ist": "2026-12-27 13:55:38 IST"
         }
       ],
       "stats": {
-        "quote_count": 2,
+        "quote_count": 3,
         "avg_gmp_inr": 110.0,
         "median_gmp_inr": 110.0,
         "min_gmp_inr": 110.0,
         "max_gmp_inr": 110.0,
         "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
-    "harit-industries": {
-      "slug": "harit-industries",
-      "company": "Harit Industries Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [
-        {
-          "source": "Investorgain Live GMP (Unofficial)",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 120.0,
-          "gmp_pct": null,
-          "implied_price": null,
-          "vs_retail_pct": null,
-          "url": "https://www.investorgain.com/report/live-ipo-gmp/331/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
-        },
-        {
-          "source": "IPOWatch GMP Table (Unofficial)",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 120.0,
-          "gmp_pct": null,
-          "implied_price": null,
-          "vs_retail_pct": null,
-          "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-          "as_of_ist": "2026-12-27 08:03:10 IST"
-        }
-      ],
-      "stats": {
-        "quote_count": 2,
-        "avg_gmp_inr": 120.0,
-        "median_gmp_inr": 120.0,
-        "min_gmp_inr": 120.0,
-        "max_gmp_inr": 120.0,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
-        "avg_implied_price": null,
-        "avg_vs_retail_pct": null,
-        "min_vs_retail_pct": null,
-        "max_vs_retail_pct": null
-      }
-    },
-    "foodlink-f-b-holdings-india": {
-      "slug": "foodlink-f-b-holdings-india",
-      "company": "Foodlink F&B Holdings (India) Limited",
-      "status": "UPCOMING",
-      "price_high": 0.0,
-      "retail_cutoff_price": null,
-      "model_base_price": 0.0,
-      "model_base_vs_retail_pct": null,
-      "quotes": [],
-      "stats": {
-        "quote_count": 0,
-        "avg_gmp_inr": null,
-        "median_gmp_inr": null,
-        "min_gmp_inr": null,
-        "max_gmp_inr": null,
-        "spread_inr": 0.0,
-        "avg_gmp_pct": null,
+        "avg_gmp_pct": 1.4,
         "avg_implied_price": null,
         "avg_vs_retail_pct": null,
         "min_vs_retail_pct": null,
