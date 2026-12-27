@@ -1001,7 +1001,7 @@ def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[floa
     gmp_pct: Optional[float] = None
 
     m_inr = re.search(
-        r"(?:GMP|grey\s*market\s*premium)[^0-9+-₹\n]{0,20}([+-]?\s*₹?\s*\d[\d,]*(?:\.\d+)?)\s*(?:₹|rs\.?|inr)?",
+        r"(?:GMP|grey\s*market\s*premium|kostak|sauda)[^0-9+-₹\n]{0,25}([+-]?\s*₹?\s*\d[\d,]*(?:\.\d+)?)\s*(?:₹|rs\.?|inr)?",
         text,
         flags=re.IGNORECASE,
     )
@@ -1013,7 +1013,7 @@ def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[floa
                 gmp_inr = round(parsed, 2)
 
     m_pct = re.search(
-        r"(?:GMP|grey\s*market\s*premium)[^%\n]{0,35}([+-]?\s*\d+(?:\.\d+)?)\s*%",
+        r"(?:GMP|grey\s*market\s*premium)[^%\n]{0,40}([+-]?\s*\d+(?:\.\d+)?)\s*%",
         text,
         flags=re.IGNORECASE,
     )
@@ -1037,18 +1037,52 @@ def _company_matches_feed(company: str, blob_lower: str) -> bool:
     return len(tokens[0]) >= 6 and tokens[0] in blob_lower
 
 
-def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str, has_manual_gmp_override: bool = False) -> IpoRecord:
-    """Option 2: Non-blocking, best-effort GMP RSS/web lookup (never overrides manual edits)."""
-    if rec.status == "LISTED" or has_manual_gmp_override:
-        return rec
+def _fetch_tracker_html_index() -> List[str]:
+    """Fetch plain-text snippets from public GMP tracker pages once per run (best-effort)."""
+    snippets: List[str] = []
+    urls = [
+        "https://www.investorgain.com/report/live-ipo-gmp/331/",
+        "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+    ]
+    for url in urls:
+        try:
+            resp = requests.get(url, timeout=6, headers=HEADERS)
+            if resp.status_code == 200 and resp.text:
+                plain = _clean_html(resp.text)
+                if plain:
+                    snippets.append(plain[:120000])
+        except Exception:
+            continue
+    return snippets
+
+
+def fetch_gmp_signals(
+    rec: IpoRecord,
+    now_ist_str: str,
+    has_manual_gmp_override: bool = False,
+    tracker_snippets: Optional[List[str]] = None,
+    diag: Optional[Dict[str, int]] = None,
+) -> Tuple[IpoRecord, str]:
+    """Step 1: Non-blocking, best-effort GMP RSS/tracker lookup (never overrides manual edits)."""
+    if diag is not None:
+        diag["candidates_checked"] = diag.get("candidates_checked", 0) + 1
+    if rec.status == "LISTED":
+        if diag is not None:
+            diag["skipped_listed"] = diag.get("skipped_listed", 0) + 1
+        return rec, "skipped_listed"
+    if has_manual_gmp_override:
+        if diag is not None:
+            diag["skipped_manual_override"] = diag.get("skipped_manual_override", 0) + 1
+        return rec, "skipped_manual_override"
+
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
-    q = urllib.parse.quote(f'"{rec.company}" IPO GMP OR "grey market premium"')
+    q = urllib.parse.quote(f'"{rec.company}" IPO (GMP OR "grey market premium" OR kostak OR sauda)')
     rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
     try:
         resp = requests.get(rss_url, timeout=6, headers=HEADERS)
         if resp.status_code == 200 and resp.text:
             root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:6]:
+            for item in root.findall(".//item")[:8]:
                 t_el = item.find("title")
                 d_el = item.find("description")
                 title = _clean_html(t_el.text) if t_el is not None and t_el.text else ""
@@ -1060,7 +1094,9 @@ def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str, has_manual_gmp_override:
                     rec.gmp_source = "Google News GMP RSS (Unofficial)"
                     rec.gmp_updated_at_ist = now_ist_str
                     _add_source(rec, "Google News GMP RSS")
-                    return rec
+                    if diag is not None:
+                        diag["rss_hits"] = diag.get("rss_hits", 0) + 1
+                    return rec, "rss_hit"
     except Exception:
         pass
 
@@ -1074,7 +1110,7 @@ def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str, has_manual_gmp_override:
             if resp.status_code != 200 or not resp.text:
                 continue
             root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:20]:
+            for item in root.findall(".//item")[:25]:
                 title = _clean_html(item.findtext("title") or "")
                 desc = _clean_html(item.findtext("description") or "")
                 blob = f"{title} {desc}"
@@ -1086,10 +1122,30 @@ def fetch_gmp_signals(rec: IpoRecord, now_ist_str: str, has_manual_gmp_override:
                         rec.gmp_source = f"{src} (Unofficial)"
                         rec.gmp_updated_at_ist = now_ist_str
                         _add_source(rec, src)
-                        return rec
+                        if diag is not None:
+                            diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
+                        return rec, "tracker_rss_hit"
         except Exception:
             continue
-    return rec
+
+    for plain in tracker_snippets or []:
+        idx = plain.lower().find(re.sub(r"\b(limited|ltd)\b", "", rec.company.lower()).strip())
+        if idx != -1:
+            window = plain[max(0, idx - 60) : min(len(plain), idx + 220)]
+            gmp_inr, gmp_pct = _extract_gmp_from_text(f"GMP {window}", upper)
+            if gmp_inr is not None or gmp_pct is not None:
+                rec.gmp_inr = gmp_inr
+                rec.gmp_pct = gmp_pct
+                rec.gmp_source = "Public GMP Tracker HTML (Unofficial)"
+                rec.gmp_updated_at_ist = now_ist_str
+                _add_source(rec, "Public GMP Tracker HTML")
+                if diag is not None:
+                    diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
+                return rec, "tracker_html_hit"
+
+    if diag is not None:
+        diag["unresolved_count"] = diag.get("unresolved_count", 0) + 1
+    return rec, "unresolved"
 
 
 def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> IpoRecord:
@@ -1304,10 +1360,27 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         else:
             merged_records[rec.slug] = rec
 
+    tracker_snippets = _fetch_tracker_html_index()
+    gmp_diag: Dict[str, int] = {
+        "candidates_checked": 0,
+        "rss_hits": 0,
+        "tracker_hits": 0,
+        "skipped_listed": 0,
+        "skipped_manual_override": 0,
+        "unresolved_count": 0,
+    }
+
     def _enrich(slug: str) -> IpoRecord:
         rec = merged_records[slug]
         rec = fetch_ipo_news_and_extract_signals(rec, now_ist)
-        return fetch_gmp_signals(rec, now_ist_str, has_manual_gmp_override=_has_manual_gmp_override(override_doc, slug))
+        rec, _ = fetch_gmp_signals(
+            rec,
+            now_ist_str,
+            has_manual_gmp_override=_has_manual_gmp_override(override_doc, slug),
+            tracker_snippets=tracker_snippets,
+            diag=gmp_diag,
+        )
+        return rec
 
     enriched_map: Dict[str, IpoRecord] = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -1353,6 +1426,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
             "listed_retention_days": LISTED_RETENTION_DAYS,
         },
         "overrides_meta": override_summary,
+        "gmp_diagnostics": gmp_diag,
         "market_bias_pct": macro["computed_macro_bias_pct"],
         "macro_regime": {**macro, "open_pipeline_cr": round(open_pipeline_cr, 2), "recent_listing_avg_pct": recent_listing_avg_pct},
         "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial RSS/tracker quotes or manual overrides.",
@@ -1373,4 +1447,4 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
 
 if __name__ == "__main__":
     res = run_ipo_monitor()
-    print(f"IPO Monitor complete at {res['generated_at_ist']} | {res['counts']} | Overrides={res['overrides_meta']['applied_count']} | MacroBias={res['market_bias_pct']}%")
+    print(f"IPO Monitor complete at {res['generated_at_ist']} | {res['counts']} | Overrides={res['overrides_meta']['applied_count']} | GMP={res['gmp_diagnostics']} | MacroBias={res['market_bias_pct']}%")
