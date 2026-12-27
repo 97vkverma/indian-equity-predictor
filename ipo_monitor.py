@@ -1311,9 +1311,6 @@ def fetch_gmp_signals(
     for matched in _match_gmp_entries(rec.company, gmp_entries or []):
         gmp_inr = matched.get("gmp_inr")
         gmp_pct = matched.get("gmp_pct")
-        # Guard against table column shifts where cap price was copied into GMP
-        if gmp_inr is not None and upper > 0 and abs(float(gmp_inr) - upper) < 0.01:
-            continue
         if gmp_inr is None and gmp_pct is not None and upper > 0:
             gmp_inr = round(upper * (float(gmp_pct) / 100.0), 2)
         if gmp_inr is not None or gmp_pct is not None:
@@ -1592,8 +1589,11 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
             })
 
         existing = by_ipo.get(canon_slug)
-        if existing and len(existing.get("quotes") or []) >= len(quotes) and float(existing.get("price_high") or 0) > 0:
-            continue
+        if existing:
+            existing_quotes = existing.get("quotes") or []
+            existing_has_px = float(existing.get("price_high") or 0) > 0
+            if (existing_quotes or existing_has_px) and len(existing_quotes) >= len(quotes):
+                continue
 
         for q in quotes:
             src_name = q["source"]
