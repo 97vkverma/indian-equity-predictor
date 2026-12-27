@@ -993,6 +993,16 @@ def _backfill_from_text(rec: IpoRecord, text: str, ref_year: int) -> None:
                 setattr(rec, target, max(getattr(rec, target), val))
 
 
+def _norm_tokens(name: str) -> List[str]:
+    s = re.sub(r"\([^)]*\)", " ", (name or "").lower())
+    s = re.sub(
+        r"\b(ipo|limited|ltd|india|industries|technologies|technology|systems|solutions|private|pvt)\b",
+        " ",
+        s,
+    )
+    return [t for t in re.findall(r"[a-z0-9]+", s) if len(t) >= 3]
+
+
 def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[float], Optional[float]]:
     """Best-effort parser for explicit GMP mentions (INR and/or %) with sanity guards."""
     if not text:
@@ -1027,43 +1037,96 @@ def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[floa
     return gmp_inr, gmp_pct
 
 
-def _company_matches_feed(company: str, blob_lower: str) -> bool:
-    cleaned = re.sub(r"\b(limited|ltd|india|industries|technologies|systems)\b", " ", company.lower())
-    tokens = [t for t in re.findall(r"[a-z0-9]+", cleaned) if len(t) >= 3]
-    if not tokens:
-        return False
-    if len(tokens) >= 2:
-        return tokens[0] in blob_lower and tokens[1] in blob_lower
-    return len(tokens[0]) >= 6 and tokens[0] in blob_lower
-
-
-def _fetch_tracker_html_index() -> List[str]:
-    """Fetch plain-text snippets from public GMP tracker pages once per run (best-effort)."""
-    snippets: List[str] = []
-    urls = [
-        "https://www.investorgain.com/report/live-ipo-gmp/331/",
-        "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+def _build_gmp_lookup_table() -> List[Dict[str, Any]]:
+    """Parses <tr> rows from public GMP tracker tables into isolated per-IPO entries."""
+    entries: List[Dict[str, Any]] = []
+    seen_keys = set()
+    sources = [
+        ("Investorgain Live GMP", "https://www.investorgain.com/report/live-ipo-gmp/331/"),
+        ("IPOWatch GMP Table", "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"),
+        ("Chittorgarh GMP", "https://www.chittorgarh.com/report/ipo-gmp-grey-market-premium/109/"),
     ]
-    for url in urls:
+    for src_name, url in sources:
         try:
-            resp = requests.get(url, timeout=6, headers=HEADERS)
-            if resp.status_code == 200 and resp.text:
-                plain = _clean_html(resp.text)
-                if plain:
-                    snippets.append(plain[:120000])
+            resp = requests.get(url, timeout=8, headers=HEADERS)
+            if resp.status_code != 200 or not resp.text:
+                continue
+            rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.IGNORECASE | re.DOTALL)
+            for row_html in rows:
+                cells = [
+                    _clean_html(c)
+                    for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row_html, flags=re.IGNORECASE | re.DOTALL)
+                ]
+                cells = [c for c in cells if c]
+                if len(cells) < 2:
+                    continue
+                co_cell = cells[0]
+                tokens = _norm_tokens(co_cell)
+                if not tokens or any(w in co_cell.lower() for w in ("company", "ipo name", "gmp", "price")):
+                    continue
+
+                gmp_inr: Optional[float] = None
+                gmp_pct: Optional[float] = None
+                for cell in cells[1:5]:
+                    if gmp_inr is None:
+                        m_val = re.match(
+                            r"^[+-]?\s*₹?\s*(\d+(?:\.\d+)?)\s*(?:\(([+-]?\d+(?:\.\d+)?)\s*%\))?$",
+                            cell.strip(),
+                        )
+                        if m_val:
+                            v = float(m_val.group(1))
+                            if -2000 <= v <= 3000:
+                                gmp_inr = round(v, 2)
+                            if m_val.group(2):
+                                gmp_pct = round(float(m_val.group(2)), 2)
+                    if gmp_pct is None:
+                        m_p = re.search(r"([+-]?\d+(?:\.\d+)?)\s*%", cell)
+                        if m_p:
+                            pv = float(m_p.group(1))
+                            if -90.0 <= pv <= 400.0:
+                                gmp_pct = round(pv, 2)
+
+                if gmp_inr is None and gmp_pct is None:
+                    gmp_inr, gmp_pct = _extract_gmp_from_text(f"GMP {' | '.join(cells[1:])}", 0.0)
+
+                if gmp_inr is not None or gmp_pct is not None:
+                    key = f"{src_name}:{' '.join(tokens[:3])}"
+                    if key not in seen_keys:
+                        seen_keys.add(key)
+                        entries.append({
+                            "tokens": set(tokens),
+                            "gmp_inr": gmp_inr,
+                            "gmp_pct": gmp_pct,
+                            "source": f"{src_name} (Unofficial)",
+                        })
         except Exception:
             continue
-    return snippets
+    return entries
+
+
+def _match_gmp_entry(company: str, entries: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+    rec_tokens = set(_norm_tokens(company))
+    if not rec_tokens:
+        return None
+    best_entry: Optional[Dict[str, Any]] = None
+    best_score = 0
+    for entry in entries:
+        overlap = len(rec_tokens & entry["tokens"])
+        needed = min(2, len(rec_tokens))
+        if overlap >= needed and overlap > best_score:
+            best_score = overlap
+            best_entry = entry
+    return best_entry
 
 
 def fetch_gmp_signals(
     rec: IpoRecord,
     now_ist_str: str,
     has_manual_gmp_override: bool = False,
-    tracker_snippets: Optional[List[str]] = None,
+    gmp_entries: Optional[List[Dict[str, Any]]] = None,
     diag: Optional[Dict[str, int]] = None,
 ) -> Tuple[IpoRecord, str]:
-    """Step 1: Non-blocking, best-effort GMP RSS/tracker lookup (never overrides manual edits)."""
+    """Row-aware GMP lookup with Google News RSS fallback (never overrides manual edits)."""
     if diag is not None:
         diag["candidates_checked"] = diag.get("candidates_checked", 0) + 1
     if rec.status == "LISTED":
@@ -1076,6 +1139,23 @@ def fetch_gmp_signals(
         return rec, "skipped_manual_override"
 
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
+
+    matched = _match_gmp_entry(rec.company, gmp_entries or [])
+    if matched is not None:
+        gmp_inr = matched.get("gmp_inr")
+        gmp_pct = matched.get("gmp_pct")
+        if gmp_inr is None and gmp_pct is not None and upper > 0:
+            gmp_inr = round(upper * (gmp_pct / 100.0), 2)
+        if gmp_inr is not None or gmp_pct is not None:
+            rec.gmp_inr = gmp_inr
+            rec.gmp_pct = gmp_pct
+            rec.gmp_source = str(matched.get("source") or "GMP Table (Unofficial)")
+            rec.gmp_updated_at_ist = now_ist_str
+            _add_source(rec, rec.gmp_source)
+            if diag is not None:
+                diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
+            return rec, "tracker_table_hit"
+
     q = urllib.parse.quote(f'"{rec.company}" IPO (GMP OR "grey market premium" OR kostak OR sauda)')
     rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
     try:
@@ -1099,49 +1179,6 @@ def fetch_gmp_signals(
                     return rec, "rss_hit"
     except Exception:
         pass
-
-    tracker_urls = [
-        ("Investorgain RSS", "https://www.investorgain.com/rss/ipo-gmp.xml"),
-        ("IPOWatch RSS", "https://ipowatch.in/feed/"),
-    ]
-    for src, url in tracker_urls:
-        try:
-            resp = requests.get(url, timeout=6, headers=HEADERS)
-            if resp.status_code != 200 or not resp.text:
-                continue
-            root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:25]:
-                title = _clean_html(item.findtext("title") or "")
-                desc = _clean_html(item.findtext("description") or "")
-                blob = f"{title} {desc}"
-                if _company_matches_feed(rec.company, blob.lower()):
-                    gmp_inr, gmp_pct = _extract_gmp_from_text(blob, upper)
-                    if gmp_inr is not None or gmp_pct is not None:
-                        rec.gmp_inr = gmp_inr
-                        rec.gmp_pct = gmp_pct
-                        rec.gmp_source = f"{src} (Unofficial)"
-                        rec.gmp_updated_at_ist = now_ist_str
-                        _add_source(rec, src)
-                        if diag is not None:
-                            diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
-                        return rec, "tracker_rss_hit"
-        except Exception:
-            continue
-
-    for plain in tracker_snippets or []:
-        idx = plain.lower().find(re.sub(r"\b(limited|ltd)\b", "", rec.company.lower()).strip())
-        if idx != -1:
-            window = plain[max(0, idx - 60) : min(len(plain), idx + 220)]
-            gmp_inr, gmp_pct = _extract_gmp_from_text(f"GMP {window}", upper)
-            if gmp_inr is not None or gmp_pct is not None:
-                rec.gmp_inr = gmp_inr
-                rec.gmp_pct = gmp_pct
-                rec.gmp_source = "Public GMP Tracker HTML (Unofficial)"
-                rec.gmp_updated_at_ist = now_ist_str
-                _add_source(rec, "Public GMP Tracker HTML")
-                if diag is not None:
-                    diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
-                return rec, "tracker_html_hit"
 
     if diag is not None:
         diag["unresolved_count"] = diag.get("unresolved_count", 0) + 1
@@ -1360,7 +1397,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         else:
             merged_records[rec.slug] = rec
 
-    tracker_snippets = _fetch_tracker_html_index()
+    gmp_entries = _build_gmp_lookup_table()
     gmp_diag: Dict[str, int] = {
         "candidates_checked": 0,
         "rss_hits": 0,
@@ -1377,7 +1414,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
             rec,
             now_ist_str,
             has_manual_gmp_override=_has_manual_gmp_override(override_doc, slug),
-            tracker_snippets=tracker_snippets,
+            gmp_entries=gmp_entries,
             diag=gmp_diag,
         )
         return rec
