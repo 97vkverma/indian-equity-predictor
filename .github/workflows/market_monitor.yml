@@ -39,6 +39,8 @@ jobs:
           python equity_event_monitor.py --tagged "$TAGGED_TICKERS" --out-dir output
 
       - name: Run IPO Monitor (non-blocking)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -f ipo_monitor.py ]; then
             python ipo_monitor.py || echo "IPO monitor skipped/failed; continuing equity sync"
