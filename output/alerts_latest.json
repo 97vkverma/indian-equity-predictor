@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-28 10:10:52 IST",
+  "generated_at_ist": "2026-12-28 10:20:43 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -21,20 +21,20 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 58.71,
+      "ltp": 58.77,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -0.64,
-      "ret_1m_pct": -5.6,
-      "vol_ratio": 0.27,
-      "sma_20": 60.88,
+      "day_change_pct": -0.54,
+      "ret_1m_pct": -5.5,
+      "vol_ratio": 0.31,
+      "sma_20": 60.89,
       "support_10d": 57.5,
       "resistance_10d": 69.99,
       "event_score": -0.448,
       "cause_effect_score": 0.0,
-      "profit_score": -4.35,
-      "pre_fall_risk_score": 46.1,
+      "profit_score": -4.34,
+      "pre_fall_risk_score": 46.0,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 0.0,
       "surge_level": "LOW",
@@ -43,29 +43,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -2.67,
-          "target_price": 57.14,
-          "downside_risk_pct": 86.8,
+          "expected_return_pct": -2.65,
+          "target_price": 57.21,
+          "downside_risk_pct": 86.7,
           "confidence_pct": 78.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -4.99,
-          "target_price": 55.78,
-          "downside_risk_pct": 84.4,
+          "expected_return_pct": -4.97,
+          "target_price": 55.85,
+          "downside_risk_pct": 84.3,
           "confidence_pct": 76.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -6.48,
-          "target_price": 54.91,
-          "downside_risk_pct": 78.8,
+          "expected_return_pct": -6.46,
+          "target_price": 54.97,
+          "downside_risk_pct": 78.7,
           "confidence_pct": 72.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -9.97,
-          "target_price": 52.86,
+          "expected_return_pct": -9.94,
+          "target_price": 52.93,
           "downside_risk_pct": 79.2,
           "confidence_pct": 73.2
         }
@@ -78,7 +78,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹662.39 Cr",
+        "Market Cap: ₹662.51 Cr",
         "Rev Growth: +5.9% YoY",
         "OPM: -55.7%"
       ],
@@ -87,7 +87,7 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹662.39 Cr",
+        "Market Cap: ₹662.51 Cr",
         "Rev Growth: +5.9% YoY",
         "OPM: -55.7%",
         "77%",
@@ -100,9 +100,9 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 68.7h ago] Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "[Google News India · 68.7h ago] HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "[Google News Market Catalysts · 0.4h ago] Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit"
+        "[Google News India · 68.8h ago] Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News India · 68.8h ago] HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News Market Catalysts · 0.6h ago] Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit"
       ],
       "news_sources_checked": [
         "Google News India",
@@ -111,7 +111,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Earnings/Guidance] \"Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit\" -> Impact: Profit drop, wider loss, or guidance cut pressures near-term price",
-        "Trading below 20-DMA (₹60.88)"
+        "Trading below 20-DMA (₹60.89)"
       ]
     }
   ]
