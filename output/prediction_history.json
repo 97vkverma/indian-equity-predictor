@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-28 15:35 IST",
+  "updated_at_ist": "2026-12-28 15:39 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -10,6 +10,16 @@
         "gmp_inr": 48.75,
         "gmp_source_count": 4,
         "total_x": 29.95,
+        "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-28 15:39 IST",
+        "status": "OPEN",
+        "expected_listing_base": 112.54,
+        "fundamental_expected_listing_base": 86.72,
+        "gmp_inr": 48.75,
+        "gmp_source_count": 4,
+        "total_x": 30.15,
         "qib_x": 0.01
       }
     ],
@@ -23,6 +33,16 @@
         "gmp_source_count": 4,
         "total_x": 0.29,
         "qib_x": 0.06
+      },
+      {
+        "at_ist": "2026-12-28 15:39 IST",
+        "status": "OPEN",
+        "expected_listing_base": 109.31,
+        "fundamental_expected_listing_base": 107.73,
+        "gmp_inr": 4.37,
+        "gmp_source_count": 4,
+        "total_x": 0.35,
+        "qib_x": 0.06
       }
     ],
     "shriram-food-industry": [
@@ -35,6 +55,16 @@
         "gmp_source_count": 4,
         "total_x": 2.31,
         "qib_x": 15.2
+      },
+      {
+        "at_ist": "2026-12-28 15:39 IST",
+        "status": "OPEN",
+        "expected_listing_base": 60.91,
+        "fundamental_expected_listing_base": 62.59,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 2.323,
+        "qib_x": 15.2
       }
     ],
     "transline-technologies": [
@@ -46,6 +76,16 @@
         "gmp_inr": 7.0,
         "gmp_source_count": 5,
         "total_x": 1.31,
+        "qib_x": 0.62
+      },
+      {
+        "at_ist": "2026-12-28 15:39 IST",
+        "status": "OPEN",
+        "expected_listing_base": 273.41,
+        "fundamental_expected_listing_base": 275.53,
+        "gmp_inr": 7.0,
+        "gmp_source_count": 5,
+        "total_x": 1.314,
         "qib_x": 0.62
       }
     ],
@@ -143,6 +183,18 @@
         "gmp_source_count": 0,
         "total_x": 0.0,
         "qib_x": 0.0
+      }
+    ],
+    "eco-fuel-systems-india": [
+      {
+        "at_ist": "2026-12-28 15:39 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 112.48,
+        "fundamental_expected_listing_base": 115.94,
+        "gmp_inr": 3.0,
+        "gmp_source_count": 4,
+        "total_x": 3.95,
+        "qib_x": 4.35
       }
     ]
   }
