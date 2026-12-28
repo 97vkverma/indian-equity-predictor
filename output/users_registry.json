@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "reserved_admin_username": "vikram",
-  "revision": 5,
+  "revision": 6,
   "updated_by_username": "vikram",
-  "updated_at_ist": "2026-12-28 20:01:10 IST",
+  "updated_at_ist": "2026-12-28 20:01:33 IST",
   "access_rules": {
     "username_only_sync": true,
     "credentials_managed_in_account_credentials": true,
@@ -38,7 +38,7 @@
       "username": "viewer",
       "user_id": "viewer",
       "role": "viewer",
-      "status": "pending",
+      "status": "approved",
       "protected": false,
       "password_changeable_by_admin": true,
       "salt": "",
@@ -50,7 +50,7 @@
       "bound_device_label": "",
       "bound_at_ist": "",
       "last_seen_ist": "",
-      "updated_at_ist": "2026-12-28 19:40:30 IST"
+      "updated_at_ist": "2026-12-28 20:01:33 IST"
     },
     "deepak": {
       "username": "deepak",
