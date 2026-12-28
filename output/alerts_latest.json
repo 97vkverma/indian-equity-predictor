@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-28 09:40:40 IST",
+  "generated_at_ist": "2026-12-28 09:50:43 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -19,58 +19,56 @@
       "cohort": "WEALTH_DESTROYER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 20.28,
+      "ltp": 20.07,
       "tagged_baseline_price": 19.69,
-      "since_tagged_change_inr": 0.59,
-      "since_tagged_change_pct": 3.0,
-      "day_change_pct": 3.0,
-      "ret_1m_pct": 13.23,
-      "vol_ratio": 2.15,
-      "sma_20": 18.16,
+      "since_tagged_change_inr": 0.38,
+      "since_tagged_change_pct": 1.93,
+      "day_change_pct": 1.93,
+      "ret_1m_pct": 12.06,
+      "vol_ratio": 2.36,
+      "sma_20": 18.15,
       "support_10d": 17.56,
       "resistance_10d": 20.24,
       "event_score": -0.008,
       "cause_effect_score": 0.0,
-      "profit_score": 0.54,
-      "pre_fall_risk_score": 38.2,
+      "profit_score": 0.36,
+      "pre_fall_risk_score": 38.8,
       "fall_warning_level": "WATCH",
-      "surge_radar_score": 16.2,
+      "surge_radar_score": 4.5,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
-        "Volume breakout: +3.00% on 2.15x volume accumulation",
-        "Cleared 10-day resistance high (₹20.24)",
-        "Momentum above 20-DMA (₹18.16)",
+        "Momentum above 20-DMA (₹18.15)",
         "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.34,
-          "target_price": 20.21,
-          "downside_risk_pct": 71.7,
-          "confidence_pct": 65.8
+          "expected_return_pct": -0.53,
+          "target_price": 19.96,
+          "downside_risk_pct": 73.2,
+          "confidence_pct": 66.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.14,
-          "target_price": 20.25,
-          "downside_risk_pct": 69.5,
-          "confidence_pct": 64.4
+          "expected_return_pct": -0.46,
+          "target_price": 19.98,
+          "downside_risk_pct": 70.7,
+          "confidence_pct": 65.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.71,
-          "target_price": 20.63,
-          "downside_risk_pct": 65.4,
-          "confidence_pct": 66.3
+          "expected_return_pct": 1.45,
+          "target_price": 20.36,
+          "downside_risk_pct": 66.0,
+          "confidence_pct": 66.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 2.06,
-          "target_price": 20.7,
-          "downside_risk_pct": 66.1,
-          "confidence_pct": 65.9
+          "expected_return_pct": 1.78,
+          "target_price": 20.43,
+          "downside_risk_pct": 66.5,
+          "confidence_pct": 65.6
         }
       },
       "matched_analogs": [
@@ -115,12 +113,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 3.4h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-        "[Corporate Filings & Reports · 3.5h ago] SMBC likely to lift Yes Bank stake to 60-62% at Rs 18-19.50 a share; announcement expected on Dec 30 - Moneycontrol.com",
-        "[Corporate Filings & Reports · 16.1h ago] Japan's Sumitomo Mitsui Plans To Acquire Yes Bank In $8.1 Billion-Deal: Report - NDTV Profit",
-        "[Corporate Filings & Reports · 1.4h ago] Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
-        "[Corporate Filings & Reports · 0.5h ago] SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders - Livemint",
-        "[Corporate Filings & Reports · 3.5h ago] Yes Bank to weigh fund-raise as SMFG looks to hike stake - The Times of India"
+        "[Yahoo Finance · 3.5h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+        "[Corporate Filings & Reports · 3.7h ago] SMBC likely to lift Yes Bank stake to 60-62% at Rs 18-19.50 a share; announcement expected on Dec 30 - Moneycontrol.com",
+        "[Corporate Filings & Reports · 16.3h ago] Japan's Sumitomo Mitsui Plans To Acquire Yes Bank In $8.1 Billion-Deal: Report - NDTV Profit",
+        "[Corporate Filings & Reports · 1.6h ago] Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
+        "[Corporate Filings & Reports · 0.7h ago] SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders - Livemint",
+        "[Corporate Filings & Reports · 3.6h ago] Yes Bank to weigh fund-raise as SMFG looks to hike stake - The Times of India"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -142,58 +140,56 @@
       "cohort": "WEALTH_DESTROYER",
       "is_tagged": true,
       "is_custom_demat": false,
-      "ltp": 20.28,
+      "ltp": 20.07,
       "tagged_baseline_price": 19.69,
-      "since_tagged_change_inr": 0.59,
-      "since_tagged_change_pct": 3.0,
-      "day_change_pct": 3.0,
-      "ret_1m_pct": 13.23,
-      "vol_ratio": 2.15,
-      "sma_20": 18.16,
+      "since_tagged_change_inr": 0.38,
+      "since_tagged_change_pct": 1.93,
+      "day_change_pct": 1.93,
+      "ret_1m_pct": 12.06,
+      "vol_ratio": 2.36,
+      "sma_20": 18.15,
       "support_10d": 17.56,
       "resistance_10d": 20.24,
       "event_score": -0.008,
       "cause_effect_score": 0.0,
-      "profit_score": 0.54,
-      "pre_fall_risk_score": 38.2,
+      "profit_score": 0.36,
+      "pre_fall_risk_score": 38.8,
       "fall_warning_level": "WATCH",
-      "surge_radar_score": 16.2,
+      "surge_radar_score": 4.5,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
-        "Volume breakout: +3.00% on 2.15x volume accumulation",
-        "Cleared 10-day resistance high (₹20.24)",
-        "Momentum above 20-DMA (₹18.16)",
+        "Momentum above 20-DMA (₹18.15)",
         "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.34,
-          "target_price": 20.21,
-          "downside_risk_pct": 71.7,
-          "confidence_pct": 65.8
+          "expected_return_pct": -0.53,
+          "target_price": 19.96,
+          "downside_risk_pct": 73.2,
+          "confidence_pct": 66.9
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.14,
-          "target_price": 20.25,
-          "downside_risk_pct": 69.5,
-          "confidence_pct": 64.4
+          "expected_return_pct": -0.46,
+          "target_price": 19.98,
+          "downside_risk_pct": 70.7,
+          "confidence_pct": 65.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.71,
-          "target_price": 20.63,
-          "downside_risk_pct": 65.4,
-          "confidence_pct": 66.3
+          "expected_return_pct": 1.45,
+          "target_price": 20.36,
+          "downside_risk_pct": 66.0,
+          "confidence_pct": 66.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 2.06,
-          "target_price": 20.7,
-          "downside_risk_pct": 66.1,
-          "confidence_pct": 65.9
+          "expected_return_pct": 1.78,
+          "target_price": 20.43,
+          "downside_risk_pct": 66.5,
+          "confidence_pct": 65.6
         }
       },
       "matched_analogs": [
@@ -238,12 +234,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 3.4h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-        "[Corporate Filings & Reports · 3.5h ago] SMBC likely to lift Yes Bank stake to 60-62% at Rs 18-19.50 a share; announcement expected on Dec 30 - Moneycontrol.com",
-        "[Corporate Filings & Reports · 16.1h ago] Japan's Sumitomo Mitsui Plans To Acquire Yes Bank In $8.1 Billion-Deal: Report - NDTV Profit",
-        "[Corporate Filings & Reports · 1.4h ago] Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
-        "[Corporate Filings & Reports · 0.5h ago] SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders - Livemint",
-        "[Corporate Filings & Reports · 3.5h ago] Yes Bank to weigh fund-raise as SMFG looks to hike stake - The Times of India"
+        "[Yahoo Finance · 3.5h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+        "[Corporate Filings & Reports · 3.7h ago] SMBC likely to lift Yes Bank stake to 60-62% at Rs 18-19.50 a share; announcement expected on Dec 30 - Moneycontrol.com",
+        "[Corporate Filings & Reports · 16.3h ago] Japan's Sumitomo Mitsui Plans To Acquire Yes Bank In $8.1 Billion-Deal: Report - NDTV Profit",
+        "[Corporate Filings & Reports · 1.6h ago] Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
+        "[Corporate Filings & Reports · 0.7h ago] SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders - Livemint",
+        "[Corporate Filings & Reports · 3.6h ago] Yes Bank to weigh fund-raise as SMFG looks to hike stake - The Times of India"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
