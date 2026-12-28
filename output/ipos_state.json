@@ -86,14 +86,14 @@
       "Total": "100.00%"
     },
     "qib_x": 0.01,
-    "hni_x": 45.55,
-    "bhni_x": 49.12,
-    "shni_x": 38.41,
-    "retail_x": 43.62,
-    "total_x": 31.64,
+    "hni_x": 47.29,
+    "bhni_x": 51.03,
+    "shni_x": 39.81,
+    "retail_x": 44.84,
+    "total_x": 32.63,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.11,
       "8%": 0.12,
@@ -105,8 +105,8 @@
     "gmp_inr": 48.75,
     "gmp_pct": 60.19,
     "gmp_implied_price": 129.75,
-    "gmp_source": "Median of 4 sources (IPO360, IPO Master, IPOwiz, Alphave)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_source": "Median of 4 sources (IPO Master, IPO360, IPOwiz, Alphave)",
+    "gmp_updated_at_ist": "2026-12-28 16:15 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 45.0,
@@ -114,20 +114,6 @@
     "gmp_spread_inr": 5.0,
     "gmp_trend_1d_inr": 0.0,
     "gmp_quotes": [
-      {
-        "source": "IPO360",
-        "source_domain": "ipo360.in",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 50.0,
-        "gmp_pct": 61.73,
-        "implied_price": 131.0,
-        "vs_retail_pct": 61.73,
-        "url": "https://www.ipo360.in/company/conceptia-technologies-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.1,
-        "is_stale": false
-      },
       {
         "source": "IPO Master",
         "source_domain": "ipomaster.net",
@@ -137,11 +123,25 @@
         "implied_price": 131.0,
         "vs_retail_pct": 61.73,
         "url": "https://ipomaster.net/ipo/conceptia-technologies-ipo/gmp",
-        "as_of_ist": "2026-12-28 15:51 IST",
+        "as_of_ist": "2026-12-28 16:15 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.21,
+        "age_hours": 0.01,
         "is_stale": false,
         "trend_1d_inr": 0.0
+      },
+      {
+        "source": "IPO360",
+        "source_domain": "ipo360.in",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 50.0,
+        "gmp_pct": 61.73,
+        "implied_price": 131.0,
+        "vs_retail_pct": 61.73,
+        "url": "https://www.ipo360.in/company/conceptia-technologies-limited-ipo",
+        "as_of_ist": "2026-12-28 16:12 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.06,
+        "is_stale": false
       },
       {
         "source": "IPOwiz",
@@ -152,9 +152,9 @@
         "implied_price": 126.0,
         "vs_retail_pct": 55.56,
         "url": "https://www.ipowiz.in/ipo/gmp/conceptia-technologies-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
+        "as_of_ist": "2026-12-28 16:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -168,17 +168,17 @@
         "url": "https://www.alphave.in/ipo/conceptia-technologies/gmp",
         "as_of_ist": "2026-12-28 15:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.56,
+        "age_hours": 0.76,
         "is_stale": false
       }
     ],
     "newest_gmp_inr": 50.0,
     "newest_gmp_pct": 61.73,
     "newest_gmp_implied_price": 131.0,
-    "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_source": "IPO Master",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:15 IST",
     "newest_gmp_timestamp_basis": "source_page",
-    "newest_gmp_url": "https://www.ipo360.in/company/conceptia-technologies-limited-ipo",
+    "newest_gmp_url": "https://ipomaster.net/ipo/conceptia-technologies-ipo/gmp",
     "newest_gmp_vs_retail_pct": 61.73,
     "google_search_gmp_results": [],
     "broker_apply": 0,
@@ -188,11 +188,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 7.0h ago] Conceptia Technologies IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-      "[Google News · 14.8h ago] Conceptia Technologies IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com",
-      "[Google News · 0.4h ago] Conceptia Technologies IPO Opens Today; Swan Defence and Krishna Defence Hold 45.50 Per Cent Stake - Dalal Street Investment Journal",
-      "[Google News · 141.0h ago] Conceptia Technologies IPO: ₹21.07 Crore SME Issue Opens December 28 - Multibagg AI",
-      "[Google News · 100.6h ago] Conceptia Technologies IPO Review by Dilip Davda (NSE SME) - IPO Watch"
+      "[Google News · 7.2h ago] Conceptia Technologies IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+      "[Google News · 15.0h ago] Conceptia Technologies IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com",
+      "[Google News · 0.5h ago] Conceptia Technologies IPO Opens Today; Swan Defence and Krishna Defence Hold 45.50 Per Cent Stake - Dalal Street Investment Journal",
+      "[Google News · 141.2h ago] Conceptia Technologies IPO: ₹21.07 Crore SME Issue Opens December 28 - Multibagg AI",
+      "[Google News · 100.8h ago] Conceptia Technologies IPO Review by Dilip Davda (NSE SME) - IPO Watch"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -360,14 +360,14 @@
       "Total": "100.00%"
     },
     "qib_x": 0.17,
-    "hni_x": 0.37,
+    "hni_x": 0.38,
     "bhni_x": 0.32,
-    "shni_x": 0.47,
-    "retail_x": 0.54,
-    "total_x": 0.4,
+    "shni_x": 0.49,
+    "retail_x": 0.55,
+    "total_x": 0.41,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.14,
       "8%": 0.16,
@@ -379,8 +379,8 @@
     "gmp_inr": 4.0,
     "gmp_pct": 3.77,
     "gmp_implied_price": 110.0,
-    "gmp_source": "Median of 4 sources (IPO360, Alphave, IPO Master, IPOwiz)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_source": "Median of 4 sources (IPO Master, IPO360, IPOwiz, Alphave)",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 4.0,
@@ -388,6 +388,21 @@
     "gmp_spread_inr": 1.0,
     "gmp_trend_1d_inr": 0.0,
     "gmp_quotes": [
+      {
+        "source": "IPO Master",
+        "source_domain": "ipomaster.net",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 5.0,
+        "gmp_pct": 4.72,
+        "implied_price": 111.0,
+        "vs_retail_pct": 4.72,
+        "url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
+        "as_of_ist": "2026-12-28 16:12 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.06,
+        "is_stale": false,
+        "trend_1d_inr": 0.0
+      },
       {
         "source": "IPO360",
         "source_domain": "ipo360.in",
@@ -397,9 +412,23 @@
         "implied_price": 110.0,
         "vs_retail_pct": 3.77,
         "url": "https://www.ipo360.in/company/oswal-cables-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
+        "is_stale": false
+      },
+      {
+        "source": "IPOwiz",
+        "source_domain": "ipowiz.in",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 4.0,
+        "gmp_pct": 3.77,
+        "implied_price": 110.0,
+        "vs_retail_pct": 3.77,
+        "url": "https://www.ipowiz.in/ipo/gmp/oswal-cables-ipo",
+        "as_of_ist": "2026-12-28 16:01 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -413,47 +442,18 @@
         "url": "https://www.alphave.in/ipo/oswal-cables/gmp",
         "as_of_ist": "2026-12-28 15:55 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.15,
-        "is_stale": false
-      },
-      {
-        "source": "IPO Master",
-        "source_domain": "ipomaster.net",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 5.0,
-        "gmp_pct": 4.72,
-        "implied_price": 111.0,
-        "vs_retail_pct": 4.72,
-        "url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
-        "as_of_ist": "2026-12-28 15:48 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.26,
-        "is_stale": false,
-        "trend_1d_inr": 0.0
-      },
-      {
-        "source": "IPOwiz",
-        "source_domain": "ipowiz.in",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 4.0,
-        "gmp_pct": 3.77,
-        "implied_price": 110.0,
-        "vs_retail_pct": 3.77,
-        "url": "https://www.ipowiz.in/ipo/gmp/oswal-cables-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.34,
         "is_stale": false
       }
     ],
-    "newest_gmp_inr": 4.0,
-    "newest_gmp_pct": 3.77,
-    "newest_gmp_implied_price": 110.0,
-    "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_inr": 5.0,
+    "newest_gmp_pct": 4.72,
+    "newest_gmp_implied_price": 111.0,
+    "newest_gmp_source": "IPO Master",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
-    "newest_gmp_url": "https://www.ipo360.in/company/oswal-cables-limited-ipo",
-    "newest_gmp_vs_retail_pct": 3.77,
+    "newest_gmp_url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
+    "newest_gmp_vs_retail_pct": 4.72,
     "google_search_gmp_results": [],
     "broker_apply": 0,
     "broker_neutral": 0,
@@ -462,11 +462,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 5.1h ago] Oswal Cables IPO booked 8% so far on Day 1; retail investors lead demand - Moneycontrol.com",
-      "[Google News · 4.9h ago] Oswal Cables IPO sees 8% subscription on Day 1, led by retail investors - FlipItMoney",
-      "[Google News · 139.5h ago] Oswal Cables to launch ₹435-crore IPO on Dec 28, price band at ₹100-106 - Business Standard",
-      "[Google News · 100.1h ago] All You Need to Know About Oswal Cables IPO - HDFC Sky",
-      "[Google News · 147.1h ago] Oswal Cables IPO – Date, Price, Review, Details and RHP - Multibagg AI"
+      "[Google News · 5.3h ago] Oswal Cables IPO booked 8% so far on Day 1; retail investors lead demand - Moneycontrol.com",
+      "[Google News · 5.1h ago] Oswal Cables IPO sees 8% subscription on Day 1, led by retail investors - FlipItMoney",
+      "[Google News · 139.7h ago] Oswal Cables to launch ₹435-crore IPO on Dec 28, price band at ₹100-106 - Business Standard",
+      "[Google News · 147.3h ago] Oswal Cables IPO – Date, Price, Review, Details and RHP - Multibagg AI",
+      "[Google News · 100.3h ago] All You Need to Know About Oswal Cables IPO - HDFC Sky"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -618,14 +618,14 @@
       "Total": "100.00%"
     },
     "qib_x": 0.66,
-    "hni_x": 4.1,
-    "bhni_x": 5.65,
-    "shni_x": 1.0,
-    "retail_x": 0.57,
-    "total_x": 1.351,
+    "hni_x": 4.17,
+    "bhni_x": 5.75,
+    "shni_x": 1.02,
+    "retail_x": 0.58,
+    "total_x": 1.372,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.36,
       "8%": 0.41,
@@ -637,8 +637,8 @@
     "gmp_inr": 5.0,
     "gmp_pct": 1.89,
     "gmp_implied_price": 270.0,
-    "gmp_source": "Median of 5 sources (IPO Master, IPO4U, IPO360, Alphave, IPOwiz)",
-    "gmp_updated_at_ist": "2026-12-28 16:03 IST",
+    "gmp_source": "Median of 5 sources (IPO4U, IPO360, IPO Master, IPOwiz, Alphave)",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 5,
     "gmp_fresh_source_count": 5,
     "gmp_min_inr": 5.0,
@@ -646,21 +646,6 @@
     "gmp_spread_inr": 9.25,
     "gmp_trend_1d_inr": -1.19,
     "gmp_quotes": [
-      {
-        "source": "IPO Master",
-        "source_domain": "ipomaster.net",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 14.25,
-        "gmp_pct": 5.38,
-        "implied_price": 279.25,
-        "vs_retail_pct": 5.38,
-        "url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
-        "as_of_ist": "2026-12-28 16:03 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.01,
-        "is_stale": false,
-        "trend_1d_inr": 0.0
-      },
       {
         "source": "IPO4U",
         "source_domain": "ipo4u.in",
@@ -670,7 +655,7 @@
         "implied_price": 272.0,
         "vs_retail_pct": 2.64,
         "url": "https://www.ipo4u.in/",
-        "as_of_ist": "2026-12-28 16:03 IST",
+        "as_of_ist": "2026-12-28 16:15 IST",
         "timestamp_basis": "fetch_time",
         "age_hours": 0.01,
         "is_stale": false
@@ -684,9 +669,38 @@
         "implied_price": 270.0,
         "vs_retail_pct": 1.89,
         "url": "https://www.ipo360.in/company/transline-technologies-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
+        "is_stale": false
+      },
+      {
+        "source": "IPO Master",
+        "source_domain": "ipomaster.net",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 14.25,
+        "gmp_pct": 5.38,
+        "implied_price": 279.25,
+        "vs_retail_pct": 5.38,
+        "url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
+        "as_of_ist": "2026-12-28 16:03 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.21,
+        "is_stale": false,
+        "trend_1d_inr": 0.0
+      },
+      {
+        "source": "IPOwiz",
+        "source_domain": "ipowiz.in",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 5.0,
+        "gmp_pct": 1.89,
+        "implied_price": 270.0,
+        "vs_retail_pct": 1.89,
+        "url": "https://www.ipowiz.in/ipo/gmp/transline-technologies-ipo",
+        "as_of_ist": "2026-12-28 16:01 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -700,33 +714,19 @@
         "url": "https://www.alphave.in/ipo/transline-technologies/gmp",
         "as_of_ist": "2026-12-28 15:55 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.15,
+        "age_hours": 0.34,
         "is_stale": false,
         "trend_1d_inr": -2.38
-      },
-      {
-        "source": "IPOwiz",
-        "source_domain": "ipowiz.in",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 5.0,
-        "gmp_pct": 1.89,
-        "implied_price": 270.0,
-        "vs_retail_pct": 1.89,
-        "url": "https://www.ipowiz.in/ipo/gmp/transline-technologies-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.28,
-        "is_stale": false
       }
     ],
-    "newest_gmp_inr": 14.25,
-    "newest_gmp_pct": 5.38,
-    "newest_gmp_implied_price": 279.25,
-    "newest_gmp_source": "IPO Master",
-    "newest_gmp_updated_at_ist": "2026-12-28 16:03 IST",
+    "newest_gmp_inr": 5.0,
+    "newest_gmp_pct": 1.89,
+    "newest_gmp_implied_price": 270.0,
+    "newest_gmp_source": "IPO360",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
-    "newest_gmp_url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
-    "newest_gmp_vs_retail_pct": 5.38,
+    "newest_gmp_url": "https://www.ipo360.in/company/transline-technologies-limited-ipo",
+    "newest_gmp_vs_retail_pct": 1.89,
     "google_search_gmp_results": [],
     "broker_apply": 0,
     "broker_neutral": 0,
@@ -735,11 +735,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 3.8h ago] IPO Review: Transline Technologies Limited - Moneylife",
-      "[Google News · 93.7h ago] Transline Technologies IPO: Operating Cash Flow Turns Positive in Q1 FY27 - Dalal Street Investment Journal",
-      "[Google News · 100.3h ago] All You Need to Know About Transline Technologies IPO - HDFC Sky",
-      "[Google News · 242.6h ago] Share Market: Transline Technologies IPO: A Multibagger In Making? Key Details To Know - NDTV",
-      "[Google News · 165.0h ago] Transline Technologies IPO to open on December 28, price band set at ₹252–₹265 - MediaBrief"
+      "[Google News · 4.0h ago] IPO Review: Transline Technologies Limited - Moneylife",
+      "[Google News · 93.9h ago] Transline Technologies IPO: Operating Cash Flow Turns Positive in Q1 FY27 - Dalal Street Investment Journal",
+      "[Google News · 100.5h ago] All You Need to Know About Transline Technologies IPO - HDFC Sky",
+      "[Google News · 242.8h ago] Share Market: Transline Technologies IPO: A Multibagger In Making? Key Details To Know - NDTV",
+      "[Google News · 165.2h ago] Transline Technologies IPO to open on December 28, price band set at ₹252–₹265 - MediaBrief"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -890,14 +890,14 @@
       "Total": "100.00%"
     },
     "qib_x": 15.54,
-    "hni_x": 6.73,
-    "bhni_x": 9.62,
-    "shni_x": 0.95,
-    "retail_x": 0.43,
-    "total_x": 2.404,
+    "hni_x": 6.83,
+    "bhni_x": 9.77,
+    "shni_x": 0.97,
+    "retail_x": 0.44,
+    "total_x": 2.444,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 1.19,
       "8%": 1.36,
@@ -909,8 +909,8 @@
     "gmp_inr": 0.0,
     "gmp_pct": 0.0,
     "gmp_implied_price": 57.0,
-    "gmp_source": "Median of 4 sources (IPO360, Alphave, IPO Master, IPOwiz)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_source": "Median of 4 sources (IPO Master, IPO360, IPOwiz, Alphave)",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 0.0,
@@ -918,6 +918,21 @@
     "gmp_spread_inr": 0.0,
     "gmp_trend_1d_inr": -2.25,
     "gmp_quotes": [
+      {
+        "source": "IPO Master",
+        "source_domain": "ipomaster.net",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "implied_price": 57.0,
+        "vs_retail_pct": 0.0,
+        "url": "https://ipomaster.net/ipo/shriram-food-industry-ipo/gmp",
+        "as_of_ist": "2026-12-28 16:12 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.06,
+        "is_stale": false,
+        "trend_1d_inr": 0.0
+      },
       {
         "source": "IPO360",
         "source_domain": "ipo360.in",
@@ -927,9 +942,23 @@
         "implied_price": 57.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipo360.in/company/shriram-food-industry-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
+        "is_stale": false
+      },
+      {
+        "source": "IPOwiz",
+        "source_domain": "ipowiz.in",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "implied_price": 57.0,
+        "vs_retail_pct": 0.0,
+        "url": "https://www.ipowiz.in/ipo/gmp/shriram-food-industry-ipo",
+        "as_of_ist": "2026-12-28 16:01 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -943,47 +972,18 @@
         "url": "https://www.alphave.in/ipo/shriram-food-industry/gmp",
         "as_of_ist": "2026-12-28 15:55 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.15,
+        "age_hours": 0.34,
         "is_stale": false,
         "trend_1d_inr": -4.5
-      },
-      {
-        "source": "IPO Master",
-        "source_domain": "ipomaster.net",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 0.0,
-        "gmp_pct": 0.0,
-        "implied_price": 57.0,
-        "vs_retail_pct": 0.0,
-        "url": "https://ipomaster.net/ipo/shriram-food-industry-ipo/gmp",
-        "as_of_ist": "2026-12-28 15:48 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.26,
-        "is_stale": false,
-        "trend_1d_inr": 0.0
-      },
-      {
-        "source": "IPOwiz",
-        "source_domain": "ipowiz.in",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 0.0,
-        "gmp_pct": 0.0,
-        "implied_price": 57.0,
-        "vs_retail_pct": 0.0,
-        "url": "https://www.ipowiz.in/ipo/gmp/shriram-food-industry-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.28,
-        "is_stale": false
       }
     ],
     "newest_gmp_inr": 0.0,
     "newest_gmp_pct": 0.0,
     "newest_gmp_implied_price": 57.0,
-    "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_source": "IPO Master",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
-    "newest_gmp_url": "https://www.ipo360.in/company/shriram-food-industry-limited-ipo",
+    "newest_gmp_url": "https://ipomaster.net/ipo/shriram-food-industry-ipo/gmp",
     "newest_gmp_vs_retail_pct": 0.0,
     "google_search_gmp_results": [],
     "broker_apply": 0,
@@ -992,13 +992,7 @@
     "broker_reviews": [],
     "strengths": [],
     "risk_flags": [],
-    "headlines": [
-      "[Google News · 6.6h ago] Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue - Business Standard",
-      "[Google News · 0.3h ago] IPO Review: Shriram Food Industry Limited - Moneylife",
-      "[Google News · 55.2h ago] Nagpur-Based Rice Exporter Shriram Food Industry to Launch Rs 150 Crore IPO on December 28 - RuralVoice",
-      "[Google News · 100.2h ago] All You Need to Know About Shriram Food Industry IPO - HDFC Sky",
-      "[Google News · 98.0h ago] Shriram Food Industry Limited IPO Opens On Monday, December 28, 2026 - Outlook Business"
-    ],
+    "headlines": [],
     "sources_used": [
       "InvestorGain IPO Live",
       "IPO Master",
@@ -1185,8 +1179,8 @@
     "retail_x": 20.07,
     "total_x": 45.24,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 5.53,
       "8%": 6.32,
@@ -1199,7 +1193,7 @@
     "gmp_pct": 6.34,
     "gmp_implied_price": 151.0,
     "gmp_source": "Median of 4 sources (IPO360, IPOwiz, Alphave, IPO Master)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 6.0,
@@ -1216,9 +1210,9 @@
         "implied_price": 151.0,
         "vs_retail_pct": 6.34,
         "url": "https://www.ipo360.in/company/supreet-chemicals-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
         "is_stale": false
       },
       {
@@ -1230,9 +1224,9 @@
         "implied_price": 152.0,
         "vs_retail_pct": 7.04,
         "url": "https://www.ipowiz.in/ipo/gmp/supreet-chemicals-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
+        "as_of_ist": "2026-12-28 16:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -1246,7 +1240,7 @@
         "url": "https://www.alphave.in/ipo/supreet-chemicals/gmp",
         "as_of_ist": "2026-12-28 15:05 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.98,
+        "age_hours": 1.18,
         "is_stale": false
       },
       {
@@ -1260,7 +1254,7 @@
         "url": "https://ipomaster.net/ipo/supreet-chemicals-ipo/gmp",
         "as_of_ist": "2026-12-28 13:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 2.56,
+        "age_hours": 2.76,
         "is_stale": false,
         "trend_1d_inr": 0.0
       }
@@ -1269,7 +1263,7 @@
     "newest_gmp_pct": 6.34,
     "newest_gmp_implied_price": 151.0,
     "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipo360.in/company/supreet-chemicals-limited-ipo",
     "newest_gmp_vs_retail_pct": 6.34,
@@ -1281,11 +1275,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 5.9h ago] Supreet Chemicals IPO allotment today; check status on BSE, NSE and registrar - Moneycontrol.com",
-      "[Google News · 100.5h ago] Supreet Chemicals IPO Day 3: Subscription Status, Timeline & Key Issue Details - Groww",
-      "[Google News · 100.4h ago] Supreet Chemical IPO Day 3: Subscribed 42.53x; QIB surges to 27.38x; NII leads at 141.46x - scanx.trade",
-      "[Google News · 146.6h ago] Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
-      "[Google News · 102.5h ago] Supreet Chemicals IPO Day 3 Subscription 24 Dec 2026 - Univest"
+      "[Google News · 6.1h ago] Supreet Chemicals IPO allotment today; check status on BSE, NSE and registrar - Moneycontrol.com",
+      "[Google News · 100.7h ago] Supreet Chemicals IPO Day 3: Subscription Status, Timeline & Key Issue Details - Groww",
+      "[Google News · 100.6h ago] Supreet Chemical IPO Day 3: Subscribed 42.53x; QIB surges to 27.38x; NII leads at 141.46x - scanx.trade",
+      "[Google News · 146.8h ago] Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
+      "[Google News · 102.7h ago] Supreet Chemicals IPO Day 3 Subscription 24 Dec 2026 - Univest"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -1431,8 +1425,8 @@
     "retail_x": 1.84,
     "total_x": 1.422,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.11,
       "8%": 0.13,
@@ -1445,7 +1439,7 @@
     "gmp_pct": 0.0,
     "gmp_implied_price": 84.0,
     "gmp_source": "Median of 3 sources (IPO360, IPOwiz, Alphave)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 3,
     "gmp_min_inr": 0.0,
@@ -1462,9 +1456,9 @@
         "implied_price": 84.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipo360.in/company/maharaja-polyfab-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
         "is_stale": false
       },
       {
@@ -1476,9 +1470,9 @@
         "implied_price": 84.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipowiz.in/ipo/gmp/maharaja-polyfab-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
+        "as_of_ist": "2026-12-28 16:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -1492,7 +1486,7 @@
         "url": "https://www.alphave.in/ipo/maharaja-polyfab/gmp",
         "as_of_ist": "2026-12-28 15:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.56,
+        "age_hours": 0.76,
         "is_stale": false
       },
       {
@@ -1506,7 +1500,7 @@
         "url": "https://ipomaster.net/ipo/maharaja-polyfab-ipo/gmp",
         "as_of_ist": "2026-12-24 18:25 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 93.65,
+        "age_hours": 93.84,
         "is_stale": true
       }
     ],
@@ -1514,7 +1508,7 @@
     "newest_gmp_pct": 0.0,
     "newest_gmp_implied_price": 84.0,
     "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipo360.in/company/maharaja-polyfab-limited-ipo",
     "newest_gmp_vs_retail_pct": 0.0,
@@ -1526,11 +1520,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 119.1h ago] Maharaja Polyfab IPO Allotment Status: Check Online on Purva Shares & BSE SME for Live Updates - Kotak Neo",
-      "[Google News · 5.8h ago] Maharaja Polyfab IPO Share Allotment Today: Check Allotment Status, Subscription Data and Listing Date - HDFC Sky",
-      "[Google News · 46.6h ago] Maharaja Polyfab IPO Day 1: Subscribed 0.36x; Retail demand surges 207.7% - scanx.trade",
-      "[Google News · 151.0h ago] Maharaja Polyfab IPO opens for subscription. All you need to know - The Economic Times",
-      "[Google News · 102.4h ago] Maharaja Polyfab IPO Allotment Status: 0.99x Subscribed, Check Online - Univest"
+      "[Google News · 119.3h ago] Maharaja Polyfab IPO Allotment Status: Check Online on Purva Shares & BSE SME for Live Updates - Kotak Neo",
+      "[Google News · 6.0h ago] Maharaja Polyfab IPO Share Allotment Today: Check Allotment Status, Subscription Data and Listing Date - HDFC Sky",
+      "[Google News · 151.2h ago] Maharaja Polyfab IPO opens for subscription. All you need to know - The Economic Times",
+      "[Google News · 46.8h ago] Maharaja Polyfab IPO Day 1: Subscribed 0.36x; Retail demand surges 207.7% - scanx.trade",
+      "[Google News · 102.6h ago] Maharaja Polyfab IPO Allotment Status: 0.99x Subscribed, Check Online - Univest"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -1691,8 +1685,8 @@
     "retail_x": 7.65,
     "total_x": 6.52,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.35,
       "8%": 0.4,
@@ -1704,8 +1698,8 @@
     "gmp_inr": 2.0,
     "gmp_pct": 1.47,
     "gmp_implied_price": 138.0,
-    "gmp_source": "Median of 4 sources (IPO360, Alphave, IPOwiz, IPO Master)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_source": "Median of 4 sources (IPO360, IPOwiz, Alphave, IPO Master)",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 2.0,
@@ -1722,9 +1716,23 @@
         "implied_price": 138.0,
         "vs_retail_pct": 1.47,
         "url": "https://www.ipo360.in/company/krishna-buildspace-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
+        "is_stale": false
+      },
+      {
+        "source": "IPOwiz",
+        "source_domain": "ipowiz.in",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 2.0,
+        "gmp_pct": 1.47,
+        "implied_price": 138.0,
+        "vs_retail_pct": 1.47,
+        "url": "https://www.ipowiz.in/ipo/gmp/krishna-buildspace-ipo",
+        "as_of_ist": "2026-12-28 16:01 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -1738,21 +1746,7 @@
         "url": "https://www.alphave.in/ipo/krishna-buildspace/gmp",
         "as_of_ist": "2026-12-28 15:55 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.15,
-        "is_stale": false
-      },
-      {
-        "source": "IPOwiz",
-        "source_domain": "ipowiz.in",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 2.0,
-        "gmp_pct": 1.47,
-        "implied_price": 138.0,
-        "vs_retail_pct": 1.47,
-        "url": "https://www.ipowiz.in/ipo/gmp/krishna-buildspace-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.34,
         "is_stale": false
       },
       {
@@ -1766,7 +1760,7 @@
         "url": "https://ipomaster.net/ipo/krishna-buildspace-ipo/gmp",
         "as_of_ist": "2026-12-28 13:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 2.56,
+        "age_hours": 2.76,
         "is_stale": false,
         "trend_1d_inr": 0.0
       }
@@ -1775,7 +1769,7 @@
     "newest_gmp_pct": 1.47,
     "newest_gmp_implied_price": 138.0,
     "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipo360.in/company/krishna-buildspace-limited-ipo",
     "newest_gmp_vs_retail_pct": 1.47,
@@ -1787,11 +1781,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 5.3h ago] Krishna Buildspace IPO allotment today; check status on BSE, NSE and registrar - Moneycontrol.com",
-      "[Google News · 100.5h ago] Krishna Buildspace IPO Day 3: Subscription Status, Timeline & Key Issue Details - Groww",
-      "[Google News · 194.6h ago] Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date - Livemint",
-      "[Google News · 102.5h ago] Krishna Buildspace IPO Day 3 Subscription 24 Dec 2026 - Univest",
-      "[Google News · 148.8h ago] All You Need to Know About Krishna Buildspace IPO - HDFC Sky"
+      "[Google News · 5.5h ago] Krishna Buildspace IPO allotment today; check status on BSE, NSE and registrar - Moneycontrol.com",
+      "[Google News · 100.7h ago] Krishna Buildspace IPO Day 3: Subscription Status, Timeline & Key Issue Details - Groww",
+      "[Google News · 194.8h ago] Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date - Livemint",
+      "[Google News · 102.7h ago] Krishna Buildspace IPO Day 3 Subscription 24 Dec 2026 - Univest",
+      "[Google News · 149.0h ago] All You Need to Know About Krishna Buildspace IPO - HDFC Sky"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -1972,8 +1966,8 @@
     "retail_x": 2.97,
     "total_x": 1.84,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.19,
       "8%": 0.22,
@@ -1985,8 +1979,8 @@
     "gmp_inr": 1.0,
     "gmp_pct": 1.02,
     "gmp_implied_price": 99.0,
-    "gmp_source": "Median of 5 sources (IPO4U, IPO360, Alphave, IPOwiz, IPO Master)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_source": "Median of 5 sources (IPO4U, IPO360, IPOwiz, Alphave, IPO Master)",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 5,
     "gmp_fresh_source_count": 5,
     "gmp_min_inr": 0.0,
@@ -2003,7 +1997,7 @@
         "implied_price": 125.0,
         "vs_retail_pct": 27.55,
         "url": "https://www.ipo4u.in/",
-        "as_of_ist": "2026-12-28 16:03 IST",
+        "as_of_ist": "2026-12-28 16:15 IST",
         "timestamp_basis": "fetch_time",
         "age_hours": 0.01,
         "is_stale": false
@@ -2017,9 +2011,23 @@
         "implied_price": 98.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipo360.in/company/sagar-defence-engineering-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
+        "is_stale": false
+      },
+      {
+        "source": "IPOwiz",
+        "source_domain": "ipowiz.in",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 1.0,
+        "gmp_pct": 1.02,
+        "implied_price": 99.0,
+        "vs_retail_pct": 1.02,
+        "url": "https://www.ipowiz.in/ipo/gmp/sagar-defence-engineering-ipo",
+        "as_of_ist": "2026-12-28 16:01 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -2033,23 +2041,9 @@
         "url": "https://www.alphave.in/ipo/sagar-defence-engineering/gmp",
         "as_of_ist": "2026-12-28 15:55 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.15,
+        "age_hours": 0.34,
         "is_stale": false,
         "trend_1d_inr": -3.0
-      },
-      {
-        "source": "IPOwiz",
-        "source_domain": "ipowiz.in",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 1.0,
-        "gmp_pct": 1.02,
-        "implied_price": 99.0,
-        "vs_retail_pct": 1.02,
-        "url": "https://www.ipowiz.in/ipo/gmp/sagar-defence-engineering-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.28,
-        "is_stale": false
       },
       {
         "source": "IPO Master",
@@ -2062,7 +2056,7 @@
         "url": "https://ipomaster.net/ipo/sagar-defence-engineering-ipo/gmp",
         "as_of_ist": "2026-12-28 13:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 2.56,
+        "age_hours": 2.76,
         "is_stale": false,
         "trend_1d_inr": 0.0
       }
@@ -2071,7 +2065,7 @@
     "newest_gmp_pct": 0.0,
     "newest_gmp_implied_price": 98.0,
     "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipo360.in/company/sagar-defence-engineering-limited-ipo",
     "newest_gmp_vs_retail_pct": 0.0,
@@ -2083,11 +2077,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 100.5h ago] Sagar Defence Engineering IPO Day 3: Subscription Status, Timeline & Key Issue Details - Groww",
-      "[Google News · 98.6h ago] Sagar Defence Engineering Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
-      "[Google News · 77.7h ago] Sagar Defence IPO Allotment Date: How To Check Allotment Status Online, A Step-By-Step Guide - News18",
-      "[Google News · 146.6h ago] Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
-      "[Google News · 150.5h ago] Sagar Defence Engineering IPO Opens, QIB Demand Unreported - Multibagg AI"
+      "[Google News · 100.7h ago] Sagar Defence Engineering IPO Day 3: Subscription Status, Timeline & Key Issue Details - Groww",
+      "[Google News · 98.8h ago] Sagar Defence Engineering Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
+      "[Google News · 77.9h ago] Sagar Defence IPO Allotment Date: How To Check Allotment Status Online, A Step-By-Step Guide - News18",
+      "[Google News · 146.8h ago] Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
+      "[Google News · 150.7h ago] Sagar Defence Engineering IPO Opens, QIB Demand Unreported - Multibagg AI"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -2243,8 +2237,8 @@
     "retail_x": 0.244,
     "total_x": 1.21,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.24,
       "8%": 0.27,
@@ -2257,7 +2251,7 @@
     "gmp_pct": 0.0,
     "gmp_implied_price": 72.0,
     "gmp_source": "Median of 4 sources (IPO360, IPOwiz, Alphave, IPO Master)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 0.0,
@@ -2274,9 +2268,9 @@
         "implied_price": 72.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipo360.in/company/neptune-holidays-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
         "is_stale": false
       },
       {
@@ -2288,9 +2282,9 @@
         "implied_price": 72.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipowiz.in/ipo/gmp/neptune-holidays-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
+        "as_of_ist": "2026-12-28 16:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -2304,7 +2298,7 @@
         "url": "https://www.alphave.in/ipo/neptune-holidays/gmp",
         "as_of_ist": "2026-12-28 15:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.56,
+        "age_hours": 0.76,
         "is_stale": false
       },
       {
@@ -2318,7 +2312,7 @@
         "url": "https://ipomaster.net/ipo/neptune-holidays-ipo/gmp",
         "as_of_ist": "2026-12-28 13:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 2.56,
+        "age_hours": 2.76,
         "is_stale": false
       }
     ],
@@ -2326,7 +2320,7 @@
     "newest_gmp_pct": 0.0,
     "newest_gmp_implied_price": 72.0,
     "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipo360.in/company/neptune-holidays-limited-ipo",
     "newest_gmp_vs_retail_pct": 0.0,
@@ -2338,11 +2332,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 143.1h ago] Neptune Holidays IPO Allotment Status: Check Online on Bigshare & BSE SME for Live Updates - Kotak Neo",
-      "[Google News · 78.5h ago] Neptune Holidays IPO Day 1: Subscribed 0.02x; QIB and Employee bids nil - scanx.trade",
-      "[Google News · 118.5h ago] Neptune Holidays IPO Subscription Status Day 3: Issue Subscribed 1.12 Times - HDFC Sky",
-      "[Google News · 122.6h ago] Neptune Holidays IPO: DRHP, Issue Size & Review - IndiaIPO",
-      "[Google News · 126.8h ago] Neptune Holidays IPO Allotment Status: 0.09x Subscribed, Check Online - Univest"
+      "[Google News · 143.3h ago] Neptune Holidays IPO Allotment Status: Check Online on Bigshare & BSE SME for Live Updates - Kotak Neo",
+      "[Google News · 78.7h ago] Neptune Holidays IPO Day 1: Subscribed 0.02x; QIB and Employee bids nil - scanx.trade",
+      "[Google News · 118.7h ago] Neptune Holidays IPO Subscription Status Day 3: Issue Subscribed 1.12 Times - HDFC Sky",
+      "[Google News · 122.8h ago] Neptune Holidays IPO: DRHP, Issue Size & Review - IndiaIPO",
+      "[Google News · 127.0h ago] Neptune Holidays IPO Allotment Status: 0.09x Subscribed, Check Online - Univest"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -2470,8 +2464,8 @@
     "retail_x": 4.465,
     "total_x": 3.95,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
-    "subscription_source": "Alphave",
+    "subscription_updated_at_ist": "2026-12-28 16:15 IST",
+    "subscription_source": "IPO Master",
     "qib_interest_cost_per_share": {
       "7%": 0.63,
       "8%": 0.72,
@@ -2484,7 +2478,7 @@
     "gmp_pct": 2.78,
     "gmp_implied_price": 111.0,
     "gmp_source": "Median of 4 sources (IPO360, IPOwiz, Alphave, IPO Master)",
-    "gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "gmp_source_count": 4,
     "gmp_fresh_source_count": 4,
     "gmp_min_inr": 0.0,
@@ -2501,9 +2495,9 @@
         "implied_price": 111.0,
         "vs_retail_pct": 2.78,
         "url": "https://www.ipo360.in/company/eco-fuel-systems-india-limited-ipo",
-        "as_of_ist": "2026-12-28 15:58 IST",
+        "as_of_ist": "2026-12-28 16:12 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.1,
+        "age_hours": 0.06,
         "is_stale": false
       },
       {
@@ -2515,9 +2509,9 @@
         "implied_price": 108.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipowiz.in/ipo/gmp/ecofuel-systems-india-ipo",
-        "as_of_ist": "2026-12-28 15:47 IST",
+        "as_of_ist": "2026-12-28 16:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -2531,7 +2525,7 @@
         "url": "https://www.alphave.in/ipo/eco-fuel-systems-india/gmp",
         "as_of_ist": "2026-12-28 15:05 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.98,
+        "age_hours": 1.18,
         "is_stale": false
       },
       {
@@ -2545,7 +2539,7 @@
         "url": "https://ipomaster.net/ipo/ecofuel-systems-india-ipo/gmp",
         "as_of_ist": "2026-12-28 13:30 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 2.56,
+        "age_hours": 2.76,
         "is_stale": false,
         "trend_1d_inr": 0.0
       }
@@ -2554,7 +2548,7 @@
     "newest_gmp_pct": 2.78,
     "newest_gmp_implied_price": 111.0,
     "newest_gmp_source": "IPO360",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:58 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:12 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipo360.in/company/eco-fuel-systems-india-limited-ipo",
     "newest_gmp_vs_retail_pct": 2.78,
@@ -2566,11 +2560,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 272.4h ago] Eco Fuel Systems IPO: DRHP, Issue Size & Review - IndiaIPO",
-      "[Google News · 216.3h ago] Eco Fuel Systems (India) Limited: An alternative fuel systems player focused on LPG, CNG and LNG conversion kits opens its IPO on December 21, 2026 - ANI News",
-      "[Google News · 149.8h ago] Ecofuel Systems India IPO Day 2 Subscription 22 Dec 2026 - Univest",
-      "[Google News · 215.9h ago] Eco Fuel Systems IPO: Company Profile, Financials & Details - IPO Watch",
-      "[Google News · 272.3h ago] Eco Fuel Systems (India) Ltd IPO Status, GMP, Price & Dates Today - Alice Blue"
+      "[Google News · 272.6h ago] Eco Fuel Systems IPO: DRHP, Issue Size & Review - IndiaIPO",
+      "[Google News · 218.8h ago] Eco Fuel Systems (India) Limited: An alternative fuel systems player focused on LPG, CNG and LNG conversion kits opens its IPO on December 21, 2026 - ANI News",
+      "[Google News · 150.0h ago] Ecofuel Systems India IPO Day 2 Subscription 22 Dec 2026 - Univest",
+      "[Google News · 216.1h ago] Eco Fuel Systems IPO: Company Profile, Financials & Details - IPO Watch",
+      "[Google News · 272.5h ago] Eco Fuel Systems (India) Ltd IPO Status, GMP, Price & Dates Today - Alice Blue"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -2691,7 +2685,7 @@
     "retail_x": 0.0,
     "total_x": 1.3,
     "total_applications": 0,
-    "subscription_updated_at_ist": "2026-12-28 16:02 IST",
+    "subscription_updated_at_ist": "2026-12-28 16:14 IST",
     "subscription_source": "Alphave",
     "qib_interest_cost_per_share": {
       "7%": 0.19,
@@ -2705,7 +2699,7 @@
     "gmp_pct": 0.0,
     "gmp_implied_price": 145.0,
     "gmp_source": "IPOwiz",
-    "gmp_updated_at_ist": "2026-12-28 15:47 IST",
+    "gmp_updated_at_ist": "2026-12-28 16:01 IST",
     "gmp_source_count": 2,
     "gmp_fresh_source_count": 1,
     "gmp_min_inr": 0.0,
@@ -2722,9 +2716,9 @@
         "implied_price": 145.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipowiz.in/ipo/gmp/ndr-invit-trust-invit",
-        "as_of_ist": "2026-12-28 15:47 IST",
+        "as_of_ist": "2026-12-28 16:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.28,
+        "age_hours": 0.24,
         "is_stale": false
       },
       {
@@ -2738,7 +2732,7 @@
         "url": "https://www.alphave.in/ipo/ndr-invit-trust/gmp",
         "as_of_ist": "2026-12-22 21:20 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 138.73,
+        "age_hours": 138.93,
         "is_stale": true
       }
     ],
@@ -2746,7 +2740,7 @@
     "newest_gmp_pct": 0.0,
     "newest_gmp_implied_price": 145.0,
     "newest_gmp_source": "IPOwiz",
-    "newest_gmp_updated_at_ist": "2026-12-28 15:47 IST",
+    "newest_gmp_updated_at_ist": "2026-12-28 16:01 IST",
     "newest_gmp_timestamp_basis": "source_page",
     "newest_gmp_url": "https://www.ipowiz.in/ipo/gmp/ndr-invit-trust-invit",
     "newest_gmp_vs_retail_pct": 0.0,
@@ -2758,11 +2752,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 167.1h ago] NDR INVIT Trust IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates - Kotak Neo",
-      "[Google News · 5.9h ago] NDR InvIT Trust Allotment Today: Check Allotment Status, Subscription Data and Listing Date - HDFC Sky",
-      "[Google News · 137.7h ago] NDR InvIT Trust IPO subscribed 1.29 times on final day; listing scheduled for December 31 - Moneycontrol.com",
-      "[Google News · 52.8h ago] NDR InvIT Trust IPO Review - NDR InvIT Trust IPO Dates, Issue Price, Subscription and Allotment Status - The Economic Times",
-      "[Google News · 141.4h ago] NDR InvIT Trust IPO Day 3: Subscribed 0.89x; QIB surges to 0.96x, NII at 0.81x - scanx.trade"
+      "[Google News · 167.3h ago] NDR INVIT Trust IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates - Kotak Neo",
+      "[Google News · 6.1h ago] NDR InvIT Trust Allotment Today: Check Allotment Status, Subscription Data and Listing Date - HDFC Sky",
+      "[Google News · 137.9h ago] NDR InvIT Trust IPO subscribed 1.29 times on final day; listing scheduled for December 31 - Moneycontrol.com",
+      "[Google News · 53.0h ago] NDR InvIT Trust IPO Review - NDR InvIT Trust IPO Dates, Issue Price, Subscription and Allotment Status - The Economic Times",
+      "[Google News · 141.6h ago] NDR InvIT Trust IPO Day 3: Subscribed 0.89x; QIB surges to 0.96x, NII at 0.81x - scanx.trade"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -2934,11 +2928,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 6.0h ago] Anjali LabTech Shares List at a Premium of Nearly 50% on BSE and NSE After IPO Receives Strong Response From Investors - Kotak Neo",
-      "[Google News · 6.3h ago] Anjali Labtech shares list at 50% premium over IPO price on BSE, NSE - Moneycontrol.com",
-      "[Google News · 7.1h ago] Anjali LabTech heads for listing after IPO sees over 100x subscription - The Economic Times",
-      "[Google News · 5.9h ago] Anjali Labtech IPO Listing: Stock Jumps 53% On D-Street Debut - NDTV Profit",
-      "[Google News · 6.1h ago] Anjali Labtech makes stellar debut, lists at 50% premium over IPO price - Business Standard"
+      "[Google News · 6.2h ago] Anjali LabTech Shares List at a Premium of Nearly 50% on BSE and NSE After IPO Receives Strong Response From Investors - Kotak Neo",
+      "[Google News · 6.5h ago] Anjali Labtech shares list at 50% premium over IPO price on BSE, NSE - Moneycontrol.com",
+      "[Google News · 7.3h ago] Anjali LabTech heads for listing after IPO sees over 100x subscription - The Economic Times",
+      "[Google News · 6.1h ago] Anjali Labtech IPO Listing: Stock Jumps 53% On D-Street Debut - NDTV Profit",
+      "[Google News · 6.2h ago] Anjali Labtech makes stellar debut, lists at 50% premium over IPO price - Business Standard"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -3111,11 +3105,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 12.9h ago] Apar Advertisers Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
-      "[Google News · 5.5h ago] Apar Advertisers shares debut at nearly 7% premium over IPO price on BSE SME platform - The Economic Times",
-      "[Google News · 167.1h ago] Apar Advertisers IPO Allotment Status: Check Online on Bigshare Services & BSE SME for Live Updates - Kotak Neo",
-      "[Google News · 123.5h ago] Apar Advertisers IPO Closes With 9.44x Subscription - BW Marketing World",
-      "[Google News · 123.3h ago] Apar Advertisers IPO closes 9.44x subscribed as final-day surge brings in 2/3rd of applications - Exchange4Media"
+      "[Google News · 13.1h ago] Apar Advertisers Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
+      "[Google News · 5.7h ago] Apar Advertisers shares debut at nearly 7% premium over IPO price on BSE SME platform - The Economic Times",
+      "[Google News · 167.3h ago] Apar Advertisers IPO Allotment Status: Check Online on Bigshare Services & BSE SME for Live Updates - Kotak Neo",
+      "[Google News · 123.7h ago] Apar Advertisers IPO Closes With 9.44x Subscription - BW Marketing World",
+      "[Google News · 123.5h ago] Apar Advertisers IPO closes 9.44x subscribed as final-day surge brings in 2/3rd of applications - Exchange4Media"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -3295,11 +3289,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 2.5h ago] Why this newly listed stock fell over 6% after hitting 52-week high today amid weak market | Do you own? - Livemint",
-      "[Google News · 101.6h ago] APPL Containers’ Shares List at Over 5% Premium to the Issue Price After 8.55x Subscription During Bidding - Kotak Neo",
-      "[Google News · 101.8h ago] APPL Containers shares list at decent 6% premium after 8.5x bids for IPO - Business Standard",
-      "[Google News · 104.2h ago] APPL Containers shares list at 6% premium over IPO price on BSE, NSE - The Economic Times",
-      "[Google News · 150.0h ago] APPL Containers IPO allotment today: Check status, refund timeline and listing date - Moneycontrol.com"
+      "[Google News · 2.7h ago] Why this newly listed stock fell over 6% after hitting 52-week high today amid weak market | Do you own? - Livemint",
+      "[Google News · 101.8h ago] APPL Containers’ Shares List at Over 5% Premium to the Issue Price After 8.55x Subscription During Bidding - Kotak Neo",
+      "[Google News · 102.0h ago] APPL Containers shares list at decent 6% premium after 8.5x bids for IPO - Business Standard",
+      "[Google News · 104.4h ago] APPL Containers shares list at 6% premium over IPO price on BSE, NSE - The Economic Times",
+      "[Google News · 103.9h ago] IPO Listing Today: Carlsberg India, Hotel Polo Towers, Ujin Pharma and APPL Containers Set For D-Street Debut - NDTV Profit"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -3497,11 +3491,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 74.6h ago] Carlsberg India enters public markets, shares soar 20% - ET Entrepreneur",
-      "[Google News · 4.0h ago] Carlsberg India shares jump 3%, extends rally above IPO price; will the stock say cheers to 2027? - The Economic Times",
-      "[Google News · 191.1h ago] Carlsberg IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates - Kotak Neo",
-      "[Google News · 102.0h ago] Carlsberg shares clock strong 20% listing premium; how should investors trade? - Moneycontrol.com",
-      "[Google News · 97.5h ago] Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters"
+      "[Google News · 74.8h ago] Carlsberg India enters public markets, shares soar 20% - ET Entrepreneur",
+      "[Google News · 4.2h ago] Carlsberg India shares jump 3%, extends rally above IPO price; will the stock say cheers to 2027? - The Economic Times",
+      "[Google News · 191.3h ago] Carlsberg IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates - Kotak Neo",
+      "[Google News · 102.2h ago] Carlsberg shares clock strong 20% listing premium; how should investors trade? - Moneycontrol.com",
+      "[Google News · 97.7h ago] Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -3712,11 +3706,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 101.6h ago] Hotel Polo Towers Shares List at a Discount of Over 10% on Stock Exchanges; IPO Generated Healthy Demand From QIBs and NIIs - Kotak Neo",
-      "[Google News · 102.1h ago] Hotel Polo Towers shares check into D-Street at 10% discount to IPO price - The Economic Times",
-      "[Google News · 101.7h ago] Hotel Polo Towers makes a weak debut, lists at a 10% discount to IPO price - Business Standard",
-      "[Google News · 103.7h ago] IPO Listing Today: Carlsberg India, Hotel Polo Towers, Ujin Pharma and APPL Containers Set For D-Street Debut - NDTV Profit",
-      "[Google News · 102.1h ago] Hotel Polo Towers shares make weak market debut, list at 10.5% discount to IPO price - Moneycontrol.com"
+      "[Google News · 101.8h ago] Hotel Polo Towers Shares List at a Discount of Over 10% on Stock Exchanges; IPO Generated Healthy Demand From QIBs and NIIs - Kotak Neo",
+      "[Google News · 102.3h ago] Hotel Polo Towers shares check into D-Street at 10% discount to IPO price - The Economic Times",
+      "[Google News · 101.9h ago] Hotel Polo Towers makes a weak debut, lists at a 10% discount to IPO price - Business Standard",
+      "[Google News · 103.9h ago] IPO Listing Today: Carlsberg India, Hotel Polo Towers, Ujin Pharma and APPL Containers Set For D-Street Debut - NDTV Profit",
+      "[Google News · 102.3h ago] Hotel Polo Towers shares make weak market debut, list at 10.5% discount to IPO price - Moneycontrol.com"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -3903,11 +3897,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 191.1h ago] Harit Industries IPO Allotment Status: Check Online on Bigshare & NSE SME for Live Updates - Kotak Neo",
-      "[Google News · 111.6h ago] Harit Industries Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
-      "[Google News · 162.6h ago] Harit Industries Limited IPO closes with 4.39x subscription - Multibagg AI",
-      "[Google News · 149.6h ago] Harit Industries IPO Share Allotment Today: Check Allotment Status, Subscription Data and Listing Date - HDFC Sky",
-      "[Google News · 172.3h ago] Harit Industries IPO Day 3: Subscribed 4.20x; QIB demand surges to 58.83x - scanx.trade"
+      "[Google News · 191.3h ago] Harit Industries IPO Allotment Status: Check Online on Bigshare & NSE SME for Live Updates - Kotak Neo",
+      "[Google News · 111.8h ago] Harit Industries Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
+      "[Google News · 162.7h ago] Harit Industries Limited IPO closes with 4.39x subscription - Multibagg AI",
+      "[Google News · 149.8h ago] Harit Industries IPO Share Allotment Today: Check Allotment Status, Subscription Data and Listing Date - HDFC Sky",
+      "[Google News · 172.5h ago] Harit Industries IPO Day 3: Subscribed 4.20x; QIB demand surges to 58.83x - scanx.trade"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -4103,11 +4097,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 101.8h ago] Ujin Pharma Shares List at Over 8% Premium to the Issue Price After 9.69x Subscription During Bidding - Kotak Neo",
-      "[Google News · 95.3h ago] UJIN Pharma shares list at up to 8.5% premium after 9.69x IPO subscription - BusinessLine",
-      "[Google News · 98.6h ago] Ujin Pharma Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
-      "[Google News · 150.2h ago] Ujin Pharma IPO allotment today on BSE, NSE and registrar; here's how to check - Moneycontrol.com",
-      "[Google News · 104.1h ago] Ujin Pharma shares make a firm debut, list at 8% premium on NSE, BSE - The Economic Times"
+      "[Google News · 102.0h ago] Ujin Pharma Shares List at Over 8% Premium to the Issue Price After 9.69x Subscription During Bidding - Kotak Neo",
+      "[Google News · 95.5h ago] UJIN Pharma shares list at up to 8.5% premium after 9.69x IPO subscription - BusinessLine",
+      "[Google News · 98.8h ago] Ujin Pharma Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
+      "[Google News · 150.4h ago] Ujin Pharma IPO allotment today on BSE, NSE and registrar; here's how to check - Moneycontrol.com",
+      "[Google News · 104.3h ago] Ujin Pharma shares make a firm debut, list at 8% premium on NSE, BSE - The Economic Times"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -4296,11 +4290,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 5.5h ago] Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit? - Livemint",
-      "[Google News · 290.6h ago] Svatantra Microfin's Rs 2,115 crore IPO opens for subscription; should you apply? 10 key things to... - Moneycontrol.com",
-      "[Google News · 122.6h ago] Svatantra Microfin IPO - Check Allotment Status, Listing Date, Listing Price - Groww",
-      "[Google News · 242.6h ago] Svatantra Microfin IPO Allotment Status: Check Online on MUFG Intime India, NSE & BSE for Live Updates - Kotak Neo",
-      "[Google News · 128.1h ago] Ananya Birla's Svatantra Microfin shares list at 2% premium on BSE, NSE over IPO price - The Economic Times"
+      "[Google News · 5.7h ago] Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit? - Livemint",
+      "[Google News · 290.8h ago] Svatantra Microfin's Rs 2,115 crore IPO opens for subscription; should you apply? 10 key things to... - Moneycontrol.com",
+      "[Google News · 122.8h ago] Svatantra Microfin IPO - Check Allotment Status, Listing Date, Listing Price - Groww",
+      "[Google News · 242.8h ago] Svatantra Microfin IPO Allotment Status: Check Online on MUFG Intime India, NSE & BSE for Live Updates - Kotak Neo",
+      "[Google News · 128.3h ago] Ananya Birla's Svatantra Microfin shares list at 2% premium on BSE, NSE over IPO price - The Economic Times"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -4505,11 +4499,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 125.7h ago] Sillverton Industries’ Shares List at Over a 1% Discount on the Exchanges After 7.48x Subscription During Bidding - Kotak Neo",
-      "[Google News · 126.0h ago] Tepid debut! Sillverton Industries shares list at 1% discount to IPO price - Business Standard",
-      "[Google News · 128.0h ago] Sillverton Industries shares make muted D-Street debut, list at Rs 71 on BSE, NSE - The Economic Times",
-      "[Google News · 124.9h ago] IPO Listings Today: Svatantra Microfin vs Sillverton Industries - Premium or discount? Check listing share price, gains - Livemint",
-      "[Google News · 143.5h ago] Sillverton Industries Ltd IPO Allotment Is Out Before Listing - Multibagg AI"
+      "[Google News · 125.9h ago] Sillverton Industries’ Shares List at Over a 1% Discount on the Exchanges After 7.48x Subscription During Bidding - Kotak Neo",
+      "[Google News · 126.2h ago] Tepid debut! Sillverton Industries shares list at 1% discount to IPO price - Business Standard",
+      "[Google News · 128.2h ago] Sillverton Industries shares make muted D-Street debut, list at Rs 71 on BSE, NSE - The Economic Times",
+      "[Google News · 125.1h ago] IPO Listings Today: Svatantra Microfin vs Sillverton Industries - Premium or discount? Check listing share price, gains - Livemint",
+      "[Google News · 143.7h ago] Sillverton Industries Ltd IPO Allotment Is Out Before Listing - Multibagg AI"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -4681,11 +4675,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 266.6h ago] Meta Tech Ventures IPO Allotment Status: Check Online on KFin Technologies & BSE SME for Live Updates - Kotak Neo",
-      "[Google News · 162.7h ago] Meta Tech Ventures IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com",
-      "[Google News · 159.7h ago] Meta Tech Ventures Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
-      "[Google News · 232.0h ago] Meta Tech Ventures IPO Day 3: Subscribed 62.07x; Retail demand hits 65.98x - scanx.trade",
-      "[Google News · 146.6h ago] Meta Tech Ventures IPO, Date, Price Band & Review - IndiaIPO"
+      "[Google News · 266.8h ago] Meta Tech Ventures IPO Allotment Status: Check Online on KFin Technologies & BSE SME for Live Updates - Kotak Neo",
+      "[Google News · 162.9h ago] Meta Tech Ventures IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com",
+      "[Google News · 159.9h ago] Meta Tech Ventures Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
+      "[Google News · 232.2h ago] Meta Tech Ventures IPO Day 3: Subscribed 62.07x; Retail demand hits 65.98x - scanx.trade",
+      "[Google News · 146.8h ago] Meta Tech Ventures IPO, Date, Price Band & Review - IndiaIPO"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -4855,11 +4849,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 266.6h ago] Alps Digital Devices IPO Allotment Status: Check Online on Cameo & NSE SME for Live Updates - Kotak Neo",
-      "[Google News · 242.6h ago] Alps Digital Devices IPO Day 1: Subscribed 1.43x; QIBs surge 350% in final hour - scanx.trade",
-      "[Google News · 260.3h ago] Alps Digital Devices Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
-      "[Google News · 314.6h ago] SME IPO rush: Alps Digital Devices, Paptech Corp and 2 others open issues today; check price bands, lot si - The Economic Times",
-      "[Google News · 314.6h ago] Alps Digital Devices IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO"
+      "[Google News · 266.8h ago] Alps Digital Devices IPO Allotment Status: Check Online on Cameo & NSE SME for Live Updates - Kotak Neo",
+      "[Google News · 268.6h ago] Alps Digital Devices IPO Day 3: Subscribed 20.92x; QIB hits 24.72x; bHNI surges to 41.45x - scanx.trade",
+      "[Google News · 260.5h ago] Alps Digital Devices Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
+      "[Google News · 314.8h ago] SME IPO rush: Alps Digital Devices, Paptech Corp and 2 others open issues today; check price bands, lot si - The Economic Times",
+      "[Google News · 314.8h ago] Alps Digital Devices IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -5045,11 +5039,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 287.1h ago] Dasra Healthcare IPO Allotment Status: Check Online on Bigshare & NSE SME for Live Updates - Kotak Neo",
-      "[Google News · 208.5h ago] Dasra Healthcare Limited IPO allotment is out, listing Dec 22 - Multibagg AI",
-      "[Google News · 266.6h ago] Dasra Healthcare IPO Day 3: Subscribed 2.12x; Retail demand surges 167% intraday - scanx.trade",
-      "[Google News · 314.6h ago] Dasra Healthcare IPO Subscription Status: Subscribed 2.18x - IPO Watch",
-      "[Google News · 310.5h ago] Dasra Healthcare IPO Subscription Status Day 1: Issue Subscribed 0.35 Times - HDFC Sky"
+      "[Google News · 287.3h ago] Dasra Healthcare IPO Allotment Status: Check Online on Bigshare & NSE SME for Live Updates - Kotak Neo",
+      "[Google News · 208.7h ago] Dasra Healthcare Limited IPO allotment is out, listing Dec 22 - Multibagg AI",
+      "[Google News · 266.8h ago] Dasra Healthcare IPO Day 3: Subscribed 2.12x; Retail demand surges 167% intraday - scanx.trade",
+      "[Google News · 314.8h ago] Dasra Healthcare IPO Subscription Status: Subscribed 2.18x - IPO Watch",
+      "[Google News · 310.7h ago] Dasra Healthcare IPO Subscription Status Day 1: Issue Subscribed 0.35 Times - HDFC Sky"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -5229,11 +5223,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 266.6h ago] Paptech Corp IPO Allotment Status: Check Online on MUFG Intime & BSE SME for Live Updates - Kotak Neo",
-      "[Google News · 159.7h ago] Paptech Corp Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
-      "[Google News · 222.0h ago] Paptech Corp IPO Day 1: Subscribed 0.68x; QIB demand doubles to 1.06x; Retail surges 366% - scanx.trade",
-      "[Google News · 147.1h ago] Paptech Corp IPO Listing Today: Share Price, Listing Price - Univest",
-      "[Google News · 262.5h ago] Paptech Corp IPO Subscription Status Day 3: Issue Subscribed 1.14 Times - HDFC Sky"
+      "[Google News · 266.8h ago] Paptech Corp IPO Allotment Status: Check Online on MUFG Intime & BSE SME for Live Updates - Kotak Neo",
+      "[Google News · 159.9h ago] Paptech Corp Ltd. IPO: Check Issue Date, Price, Subscription, Financials & Other Details - CNBC TV18",
+      "[Google News · 222.2h ago] Paptech Corp IPO Day 1: Subscribed 0.68x; QIB demand doubles to 1.06x; Retail surges 366% - scanx.trade",
+      "[Google News · 147.3h ago] Paptech Corp IPO Listing Today: Share Price, Listing Price - Univest",
+      "[Google News · 290.8h ago] Paptech Corp IPO Subscription Status Day 2: Issue Subscribed 0.90 Times - HDFC Sky"
     ],
     "sources_used": [
       "InvestorGain IPO Live",
@@ -5410,11 +5404,11 @@
     "strengths": [],
     "risk_flags": [],
     "headlines": [
-      "[Google News · 14.1h ago] Utazzo Services IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-      "[Google News · 110.8h ago] Utazzo Services Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com",
-      "[Google News · 81.0h ago] Utazzo Services IPO: ₹17.49 Crore SME Issue Opens December 28, 2026 - Multibagg AI",
-      "[Google News · 95.9h ago] Utazzo Services IPO: ₹17.49 crore fresh issue; FY26 PAT up 335% to ₹4.22 crore - scanx.trade",
-      "[Google News · 126.8h ago] Utazzo Services IPO 2026: Dates, Price Band and Review - Univest"
+      "[Google News · 14.3h ago] Utazzo Services IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+      "[Google News · 111.0h ago] Utazzo Services Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol - Moneycontrol.com",
+      "[Google News · 81.2h ago] Utazzo Services IPO: ₹17.49 Crore SME Issue Opens December 28, 2026 - Multibagg AI",
+      "[Google News · 96.1h ago] Utazzo Services IPO: ₹17.49 crore fresh issue; FY26 PAT up 335% to ₹4.22 crore - scanx.trade",
+      "[Google News · 127.0h ago] Utazzo Services IPO 2026: Dates, Price Band and Review - Univest"
     ],
     "sources_used": [
       "IPO Master Details",
