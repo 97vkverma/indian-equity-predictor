@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-28 15:54 IST",
+  "updated_at_ist": "2026-12-28 15:58 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -51,6 +51,16 @@
         "gmp_source_count": 4,
         "total_x": 31.05,
         "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-28 15:58 IST",
+        "status": "OPEN",
+        "expected_listing_base": 123.23,
+        "fundamental_expected_listing_base": 113.44,
+        "gmp_inr": 48.75,
+        "gmp_source_count": 4,
+        "total_x": 31.28,
+        "qib_x": 0.01
       }
     ],
     "oswal-cables": [
@@ -100,6 +110,16 @@
         "expected_listing_base": 112.19,
         "fundamental_expected_listing_base": 114.91,
         "gmp_inr": 4.37,
+        "gmp_source_count": 4,
+        "total_x": 0.36,
+        "qib_x": 0.06
+      },
+      {
+        "at_ist": "2026-12-28 15:58 IST",
+        "status": "OPEN",
+        "expected_listing_base": 111.96,
+        "fundamental_expected_listing_base": 114.91,
+        "gmp_inr": 4.0,
         "gmp_source_count": 4,
         "total_x": 0.36,
         "qib_x": 0.06
@@ -207,6 +227,16 @@
         "gmp_source_count": 5,
         "total_x": 1.344,
         "qib_x": 0.62
+      },
+      {
+        "at_ist": "2026-12-28 15:58 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.05,
+        "fundamental_expected_listing_base": 252.62,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 1.344,
+        "qib_x": 0.66
       }
     ],
     "ndr": [
