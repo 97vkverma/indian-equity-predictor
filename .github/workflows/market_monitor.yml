@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       tagged_tickers:
-        description: "Comma-separated NSE tickers to monitor closely (up to 25)"
+        description: "Optional comma-separated NSE tickers (used only if selected_stocks.json is missing)"
         required: false
-        default: "PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK"
+        default: ""
 
 permissions:
   contents: write
@@ -35,7 +35,7 @@ jobs:
 
       - name: Run Event Monitor
         env:
-          TAGGED_TICKERS: ${{ github.event.inputs.tagged_tickers || 'PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK' }}
+          TAGGED_TICKERS: ${{ github.event.inputs.tagged_tickers || '' }}
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
         run: |
           python equity_event_monitor.py --tagged "$TAGGED_TICKERS" --out-dir output

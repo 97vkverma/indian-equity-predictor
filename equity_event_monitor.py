@@ -7,6 +7,7 @@ import io
 import json
 import os
 import re
+import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -19,7 +20,7 @@ import requests
 
 IST = ZoneInfo("Asia/Kolkata")
 MAX_CUSTOM_SELECTED = 25
-MAX_DYNAMIC_DISCOVERY = 36
+MAX_DYNAMIC_DISCOVERY = 50
 
 HORIZONS = {
     "1W": {"days": 5,   "event_w": 0.44, "mom_w": 0.26, "fund_w": 0.15, "regime_w": 0.15, "scale": 0.045},
@@ -625,14 +626,17 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
 # ---------------------------------------------------------------------------
 # 3. UNIVERSAL DEMAT UNIVERSE DISCOVERY (ALL NSE/BSE ELIGIBLE EQUITIES)
 # ---------------------------------------------------------------------------
-def fetch_all_demat_equities_directory() -> Dict[str, str]:
+def fetch_demat_universe() -> Tuple[Dict[str, str], List[str]]:
     """
-    Fetches ALL demat-eligible equities from BOTH NSE (`EQUITY_L.csv`) and BSE
-    so any listed Indian stock (2,500+ NSE & BSE tickers) can be evaluated.
+    Fetches ALL demat-eligible equities from BOTH NSE (`EQUITY_L.csv`) and BSE.
+    Returns (full_directory, active_nse_eq_symbols) so Stage 1 can scan all active
+    NSE EQ demat stocks (~2,470) while retaining the full NSE+BSE directory.
     """
     directory: Dict[str, str] = dict(FALLBACK_NSE_UNIVERSE)
     for st in COMPENDIUM_STOCKS:
         directory[st.symbol.upper()] = st.name
+    nse_eq_symbols: List[str] = []
+    seen_eq: Set[str] = set()
 
     try:
         nse_url = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
@@ -650,8 +654,14 @@ def fetch_all_demat_equities_directory() -> Dict[str, str]:
                 series = (row.get(" SERIES") or row.get("SERIES") or "EQ").strip().upper()
                 if sym and series in ("EQ", "BE", "BZ", "SM", "ST"):
                     directory[sym] = name or sym
+                    if series == "EQ" and sym not in seen_eq and re.match(r"^[A-Z0-9&-]{2,15}$", sym):
+                        seen_eq.add(sym)
+                        nse_eq_symbols.append(sym)
     except Exception:
         pass
+
+    if not nse_eq_symbols:
+        nse_eq_symbols = sorted(FALLBACK_NSE_UNIVERSE.keys())
 
     try:
         bse_url = "https://api.bseindia.com/BseIndiaAPI/api/ListofScripData/w?Group=&Scripcode=&industry=&segment=Equity&status=Active"
@@ -672,7 +682,168 @@ def fetch_all_demat_equities_directory() -> Dict[str, str]:
     except Exception:
         pass
 
+    return directory, nse_eq_symbols
+
+
+def fetch_all_demat_equities_directory() -> Dict[str, str]:
+    directory, _ = fetch_demat_universe()
     return directory
+
+
+def _scan_spark_batch(batch: List[str]) -> Tuple[List[Dict], bool]:
+    encoded = ",".join(urllib.parse.quote(f"{s}.NS") for s in batch)
+    url = f"https://query1.finance.yahoo.com/v7/finance/spark?symbols={encoded}&range=3mo&interval=1d"
+    headers = {"User-Agent": "Mozilla/5.0"}
+
+    for attempt in range(2):
+        try:
+            r = requests.get(url, timeout=8, headers=headers)
+            if r.status_code == 429 and attempt == 0:
+                time.sleep(0.6)
+                continue
+            if r.status_code != 200:
+                return [], False
+            items = (r.json().get("spark") or {}).get("result") or []
+            parsed: List[Dict] = []
+            for item in items:
+                raw_sym = str(item.get("symbol") or "").upper()
+                sym = re.sub(r"\.(NS|BO)$", "", raw_sym).strip()
+                resps = item.get("response") or []
+                if not sym or not resps:
+                    continue
+                resp0 = resps[0]
+                meta = resp0.get("meta") or {}
+                raw_closes = ((resp0.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+                closes = [float(c) for c in raw_closes if c is not None and float(c) > 0]
+                if len(closes) < 20:
+                    continue
+                ltp = float(meta.get("regularMarketPrice") or closes[-1])
+                vol = float(meta.get("regularMarketVolume") or 0.0)
+                if ltp < 20.0 or vol <= 0.0:
+                    continue
+                daily_val_inr = ltp * vol
+                if daily_val_inr < 1e7:  # require >= ₹1 Cr daily traded value (liquid demat stock)
+                    continue
+                prev = closes[-2]
+                day_chg = ((ltp - prev) / prev) * 100.0 if prev else 0.0
+                if abs(day_chg) > 25.0:  # skip corporate-action / split anomalies
+                    continue
+                base_5d = closes[-6] if len(closes) >= 6 else closes[0]
+                base_1m = closes[-22] if len(closes) >= 22 else closes[0]
+                base_3m = closes[0]
+                ret_5d = ((ltp - base_5d) / base_5d) * 100.0 if base_5d else 0.0
+                ret_1m = ((ltp - base_1m) / base_1m) * 100.0 if base_1m else 0.0
+                ret_3m = ((ltp - base_3m) / base_3m) * 100.0 if base_3m else 0.0
+                sma_20 = float(np.mean(closes[-20:]))
+                sma_50 = float(np.mean(closes[-50:])) if len(closes) >= 50 else sma_20
+                hi_52 = float(meta.get("fiftyTwoWeekHigh") or max(closes))
+                pct_of_hi = (ltp / hi_52) if hi_52 > 0 else 0.5
+                rsi = _compute_rsi_14(closes)
+
+                # Short-term ("next days") quantitative breakout & trend score
+                score = (
+                    0.28 * (max(-15.0, min(15.0, day_chg)) / 4.0)
+                    + 0.28 * (max(-25.0, min(25.0, ret_5d)) / 8.0)
+                    + 0.24 * (max(-35.0, min(45.0, ret_1m)) / 15.0)
+                    + 0.20 * (max(-45.0, min(70.0, ret_3m)) / 25.0)
+                )
+                if ltp > sma_20:
+                    score += 0.45
+                if ltp > sma_50:
+                    score += 0.40
+                if sma_20 > sma_50:
+                    score += 0.30
+                if pct_of_hi >= 0.72:
+                    score += 0.50 * min(1.0, (pct_of_hi - 0.65) / 0.35)
+                elif pct_of_hi < 0.45:
+                    score -= 0.45
+                if rsi is not None:
+                    if 52.0 <= rsi <= 74.0:
+                        score += 0.40
+                    elif rsi > 82.0:
+                        score -= 0.45
+                    elif rsi < 30.0:
+                        score -= 0.25
+                if daily_val_inr >= 5e8:  # >= ₹50 Cr liquidity
+                    score += 0.45
+                elif daily_val_inr >= 1e8:  # >= ₹10 Cr liquidity
+                    score += 0.25
+
+                parsed.append({
+                    "symbol": sym,
+                    "ltp": ltp,
+                    "day_chg": day_chg,
+                    "ret_5d": ret_5d,
+                    "ret_1m": ret_1m,
+                    "ret_3m": ret_3m,
+                    "daily_val_inr": daily_val_inr,
+                    "score": score,
+                })
+            return parsed, True
+        except Exception:
+            if attempt == 0:
+                time.sleep(0.4)
+                continue
+    return [], False
+
+
+def scan_full_demat_universe(
+    nse_eq_symbols: List[str],
+    exclude_symbols: Set[str],
+    top_n: int = 34,
+    crash_n: int = 8,
+) -> Tuple[List[str], List[str], Dict]:
+    """
+    Stage-1 scan across ALL active NSE EQ demat stocks (~2,470) via batched Yahoo spark calls.
+    Returns (top_breakout_candidates, sharp_crash_candidates, scan_stats).
+    """
+    t0 = time.time()
+    clean_syms = [s for s in nse_eq_symbols if s and s not in exclude_symbols and "-RE" not in s]
+    batches = [clean_syms[i:i + 20] for i in range(0, len(clean_syms), 20)]
+
+    rows: List[Dict] = []
+    batches_ok = 0
+    batches_failed = 0
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futs = [pool.submit(_scan_spark_batch, b) for b in batches]
+        for fut in as_completed(futs):
+            try:
+                batch_rows, ok = fut.result()
+                if ok:
+                    batches_ok += 1
+                    rows.extend(batch_rows)
+                else:
+                    batches_failed += 1
+            except Exception:
+                batches_failed += 1
+
+    # Top liquid profitable / breakout setups for next days
+    top_picks = [
+        r["symbol"]
+        for r in sorted(rows, key=lambda x: x["score"], reverse=True)[:top_n]
+    ]
+    # Sharp liquid sell-offs across the full market for Fall Alerts
+    crash_pool = [
+        r for r in rows
+        if r["daily_val_inr"] >= 5e7 and (r["day_chg"] <= -4.0 or r["ret_5d"] <= -10.0)
+    ]
+    crash_picks = [
+        r["symbol"]
+        for r in sorted(crash_pool, key=lambda x: (x["day_chg"] + 0.35 * x["ret_5d"]))[:crash_n]
+    ]
+
+    stats = {
+        "scan_scope": "ALL_ACTIVE_NSE_EQ_DEMAT",
+        "demat_universe_total": len(nse_eq_symbols),
+        "batches_ok": batches_ok,
+        "batches_failed": batches_failed,
+        "demat_liquid_qualified": len(rows),
+        "top_candidates_selected": len(top_picks),
+        "crash_candidates_selected": len(crash_picks),
+        "elapsed_sec": round(time.time() - t0, 2),
+        "status": "ok" if rows else "unavailable",
+    }
+    return top_picks, crash_picks, stats
 
 
 def _strip_rss_publisher(raw_title: str) -> Tuple[str, str]:
@@ -866,11 +1037,13 @@ def discover_live_demat_movers(
 
 def load_user_selected_data(cli_tagged: str, out_dir: str) -> Tuple[List[str], Dict[str, float]]:
     """
-    Loads up to 25 stocks tagged/selected by the user from `selected_stocks.json`
-    plus any CLI defaults, along with optional baseline prices for since-tagged P&L.
+    Loads up to 25 stocks tagged/selected by the user from `selected_stocks.json`.
+    When `selected_stocks.json` exists and parses cleanly, ONLY those exact symbols
+    are returned (even if empty []) — never auto-adding hardcoded defaults or removing user tags.
     """
     app_symbols: List[str] = []
     baselines: Dict[str, float] = {}
+    file_loaded = False
 
     for path in ["selected_stocks.json", os.path.join(out_dir, "selected_stocks.json")]:
         if os.path.exists(path):
@@ -899,13 +1072,16 @@ def load_user_selected_data(cli_tagged: str, out_dir: str) -> Tuple[List[str], D
                         app_symbols.append(base)
                     if len(app_symbols) >= MAX_CUSTOM_SELECTED:
                         break
+                file_loaded = True
                 break
             except Exception:
                 pass
 
-    extra_raw = [x.strip() for x in (cli_tagged or "").split(",") if x.strip()]
-    combined: List[str] = list(app_symbols)
-    for s in extra_raw:
+    if file_loaded:
+        return app_symbols[:MAX_CUSTOM_SELECTED], baselines
+
+    combined: List[str] = []
+    for s in [x.strip() for x in (cli_tagged or "").split(",") if x.strip()]:
         base = re.sub(r"\.(NS|BO)$", "", s.upper(), flags=re.IGNORECASE).strip()
         if base and base not in combined:
             combined.append(base)
@@ -1713,11 +1889,11 @@ def predict_horizons(
     )
 
     profit_score = (
-        (0.20 * horizon_forecasts["1W"]["expected_return_pct"]
+        (0.30 * horizon_forecasts["1W"]["expected_return_pct"]
          + 0.30 * horizon_forecasts["1M"]["expected_return_pct"]
-         + 0.30 * horizon_forecasts["3M"]["expected_return_pct"]
-         + 0.20 * horizon_forecasts["6M"]["expected_return_pct"])
-        * (horizon_forecasts["3M"]["confidence_pct"] / 100.0)
+         + 0.25 * horizon_forecasts["3M"]["expected_return_pct"]
+         + 0.15 * horizon_forecasts["6M"]["expected_return_pct"])
+        * (horizon_forecasts["1M"]["confidence_pct"] / 100.0)
     )
     if profit_score > 0 and fall_warning_level in ("CRITICAL", "ELEVATED"):
         profit_score *= 0.40
@@ -1877,18 +2053,30 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
 
-    demat_directory = fetch_all_demat_equities_directory()
+    demat_directory, nse_eq_symbols = fetch_demat_universe()
     selected_symbols, baselines = load_user_selected_data(tagged_cli, out_dir)
     tagged_set = set(selected_symbols)
 
     market_feed_items, feed_counts = fetch_market_wide_breakout_feed(now_ist)
 
     core_symbols = {s.symbol.upper() for s in COMPENDIUM_STOCKS}
-    dynamic_movers, discovery_stats = discover_live_demat_movers(
+    stage1_top, stage1_crashes, stage1_stats = scan_full_demat_universe(
+        nse_eq_symbols,
+        exclude_symbols=core_symbols | tagged_set,
+        top_n=34,
+        crash_n=8,
+    )
+    stage1_set = set(stage1_top) | set(stage1_crashes)
+    supp_movers, discovery_stats = discover_live_demat_movers(
         demat_directory,
         market_feed_items,
-        exclude_symbols=core_symbols | tagged_set,
+        exclude_symbols=core_symbols | tagged_set | stage1_set,
     )
+    dynamic_movers: List[str] = []
+    for sym in stage1_top + stage1_crashes + supp_movers[:10]:
+        if sym not in dynamic_movers and sym not in core_symbols and sym not in tagged_set:
+            dynamic_movers.append(sym)
+    dynamic_movers = dynamic_movers[:MAX_DYNAMIC_DISCOVERY]
 
     extra_profiles: List[Tuple[StockProfile, bool]] = []
     for sym in selected_symbols:
@@ -1911,20 +2099,34 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
             except Exception:
                 pass
 
-    all_results = [r for r in raw_results if (r.get("ltp") or 0.0) > 0]
+    # Always preserve user-tagged stocks even if a quote temporarily fails
+    all_results = [r for r in raw_results if (r.get("ltp") or 0.0) > 0 or r.get("is_tagged")]
     invalid_price_dropped = len(raw_results) - len(all_results)
 
     live_candidates = [
         r for r in all_results
-        if r.get("price_source") == "yfinance_live" and r.get("fall_warning_level") not in ("CRITICAL", "ELEVATED")
+        if (r.get("ltp") or 0.0) > 0
+        and r.get("price_source") == "yfinance_live"
+        and r.get("fall_warning_level") not in ("CRITICAL", "ELEVATED")
     ]
-    top_20_pool = live_candidates if len(live_candidates) >= 20 else [r for r in all_results if r.get("price_source") == "yfinance_live"] or all_results
+    live_only = [r for r in all_results if (r.get("ltp") or 0.0) > 0 and r.get("price_source") == "yfinance_live"]
+    top_20_pool = live_candidates if len(live_candidates) >= 20 else (live_only or all_results)
     top_20_overall = sorted(top_20_pool, key=lambda x: x["profit_score"], reverse=True)[:20]
 
-    live_only = [r for r in all_results if r.get("price_source") == "yfinance_live"]
+    # Dedicated "next days" (1W) risk-adjusted Top 20 excluding active crashes
+    top_20_next_days = sorted(
+        top_20_pool,
+        key=lambda x: x["forecasts"]["1W"]["expected_return_pct"] * (x["forecasts"]["1W"]["confidence_pct"] / 100.0),
+        reverse=True,
+    )[:20]
+
     horizon_pool = live_only if len(live_only) >= 20 else all_results
     top_20_by_horizon = {
-        h: sorted(horizon_pool, key=lambda x: x["forecasts"][h]["expected_return_pct"], reverse=True)[:20]
+        h: sorted(
+            (top_20_pool if h == "1W" else horizon_pool),
+            key=lambda x: x["forecasts"][h]["expected_return_pct"],
+            reverse=True,
+        )[:20]
         for h in HORIZONS
     }
 
@@ -1955,8 +2157,10 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         "invalid_price_dropped": invalid_price_dropped,
         "stocks_with_headlines": sum(1 for r in all_results if r.get("recent_headlines")),
         "macro_ce_active_count": sum(1 for r in all_results if r.get("cause_effect_score", 0.0) != 0.0),
+        "stage1_scan": stage1_stats,
         "discovery": discovery_stats,
         "feeds": feed_counts,
+        "tagged_count": len(tagged_details),
     }
 
     nse_dir_list = [{"symbol": k, "name": v} for k, v in sorted(demat_directory.items())]
@@ -1976,6 +2180,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         "generated_at_ist": now_ist.strftime("%Y-%m-%d %H:%M:%S %Z"),
         "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
         "demat_directory_count": len(nse_dir_list),
+        "demat_scanned_count": stage1_stats.get("demat_universe_total", 0),
         "max_tagged_stocks": MAX_CUSTOM_SELECTED,
         "horizons_supported": ["1W", "1M", "3M", "6M"],
         "historical_events_indexed": len(HISTORICAL_EVENTS),
@@ -1984,6 +2189,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         "data_quality": data_quality,
         "all_stocks": all_results,
         "top_20_profitable": top_20_overall,
+        "top_20_next_days": top_20_next_days,
         "top_20_by_horizon": top_20_by_horizon,
         "news_surge_radar": news_surge_radar,
         "custom_demat_stocks": custom_results,
@@ -2018,14 +2224,15 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
 
 def main():
     parser = argparse.ArgumentParser(description="Universal NSE/BSE Demat Equity Cause-Effect Predictor (Up to 25 Tagged Stocks)")
-    parser.add_argument("--tagged", type=str, default="PTCIL,CUPID,WAAREERTL,IDEA,IEX,YESBANK", help="Comma-separated default tagged tickers (up to 25)")
+    parser.add_argument("--tagged", type=str, default="", help="Optional comma-separated tickers (used only if selected_stocks.json is missing)")
     parser.add_argument("--out-dir", type=str, default="output", help="Output directory for JSON snapshots")
     args = parser.parse_args()
 
     payload = run_cycle(args.tagged, args.out_dir)
     print(
         f"Run complete at {payload['generated_at_ist']} | Demat Directory: {payload['demat_directory_count']} | "
-        f"Evaluated: {payload['tracked_stocks_count']} | Tagged ({len(payload['tagged_stocks_monitoring'])}/{payload['max_tagged_stocks']}) | "
+        f"Stage1 Scanned: {payload['demat_scanned_count']} | Evaluated: {payload['tracked_stocks_count']} | "
+        f"Tagged ({len(payload['tagged_stocks_monitoring'])}/{payload['max_tagged_stocks']}) | "
         f"Top 20: {len(payload['top_20_profitable'])} | Surge Radar: {len(payload['news_surge_radar'])} | Fall Alerts: {len(payload['immediate_fall_alerts'])}"
     )
 
