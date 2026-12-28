@@ -1,10 +1,12 @@
 {
   "schema_version": 1,
   "reserved_admin_username": "vikram",
-  "revision": 2,
+  "revision": 3,
   "updated_by_username": "vikram",
-  "updated_at_ist": "2026-12-28 19:29:29 IST",
+  "updated_at_ist": "2026-12-28 19:36:53 IST",
   "access_rules": {
+    "username_only_sync": true,
+    "credentials_managed_in_account_credentials": true,
     "admin_can_change_admin_password": true,
     "admin_can_change_viewer_password": true,
     "viewer_can_change_passwords": false,
