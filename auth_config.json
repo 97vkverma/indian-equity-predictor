@@ -1,13 +1,12 @@
 {
   "admin": {
-    "username": "vikram",
     "id": "master",
     "hash": "9321b7c251309926026d88944c1ef01dda44f6b5eb5e13a7b76f40f4b35f4d14"
   },
   "limited": {
-    "username": "viewer",
     "id": "viewer",
-    "hash": "656d604dfdba41a262963cce53699bbc56cd7a2c0da1ad5ead45fc49214159d6",
-    "version": 3
+    "hash": "8cf7d38f181e990dd46f52b9452cceb8f6ab4e897434ce307112dc7f52d14094",
+    "version": 4,
+    "salt": "5f6feaf67f1b052a2eb8c03faaa4394b"
   }
 }
