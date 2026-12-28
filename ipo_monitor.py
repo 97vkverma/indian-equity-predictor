@@ -14,11 +14,13 @@ from typing import Any, Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo
 
 import requests
+from bs4 import BeautifulSoup
 
 IST = ZoneInfo("Asia/Kolkata")
 LISTED_RETENTION_DAYS = 7
 CLOSED_STALE_DAYS = 25
-MAX_WEB_PAGES_PER_IPO = 8
+GMP_STALE_HOURS = 48.0
+MAX_HISTORY_POINTS_PER_IPO = 60
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
@@ -27,32 +29,45 @@ USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0",
 ]
 
-HEADERS = {
-    "User-Agent": USER_AGENTS[0],
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json,*/*;q=0.8",
-    "Accept-Language": "en-IN,en;q=0.9",
-}
-
 TARGET_GMP_DOMAINS = [
     "ipomaster.net",
-    "ipo4u.in",
     "alphave.in",
-    "chittorgarh.com",
-    "investorgain.com",
-    "ipowatch.in",
-    "gmpipowatch.in",
-    "ipocentral.in",
+    "ipo360.in",
+    "ipowiz.in",
+    "ipo4u.in",
 ]
+
+# Non-IPO words/tokens that appear in headlines and must never create IPO entries
+INVALID_COMPANY_TOKENS = {
+    "sebi", "restricts", "advisory", "circular", "gmp", "latest", "live", "upcoming",
+    "mainboard", "sme", "india", "indian", "changing", "smaller", "issues", "top",
+    "best", "how", "why", "what", "when", "check", "update", "updates", "news",
+    "market", "grey", "premium", "listing", "allotment", "subscription", "status",
+    "today", "week", "month", "year", "guide", "analysis", "review", "watch",
+}
+
+GENERIC_NAME_TOKENS = {
+    "ipo", "limited", "ltd", "india", "indian", "private", "pvt", "industries",
+    "industry", "technologies", "technology", "tech", "systems", "solutions",
+    "services", "holdings", "holding", "group", "corp", "corporation", "company",
+    "co", "enterprises", "enterprise", "trust", "invit", "nse", "bse", "sme",
+    "emerge", "mainboard", "mb", "live", "open", "closed", "closing", "upcoming",
+    "ongoing", "listed", "allotted", "new", "the", "and", "of", "for", "f", "b",
+}
+
+MONTH_MAP = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+    "jul": 7, "aug": 8, "sep": 9, "sept": 9, "oct": 10, "nov": 11, "dec": 12,
+}
 
 
 def _browser_headers(referer: str = "https://www.google.com/") -> Dict[str, str]:
     return {
         "User-Agent": random.choice(USER_AGENTS),
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json,*/*;q=0.8",
         "Accept-Language": "en-IN,en-GB;q=0.9,en;q=0.8",
         "Accept-Encoding": "gzip, deflate",
         "Referer": referer,
-        "Upgrade-Insecure-Requests": "1",
         "Cache-Control": "no-cache",
         "Pragma": "no-cache",
     }
@@ -60,166 +75,82 @@ def _browser_headers(referer: str = "https://www.google.com/") -> Dict[str, str]
 
 def _safe_get(
     url: str,
-    timeout: int = 8,
+    timeout: int = 10,
     referer: str = "https://www.google.com/",
     session: Optional[requests.Session] = None,
 ) -> Optional[requests.Response]:
-    """Best-effort HTTP GET with browser-like headers and one retry on soft failures."""
+    """Best-effort HTTP GET with browser-like headers and one retry on soft errors."""
     client = session or requests
     for attempt in range(2):
         try:
             resp = client.get(url, timeout=timeout, headers=_browser_headers(referer), allow_redirects=True)
             if resp.status_code == 200 and resp.text:
                 return resp
-            if resp.status_code in (403, 429, 503) and attempt == 0:
+            if resp.status_code in (429, 502, 503, 504) and attempt == 0:
                 continue
+            return None
         except Exception:
             if attempt == 1:
                 return None
     return None
 
 
-# Verified Dec 2026 seed so CLOSED awaiting-listing & UPCOMING IPOs are never empty on cold start
-SEED_LIFECYCLE_IPOS: List[Dict] = [
+def _make_soup(html: str) -> BeautifulSoup:
+    try:
+        return BeautifulSoup(html, "lxml")
+    except Exception:
+        return BeautifulSoup(html, "html.parser")
+
+
+# Minimal verified cold-start seed (used ONLY if both saved state and live trackers fail)
+SEED_LIFECYCLE_IPOS: List[Dict[str, Any]] = [
     {
-        "slug": "anjali-labtech-limited",
-        "company": "Anjali Labtech Limited",
-        "segment": "MAINBOARD",
-        "status": "CLOSED",
-        "price_low": 512.0,
-        "price_high": 539.0,
-        "lot_size": 27,
-        "issue_size_cr": 1100.0,
-        "fresh_issue_cr": 925.0,
-        "ofs_cr": 175.0,
-        "face_value": 5.0,
-        "open_date": "2026-12-18",
-        "close_date": "2026-12-22",
-        "allotment_date": "2026-12-23",
-        "listing_date": "2026-12-28",
-        "confirmed_dates": True,
-        "registrar": "MUFG Intime India Private Limited",
-        "qib_x": 238.53,
-        "hni_x": 127.41,
-        "bhni_x": 133.99,
-        "shni_x": 114.26,
-        "retail_x": 26.53,
-        "total_x": 108.72,
-        "roe_pct": 47.99,
-        "roce_pct": 46.23,
-        "eps_ttm": 13.40,
-        "pe_pre_ipo": 40.22,
-        "pe_post_ipo": 29.03,
-        "peer_pe_median": 24.49,
-        "broker_apply": 6,
-        "broker_neutral": 2,
-        "broker_avoid": 1,
-        "sources_used": ["Verified Closed Seed"],
-    },
-    {
-        "slug": "carlsberg-india-limited",
-        "company": "Carlsberg India Limited",
-        "segment": "MAINBOARD",
-        "status": "LISTED",
-        "price_low": 404.0,
-        "price_high": 425.0,
-        "lot_size": 35,
-        "issue_size_cr": 3672.80,
-        "fresh_issue_cr": 0.0,
-        "ofs_cr": 3672.80,
-        "face_value": 1.0,
-        "open_date": "2026-12-17",
-        "close_date": "2026-12-21",
-        "allotment_date": "2026-12-22",
-        "listing_date": "2026-12-24",
-        "confirmed_dates": True,
-        "registrar": "MUFG Intime India Private Limited",
-        "qib_x": 178.0,
-        "hni_x": 46.57,
-        "retail_x": 7.84,
-        "total_x": 64.75,
-        "actual_listing_price": 509.0,
-        "sources_used": ["Verified Listed Seed"],
-    },
-    {
-        "slug": "ndr-invit-trust",
-        "company": "NDR InvIT Trust",
-        "segment": "MAINBOARD",
-        "status": "CLOSED",
-        "price_low": 145.0,
-        "price_high": 145.0,
-        "lot_size": 0,
-        "issue_size_cr": 300.0,
-        "open_date": "2026-12-17",
-        "close_date": "2026-12-21",
-        "allotment_date": "2026-12-27",
-        "listing_date": "2026-12-30",
-        "confirmed_dates": True,
-        "total_x": 0.74,
-        "sources_used": ["Verified Closed Seed"],
-    },
-    {
-        "slug": "eco-fuel-systems-india-limited",
-        "company": "Eco Fuel Systems (India) Limited",
-        "segment": "SME",
-        "status": "CLOSED",
-        "price_low": 102.0,
-        "price_high": 108.0,
-        "lot_size": 0,
-        "issue_size_cr": 64.83,
-        "fresh_issue_cr": 61.57,
-        "open_date": "2026-12-21",
-        "close_date": "2026-12-23",
-        "allotment_date": "2026-12-24",
-        "listing_date": "2026-12-29",
-        "confirmed_dates": True,
-        "registrar": "Skyline Financial Services",
-        "total_x": 3.71,
-        "sources_used": ["Verified Closed Seed"],
-    },
-    {
-        "slug": "transline-technologies-limited",
+        "slug": "transline-technologies",
         "company": "Transline Technologies Limited",
         "segment": "MAINBOARD",
-        "status": "UPCOMING",
+        "status": "OPEN",
         "price_low": 252.0,
         "price_high": 265.0,
-        "lot_size": 0,
+        "lot_size": 56,
         "issue_size_cr": 429.07,
-        "open_date": "2026-12-27",
+        "open_date": "2026-12-28",
         "close_date": "2026-12-30",
+        "allotment_date": "2026-12-31",
+        "listing_date": "2027-01-04",
         "confirmed_dates": True,
-        "sources_used": ["Verified Upcoming Seed"],
+        "sources_used": ["Cold-Start Seed"],
     },
     {
-        "slug": "oswal-cables-limited",
+        "slug": "oswal-cables",
         "company": "Oswal Cables Limited",
         "segment": "MAINBOARD",
-        "status": "UPCOMING",
+        "status": "OPEN",
         "price_low": 100.0,
         "price_high": 106.0,
-        "lot_size": 0,
+        "lot_size": 141,
         "issue_size_cr": 435.0,
-        "ofs_cr": 300.0,
-        "open_date": "2026-12-27",
+        "open_date": "2026-12-28",
         "close_date": "2026-12-30",
+        "allotment_date": "2026-12-31",
+        "listing_date": "2027-01-04",
         "confirmed_dates": True,
-        "sources_used": ["Verified Upcoming Seed"],
+        "sources_used": ["Cold-Start Seed"],
     },
     {
-        "slug": "shriram-food-industry-limited",
+        "slug": "shriram-food-industry",
         "company": "Shriram Food Industry Limited",
         "segment": "MAINBOARD",
-        "status": "UPCOMING",
+        "status": "OPEN",
         "price_low": 52.0,
         "price_high": 57.0,
-        "lot_size": 0,
+        "lot_size": 260,
         "issue_size_cr": 150.43,
-        "fresh_issue_cr": 120.79,
-        "open_date": "2026-12-27",
+        "open_date": "2026-12-28",
         "close_date": "2026-12-30",
+        "allotment_date": "2026-12-31",
+        "listing_date": "2027-01-04",
         "confirmed_dates": True,
-        "sources_used": ["Verified Upcoming Seed"],
+        "sources_used": ["Cold-Start Seed"],
     },
 ]
 
@@ -275,20 +206,29 @@ class IpoRecord:
     retail_x: float = 0.0
     total_x: float = 0.0
     total_applications: int = 0
+    subscription_updated_at_ist: str = ""
+    subscription_source: str = ""
     qib_interest_cost_per_share: Dict[str, float] = field(default_factory=dict)
 
-    # Separate unofficial Grey Market Premium (GMP) fields + multi-source quotes
+    # Verified multi-source Grey Market Premium (GMP) fields
     gmp_inr: Optional[float] = None
     gmp_pct: Optional[float] = None
     gmp_implied_price: Optional[float] = None
     gmp_source: str = ""
     gmp_updated_at_ist: str = ""
+    gmp_source_count: int = 0
+    gmp_fresh_source_count: int = 0
+    gmp_min_inr: Optional[float] = None
+    gmp_max_inr: Optional[float] = None
+    gmp_spread_inr: float = 0.0
+    gmp_trend_1d_inr: Optional[float] = None
     gmp_quotes: List[Dict[str, Any]] = field(default_factory=list)
     newest_gmp_inr: Optional[float] = None
     newest_gmp_pct: Optional[float] = None
     newest_gmp_implied_price: Optional[float] = None
     newest_gmp_source: str = ""
     newest_gmp_updated_at_ist: str = ""
+    newest_gmp_timestamp_basis: str = ""
     newest_gmp_url: str = ""
     newest_gmp_vs_retail_pct: Optional[float] = None
     google_search_gmp_results: List[Dict[str, Any]] = field(default_factory=list)
@@ -314,6 +254,13 @@ class IpoRecord:
     broker_adj_pct: float = 0.0
     demand_adj_pct: float = 0.0
 
+    # Fundamental-only estimate (kept separate for transparency)
+    fundamental_expected_listing_base: float = 0.0
+    fundamental_gain_pct_base: float = 0.0
+    gmp_weight_used: float = 0.0
+    prediction_mode: str = "Fundamentals + Demand Only"
+
+    # Best dynamic estimate (blends fundamentals + live demand + macro + verified live GMP)
     prediction_active: bool = True
     expected_listing_bear: float = 0.0
     expected_listing_base: float = 0.0
@@ -321,8 +268,16 @@ class IpoRecord:
     expected_gain_pct_base: float = 0.0
     expected_retail_lot_gain_inr: float = 0.0
     expected_shni_lot_gain_inr: float = 0.0
+
+    # Change vs previous run
+    prev_expected_listing_base: Optional[float] = None
+    expected_listing_delta_inr: Optional[float] = None
+    expected_listing_delta_pct: Optional[float] = None
+    prediction_change_trend: str = "NEW"
+
     actual_listing_price: Optional[float] = None
     actual_listing_gain_pct: Optional[float] = None
+    final_gmp_pct_before_listing: Optional[float] = None
     confidence_pct: float = 45.0
     pricing_basis: str = ""
 
@@ -334,6 +289,7 @@ def _clean_html(raw: str) -> str:
     txt = (
         txt.replace("&amp;", "&")
         .replace("&nbsp;", " ")
+        .replace("\xa0", " ")
         .replace("&#8377;", "₹")
         .replace("&rsquo;", "'")
         .replace("&quot;", '"')
@@ -347,7 +303,7 @@ def _is_placeholder(val: Any) -> bool:
     s = str(val).strip().lower()
     if not s:
         return True
-    return s in {"—", "-", "n/a", "na", "nil", "none", "tba", "tbd"} or any(
+    return s in {"—", "–", "-", "n/a", "na", "nil", "none", "tba", "tbd", "unavailable", "not available", "coming soon"} or any(
         tok in s for tok in ("blank [", "not specified", "not explicitly", "not separately shown", "not in provided")
     )
 
@@ -356,17 +312,54 @@ def _parse_float(text: Any) -> Optional[float]:
     if text is None or isinstance(text, bool):
         return None
     if isinstance(text, (int, float)):
-        return float(text)
-    s = str(text).strip()
+        v = float(text)
+        return v if math.isfinite(v) else None
+    s = str(text).replace("−", "-").replace("–", "-").strip()
     if _is_placeholder(s):
         return None
-    m = re.search(r"[-+]?\d[\d,]*(?:\.\d+)?", s)
+    m = re.search(r"[-+]?\s*\d[\d,]*(?:\.\d+)?", s)
     if not m:
         return None
     try:
-        return float(m.group(0).replace(",", ""))
+        return float(m.group(0).replace(",", "").replace(" ", ""))
     except Exception:
         return None
+
+
+def _parse_sub_x(text: Any) -> Optional[float]:
+    """Parse subscription multiples like '29. 63 x Hot', '1.25x', '27.29 ×'."""
+    if text is None:
+        return None
+    s = str(text).replace("\xa0", " ").replace("×", "x")
+    if _is_placeholder(s):
+        return None
+    # Handle split decimal like '29. 63 x'
+    s = re.sub(r"(\d+)\s*\.\s*(\d+)", r"\1.\2", s)
+    m = re.search(r"(\d[\d,]*(?:\.\d+)?)\s*x?\b", s, flags=re.IGNORECASE)
+    if not m:
+        return None
+    try:
+        v = float(m.group(1).replace(",", ""))
+        return round(v, 4) if 0.0 <= v <= 5000.0 else None
+    except Exception:
+        return None
+
+
+def _parse_price_band(text: str) -> Tuple[float, float]:
+    """Parse price band like '₹252–265', '₹77 - ₹81', '₹84', '142'."""
+    if not text or _is_placeholder(text):
+        return 0.0, 0.0
+    s = str(text).replace("–", "-").replace("—", "-").replace(",", "")
+    nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", s)]
+    nums = [n for n in nums if 1.0 <= n <= 50000.0]
+    if not nums:
+        return 0.0, 0.0
+    if len(nums) == 1:
+        return nums[0], nums[0]
+    lo, hi = min(nums[0], nums[1]), max(nums[0], nums[1])
+    if hi > lo * 3.0:  # Guard against stray trailing numbers
+        return lo, lo
+    return lo, hi
 
 
 def _parse_amount_cr(text: Any) -> Optional[float]:
@@ -379,25 +372,170 @@ def _parse_amount_cr(text: Any) -> Optional[float]:
         return None
     m_cr = re.search(r"₹?\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)\b", s, flags=re.IGNORECASE)
     if m_cr:
-        return float(m_cr.group(1).replace(",", ""))
+        return round(float(m_cr.group(1).replace(",", "")), 2)
     m_mn = re.search(r"₹?\s*([\d,]+(?:\.\d+)?)\s*(?:mn|million)\b", s, flags=re.IGNORECASE)
     if m_mn:
         return round(float(m_mn.group(1).replace(",", "")) / 10.0, 2)
     return _parse_float(s)
 
 
+def _parse_gmp_cell(text: str) -> Tuple[Optional[float], Optional[float]]:
+    """Strictly parse a dedicated GMP table cell like '+₹14.25 +5.4%', '₹47.5 + 58.6 %', '+61.7% +₹50', '₹0 0.0%'."""
+    if not text or _is_placeholder(text):
+        return None, None
+    s = str(text).replace("\xa0", " ").replace("−", "-").replace("–", "-").strip()
+    if any(tok in s.lower() for tok in ("unavailable", "not available", "n/a", "tba", "tbd", "no gmp")):
+        return None, None
+    if s in {"-", "—", ""}:
+        return None, None
+
+    gmp_pct: Optional[float] = None
+    gmp_inr: Optional[float] = None
+
+    # Extract percentage first and strip it so we don't confuse it with INR
+    m_pct = re.search(r"([+-]?\s*\d+(?:\.\d+)?)\s*%", s)
+    s_no_pct = s
+    if m_pct:
+        pv = _parse_float(m_pct.group(1))
+        if pv is not None and -90.0 <= pv <= 400.0:
+            gmp_pct = round(pv, 2)
+        s_no_pct = s[:m_pct.start()] + " " + s[m_pct.end():]
+
+    # Prefer rupee-marked number in remainder
+    m_rs = re.search(r"([+-]?)\s*(?:₹|rs\.?|inr)\s*([+-]?\s*\d[\d,]*(?:\.\d+)?)", s_no_pct, flags=re.IGNORECASE)
+    if m_rs:
+        sign = "-" if ("-" in m_rs.group(1) or "-" in m_rs.group(2)) else ""
+        num = m_rs.group(2).replace(",", "").replace(" ", "").lstrip("+-")
+        try:
+            gmp_inr = round(float(f"{sign}{num}"), 2)
+        except Exception:
+            gmp_inr = None
+    else:
+        # Plain signed/unsigned number in a dedicated GMP cell
+        m_plain = re.search(r"([+-]?\s*\d[\d,]*(?:\.\d+)?)", s_no_pct)
+        if m_plain:
+            val = _parse_float(m_plain.group(1))
+            if val is not None and -3000.0 <= val <= 5000.0:
+                gmp_inr = round(val, 2)
+
+    if gmp_inr is None and gmp_pct is None:
+        return None, None
+    return gmp_inr, gmp_pct
+
+
 def _is_iso_date(s: str) -> bool:
     return bool(s and re.match(r"^\d{4}-\d{2}-\d{2}$", s))
 
 
+def _clean_company_display_name(raw: str) -> str:
+    """Strip table badges, exchange suffixes, and duplicate 'Limited' from a scraped company cell."""
+    if not raw:
+        return ""
+    s = re.sub(r"\s+", " ", str(raw)).strip()
+    # Remove anything after bullet / pipe / L@... / email protection
+    s = re.split(r"\s*(?:\||•|·|\[email|\bL@\d)", s, maxsplit=1)[0].strip()
+    # Remove trailing "28 - 30 Dec 2026" or "28 Dec" snippets embedded in card cells
+    s = re.sub(r"\s+\d{1,2}\s*[-–]\s*\d{1,2}\s+[A-Za-z]{3,9}(?:\s+\d{4})?.*$", "", s)
+    s = re.sub(r"\s+TBA\s*$", "", s, flags=re.IGNORECASE)
+    # Remove trailing "Logo" repeated prefix like "Transline Technologies Logo Transline Technologies"
+    m_dup = re.match(r"^(.+?)\s+Logo\s+(.+)$", s, flags=re.IGNORECASE)
+    if m_dup:
+        s = m_dup.group(2).strip()
+    # Remove uppercase ticker suffix only when preceded by Mainboard/SME
+    s = re.sub(r"\s+(?:Mainboard|SME|NSE\s+Emerge|BSE\s+SME|NSE\s+SME|BSE\s*&\s*NSE|NSE\s*&\s*BSE|NSE|BSE|InvIT)\s+[A-Z0-9]{2,15}\s*$", "", s)
+    # Iteratively strip trailing status/board badges
+    badge_pat = re.compile(
+        r"\s+(?:IPO|Mainboard|SME|MB|NSE\s+Emerge|BSE\s+SME|NSE\s+SME|BSE\s*&\s*NSE|NSE\s*&\s*BSE|"
+        r"NSE|BSE|InvIT|Live|Ongoing|Open|Closed|Closing\s+Today|Upcoming|Listed|Allotted|CT|O|C|U|L)\s*$",
+        flags=re.IGNORECASE,
+    )
+    for _ in range(5):
+        new_s = badge_pat.sub("", s).strip()
+        # Handle glued single-letter status like "IPOO", "IPOC", "SMEO", "SMEC", "SMECAllotted"
+        new_s = re.sub(r"\b(IPO|SME)(?:O|C|U|L|CT)(?:Allotted)?$", "", new_s).strip()
+        new_s = re.sub(r"\b(?:Allotted|Ongoing|Live|Open|Closed|Upcoming)$", "", new_s, flags=re.IGNORECASE).strip()
+        if new_s == s:
+            break
+        s = new_s
+    # Remove stray "Ltd Limited" / duplicate "Limited"
+    s = re.sub(r"\b(?:Ltd\.?|Limited)\s+(?:Ltd\.?|Limited)\b", "Limited", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s+", " ", s).strip(" -·|,.")
+    return s
+
+
 def _slugify(name: str) -> str:
-    base = re.sub(r"\b(ipo|ltd\.?|limited)\b", "", (name or "").lower())
-    return re.sub(r"[^a-z0-9]+", "-", base).strip("-")
+    cleaned = _clean_company_display_name(name).lower()
+    cleaned = re.sub(r"\b(ipo|ltd\.?|limited|invit|trust)\b", " ", cleaned)
+    return re.sub(r"[^a-z0-9]+", "-", cleaned).strip("-")
 
 
 def _canonical_slug(slug: str, company: str = "") -> str:
-    s = _slugify(slug or company)
-    return s[:-8] if s.endswith("-limited") and len(s) > 12 else s
+    base = _slugify(company or slug)
+    if not base:
+        base = re.sub(r"[^a-z0-9]+", "-", (slug or "").lower()).strip("-")
+    # Normalize well-known spacing variants so ecofuel == eco-fuel
+    compact = re.sub(r"-+", "-", base).strip("-")
+    if compact.endswith("-limited") and len(compact) > 12:
+        compact = compact[:-8]
+    return compact
+
+
+def _norm_tokens(name: str) -> List[str]:
+    s = _clean_company_display_name(name).lower()
+    s = re.sub(r"\([^)]*\)", " ", s)
+    toks = [t for t in re.findall(r"[a-z0-9]+", s) if t not in GENERIC_NAME_TOKENS and len(t) >= 2]
+    return toks
+
+
+def _compact_match_key(name: str) -> str:
+    """Space-stripped alphanumeric stem so 'Eco Fuel Systems' == 'Ecofuel Systems'."""
+    toks = _norm_tokens(name)
+    return "".join(toks)
+
+
+def _names_match(name_a: str, name_b: str) -> bool:
+    if not name_a or not name_b:
+        return False
+    ck_a = _compact_match_key(name_a)
+    ck_b = _compact_match_key(name_b)
+    if not ck_a or not ck_b:
+        return False
+    if ck_a == ck_b:
+        return True
+    # Allow prefix/substring match only when the shorter distinctive key is >= 7 chars
+    shorter, longer = (ck_a, ck_b) if len(ck_a) <= len(ck_b) else (ck_b, ck_a)
+    if len(shorter) >= 7 and longer.startswith(shorter):
+        return True
+    # Token overlap (all distinctive tokens of shorter name contained in longer)
+    ta = set(_norm_tokens(name_a))
+    tb = set(_norm_tokens(name_b))
+    if not ta or not tb:
+        return False
+    small, big = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
+    if len(small) >= 2 and small.issubset(big):
+        return True
+    if len(small) == 1 and next(iter(small)) in big and len(next(iter(small))) >= 6:
+        return True
+    return False
+
+
+def _is_valid_company_name(name: str) -> bool:
+    s = _clean_company_display_name(name)
+    if not s or len(s) < 3 or len(s) > 70:
+        return False
+    toks = _norm_tokens(s)
+    if not toks:
+        return False
+    if len(toks) > 6:  # Likely a headline sentence, not a company name
+        return False
+    first_tok = toks[0]
+    if first_tok in INVALID_COMPANY_TOKENS and len(toks) <= 2:
+        return False
+    bad_phrases = ("set to launch", "smaller issues", "changing indian", "sebi restricts", "maker ", "how to ")
+    low = s.lower()
+    if any(p in low for p in bad_phrases):
+        return False
+    return True
 
 
 def _pct_delta(target: Optional[float], anchor: float) -> Optional[float]:
@@ -406,26 +544,204 @@ def _pct_delta(target: Optional[float], anchor: float) -> Optional[float]:
     return round(((float(target) - anchor) / anchor) * 100.0, 2)
 
 
-def _parse_date_iso(text: str, ref_year: int) -> str:
+def _infer_year_for_month(month: int, ref_date: dt.date) -> int:
+    """Handle Dec -> Jan and Jan -> Dec rollover cleanly."""
+    if ref_date.month >= 11 and month <= 2:
+        return ref_date.year + 1
+    if ref_date.month <= 2 and month >= 11:
+        return ref_date.year - 1
+    return ref_date.year
+
+
+def _parse_date_iso(text: str, ref_year: int, ref_date: Optional[dt.date] = None) -> str:
     if not text or _is_placeholder(text):
         return ""
-    s = _clean_html(text)
-    s = re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*", "", s, flags=re.IGNORECASE)
-    for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%d %b, %Y", "%d-%b-%Y", "%Y-%m-%d", "%d/%m/%Y"):
+    s = _clean_html(str(text))
+    s = re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|Mon|Tue|Wed|Thu|Fri|Sat|Sun),?\s*", "", s, flags=re.IGNORECASE)
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%d %b, %Y", "%d-%b-%Y", "%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y"):
         try:
             return dt.datetime.strptime(s, fmt).strftime("%Y-%m-%d")
         except Exception:
             pass
-    m = re.search(r"(\d{1,2})\s+([A-Za-z]{3,9})(?:\s*,?\s*(\d{4}))?", s)
+    # Handle "28-Dec" or "4 Jan" or "28 Dec 2026"
+    m = re.search(r"\b(\d{1,2})[-\s]+([A-Za-z]{3,9})(?:\s*,?\s*(20\d{2}))?\b", s)
     if m:
         day = int(m.group(1))
-        mon_str = m.group(2)[:3].title()
-        yr = int(m.group(3)) if m.group(3) else ref_year
+        mon_key = m.group(2)[:3].lower()
+        mon = MONTH_MAP.get(mon_key)
+        if mon:
+            yr = int(m.group(3)) if m.group(3) else (_infer_year_for_month(mon, ref_date) if ref_date else ref_year)
+            try:
+                return dt.date(yr, mon, day).strftime("%Y-%m-%d")
+            except Exception:
+                pass
+    # Handle "Dec 28" / "Jan 4"
+    m2 = re.search(r"\b([A-Za-z]{3,9})\s+(\d{1,2})(?:\s*,?\s*(20\d{2}))?\b", s)
+    if m2:
+        mon = MONTH_MAP.get(m2.group(1)[:3].lower())
+        day = int(m2.group(2))
+        if mon:
+            yr = int(m2.group(3)) if m2.group(3) else (_infer_year_for_month(mon, ref_date) if ref_date else ref_year)
+            try:
+                return dt.date(yr, mon, day).strftime("%Y-%m-%d")
+            except Exception:
+                pass
+    return ""
+
+
+def _parse_date_range(text: str, ref_date: dt.date) -> Tuple[str, str]:
+    """Parse '28 Dec → 30 Dec 2026', '28–30 Dec', '28 Dec - 30 Dec', '28 Dec – 02 Jan'."""
+    if not text or _is_placeholder(text):
+        return "", ""
+    s = str(text).replace("→", " - ").replace("–", " - ").replace("—", " - ")
+    s = re.split(r"\b(?:Lists|Bidding\s+closed|Allotment)\b", s, maxsplit=1, flags=re.IGNORECASE)[0].strip()
+    # Explicit year anywhere at end
+    m_yr = re.search(r"\b(20\d{2})\b", s)
+    explicit_yr = int(m_yr.group(1)) if m_yr else None
+
+    # Pattern: "28 - 30 Dec 2026"
+    m_same_mon = re.search(r"(\d{1,2})\s*-\s*(\d{1,2})\s+([A-Za-z]{3,9})(?:\s+(20\d{2}))?", s)
+    if m_same_mon:
+        d1, d2 = int(m_same_mon.group(1)), int(m_same_mon.group(2))
+        mon = MONTH_MAP.get(m_same_mon.group(3)[:3].lower())
+        if mon:
+            yr = int(m_same_mon.group(4)) if m_same_mon.group(4) else (explicit_yr or _infer_year_for_month(mon, ref_date))
+            try:
+                return dt.date(yr, mon, d1).strftime("%Y-%m-%d"), dt.date(yr, mon, d2).strftime("%Y-%m-%d")
+            except Exception:
+                pass
+
+    # Pattern: "28 Dec - 30 Dec [2026]" or "28 Dec - 2 Jan"
+    parts = [p.strip() for p in re.split(r"\s*-\s*", s) if p.strip()]
+    if len(parts) >= 2:
+        d_start = _parse_date_iso(parts[0], explicit_yr or ref_date.year, ref_date=ref_date)
+        d_end = _parse_date_iso(parts[1], explicit_yr or ref_date.year, ref_date=ref_date)
+        return d_start, d_end
+    d_one = _parse_date_iso(s, explicit_yr or ref_date.year, ref_date=ref_date)
+    return d_one, ""
+
+
+def _parse_source_timestamp_ist(text: str, now_ist: dt.datetime) -> Tuple[str, bool]:
+    """Parse real IST timestamp from a tracker page. Returns (formatted_ist_str, is_real_source_ts)."""
+    if not text:
+        return "", False
+    s = re.sub(r"\s+", " ", str(text)).strip()
+
+    def _accept(dt_obj: dt.datetime) -> Optional[str]:
+        aware = dt_obj.replace(tzinfo=IST) if dt_obj.tzinfo is None else dt_obj.astimezone(IST)
+        # Reject timestamps clearly in the future (e.g., double-offset IST bugs like +11:00)
+        if aware > now_ist + dt.timedelta(minutes=30):
+            return None
+        # Reject wildly stale years
+        if aware.year < now_ist.year - 1:
+            return None
+        return aware.strftime("%Y-%m-%d %H:%M IST")
+
+    # 1. "28 December 2026, 3:17 PM IST" or "28 Dec 2026, 02:51 PM IST"
+    m1 = re.search(
+        r"(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})[,|\s]+(\d{1,2}:\d{2})(?::\d{2})?\s*(AM|PM)?",
+        s, flags=re.IGNORECASE,
+    )
+    if m1:
+        mon = MONTH_MAP.get(m1.group(2)[:3].lower())
+        if mon:
+            ampm = (m1.group(5) or "").upper()
+            t_str = f"{m1.group(4)} {ampm}".strip()
+            for fmt in ("%H:%M", "%I:%M %p"):
+                try:
+                    tm = dt.datetime.strptime(t_str, fmt).time()
+                    cand = _accept(dt.datetime(int(m1.group(3)), mon, int(m1.group(1)), tm.hour, tm.minute))
+                    if cand:
+                        return cand, True
+                except Exception:
+                    pass
+
+    # 2. "3:28:02 pm Mon, 28 Dec 2026"
+    m2 = re.search(
+        r"(\d{1,2}:\d{2})(?::\d{2})?\s*(AM|PM)[^0-9]{0,12}(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})",
+        s, flags=re.IGNORECASE,
+    )
+    if m2:
+        mon = MONTH_MAP.get(m2.group(4)[:3].lower())
+        if mon:
+            try:
+                tm = dt.datetime.strptime(f"{m2.group(1)} {m2.group(2).upper()}", "%I:%M %p").time()
+                cand = _accept(dt.datetime(int(m2.group(5)), mon, int(m2.group(3)), tm.hour, tm.minute))
+                if cand:
+                    return cand, True
+            except Exception:
+                pass
+
+    # 3. "12/28/2026 3:28:01 PM" (MM/DD/YYYY from IPO360)
+    m3 = re.search(r"(\d{1,2})/(\d{1,2})/(20\d{2})\s+(\d{1,2}:\d{2})(?::\d{2})?\s*(AM|PM)", s, flags=re.IGNORECASE)
+    if m3:
         try:
-            return dt.datetime.strptime(f"{day} {mon_str} {yr}", "%d %b %Y").strftime("%Y-%m-%d")
+            tm = dt.datetime.strptime(f"{m3.group(4)} {m3.group(5).upper()}", "%I:%M %p").time()
+            cand = _accept(dt.datetime(int(m3.group(3)), int(m3.group(1)), int(m3.group(2)), tm.hour, tm.minute))
+            if cand:
+                return cand, True
         except Exception:
             pass
-    return ""
+
+    # 4. "28-Dec 14:02" or "28 Dec, 1:25 pm"
+    m4 = re.search(r"(\d{1,2})[-\s]+([A-Za-z]{3,9})[,|\s]+(\d{1,2}:\d{2})(?::\d{2})?\s*(AM|PM)?", s, flags=re.IGNORECASE)
+    if m4:
+        mon = MONTH_MAP.get(m4.group(2)[:3].lower())
+        if mon:
+            yr = _infer_year_for_month(mon, now_ist.date())
+            t_str = f"{m4.group(3)} {(m4.group(4) or '').upper()}".strip()
+            for fmt in ("%I:%M %p", "%H:%M"):
+                try:
+                    tm = dt.datetime.strptime(t_str, fmt).time()
+                    cand = _accept(dt.datetime(yr, mon, int(m4.group(1)), tm.hour, tm.minute))
+                    if cand:
+                        return cand, True
+                except Exception:
+                    pass
+
+    # 5. Same-day time like "03:29 PM IST" or "at 12:10 pm"
+    m5 = re.search(r"\b(\d{1,2}:\d{2})\s*(AM|PM)\b", s, flags=re.IGNORECASE)
+    if m5:
+        try:
+            tm = dt.datetime.strptime(f"{m5.group(1)} {m5.group(2).upper()}", "%I:%M %p").time()
+            cand = _accept(dt.datetime.combine(now_ist.date(), tm))
+            if cand:
+                return cand, True
+        except Exception:
+            pass
+
+    # 6. Date only like "28 Dec 2026"
+    d_only = _parse_date_iso(s, now_ist.year, ref_date=now_ist.date())
+    if d_only:
+        return d_only, True
+    return "", False
+
+
+def _parse_ist_timestamp(ts_str: str) -> float:
+    """Parse an IST/HTTP timestamp string to epoch seconds for newest-GMP selection."""
+    if not ts_str:
+        return 0.0
+    s = str(ts_str).strip()
+    s_clean = re.sub(r"\s+IST$", "", s, flags=re.IGNORECASE).strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            return dt.datetime.strptime(s_clean, fmt).replace(tzinfo=IST).timestamp()
+        except Exception:
+            pass
+    try:
+        parsed = email.utils.parsedate_to_datetime(s)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.timestamp()
+    except Exception:
+        return 0.0
+
+
+def _age_hours_ist(ts_str: str, now_ist: dt.datetime) -> Optional[float]:
+    epoch = _parse_ist_timestamp(ts_str)
+    if epoch <= 0:
+        return None
+    return round(max(0.0, (now_ist.timestamp() - epoch) / 3600.0), 2)
 
 
 def _infer_status(
@@ -437,9 +753,9 @@ def _infer_status(
     has_listing_price: bool = False,
 ) -> str:
     rs = (raw_status or "").upper()
-    if _is_iso_date(listing_iso) and today_iso >= listing_iso:
-        return "LISTED"
     if has_listing_price and (not _is_iso_date(listing_iso) or today_iso >= listing_iso):
+        return "LISTED"
+    if _is_iso_date(listing_iso) and today_iso >= listing_iso:
         return "LISTED"
     if "LISTED" in rs and (not _is_iso_date(listing_iso) or today_iso >= listing_iso):
         return "LISTED"
@@ -453,9 +769,9 @@ def _infer_status(
         return "CLOSED"
     if _is_iso_date(open_iso) and today_iso < open_iso:
         return "UPCOMING"
-    if "OPEN" in rs or "LIVE" in rs:
+    if any(k in rs for k in ("OPEN", "LIVE", "ONGOING")):
         return "OPEN"
-    if "CLOSE" in rs:
+    if "CLOSE" in rs or "ALLOT" in rs:
         return "CLOSED"
     return "UPCOMING"
 
@@ -465,65 +781,1194 @@ def _add_source(rec: IpoRecord, source: str) -> None:
         rec.sources_used.append(source)
 
 
-def _merge_record(target: IpoRecord, incoming: IpoRecord) -> IpoRecord:
+def _find_matching_key(records: Dict[str, IpoRecord], company: str) -> Optional[str]:
+    slug = _canonical_slug("", company)
+    if slug in records:
+        return slug
+    for k, existing in records.items():
+        if _names_match(existing.company, company) or _names_match(k.replace("-", " "), company):
+            return k
+    return None
+
+
+def _upsert_record(records: Dict[str, IpoRecord], incoming: IpoRecord, seen_keys: Optional[set] = None) -> str:
+    """Merge incoming structured IPO data into records using fuzzy/canonical matching."""
+    match_key = _find_matching_key(records, incoming.company)
+    if match_key is None:
+        key = _canonical_slug(incoming.slug, incoming.company)
+        incoming.slug = key
+        records[key] = incoming
+        if seen_keys is not None:
+            seen_keys.add(key)
+        return key
+
+    target = records[match_key]
+    status_rank = {"UPCOMING": 0, "OPEN": 1, "CLOSED": 2, "LISTED": 3}
+
+    # Prefer cleaner/fuller company name (e.g., 'Conceptia Technologies Limited' over 'Conceptia')
+    if len(incoming.company) > len(target.company) and "limited" in incoming.company.lower() and _is_valid_company_name(incoming.company):
+        target.company = incoming.company
+
+    if incoming.segment == "SME" and target.segment != "SME":
+        target.segment = "SME"
+
+    if status_rank.get(incoming.status, 0) > status_rank.get(target.status, 0):
+        target.status = incoming.status
+
+    target_is_seed = any("seed" in s.lower() for s in target.sources_used)
+    incoming_is_live = any(
+        k in s for s in incoming.sources_used
+        for k in ("InvestorGain", "IPO Master", "Alphave", "IPOwiz", "NSE ")
+    )
+    if target_is_seed and incoming_is_live:
+        target.sources_used = [s for s in target.sources_used if "seed" not in s.lower()]
+
     for f_name in ("open_date", "close_date", "allotment_date", "listing_date", "registrar"):
         inc_v = getattr(incoming, f_name)
+        cur_v = getattr(target, f_name)
         if _is_iso_date(inc_v) if "date" in f_name else bool(inc_v):
-            if not getattr(target, f_name):
+            if not cur_v or (target_is_seed and incoming_is_live and "date" in f_name):
                 setattr(target, f_name, inc_v)
+            # Prefer future/valid listing_date over erroneous past-year seed date
+            elif f_name == "listing_date" and _is_iso_date(target.close_date) and inc_v >= target.close_date and cur_v < target.close_date:
+                setattr(target, f_name, inc_v)
+
     for num_f in ("price_low", "price_high", "lot_size", "issue_size_cr", "fresh_issue_cr", "ofs_cr"):
         inc_v = getattr(incoming, num_f)
         if inc_v and getattr(target, num_f) == 0:
             setattr(target, num_f, inc_v)
-    for max_f in ("qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"):
-        inc_v = getattr(incoming, max_f)
-        if inc_v and inc_v < 5000:
-            setattr(target, max_f, max(getattr(target, max_f), inc_v))
+
+    # For subscription, prefer fresher timestamped category breakdown, else max valid value
+    inc_sub_ts = _parse_ist_timestamp(incoming.subscription_updated_at_ist)
+    cur_sub_ts = _parse_ist_timestamp(target.subscription_updated_at_ist)
+    if incoming.total_x > 0 and incoming.total_x < 5000:
+        if (inc_sub_ts > cur_sub_ts and inc_sub_ts > 0) or target.total_x == 0 or (incoming.qib_x > 0 and target.qib_x == 0):
+            for sf in ("qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"):
+                iv = getattr(incoming, sf)
+                if iv and 0 < iv < 5000:
+                    setattr(target, sf, max(getattr(target, sf), iv) if target.status == "CLOSED" else iv)
+            if incoming.subscription_updated_at_ist:
+                target.subscription_updated_at_ist = incoming.subscription_updated_at_ist
+            if incoming.subscription_source:
+                target.subscription_source = incoming.subscription_source
+        else:
+            for sf in ("qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"):
+                iv = getattr(incoming, sf)
+                if iv and 0 < iv < 5000:
+                    setattr(target, sf, max(getattr(target, sf), iv))
+
     for opt_f in (
         "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
         "debt_to_equity", "revenue_latest_cr", "pat_latest_cr", "pat_margin_pct",
-        "actual_listing_price", "gmp_inr", "gmp_pct", "gmp_implied_price",
+        "actual_listing_price", "final_gmp_pct_before_listing",
     ):
         inc_v = getattr(incoming, opt_f)
         if inc_v is not None and getattr(target, opt_f) is None:
             setattr(target, opt_f, inc_v)
-    if incoming.gmp_source and not target.gmp_source:
-        target.gmp_source = incoming.gmp_source
-    if incoming.gmp_updated_at_ist and not target.gmp_updated_at_ist:
-        target.gmp_updated_at_ist = incoming.gmp_updated_at_ist
+
     if incoming.confirmed_dates:
         target.confirmed_dates = True
     for s in incoming.sources_used:
         _add_source(target, s)
-    return target
+    if seen_keys is not None:
+        seen_keys.add(match_key)
+    return match_key
 
+
+def _parse_table_with_headers(table_tag) -> Tuple[List[str], List[List[Tuple[str, str]]]]:
+    """Return normalized header list and rows of (cell_text, first_href) tuples."""
+    rows_out: List[List[Tuple[str, str]]] = []
+    headers: List[str] = []
+    thead = table_tag.find("thead")
+    if thead:
+        hdr_tr = thead.find("tr")
+        if hdr_tr:
+            headers = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)).lower() for c in hdr_tr.find_all(["th", "td"])]
+    all_trs = table_tag.find_all("tr")
+    start_idx = 0
+    if not headers and all_trs:
+        headers = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)).lower() for c in all_trs[0].find_all(["th", "td"])]
+        start_idx = 1
+    for tr in all_trs[start_idx:]:
+        if thead and tr.find_parent("thead"):
+            continue
+        cells = tr.find_all(["td", "th"])
+        if not cells:
+            continue
+        # Skip repeated header rows inside tbody
+        row_texts = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)) for c in cells]
+        if headers and row_texts[0].lower().startswith(("name", "company", "ipo")) and len(row_texts) >= 3:
+            low_set = {t.lower() for t in row_texts}
+            if len(low_set & {"price", "price (₹)", "gmp", "sub", "dates", "rating"}) >= 2:
+                continue
+        row_pairs: List[Tuple[str, str]] = []
+        for c in cells:
+            txt = re.sub(r"\s+", " ", c.get_text(" ", strip=True))
+            a = c.find("a", href=True)
+            href = str(a["href"]).strip() if a else ""
+            row_pairs.append((txt, href))
+        rows_out.append(row_pairs)
+    return headers, rows_out
+
+
+def _find_col(headers: List[str], keywords: Tuple[str, ...], exclude: Tuple[str, ...] = ()) -> Optional[int]:
+    for idx, h in enumerate(headers):
+        if any(ex in h for ex in exclude):
+            continue
+        if any(kw in h for kw in keywords):
+            return idx
+    return None
+
+
+def _abs_url(base: str, href: str) -> str:
+    if not href:
+        return base
+    if href.startswith("http"):
+        return href
+    return urllib.parse.urljoin(base, href)
+
+
+def _health_entry(url: str, status: str = "ok", rows_parsed: int = 0, quotes_accepted: int = 0,
+                  quotes_rejected: int = 0, source_ts: str = "", note: str = "") -> Dict[str, Any]:
+    return {
+        "url": url,
+        "status": status,
+        "rows_parsed": rows_parsed,
+        "quotes_accepted": quotes_accepted,
+        "quotes_rejected": quotes_rejected,
+        "source_updated_at_ist": source_ts,
+        "note": note,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Live structured collectors (metadata, subscription, recent listings, & GMP)
+# ---------------------------------------------------------------------------
+
+def _fetch_investorgain_live(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord], Dict[str, Any]]:
+    """Authoritative IPO lifecycle/dates/size/lot/status from InvestorGain (NO GMP — discontinued per SEBI)."""
+    url = "https://www.investorgain.com/report/ipo-live/331/"
+    records: List[IpoRecord] = []
+    resp = _safe_get(url, timeout=10, referer="https://www.investorgain.com/")
+    if resp is None:
+        return records, _health_entry(url, status="blocked_or_error", note="Metadata source unreachable")
+    today_iso = today.strftime("%Y-%m-%d")
+    try:
+        soup = _make_soup(resp.text)
+        table = soup.find("table")
+        if not table:
+            return records, _health_entry(url, status="schema_changed", note="No table found")
+        headers, rows = _parse_table_with_headers(table)
+        c_name = _find_col(headers, ("name", "company"))
+        c_sub = _find_col(headers, ("sub",))
+        c_px = _find_col(headers, ("price",))
+        c_size = _find_col(headers, ("ipo size", "size"))
+        c_lot = _find_col(headers, ("lot",))
+        c_open = _find_col(headers, ("open",))
+        c_close = _find_col(headers, ("close",))
+        c_boa = _find_col(headers, ("boa", "allot"))
+        c_list = _find_col(headers, ("listing",))
+        c_upd = _find_col(headers, ("updated",))
+        if c_name is None or c_open is None or c_close is None:
+            return records, _health_entry(url, status="schema_changed", note=f"Unexpected headers: {headers[:8]}")
+
+        for row in rows:
+            if len(row) <= max(c_name, c_open, c_close):
+                continue
+            raw_name = row[c_name][0]
+            if not raw_name:
+                continue
+            # Detect status badge directly from InvestorGain row text
+            raw_status = ""
+            if "email" in raw_name.lower() or "l@" in raw_name.lower() or re.search(r"\bL\s*\(", raw_name):
+                raw_status = "LISTED"
+            elif re.search(r"\bSME\s*C\b|\bIPO\s*C\b|Allotted", raw_name):
+                raw_status = "CLOSED"
+            elif re.search(r"\bSME\s*O\b|\bIPO\s*O\b", raw_name):
+                raw_status = "OPEN"
+            elif re.search(r"\bSME\s*U\b|\bIPO\s*U\b", raw_name):
+                raw_status = "UPCOMING"
+            seg = "SME" if "SME" in raw_name.upper() else "MAINBOARD"
+            name = _clean_company_display_name(raw_name)
+            if not _is_valid_company_name(name):
+                continue
+            open_dt = _parse_date_iso(row[c_open][0], today.year, ref_date=today)
+            close_dt = _parse_date_iso(row[c_close][0], today.year, ref_date=today)
+            boa_dt = _parse_date_iso(row[c_boa][0], today.year, ref_date=today) if c_boa is not None and len(row) > c_boa else ""
+            list_dt = _parse_date_iso(row[c_list][0], today.year, ref_date=today) if c_list is not None and len(row) > c_list else ""
+            p_lo, p_hi = _parse_price_band(row[c_px][0]) if c_px is not None and len(row) > c_px else (0.0, 0.0)
+            size_cr = _parse_amount_cr(row[c_size][0]) if c_size is not None and len(row) > c_size else None
+            lot_v = int(_parse_float(row[c_lot][0]) or 0) if c_lot is not None and len(row) > c_lot else 0
+            sub_v = _parse_sub_x(row[c_sub][0]) if c_sub is not None and len(row) > c_sub else None
+            upd_ts, _ = _parse_source_timestamp_ist(row[c_upd][0], now_ist) if c_upd is not None and len(row) > c_upd else ("", False)
+            status = _infer_status(open_dt, close_dt, list_dt, today_iso, raw_status=raw_status)
+            rec = IpoRecord(
+                slug=_canonical_slug("", name),
+                company=name,
+                segment=seg,
+                status=status,
+                price_low=p_lo,
+                price_high=p_hi,
+                lot_size=lot_v if 1 <= lot_v <= 50000 else 0,
+                issue_size_cr=size_cr if (size_cr and size_cr < 100000) else 0.0,
+                open_date=open_dt,
+                close_date=close_dt,
+                allotment_date=boa_dt,
+                listing_date=list_dt,
+                confirmed_dates=_is_iso_date(open_dt),
+                total_x=sub_v or 0.0,
+                subscription_updated_at_ist=upd_ts,
+                subscription_source="InvestorGain Live" if sub_v else "",
+            )
+            _add_source(rec, "InvestorGain IPO Live")
+            records.append(rec)
+        return records, _health_entry(url, status="ok", rows_parsed=len(records), note="Metadata/lifecycle only (GMP discontinued per SEBI)")
+    except Exception as exc:
+        return records, _health_entry(url, status="error", note=str(exc)[:120])
+
+
+def _fetch_ipomaster(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord], List[Dict[str, Any]], Dict[str, Any]]:
+    """Fetch GMP, category-wise subscription, and recent actual listings from IPO Master."""
+    base = "https://ipomaster.net/"
+    gmp_url = "https://ipomaster.net/ipo-gmp"
+    sub_url = "https://ipomaster.net/ipo-subscription"
+    records: List[IpoRecord] = []
+    gmp_quotes: List[Dict[str, Any]] = []
+    today_iso = today.strftime("%Y-%m-%d")
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M IST")
+    home_ts = ""
+    home_is_real = False
+
+    sess = requests.Session()
+    home_resp = _safe_get(base, timeout=10, referer=base, session=sess)
+    if home_resp is not None:
+        soup_h = _make_soup(home_resp.text)
+        txt_h = soup_h.get_text(" ", strip=True)
+        m_ts = re.search(r"Updated\s+(\d{1,2}:\d{2}\s*(?:AM|PM)\s*IST)", txt_h, flags=re.IGNORECASE)
+        if m_ts:
+            home_ts, home_is_real = _parse_source_timestamp_ist(m_ts.group(1), now_ist)
+        # Recent actual listings table (IPO | Listed | Issue → listing | Final GMP | Listing gain | vs GMP)
+        for tbl in soup_h.find_all("table"):
+            hdrs, rows = _parse_table_with_headers(tbl)
+            c_ipo = _find_col(hdrs, ("ipo", "company"))
+            c_listed = _find_col(hdrs, ("listed",))
+            c_flow = _find_col(hdrs, ("issue", "→"))
+            c_fgmp = _find_col(hdrs, ("final gmp",))
+            c_dates = _find_col(hdrs, ("dates",))
+            c_band = _find_col(hdrs, ("price band",))
+            c_lot = _find_col(hdrs, ("lot",))
+            c_status = _find_col(hdrs, ("status",))
+
+            if c_ipo is not None and c_listed is not None and c_flow is not None:
+                for row in rows:
+                    if len(row) <= max(c_ipo, c_listed, c_flow):
+                        continue
+                    raw_nm = row[c_ipo][0]
+                    seg = "SME" if re.search(r"\bSME\b", raw_nm) else "MAINBOARD"
+                    nm = _clean_company_display_name(raw_nm)
+                    if not _is_valid_company_name(nm):
+                        continue
+                    list_dt = _parse_date_iso(row[c_listed][0], today.year, ref_date=today)
+                    nums = [float(x.replace(",", "")) for x in re.findall(r"₹\s*([\d,]+(?:\.\d+)?)", row[c_flow][0])]
+                    issue_px = nums[0] if len(nums) >= 1 else 0.0
+                    act_px = nums[1] if len(nums) >= 2 else None
+                    fgmp_pct = _parse_float(row[c_fgmp][0]) if c_fgmp is not None and len(row) > c_fgmp else None
+                    rec = IpoRecord(
+                        slug=_canonical_slug("", nm),
+                        company=nm,
+                        segment=seg,
+                        status="LISTED",
+                        price_low=issue_px,
+                        price_high=issue_px,
+                        listing_date=list_dt,
+                        confirmed_dates=_is_iso_date(list_dt),
+                        actual_listing_price=act_px,
+                        final_gmp_pct_before_listing=fgmp_pct,
+                    )
+                    _add_source(rec, "IPO Master Listed")
+                    records.append(rec)
+            elif c_ipo is not None and c_dates is not None and c_band is not None and c_status is not None:
+                for row in rows:
+                    if len(row) <= max(c_ipo, c_dates, c_band, c_status):
+                        continue
+                    raw_nm = row[c_ipo][0]
+                    nm = _clean_company_display_name(raw_nm)
+                    if not _is_valid_company_name(nm):
+                        continue
+                    seg = "SME" if ("NSE" in raw_nm and "BSE" not in raw_nm) or ("BSE" in raw_nm and "NSE" not in raw_nm) else "MAINBOARD"
+                    o_dt, c_dt = _parse_date_range(row[c_dates][0], today)
+                    p_lo, p_hi = _parse_price_band(row[c_band][0])
+                    lot_v = int(_parse_float(row[c_lot][0]) or 0) if c_lot is not None and len(row) > c_lot else 0
+                    st = _infer_status(o_dt, c_dt, "", today_iso, raw_status=row[c_status][0])
+                    rec = IpoRecord(
+                        slug=_canonical_slug("", nm),
+                        company=nm,
+                        segment=seg,
+                        status=st,
+                        price_low=p_lo,
+                        price_high=p_hi,
+                        lot_size=lot_v if 1 <= lot_v <= 50000 else 0,
+                        open_date=o_dt,
+                        close_date=c_dt,
+                        confirmed_dates=_is_iso_date(o_dt),
+                    )
+                    _add_source(rec, "IPO Master")
+                    records.append(rec)
+
+    # Dedicated GMP table
+    gmp_resp = _safe_get(gmp_url, timeout=10, referer=base, session=sess)
+    if gmp_resp is None:
+        return records, gmp_quotes, _health_entry(gmp_url, status="blocked_or_error", note="GMP page unreachable")
+
+    soup_g = _make_soup(gmp_resp.text)
+    tbl_g = soup_g.find("table")
+    if not tbl_g:
+        return records, gmp_quotes, _health_entry(gmp_url, status="schema_changed", note="No GMP table found")
+    hdrs, rows = _parse_table_with_headers(tbl_g)
+    c_ipo = _find_col(hdrs, ("ipo", "company"))
+    c_gmp = _find_col(hdrs, ("gmp",), exclude=("%", "est"))
+    c_gmpp = _find_col(hdrs, ("gmp %",))
+    c_sub = _find_col(hdrs, ("sub",))
+    c_px = _find_col(hdrs, ("price",))
+    c_sz = _find_col(hdrs, ("size",))
+    c_dt = _find_col(hdrs, ("date",))
+    if c_ipo is None or c_gmp is None:
+        return records, gmp_quotes, _health_entry(gmp_url, status="schema_changed", note=f"Unexpected headers: {hdrs}")
+
+    for row in rows:
+        if len(row) <= max(c_ipo, c_gmp):
+            continue
+        raw_nm, detail_href = row[c_ipo]
+        seg = "SME" if "SME" in raw_nm.upper() else "MAINBOARD"
+        nm = _clean_company_display_name(raw_nm)
+        if not _is_valid_company_name(nm):
+            continue
+        g_inr, g_pct_inline = _parse_gmp_cell(row[c_gmp][0])
+        g_pct = _parse_float(row[c_gmpp][0]) if (c_gmpp is not None and len(row) > c_gmpp) else g_pct_inline
+        if g_pct is None:
+            g_pct = g_pct_inline
+        p_lo, p_hi = _parse_price_band(row[c_px][0]) if (c_px is not None and len(row) > c_px) else (0.0, 0.0)
+        sz_cr = _parse_amount_cr(row[c_sz][0]) if (c_sz is not None and len(row) > c_sz) else None
+        sub_v = _parse_sub_x(row[c_sub][0]) if (c_sub is not None and len(row) > c_sub) else None
+        o_dt, close_iso = _parse_date_range(row[c_dt][0], today) if (c_dt is not None and len(row) > c_dt) else ("", "")
+        if o_dt or close_iso:
+            records.append(IpoRecord(
+                slug=_canonical_slug("", nm),
+                company=nm,
+                segment=seg,
+                status=_infer_status(o_dt, close_iso, "", today_iso),
+                price_low=p_lo,
+                price_high=p_hi,
+                issue_size_cr=sz_cr if (sz_cr and sz_cr < 100000) else 0.0,
+                open_date=o_dt,
+                close_date=close_iso,
+                confirmed_dates=_is_iso_date(o_dt),
+                total_x=sub_v or 0.0,
+            ))
+        if g_inr is not None or g_pct is not None:
+            detail_url = _abs_url(base, detail_href) if detail_href else gmp_url
+            gmp_quotes.append({
+                "company": nm,
+                "source_domain": "ipomaster.net",
+                "source": "IPO Master",
+                "tier": "unofficial_tracker",
+                "gmp_inr": g_inr,
+                "gmp_pct": g_pct,
+                "source_price": p_hi if p_hi > 0 else None,
+                "url": detail_url,
+                "detail_url": detail_url if "/ipo/" in detail_url else "",
+                "as_of_ist": home_ts if home_is_real else now_ist_str,
+                "timestamp_basis": "source_page" if home_is_real else "fetch_time",
+            })
+
+    # Category-wise live subscription table
+    sub_resp = _safe_get(sub_url, timeout=10, referer=base, session=sess)
+    if sub_resp is not None:
+        soup_s = _make_soup(sub_resp.text)
+        txt_s = soup_s.get_text(" ", strip=True)
+        m_sts = re.search(r"Updated\s+(\d{1,2}:\d{2}\s*(?:AM|PM)\s*IST)", txt_s, flags=re.IGNORECASE)
+        sub_ts, sub_real = _parse_source_timestamp_ist(m_sts.group(1), now_ist) if m_sts else ("", False)
+        tbl_s = soup_s.find("table")
+        if tbl_s:
+            shdrs, srows = _parse_table_with_headers(tbl_s)
+            sc_ipo = _find_col(shdrs, ("ipo", "company"))
+            sc_px = _find_col(shdrs, ("price",))
+            sc_qib = _find_col(shdrs, ("qib",))
+            sc_bnii = _find_col(shdrs, ("bnii", "bhni"))
+            sc_snii = _find_col(shdrs, ("snii", "shni"))
+            sc_ret = _find_col(shdrs, ("retail",))
+            sc_tot = _find_col(shdrs, ("total",))
+            sc_sz = _find_col(shdrs, ("size",))
+            if sc_ipo is not None and sc_tot is not None:
+                for row in srows:
+                    if len(row) <= max(sc_ipo, sc_tot):
+                        continue
+                    raw_nm = row[sc_ipo][0]
+                    nm = _clean_company_display_name(raw_nm)
+                    if not _is_valid_company_name(nm):
+                        continue
+                    seg = "SME" if "SME" in raw_nm.upper() else "MAINBOARD"
+                    qib = _parse_sub_x(row[sc_qib][0]) if sc_qib is not None and len(row) > sc_qib else 0.0
+                    bnii = _parse_sub_x(row[sc_bnii][0]) if sc_bnii is not None and len(row) > sc_bnii else 0.0
+                    snii = _parse_sub_x(row[sc_snii][0]) if sc_snii is not None and len(row) > sc_snii else 0.0
+                    ret = _parse_sub_x(row[sc_ret][0]) if sc_ret is not None and len(row) > sc_ret else 0.0
+                    tot = _parse_sub_x(row[sc_tot][0]) or 0.0
+                    hni = round((bnii * 2.0 + snii) / 3.0, 2) if (bnii or snii) else 0.0
+                    _, p_hi = _parse_price_band(row[sc_px][0]) if sc_px is not None and len(row) > sc_px else (0.0, 0.0)
+                    sz_cr = _parse_amount_cr(row[sc_sz][0]) if sc_sz is not None and len(row) > sc_sz else None
+                    rec = IpoRecord(
+                        slug=_canonical_slug("", nm),
+                        company=nm,
+                        segment=seg,
+                        price_low=p_hi,
+                        price_high=p_hi,
+                        issue_size_cr=sz_cr if (sz_cr and sz_cr < 100000) else 0.0,
+                        qib_x=qib or 0.0,
+                        bhni_x=bnii or 0.0,
+                        shni_x=snii or 0.0,
+                        hni_x=hni,
+                        retail_x=ret or 0.0,
+                        total_x=tot,
+                        subscription_updated_at_ist=sub_ts if sub_real else (home_ts if home_is_real else now_ist_str),
+                        subscription_source="IPO Master",
+                    )
+                    _add_source(rec, "IPO Master Subscription")
+                    records.append(rec)
+
+    return records, gmp_quotes, _health_entry(
+        gmp_url, status="ok" if gmp_quotes else "empty", rows_parsed=len(gmp_quotes), source_ts=home_ts
+    )
+
+
+def _fetch_alphave(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord], List[Dict[str, Any]], Dict[str, Any]]:
+    """Fetch GMP (with timestamps), dates, subscription, and recent actual listings from Alphave."""
+    url = "https://www.alphave.in/ipo"
+    records: List[IpoRecord] = []
+    gmp_quotes: List[Dict[str, Any]] = []
+    today_iso = today.strftime("%Y-%m-%d")
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M IST")
+
+    resp = _safe_get(url, timeout=12, referer="https://www.alphave.in/")
+    if resp is None:
+        return records, gmp_quotes, _health_entry(url, status="blocked_or_error", note="Page unreachable")
+
+    try:
+        soup = _make_soup(resp.text)
+        txt = soup.get_text(" ", strip=True)
+        m_page_ts = re.search(r"updated\s+(\d{1,2}:\d{2}(?::\d{2})?\s*(?:am|pm)[^.]{0,25}20\d{2})", txt, flags=re.IGNORECASE)
+        page_ts, page_real = _parse_source_timestamp_ist(m_page_ts.group(1), now_ist) if m_page_ts else ("", False)
+
+        # Extract per-IPO GMP timestamps from Alphave summary bullets ("Name (mainboard) ₹10.5 (+4.0% ...), at 12:10 pm")
+        per_ipo_ts: Dict[str, str] = {}
+        for m in re.finditer(
+            r"([A-Za-z][A-Za-z0-9\s&().,-]{2,45}?)\s*\((?:mainboard|SME)\)\s*₹\s*[\d.]+\s*\([^)]{0,45}\),\s*at\s+(\d{1,2}:\d{2}\s*(?:am|pm))",
+            txt, flags=re.IGNORECASE,
+        ):
+            nm_k = _compact_match_key(m.group(1))
+            ts_v, ok = _parse_source_timestamp_ist(m.group(2), now_ist)
+            if nm_k and ok:
+                per_ipo_ts[nm_k] = ts_v
+
+        # Also extract "Name IPO GMP today · ₹10.5 at 12:10 pm"
+        for m in re.finditer(
+            r"([A-Za-z][A-Za-z0-9\s&().,-]{2,45}?)\s+IPO\s+GMP\s+today\s*·\s*₹\s*[\d.]+\s+at\s+(\d{1,2}:\d{2}\s*(?:am|pm))",
+            txt, flags=re.IGNORECASE,
+        ):
+            nm_k = _compact_match_key(m.group(1))
+            ts_v, ok = _parse_source_timestamp_ist(m.group(2), now_ist)
+            if nm_k and ok and nm_k not in per_ipo_ts:
+                per_ipo_ts[nm_k] = ts_v
+
+        # Recently listed IPOs with exact actual listing prices
+        for m in re.finditer(
+            r"([A-Za-z][A-Za-z0-9\s&().,'-]{2,48}?)\s+IPO\s+listing\s+price\s*·\s*₹\s*([\d,]+(?:\.\d+)?)\s+on\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+(\d{1,2}\s+[A-Za-z]{3})",
+            txt, flags=re.IGNORECASE,
+        ):
+            nm = _clean_company_display_name(m.group(1))
+            if not _is_valid_company_name(nm):
+                continue
+            act_px = float(m.group(2).replace(",", ""))
+            l_dt = _parse_date_iso(m.group(3), today.year, ref_date=today)
+            rec = IpoRecord(
+                slug=_canonical_slug("", nm),
+                company=nm,
+                status="LISTED",
+                listing_date=l_dt,
+                confirmed_dates=_is_iso_date(l_dt),
+                actual_listing_price=act_px,
+            )
+            _add_source(rec, "Alphave Listed")
+            records.append(rec)
+
+        tbl = soup.find("table")
+        if not tbl:
+            return records, gmp_quotes, _health_entry(url, status="schema_changed", note="No table found")
+        hdrs, rows = _parse_table_with_headers(tbl)
+        c_co = _find_col(hdrs, ("company", "ipo"))
+        c_dt = _find_col(hdrs, ("bidding", "date"))
+        c_px = _find_col(hdrs, ("price",))
+        c_min = _find_col(hdrs, ("min invest", "lot"))
+        c_sz = _find_col(hdrs, ("size",))
+        c_gmp = _find_col(hdrs, ("gmp",))
+        c_sub = _find_col(hdrs, ("subscription", "sub"))
+        if c_co is None or c_gmp is None:
+            return records, gmp_quotes, _health_entry(url, status="schema_changed", note=f"Unexpected headers: {hdrs}")
+
+        for row in rows:
+            if len(row) <= max(c_co, c_gmp):
+                continue
+            raw_co, href = row[c_co]
+            seg = "SME" if "SME" in raw_co.upper() else "MAINBOARD"
+            nm = _clean_company_display_name(raw_co)
+            if not _is_valid_company_name(nm):
+                continue
+            dt_cell = row[c_dt][0] if (c_dt is not None and len(row) > c_dt) else ""
+            o_dt, c_dt_iso = _parse_date_range(dt_cell, today)
+            m_list = re.search(r"Lists\s+(\d{1,2}\s+[A-Za-z]{3}(?:\s+20\d{2})?)", dt_cell, flags=re.IGNORECASE)
+            l_dt = _parse_date_iso(m_list.group(1), today.year, ref_date=today) if m_list else ""
+            p_lo, p_hi = _parse_price_band(row[c_px][0]) if (c_px is not None and len(row) > c_px) else (0.0, 0.0)
+            sz_cr = _parse_amount_cr(row[c_sz][0]) if (c_sz is not None and len(row) > c_sz) else None
+            sub_v = _parse_sub_x(row[c_sub][0]) if (c_sub is not None and len(row) > c_sub) else None
+            lot_v = 0
+            if c_min is not None and len(row) > c_min:
+                m_sh = re.search(r"(\d[\d,]*)\s*sh", row[c_min][0], flags=re.IGNORECASE)
+                if m_sh:
+                    raw_sh = int(m_sh.group(1).replace(",", ""))
+                    if "2 lots" in row[c_min][0].lower() and raw_sh % 2 == 0:
+                        lot_v = raw_sh // 2
+                    else:
+                        lot_v = raw_sh
+            raw_st = "CLOSED" if "bidding closed" in dt_cell.lower() else ""
+            records.append(IpoRecord(
+                slug=_canonical_slug("", nm),
+                company=nm,
+                segment=seg,
+                status=_infer_status(o_dt, c_dt_iso, l_dt, today_iso, raw_status=raw_st),
+                price_low=p_lo,
+                price_high=p_hi,
+                lot_size=lot_v if 1 <= lot_v <= 50000 else 0,
+                issue_size_cr=sz_cr if (sz_cr and sz_cr < 100000) else 0.0,
+                open_date=o_dt,
+                close_date=c_dt_iso,
+                listing_date=l_dt,
+                confirmed_dates=_is_iso_date(o_dt),
+                total_x=sub_v or 0.0,
+                subscription_updated_at_ist=page_ts if (sub_v and page_real) else "",
+                subscription_source="Alphave" if sub_v else "",
+            ))
+            g_inr, g_pct = _parse_gmp_cell(row[c_gmp][0])
+            if g_inr is not None or g_pct is not None:
+                nm_k = _compact_match_key(nm)
+                ipo_ts = per_ipo_ts.get(nm_k) or (page_ts if page_real else now_ist_str)
+                ts_basis = "source_page" if (nm_k in per_ipo_ts or page_real) else "fetch_time"
+                detail_url = _abs_url("https://www.alphave.in", href) + "/gmp" if href and href.startswith("/ipo/") else url
+                gmp_quotes.append({
+                    "company": nm,
+                    "source_domain": "alphave.in",
+                    "source": "Alphave",
+                    "tier": "unofficial_tracker",
+                    "gmp_inr": g_inr,
+                    "gmp_pct": g_pct,
+                    "source_price": p_hi if p_hi > 0 else None,
+                    "url": detail_url,
+                    "detail_url": "" if nm_k in per_ipo_ts else (detail_url if "/ipo/" in detail_url else ""),
+                    "as_of_ist": ipo_ts,
+                    "timestamp_basis": ts_basis,
+                })
+        return records, gmp_quotes, _health_entry(
+            url, status="ok" if gmp_quotes else "empty", rows_parsed=len(gmp_quotes), source_ts=page_ts
+        )
+    except Exception as exc:
+        return records, gmp_quotes, _health_entry(url, status="error", note=str(exc)[:120])
+
+
+def _fetch_ipo360(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord], List[Dict[str, Any]], Dict[str, Any]]:
+    """Fetch GMP table and live category-wise subscription (with exact timestamps) from IPO360."""
+    gmp_url = "https://www.ipo360.in/gmp"
+    sub_url = "https://www.ipo360.in/subscription-status"
+    records: List[IpoRecord] = []
+    gmp_quotes: List[Dict[str, Any]] = []
+    today_iso = today.strftime("%Y-%m-%d")
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M IST")
+    latest_sub_ts = ""
+
+    sess = requests.Session()
+    sub_resp = _safe_get(sub_url, timeout=10, referer="https://www.ipo360.in/", session=sess)
+    if sub_resp is not None:
+        soup_s = _make_soup(sub_resp.text)
+        tbl_s = soup_s.find("table")
+        if tbl_s:
+            shdrs, srows = _parse_table_with_headers(tbl_s)
+            c_co = _find_col(shdrs, ("company",))
+            c_tot = _find_col(shdrs, ("total",))
+            c_qib = _find_col(shdrs, ("qib",))
+            c_nii = _find_col(shdrs, ("nii",), exclude=("bnii", "bhni", "snii", "shni"))
+            c_bhni = _find_col(shdrs, ("bhni", "bnii"))
+            c_shni = _find_col(shdrs, ("shni", "snii"))
+            c_ret = _find_col(shdrs, ("retail",))
+            c_upd = _find_col(shdrs, ("updated",))
+            c_close = _find_col(shdrs, ("closes",))
+            if c_co is not None and c_tot is not None:
+                for row in srows:
+                    if len(row) <= max(c_co, c_tot):
+                        continue
+                    raw_co = row[c_co][0]
+                    nm = _clean_company_display_name(raw_co)
+                    if not _is_valid_company_name(nm):
+                        continue
+                    seg = "SME" if "SME" in raw_co.upper() else "MAINBOARD"
+                    tot = _parse_sub_x(row[c_tot][0]) or 0.0
+                    qib = _parse_sub_x(row[c_qib][0]) if c_qib is not None and len(row) > c_qib else 0.0
+                    nii = _parse_sub_x(row[c_nii][0]) if c_nii is not None and len(row) > c_nii else 0.0
+                    bhni = _parse_sub_x(row[c_bhni][0]) if c_bhni is not None and len(row) > c_bhni else 0.0
+                    shni = _parse_sub_x(row[c_shni][0]) if c_shni is not None and len(row) > c_shni else 0.0
+                    ret = _parse_sub_x(row[c_ret][0]) if c_ret is not None and len(row) > c_ret else 0.0
+                    cl_dt = _parse_date_iso(row[c_close][0], today.year, ref_date=today) if c_close is not None and len(row) > c_close else ""
+                    upd_ts, upd_real = _parse_source_timestamp_ist(row[c_upd][0], now_ist) if c_upd is not None and len(row) > c_upd else ("", False)
+                    if upd_real and _parse_ist_timestamp(upd_ts) > _parse_ist_timestamp(latest_sub_ts):
+                        latest_sub_ts = upd_ts
+                    rec = IpoRecord(
+                        slug=_canonical_slug("", nm),
+                        company=nm,
+                        segment=seg,
+                        close_date=cl_dt,
+                        qib_x=qib or 0.0,
+                        hni_x=nii or 0.0,
+                        bhni_x=bhni or 0.0,
+                        shni_x=shni or 0.0,
+                        retail_x=ret or 0.0,
+                        total_x=tot,
+                        subscription_updated_at_ist=upd_ts if upd_real else now_ist_str,
+                        subscription_source="IPO360",
+                    )
+                    _add_source(rec, "IPO360 Subscription")
+                    records.append(rec)
+
+    gmp_resp = _safe_get(gmp_url, timeout=10, referer="https://www.ipo360.in/", session=sess)
+    if gmp_resp is None:
+        return records, gmp_quotes, _health_entry(gmp_url, status="blocked_or_error", note="GMP page unreachable")
+
+    try:
+        soup_g = _make_soup(gmp_resp.text)
+        tbl_g = soup_g.find("table")
+        if not tbl_g:
+            return records, gmp_quotes, _health_entry(gmp_url, status="schema_changed", note="No GMP table found")
+        hdrs, rows = _parse_table_with_headers(tbl_g)
+        c_co = _find_col(hdrs, ("company", "ipo"))
+        c_gmp = _find_col(hdrs, ("gmp",), exclude=("est",))
+        c_px = _find_col(hdrs, ("price",))
+        c_dt = _find_col(hdrs, ("dates",))
+        c_list = _find_col(hdrs, ("listing",), exclude=("est",))
+        if c_co is None or c_gmp is None:
+            return records, gmp_quotes, _health_entry(gmp_url, status="schema_changed", note=f"Unexpected headers: {hdrs}")
+
+        for row in rows:
+            if len(row) <= max(c_co, c_gmp):
+                continue
+            raw_co, href = row[c_co]
+            seg = "SME" if "SME" in raw_co.upper() else "MAINBOARD"
+            nm = _clean_company_display_name(raw_co)
+            if not _is_valid_company_name(nm):
+                continue
+            raw_st = "OPEN" if "| O |" in raw_co else ("CLOSED" if "| C |" in raw_co else ("UPCOMING" if "| U |" in raw_co else ""))
+            g_inr, g_pct = _parse_gmp_cell(row[c_gmp][0])
+            p_lo, p_hi = _parse_price_band(row[c_px][0]) if (c_px is not None and len(row) > c_px) else (0.0, 0.0)
+            o_dt, c_dt_iso = _parse_date_range(row[c_dt][0], today) if (c_dt is not None and len(row) > c_dt) else ("", "")
+            l_dt = _parse_date_iso(row[c_list][0], today.year, ref_date=today) if (c_list is not None and len(row) > c_list) else ""
+            if o_dt or c_dt_iso:
+                records.append(IpoRecord(
+                    slug=_canonical_slug("", nm),
+                    company=nm,
+                    segment=seg,
+                    status=_infer_status(o_dt, c_dt_iso, l_dt, today_iso, raw_status=raw_st),
+                    price_low=p_lo,
+                    price_high=p_hi,
+                    open_date=o_dt,
+                    close_date=c_dt_iso,
+                    listing_date=l_dt,
+                    confirmed_dates=_is_iso_date(o_dt),
+                ))
+            if g_inr is not None or g_pct is not None:
+                detail_url = _abs_url("https://www.ipo360.in", href) if href else gmp_url
+                gmp_quotes.append({
+                    "company": nm,
+                    "source_domain": "ipo360.in",
+                    "source": "IPO360",
+                    "tier": "unofficial_tracker",
+                    "gmp_inr": g_inr,
+                    "gmp_pct": g_pct,
+                    "source_price": p_hi if p_hi > 0 else None,
+                    "url": detail_url,
+                    "detail_url": "",
+                    "as_of_ist": latest_sub_ts or now_ist_str,
+                    "timestamp_basis": "source_page" if latest_sub_ts else "fetch_time",
+                })
+        return records, gmp_quotes, _health_entry(
+            gmp_url, status="ok" if gmp_quotes else "empty", rows_parsed=len(gmp_quotes), source_ts=latest_sub_ts
+        )
+    except Exception as exc:
+        return records, gmp_quotes, _health_entry(gmp_url, status="error", note=str(exc)[:120])
+
+
+def _fetch_ipowiz(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord], List[Dict[str, Any]], Dict[str, Any]]:
+    """Fetch live GMP table (with exact IST timestamp) and schedule from IPOwiz."""
+    url = "https://www.ipowiz.in/ipo-grey-market-premium-live-ipo-gmp"
+    records: List[IpoRecord] = []
+    gmp_quotes: List[Dict[str, Any]] = []
+    today_iso = today.strftime("%Y-%m-%d")
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M IST")
+
+    resp = _safe_get(url, timeout=10, referer="https://www.ipowiz.in/")
+    if resp is None:
+        return records, gmp_quotes, _health_entry(url, status="blocked_or_error", note="Page unreachable")
+
+    try:
+        soup = _make_soup(resp.text)
+        txt = soup.get_text(" ", strip=True)
+        m_ts = re.search(r"Updated\s+(\d{1,2}\s+[A-Za-z]{3,9}\s+20\d{2}[,\s]+\d{1,2}:\d{2}\s*(?:AM|PM)\s*IST)", txt, flags=re.IGNORECASE)
+        page_ts, page_real = _parse_source_timestamp_ist(m_ts.group(1), now_ist) if m_ts else ("", False)
+
+        tbl = soup.find("table")
+        if not tbl:
+            return records, gmp_quotes, _health_entry(url, status="schema_changed", note="No GMP table found")
+        hdrs, rows = _parse_table_with_headers(tbl)
+        c_ipo = _find_col(hdrs, ("ipo", "company"))
+        c_gmp = _find_col(hdrs, ("gmp",), exclude=("est", "said"))
+        c_px = _find_col(hdrs, ("issue price", "price"))
+        c_sub = _find_col(hdrs, ("sub",))
+        c_lot = _find_col(hdrs, ("lot",), exclude=("profit",))
+        c_bid = _find_col(hdrs, ("bidding", "dates"))
+        c_allot = _find_col(hdrs, ("allot",))
+        c_list = _find_col(hdrs, ("listing",))
+        if c_ipo is None or c_gmp is None:
+            return records, gmp_quotes, _health_entry(url, status="schema_changed", note=f"Unexpected headers: {hdrs}")
+
+        for row in rows:
+            if len(row) <= max(c_ipo, c_gmp):
+                continue
+            raw_nm, href = row[c_ipo]
+            seg = "SME" if "SME" in raw_nm.upper() else "MAINBOARD"
+            nm = _clean_company_display_name(raw_nm)
+            if not _is_valid_company_name(nm):
+                continue
+            raw_st = "OPEN" if "ongoing" in raw_nm.lower() else ("CLOSED" if "closed" in raw_nm.lower() else "")
+            g_inr, g_pct = _parse_gmp_cell(row[c_gmp][0])
+            p_lo, p_hi = _parse_price_band(row[c_px][0]) if (c_px is not None and len(row) > c_px) else (0.0, 0.0)
+            lot_v = int(_parse_float(row[c_lot][0]) or 0) if (c_lot is not None and len(row) > c_lot) else 0
+            sub_v = _parse_sub_x(row[c_sub][0]) if (c_sub is not None and len(row) > c_sub) else None
+            o_dt, c_dt = _parse_date_range(row[c_bid][0], today) if (c_bid is not None and len(row) > c_bid) else ("", "")
+            a_dt = _parse_date_iso(row[c_allot][0], today.year, ref_date=today) if (c_allot is not None and len(row) > c_allot) else ""
+            l_dt = _parse_date_iso(row[c_list][0], today.year, ref_date=today) if (c_list is not None and len(row) > c_list) else ""
+            if o_dt or c_dt:
+                records.append(IpoRecord(
+                    slug=_canonical_slug("", nm),
+                    company=nm,
+                    segment=seg,
+                    status=_infer_status(o_dt, c_dt, l_dt, today_iso, raw_status=raw_st),
+                    price_low=p_lo,
+                    price_high=p_hi,
+                    lot_size=lot_v if 1 <= lot_v <= 50000 else 0,
+                    open_date=o_dt,
+                    close_date=c_dt,
+                    allotment_date=a_dt,
+                    listing_date=l_dt,
+                    confirmed_dates=_is_iso_date(o_dt),
+                    total_x=sub_v or 0.0,
+                    subscription_updated_at_ist=page_ts if (sub_v and page_real) else "",
+                    subscription_source="IPOwiz" if sub_v else "",
+                ))
+            if g_inr is not None or g_pct is not None:
+                detail_url = _abs_url("https://www.ipowiz.in", href) if href else url
+                gmp_quotes.append({
+                    "company": nm,
+                    "source_domain": "ipowiz.in",
+                    "source": "IPOwiz",
+                    "tier": "unofficial_tracker",
+                    "gmp_inr": g_inr,
+                    "gmp_pct": g_pct,
+                    "source_price": p_hi if p_hi > 0 else None,
+                    "url": detail_url,
+                    "detail_url": "",
+                    "as_of_ist": page_ts if page_real else now_ist_str,
+                    "timestamp_basis": "source_page" if page_real else "fetch_time",
+                })
+        return records, gmp_quotes, _health_entry(
+            url, status="ok" if gmp_quotes else "empty", rows_parsed=len(gmp_quotes), source_ts=page_ts
+        )
+    except Exception as exc:
+        return records, gmp_quotes, _health_entry(url, status="error", note=str(exc)[:120])
+
+
+def _fetch_ipo4u(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord], List[Dict[str, Any]], Dict[str, Any]]:
+    """Fetch live GMP table from IPO4U (header-aware; skips 'Unavailable' and TBA undated rows)."""
+    url = "https://www.ipo4u.in/"
+    records: List[IpoRecord] = []
+    gmp_quotes: List[Dict[str, Any]] = []
+    today_iso = today.strftime("%Y-%m-%d")
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M IST")
+
+    resp = _safe_get(url, timeout=10, referer=url)
+    if resp is None:
+        return records, gmp_quotes, _health_entry(url, status="blocked_or_error", note="Page unreachable")
+
+    try:
+        soup = _make_soup(resp.text)
+        tbl = soup.find("table")
+        if not tbl:
+            return records, gmp_quotes, _health_entry(url, status="schema_changed", note="No table found")
+        hdrs, rows = _parse_table_with_headers(tbl)
+        c_co = _find_col(hdrs, ("company", "ipo"))
+        c_dt = _find_col(hdrs, ("date",))
+        c_px = _find_col(hdrs, ("price",))
+        c_lot = _find_col(hdrs, ("lot",))
+        c_sz = _find_col(hdrs, ("size",))
+        c_gmp = _find_col(hdrs, ("gmp",))
+        c_st = _find_col(hdrs, ("status",))
+        if c_co is None or c_gmp is None:
+            return records, gmp_quotes, _health_entry(url, status="schema_changed", note=f"Unexpected headers: {hdrs}")
+
+        for row in rows:
+            if len(row) <= max(c_co, c_gmp):
+                continue
+            raw_co = row[c_co][0]
+            seg = "SME" if "SME" in raw_co.upper() else "MAINBOARD"
+            nm = _clean_company_display_name(raw_co)
+            if not _is_valid_company_name(nm):
+                continue
+            dt_txt = row[c_dt][0] if (c_dt is not None and len(row) > c_dt) else ""
+            if _is_placeholder(dt_txt):
+                continue
+            o_dt, c_dt_iso = _parse_date_range(dt_txt, today)
+            if o_dt and (today - dt.date.fromisoformat(o_dt)).days > 60:
+                continue  # Ignore stale archive rows mislabeled Upcoming (e.g., Sept 2026)
+            p_lo, p_hi = _parse_price_band(row[c_px][0]) if (c_px is not None and len(row) > c_px) else (0.0, 0.0)
+            lot_v = int(_parse_float(row[c_lot][0]) or 0) if (c_lot is not None and len(row) > c_lot) else 0
+            sz_cr = _parse_amount_cr(row[c_sz][0]) if (c_sz is not None and len(row) > c_sz) else None
+            st_txt = row[c_st][0] if (c_st is not None and len(row) > c_st) else ""
+            if o_dt or c_dt_iso:
+                records.append(IpoRecord(
+                    slug=_canonical_slug("", nm),
+                    company=nm,
+                    segment=seg,
+                    status=_infer_status(o_dt, c_dt_iso, "", today_iso, raw_status=st_txt),
+                    price_low=p_lo,
+                    price_high=p_hi,
+                    lot_size=lot_v if 5 <= lot_v <= 50000 else 0,
+                    issue_size_cr=sz_cr if (sz_cr and sz_cr < 100000) else 0.0,
+                    open_date=o_dt,
+                    close_date=c_dt_iso,
+                    confirmed_dates=_is_iso_date(o_dt),
+                ))
+            gmp_cell = row[c_gmp][0]
+            g_inr, g_pct = _parse_gmp_cell(gmp_cell)
+            if g_inr is not None or g_pct is not None:
+                gmp_quotes.append({
+                    "company": nm,
+                    "source_domain": "ipo4u.in",
+                    "source": "IPO4U",
+                    "tier": "unofficial_tracker",
+                    "gmp_inr": g_inr,
+                    "gmp_pct": g_pct,
+                    "source_price": p_hi if p_hi > 0 else None,
+                    "url": url,
+                    "detail_url": "",
+                    "as_of_ist": now_ist_str,
+                    "timestamp_basis": "fetch_time",
+                })
+        return records, gmp_quotes, _health_entry(
+            url, status="ok" if gmp_quotes else "empty", rows_parsed=len(gmp_quotes)
+        )
+    except Exception as exc:
+        return records, gmp_quotes, _health_entry(url, status="error", note=str(exc)[:120])
+
+
+def fetch_nse_live_and_upcoming_ipos(today: dt.date) -> List[IpoRecord]:
+    """Official NSE API backup for open/upcoming IPO metadata (no GMP)."""
+    records: List[IpoRecord] = []
+    today_iso = today.strftime("%Y-%m-%d")
+    try:
+        sess = requests.Session()
+        sess.headers.update(_browser_headers("https://www.nseindia.com/"))
+        sess.get("https://www.nseindia.com", timeout=6)
+        for url, src, default_st in [
+            ("https://www.nseindia.com/api/ipo-current-issue", "NSE India IPO API", "OPEN"),
+            ("https://www.nseindia.com/api/all-upcoming-issues?category=ipo", "NSE Upcoming IPO API", "UPCOMING"),
+        ]:
+            r = sess.get(url, timeout=8)
+            if r.status_code == 200 and isinstance(r.json(), list):
+                for item in r.json():
+                    name = _clean_company_display_name(str(item.get("companyName") or item.get("symbol") or ""))
+                    if not _is_valid_company_name(name):
+                        continue
+                    p_lo, p_hi = _parse_price_band(str(item.get("issuePrice") or item.get("priceBand") or ""))
+                    open_dt = _parse_date_iso(str(item.get("issueStartDate") or ""), today.year, ref_date=today)
+                    close_dt = _parse_date_iso(str(item.get("issueEndDate") or ""), today.year, ref_date=today)
+                    if not open_dt and not close_dt:
+                        continue
+                    sub_v = _parse_sub_x(str(item.get("noOfTime") or "")) or 0.0
+                    rec = IpoRecord(
+                        slug=_canonical_slug("", name),
+                        company=name,
+                        segment="SME" if "SME" in str(item.get("series") or "").upper() else "MAINBOARD",
+                        status=_infer_status(open_dt, close_dt, "", today_iso, str(item.get("status") or default_st)),
+                        price_low=p_lo,
+                        price_high=p_hi,
+                        open_date=open_dt,
+                        close_date=close_dt,
+                        confirmed_dates=_is_iso_date(open_dt),
+                        total_x=sub_v,
+                    )
+                    _add_source(rec, src)
+                    records.append(rec)
+    except Exception:
+        pass
+    return records
+
+
+def _enrich_detail_page_timestamp(quote: Dict[str, Any], now_ist: dt.datetime) -> Dict[str, Any]:
+    """Fetch per-IPO GMP page (IPO Master / Alphave) to get exact per-IPO 'Last updated' timestamp & 1-day GMP change."""
+    detail_url = quote.get("detail_url") or ""
+    if not detail_url:
+        return quote
+    resp = _safe_get(detail_url, timeout=8, referer=f"https://{quote.get('source_domain', '')}/")
+    if resp is None:
+        return quote
+    try:
+        soup = _make_soup(resp.text)
+        txt = soup.get_text(" ", strip=True)
+        # Look for exact "Last updated 28 Dec 2026, 02:51 PM IST" or "as of 28 Dec, 1:25 pm"
+        for pat in (
+            r"Last\s+updated\s+(\d{1,2}\s+[A-Za-z]{3,9}\s+20\d{2}[,\s]+\d{1,2}:\d{2}\s*(?:AM|PM)\s*IST)",
+            r"Updated\s+(\d{1,2}\s+[A-Za-z]{3,9}(?:\s+20\d{2})?[,\s]+\d{1,2}:\d{2}\s*(?:AM|PM))",
+            r"as\s+of\s+(\d{1,2}\s+[A-Za-z]{3,9}(?:\s+20\d{2})?[,\s]+\d{1,2}:\d{2}\s*(?:am|pm))",
+        ):
+            m = re.search(pat, txt, flags=re.IGNORECASE)
+            if m:
+                ts_v, ok = _parse_source_timestamp_ist(m.group(1), now_ist)
+                if ok:
+                    quote["as_of_ist"] = ts_v
+                    quote["timestamp_basis"] = "source_page"
+                    break
+
+        # Extract 1-day GMP change from day-wise history table (e.g., IPO Master)
+        for tbl in soup.find_all("table"):
+            hdrs, rows = _parse_table_with_headers(tbl)
+            c_dt = _find_col(hdrs, ("date",))
+            c_gmp = _find_col(hdrs, ("gmp",), exclude=("%",))
+            if c_dt is not None and c_gmp is not None and len(rows) >= 2:
+                g0, _ = _parse_gmp_cell(rows[0][c_gmp][0]) if len(rows[0]) > c_gmp else (None, None)
+                g1, _ = _parse_gmp_cell(rows[1][c_gmp][0]) if len(rows[1]) > c_gmp else (None, None)
+                if g0 is not None and g1 is not None:
+                    quote["trend_1d_inr"] = round(g0 - g1, 2)
+                break
+    except Exception:
+        pass
+    return quote
+
+
+# ---------------------------------------------------------------------------
+# GMP Validation, Deduplication & Consensus
+# ---------------------------------------------------------------------------
+
+def _validate_gmp_quote(
+    quote: Dict[str, Any],
+    rec: IpoRecord,
+    now_ist: dt.datetime,
+) -> Tuple[bool, str, Optional[Dict[str, Any]]]:
+    """Cross-check GMP quote against issue price, lot size, and % consistency."""
+    upper = rec.price_high if rec.price_high > 0 else (rec.price_low if rec.price_low > 0 else float(quote.get("source_price") or 0.0))
+    if upper <= 0:
+        return False, "missing_issue_price", None
+
+    src_px = quote.get("source_price")
+    if src_px and rec.price_high > 0 and abs(float(src_px) - rec.price_high) / rec.price_high > 0.08:
+        return False, "price_mismatch", None
+
+    gmp_inr = quote.get("gmp_inr")
+    gmp_pct = quote.get("gmp_pct")
+    if gmp_inr is None and gmp_pct is not None:
+        gmp_inr = round(upper * (float(gmp_pct) / 100.0), 2)
+    if gmp_inr is None:
+        return False, "missing_gmp", None
+
+    gmp_inr = round(float(gmp_inr), 2)
+    computed_pct = round((gmp_inr / upper) * 100.0, 2)
+
+    # Reject insane outliers
+    max_abs = max(80.0, upper * 3.0)
+    if gmp_inr < -0.85 * upper or gmp_inr > max_abs:
+        return False, "outlier", None
+
+    # Guard against scraping reported % mismatch (catches price_high / lot_size / day-of-month bugs!)
+    if gmp_pct is not None:
+        if abs(float(gmp_pct) - computed_pct) > 2.5:
+            return False, "pct_mismatch", None
+    else:
+        # Without reported %, reject suspicious exact matches with issue price or lot size
+        if gmp_inr == round(upper, 2) or (rec.lot_size > 0 and gmp_inr == float(rec.lot_size)):
+            return False, "equals_price_or_lot", None
+
+    as_of = str(quote.get("as_of_ist") or now_ist.strftime("%Y-%m-%d %H:%M IST"))
+    age_h = _age_hours_ist(as_of, now_ist)
+    is_stale = bool(age_h is not None and age_h > GMP_STALE_HOURS)
+
+    implied = round(upper + gmp_inr, 2)
+    clean_q: Dict[str, Any] = {
+        "source": str(quote.get("source") or "Unofficial Tracker"),
+        "source_domain": str(quote.get("source_domain") or ""),
+        "tier": str(quote.get("tier") or "unofficial_tracker"),
+        "gmp_inr": gmp_inr,
+        "gmp_pct": computed_pct,
+        "implied_price": implied,
+        "vs_retail_pct": _pct_delta(implied, upper),
+        "url": str(quote.get("url") or ""),
+        "as_of_ist": as_of,
+        "timestamp_basis": str(quote.get("timestamp_basis") or "fetch_time"),
+        "age_hours": age_h,
+        "is_stale": is_stale,
+    }
+    if quote.get("trend_1d_inr") is not None:
+        clean_q["trend_1d_inr"] = float(quote["trend_1d_inr"])
+    return True, "ok", clean_q
+
+
+def _select_newest_gmp_quote(
+    quotes: List[Dict[str, Any]],
+    upper_price: float,
+    fallback_ts: str = "",
+) -> Optional[Dict[str, Any]]:
+    if not quotes:
+        return None
+    tier_rank = {"manual_override": 4, "unofficial_tracker": 3, "google_search_ai": 2, "rss_news": 1}
+    best: Optional[Dict[str, Any]] = None
+    best_key: Tuple[int, int, float, int, int] = (-1, -1, -1.0, -1, -1)
+    for idx, q in enumerate(quotes):
+        if q.get("gmp_inr") is None and q.get("gmp_pct") is None:
+            continue
+        is_fresh = 1 if not q.get("is_stale") else 0
+        ts_val = _parse_ist_timestamp(str(q.get("as_of_ist") or fallback_ts))
+        basis_bonus = 1 if q.get("timestamp_basis") == "source_page" else 0
+        t_rank = tier_rank.get(str(q.get("tier") or ""), 0)
+        key = (is_fresh, basis_bonus, ts_val, t_rank, -idx)
+        if key > best_key:
+            best_key = key
+            best = q
+    if best is None:
+        return None
+    q_inr = best.get("gmp_inr")
+    q_imp = best.get("implied_price")
+    if q_imp is None and q_inr is not None and upper_price > 0:
+        q_imp = round(upper_price + float(q_inr), 2)
+    return {
+        "source": best.get("source") or "Unofficial GMP",
+        "tier": best.get("tier") or "unofficial_tracker",
+        "gmp_inr": q_inr,
+        "gmp_pct": best.get("gmp_pct") if best.get("gmp_pct") is not None else _pct_delta(q_inr, upper_price),
+        "implied_price": q_imp,
+        "vs_retail_pct": _pct_delta(q_imp, upper_price),
+        "url": best.get("url") or "",
+        "as_of_ist": best.get("as_of_ist") or fallback_ts,
+        "timestamp_basis": best.get("timestamp_basis") or "fetch_time",
+        "age_hours": best.get("age_hours"),
+    }
+
+
+def _search_google_direct_gmp_with_gemini(
+    company: str,
+    upper_price: float,
+    now_ist: dt.datetime,
+) -> List[Dict[str, Any]]:
+    """Optional Gemini Google Search grounding fallback when GEMINI_API_KEY is configured."""
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if not api_key or upper_price <= 0:
+        return []
+    prompt = (
+        f'Search Google for latest unofficial IPO GMP of "{company}" (issue upper price band: ₹{upper_price}). '
+        "Ignore Chittorgarh/InvestorGain/IPOWatch discontinued notices. Use active trackers (ipomaster.net, alphave.in, ipo360.in, ipowiz.in, ipo4u.in). "
+        'Return ONLY JSON: {"results":[{"source_name":"...","url":"https://...","gmp_inr":10.5,"gmp_pct":3.96,"article_date":"YYYY-MM-DD HH:MM IST"}]}.'
+    )
+    try:
+        resp = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}",
+            json={
+                "tools": [{"google_search": {}}],
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.1},
+            },
+            timeout=15,
+        )
+        if resp.status_code != 200:
+            return []
+        parts = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        raw_txt = "".join(str(p.get("text") or "") for p in parts).strip()
+        m_json = re.search(r"\{.*\}", raw_txt, flags=re.DOTALL)
+        if not m_json:
+            return []
+        parsed = json.loads(m_json.group(0))
+        out: List[Dict[str, Any]] = []
+        for row in (parsed.get("results") or [])[:5]:
+            g_inr = _parse_float(row.get("gmp_inr"))
+            g_pct = _parse_float(row.get("gmp_pct"))
+            if g_inr is None and g_pct is None:
+                continue
+            ts_raw = str(row.get("article_date") or "")
+            ts_ist, ok_ts = _parse_source_timestamp_ist(ts_raw, now_ist)
+            src_name = str(row.get("source_name") or "Google Search").strip()
+            dom = urllib.parse.urlparse(str(row.get("url") or "")).netloc.lower().replace("www.", "") or src_name.lower()
+            out.append({
+                "company": company,
+                "source_domain": dom,
+                "source": f"{src_name} (Search AI)",
+                "tier": "google_search_ai",
+                "gmp_inr": g_inr,
+                "gmp_pct": g_pct,
+                "source_price": upper_price,
+                "url": str(row.get("url") or ""),
+                "as_of_ist": ts_ist if ok_ts else now_ist.strftime("%Y-%m-%d %H:%M IST"),
+                "timestamp_basis": "source_page" if ok_ts else "fetch_time",
+            })
+        return out
+    except Exception:
+        return []
+
+
+# ---------------------------------------------------------------------------
+# State, Overrides, History & Macro
+# ---------------------------------------------------------------------------
 
 def _load_state(out_dir: str) -> Dict[str, IpoRecord]:
     state: Dict[str, IpoRecord] = {}
     state_path = os.path.join(out_dir, "ipos_state.json")
     valid_fields = set(IpoRecord.__dataclass_fields__.keys())
-
     if os.path.exists(state_path):
         try:
             with open(state_path, "r", encoding="utf-8") as f:
                 raw_list = json.load(f)
             if isinstance(raw_list, list):
                 for item in raw_list:
-                    if isinstance(item, dict) and item.get("slug") and item.get("company"):
-                        filtered = {k: v for k, v in item.items() if k in valid_fields}
-                        c_slug = _canonical_slug(filtered["slug"], filtered["company"])
-                        filtered["slug"] = c_slug
-                        if c_slug not in state:
-                            state[c_slug] = IpoRecord(**filtered)
+                    if not isinstance(item, dict) or not item.get("company"):
+                        continue
+                    # Drop old headline-junk or undated ghosts immediately on load
+                    nm = _clean_company_display_name(str(item["company"]))
+                    if not _is_valid_company_name(nm):
+                        continue
+                    has_any_date = any(_is_iso_date(str(item.get(d) or "")) for d in ("open_date", "close_date", "listing_date"))
+                    if not has_any_date:
+                        continue
+                    filtered = {k: v for k, v in item.items() if k in valid_fields}
+                    filtered["company"] = nm
+                    filtered["slug"] = _canonical_slug(str(filtered.get("slug") or ""), nm)
+                    # Clear legacy unvalidated GMP quotes so fresh validated quotes replace them cleanly
+                    filtered["gmp_quotes"] = []
+                    filtered["gmp_inr"] = None
+                    filtered["gmp_pct"] = None
+                    filtered["gmp_implied_price"] = None
+                    filtered["gmp_source"] = ""
+                    filtered["gmp_updated_at_ist"] = ""
+                    filtered["google_search_gmp_results"] = []
+                    _upsert_record(state, IpoRecord(**filtered))
         except Exception:
             pass
-
-    for seed in SEED_LIFECYCLE_IPOS:
-        c_slug = _canonical_slug(seed["slug"], seed["company"])
-        if c_slug not in state:
-            filtered = {k: v for k, v in seed.items() if k in valid_fields}
-            filtered["slug"] = c_slug
-            state[c_slug] = IpoRecord(**filtered)
     return state
 
 
@@ -535,123 +1980,38 @@ def _save_state(out_dir: str, records: List[IpoRecord]) -> None:
         pass
 
 
-def load_ipo_overrides(out_dir: str) -> Dict:
-    path = os.path.join(out_dir, "ipo_overrides.json")
+def _load_json(path: str, default: Any) -> Any:
     if not os.path.exists(path):
-        return {"revision": 0, "updated_by_username": "", "updated_at_ist": "", "overrides": {}}
+        return default
     try:
         with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if not isinstance(data, dict):
-            return {"revision": 0, "updated_by_username": "", "updated_at_ist": "", "overrides": {}}
-        overrides = data.get("overrides")
-        if not isinstance(overrides, dict):
-            overrides = {}
-        return {
-            "revision": int(_parse_float(data.get("revision")) or 0),
-            "updated_by_username": str(data.get("updated_by_username") or "").strip(),
-            "updated_at_ist": str(data.get("updated_at_ist") or "").strip(),
-            "overrides": overrides,
-        }
+            return json.load(f)
     except Exception:
+        return default
+
+
+def _save_json(path: str, data: Any) -> None:
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+    except Exception:
+        pass
+
+
+def load_ipo_overrides(out_dir: str) -> Dict:
+    data = _load_json(os.path.join(out_dir, "ipo_overrides.json"), {})
+    if not isinstance(data, dict):
         return {"revision": 0, "updated_by_username": "", "updated_at_ist": "", "overrides": {}}
-
-
-def _parse_raw_form_text(raw_text: str, ref_year: int) -> Dict[str, Any]:
-    extracted: Dict[str, Any] = {}
-    if not raw_text:
-        return extracted
-
-    key_map = {
-        "price_low": "price_low",
-        "floor_price": "price_low",
-        "price_high": "price_high",
-        "cap_price": "price_high",
-        "offer_price": "price_high",
-        "cut_off_price": "price_high",
-        "offer_price_cut_off_price": "price_high",
-        "anchor_investor_allocation_price": "price_high",
-        "minimum_bid_lot": "lot_size",
-        "minimum_bid_lot_lot_size": "lot_size",
-        "lot_size": "lot_size",
-        "total_issue_size": "issue_size_cr",
-        "total_offer_size": "issue_size_cr",
-        "total_issue_size_total_offer_size": "issue_size_cr",
-        "issue_size_cr": "issue_size_cr",
-        "fresh_issue_size": "fresh_issue_cr",
-        "fresh_issue_cr": "fresh_issue_cr",
-        "offer_for_sale_ofs_size": "ofs_cr",
-        "ofs_size": "ofs_cr",
-        "ofs_cr": "ofs_cr",
-        "face_value_per_equity_share": "face_value",
-        "face_value": "face_value",
-        "bid_offer_opening_date": "open_date",
-        "open_date": "open_date",
-        "bid_offer_closing_date": "close_date",
-        "close_date": "close_date",
-        "basis_of_allotment_finalization_date": "allotment_date",
-        "allotment_date": "allotment_date",
-        "listing_date": "listing_date",
-        "registrar": "registrar",
-        "total_subscription_times": "total_x",
-        "total_x": "total_x",
-        "qib_x": "qib_x",
-        "hni_x": "hni_x",
-        "bhni_x": "bhni_x",
-        "shni_x": "shni_x",
-        "retail_x": "retail_x",
-        "total_number_of_applications_received": "total_applications",
-        "total_applications": "total_applications",
-        "gmp": "gmp_inr",
-        "gmp_inr": "gmp_inr",
-        "grey_market_premium": "gmp_inr",
-        "gmp_pct": "gmp_pct",
-        "gmp_percent": "gmp_pct",
-        "gmp_source": "gmp_source",
-        "return_on_equity_roe": "roe_pct",
-        "return_on_net_worth_ronw": "roe_pct",
-        "roe_pct": "roe_pct",
-        "return_on_capital_employed_roce": "roce_pct",
-        "roce_pct": "roce_pct",
-        "basic_earnings_per_share_eps": "eps_ttm",
-        "diluted_earnings_per_share_eps": "eps_ttm",
-        "eps_ttm": "eps_ttm",
-        "pre_ipo_price_to_earnings_p_e_ratio": "pe_pre_ipo",
-        "pe_pre_ipo": "pe_pre_ipo",
-        "post_ipo_price_to_earnings_p_e_ratio": "pe_post_ipo",
-        "pe_post_ipo": "pe_post_ipo",
-        "peer_group_p_e_ratio": "peer_pe_median",
-        "peer_pe_median": "peer_pe_median",
-        "debt_to_equity_ratio_net_leverage": "debt_to_equity",
-        "debt_to_equity": "debt_to_equity",
-        "total_income": "revenue_latest_cr",
-        "revenue_from_operations": "revenue_latest_cr",
-        "revenue_latest_cr": "revenue_latest_cr",
-        "ebitda_ebitda_margin": "ebitda_latest_cr",
-        "ebitda_latest_cr": "ebitda_latest_cr",
-        "profit_after_tax_pat_pat_margin": "pat_latest_cr",
-        "pat_latest_cr": "pat_latest_cr",
-        "net_worth": "net_worth_cr",
-        "net_worth_cr": "net_worth_cr",
-        "total_borrowings_current_non_current": "borrowings_cr",
-        "borrowings_cr": "borrowings_cr",
-        "weighted_average_cost_of_acquisition_waca": "waca_inr",
-        "waca_inr": "waca_inr",
-        "actual_listing_price": "actual_listing_price",
-        "status": "status",
-        "segment": "segment",
+    overrides = data.get("overrides")
+    return {
+        "revision": int(_parse_float(data.get("revision")) or 0),
+        "updated_by_username": str(data.get("updated_by_username") or "").strip(),
+        "updated_at_ist": str(data.get("updated_at_ist") or "").strip(),
+        "overrides": overrides if isinstance(overrides, dict) else {},
     }
-    for line in re.split(r"[\r\n]+", raw_text):
-        m = re.match(r"^\s*([a-zA-Z0-9_()&.,/\s-]{2,60})\s*[:=]\s*(.+?)\s*$", line)
-        if m:
-            k = re.sub(r"[^a-z0-9]+", "_", m.group(1).strip().lower()).strip("_")
-            v_str = m.group(2).strip()
-            if k in key_map and not _is_placeholder(v_str):
-                extracted[key_map[k]] = v_str
-    return extracted
 
 
-def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
+def _coerce_override_value(field_name: str, val: Any, ref_year: int, ref_date: Optional[dt.date] = None) -> Any:
     int_fields = {"lot_size", "total_applications", "broker_apply", "broker_neutral", "broker_avoid"}
     cr_amount_fields = {
         "issue_size_cr", "fresh_issue_cr", "ofs_cr",
@@ -660,9 +2020,10 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
     }
     mult_fields = {"qib_x", "hni_x", "bhni_x", "shni_x", "retail_x", "total_x"}
     float_fields = {"price_low", "price_high", "face_value", "day1_circuit_band_pct"}
+    pct_ratio_fields = {"roe_pct", "roce_pct", "pat_margin_pct"}
     opt_float_fields = {
-        "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median", "roe_pct", "roce_pct",
-        "debt_to_equity", "pat_margin_pct", "waca_inr", "actual_listing_price",
+        "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median",
+        "debt_to_equity", "waca_inr", "actual_listing_price",
         "gmp_inr", "gmp_pct", "gmp_implied_price",
     }
     date_fields = {"open_date", "close_date", "allotment_date", "listing_date"}
@@ -670,14 +2031,23 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
 
     if field_name in int_fields:
         parsed = _parse_float(val)
-        if parsed is None:
+        if parsed is None or parsed < 0:
             return None
         iv = int(round(parsed))
         if field_name == "lot_size" and not (1 <= iv <= 50000):
             return None
         return iv
     if field_name in cr_amount_fields:
-        return _parse_amount_cr(val)
+        parsed = _parse_amount_cr(val)
+        # Guard against share counts (e.g., 20,408,163) or year-fragment typos (e.g., -26 from 'Jun-26')
+        if parsed is None or parsed < 0 or parsed > 200000.0:
+            return None
+        return parsed
+    if field_name in pct_ratio_fields:
+        parsed = _parse_float(val)
+        if parsed is None or parsed < -100.0 or parsed > 250.0 or parsed == -26.0:
+            return None
+        return parsed
     if field_name in mult_fields:
         parsed = _parse_float(val)
         if parsed is None or parsed < 0 or parsed > 5000:
@@ -689,12 +2059,14 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
             return None
         if field_name in {"price_low", "price_high"} and parsed > 50000:
             return None
+        if field_name == "face_value" and parsed > 1000:
+            return None
         return parsed
     if field_name in opt_float_fields:
         return _parse_float(val)
     if field_name in date_fields:
         s = str(val or "").strip()
-        return _parse_date_iso(s, ref_year) if s and not _is_placeholder(s) else ""
+        return _parse_date_iso(s, ref_year, ref_date=ref_date) if s and not _is_placeholder(s) else ""
     if field_name in list_fields:
         if isinstance(val, list):
             return [str(x).strip() for x in val if str(x).strip()]
@@ -710,16 +2082,36 @@ def _coerce_override_value(field_name: str, val: Any, ref_year: int) -> Any:
     return str(val).strip() if val is not None else None
 
 
+def _has_manual_gmp_override(override_doc: Dict, slug: str) -> bool:
+    overrides = override_doc.get("overrides") or {}
+    for raw_k, entry in overrides.items():
+        if not isinstance(entry, dict):
+            continue
+        if _canonical_slug(str(entry.get("slug") or raw_k)) != slug:
+            continue
+        fields = entry.get("fields") or {}
+        cleared = set(entry.get("cleared_fields") or [])
+        if {"gmp_inr", "gmp_pct", "gmp_source"} & cleared:
+            return True
+        # Ignore old auto-generated bogus 'Rumours Avg (Unofficial)' entry
+        if str(fields.get("gmp_source") or "").strip().lower() == "rumours avg (unofficial)":
+            return False
+        if any(fields.get(k) not in (None, "") for k in ("gmp_inr", "gmp_pct", "gmp_source")):
+            return True
+    return False
+
+
 def apply_ipo_overrides(
     merged_records: Dict[str, IpoRecord],
     override_doc: Dict,
     ref_year: int,
-    today_iso: str = "",
+    today: Optional[dt.date] = None,
 ) -> Dict[str, Any]:
     overrides_map = override_doc.get("overrides") or {}
     revision = int(override_doc.get("revision") or 0)
     updated_by = str(override_doc.get("updated_by_username") or "")
     updated_at = str(override_doc.get("updated_at_ist") or "")
+    today_iso = today.strftime("%Y-%m-%d") if today else ""
 
     allowed_fields = set(IpoRecord.__dataclass_fields__.keys()) - {
         "slug", "override_applied", "override_revision", "override_by",
@@ -747,18 +2139,18 @@ def apply_ipo_overrides(
         slug = _canonical_slug(str(entry.get("slug") or raw_slug))
         if not slug:
             continue
+        match_key = _find_matching_key(merged_records, slug.replace("-", " "))
+        if match_key is None:
+            company_name = str((entry.get("fields") or {}).get("company") or entry.get("company") or slug.replace("-", " ").title())
+            if not _is_valid_company_name(company_name):
+                continue
+            merged_records[slug] = IpoRecord(slug=slug, company=company_name)
+            match_key = slug
 
-        raw_text = str(entry.get("raw_form_text") or "")
-        parsed_text_fields = _parse_raw_form_text(raw_text, ref_year)
+        rec = merged_records[match_key]
         explicit_fields = entry.get("fields") if isinstance(entry.get("fields"), dict) else {}
         cleared_fields = entry.get("cleared_fields") if isinstance(entry.get("cleared_fields"), list) else []
-
-        if slug not in merged_records:
-            company_name = str(explicit_fields.get("company") or entry.get("company") or slug.replace("-", " ").title())
-            merged_records[slug] = IpoRecord(slug=slug, company=company_name)
-
-        rec = merged_records[slug]
-        used_keys: List[str] = []
+        used_keys = list(rec.override_fields_used)
 
         for c_key in cleared_fields:
             ck = str(c_key).strip()
@@ -766,17 +2158,29 @@ def apply_ipo_overrides(
                 setattr(rec, ck, reset_defaults[ck])
                 used_keys.append(f"cleared:{ck}")
 
-        combined: Dict[str, Any] = {**parsed_text_fields, **explicit_fields}
-        for k, v in combined.items():
+        # Skip auto-saved bogus 'Rumours Avg (Unofficial)' GMP overrides
+        skip_gmp = str(explicit_fields.get("gmp_source") or "").strip().lower() == "rumours avg (unofficial)"
+
+        for k, v in explicit_fields.items():
             if k not in allowed_fields:
                 continue
+            if skip_gmp and k in {"gmp_inr", "gmp_pct", "gmp_implied_price", "gmp_source"}:
+                continue
+            # Preserve already-fetched real issue size if override value looks like share count
+            if k in {"issue_size_cr", "fresh_issue_cr", "ofs_cr"} and getattr(rec, k) > 0:
+                fv = _parse_float(v)
+                if fv is not None and fv > 200000:
+                    continue
             if v is None:
                 if k in reset_defaults:
                     setattr(rec, k, reset_defaults[k])
                     used_keys.append(k)
                 continue
-            coerced = _coerce_override_value(k, v, ref_year)
+            coerced = _coerce_override_value(k, v, ref_year, ref_date=today)
             if coerced is not None:
+                # Never overwrite verified live actual_listing_price with empty
+                if k == "actual_listing_price" and not coerced:
+                    continue
                 setattr(rec, k, coerced)
                 used_keys.append(k)
 
@@ -784,18 +2188,12 @@ def apply_ipo_overrides(
             rec.price_low = rec.price_high
         if rec.issue_size_cr == 0 and (rec.fresh_issue_cr > 0 or rec.ofs_cr > 0):
             rec.issue_size_cr = round(rec.fresh_issue_cr + rec.ofs_cr, 2)
-        if rec.revenue_latest_cr and rec.revenue_latest_cr > 0 and rec.pat_latest_cr is not None:
-            rec.pat_margin_pct = round((rec.pat_latest_cr / rec.revenue_latest_cr) * 100.0, 2)
-
         if today_iso:
             rec.status = _infer_status(
                 rec.open_date, rec.close_date, rec.listing_date, today_iso,
                 raw_status=rec.status,
                 has_listing_price=bool(rec.actual_listing_price and rec.actual_listing_price > 0),
             )
-            if rec.status != "LISTED" and (not _is_iso_date(rec.listing_date) or today_iso < rec.listing_date):
-                rec.actual_listing_price = None
-                rec.actual_listing_gain_pct = None
 
         rec.override_applied = True
         rec.override_revision = revision
@@ -803,7 +2201,8 @@ def apply_ipo_overrides(
         rec.override_updated_at_ist = updated_at
         rec.override_fields_used = sorted(set(used_keys))
         _add_source(rec, "Manual Override (ipo_overrides.json)")
-        applied_slugs.append(slug)
+        if match_key not in applied_slugs:
+            applied_slugs.append(match_key)
 
     return {
         "file": "output/ipo_overrides.json",
@@ -815,20 +2214,27 @@ def apply_ipo_overrides(
     }
 
 
-def _should_keep_in_lifecycle(rec: IpoRecord, today: dt.date) -> bool:
+def _should_keep_in_lifecycle(rec: IpoRecord, today: dt.date, is_seen_live: bool) -> bool:
     today_iso = today.strftime("%Y-%m-%d")
     has_list_px = rec.actual_listing_price is not None and rec.actual_listing_price > 0
     rec.status = _infer_status(
         rec.open_date, rec.close_date, rec.listing_date, today_iso,
         raw_status=rec.status, has_listing_price=has_list_px,
     )
+    if not _is_valid_company_name(rec.company):
+        return False
+
+    # Never keep undated ghosts not backed by a live structured listing
+    has_any_date = any(_is_iso_date(d) for d in (rec.open_date, rec.close_date, rec.listing_date))
+    if not has_any_date:
+        return False
 
     if rec.status == "LISTED":
         list_date_obj: Optional[dt.date] = None
         if _is_iso_date(rec.listing_date):
             list_date_obj = dt.date.fromisoformat(rec.listing_date)
         elif _is_iso_date(rec.close_date):
-            list_date_obj = dt.date.fromisoformat(rec.close_date) + dt.timedelta(days=3)
+            list_date_obj = dt.date.fromisoformat(rec.close_date) + dt.timedelta(days=4)
         if list_date_obj is not None:
             days_old = (today - list_date_obj).days
             rec.days_since_listing = max(0, days_old)
@@ -844,14 +2250,24 @@ def _should_keep_in_lifecycle(rec: IpoRecord, today: dt.date) -> bool:
         rec.prediction_active = True
         if _is_iso_date(rec.close_date):
             age_closed = (today - dt.date.fromisoformat(rec.close_date)).days
-            if not _is_iso_date(rec.listing_date) and age_closed > CLOSED_STALE_DAYS:
+            if age_closed > CLOSED_STALE_DAYS:
                 return False
         return True
 
+    if rec.status == "UPCOMING":
+        # Must have a real future open date (never show undated/past IPOs under UPCOMING)
+        if not _is_iso_date(rec.open_date) or rec.open_date <= today_iso:
+            return False
+        rec.awaiting_listing = False
+        rec.prediction_active = True
+        rec.confirmed_dates = True
+        return True
+
+    # OPEN
     rec.awaiting_listing = False
     rec.prediction_active = True
     rec.confirmed_dates = _is_iso_date(rec.open_date)
-    return True
+    return is_seen_live or (_is_iso_date(rec.close_date) and rec.close_date >= today_iso)
 
 
 def _yf_pct_change(symbol: str, period: str = "5d") -> Tuple[Optional[float], Optional[float]]:
@@ -868,7 +2284,7 @@ def _yf_pct_change(symbol: str, period: str = "5d") -> Tuple[Optional[float], Op
     return None, None
 
 
-def fetch_macro_regime() -> Dict:
+def fetch_macro_regime() -> Dict[str, Any]:
     nifty_last, nifty_5d = _yf_pct_change("^NSEI", "5d")
     _, nifty_1m = _yf_pct_change("^NSEI", "1mo")
     vix_last, vix_5d = _yf_pct_change("^INDIAVIX", "5d")
@@ -909,751 +2325,21 @@ def fetch_macro_regime() -> Dict:
     }
 
 
-def fetch_nse_live_and_upcoming_ipos(today: dt.date) -> List[IpoRecord]:
-    records: List[IpoRecord] = []
-    today_iso = today.strftime("%Y-%m-%d")
-    try:
-        sess = requests.Session()
-        sess.headers.update(_browser_headers("https://www.nseindia.com/"))
-        sess.get("https://www.nseindia.com", timeout=6)
-        for url, src, default_st in [
-            ("https://www.nseindia.com/api/ipo-current-issue", "NSE India IPO API", "OPEN"),
-            ("https://www.nseindia.com/api/all-upcoming-issues?category=ipo", "NSE Upcoming IPO API", "UPCOMING"),
-        ]:
-            r = sess.get(url, timeout=8)
-            if r.status_code == 200 and isinstance(r.json(), list):
-                for item in r.json():
-                    name = str(item.get("companyName") or item.get("symbol") or "").strip()
-                    if not name:
-                        continue
-                    band = str(item.get("issuePrice") or item.get("priceBand") or "")
-                    nums = [float(x.replace(",", "")) for x in re.findall(r"\d[\d,]*(?:\.\d+)?", band)]
-                    open_dt = _parse_date_iso(str(item.get("issueStartDate") or ""), today.year)
-                    close_dt = _parse_date_iso(str(item.get("issueEndDate") or ""), today.year)
-                    rec = IpoRecord(
-                        slug=_canonical_slug(_slugify(name), name),
-                        company=name,
-                        segment="SME" if "SME" in str(item.get("series") or "").upper() else "MAINBOARD",
-                        status=_infer_status(open_dt, close_dt, "", today_iso, str(item.get("status") or default_st)),
-                        price_low=nums[0] if nums else 0.0,
-                        price_high=nums[-1] if nums else (nums[0] if nums else 0.0),
-                        open_date=open_dt,
-                        close_date=close_dt,
-                        confirmed_dates=_is_iso_date(open_dt),
-                        total_x=_parse_float(str(item.get("noOfTime") or "")) or 0.0,
-                    )
-                    _add_source(rec, src)
-                    records.append(rec)
-    except Exception:
-        pass
-    return records
-
-
-def fetch_groww_dashboard_ipos(today: dt.date) -> List[IpoRecord]:
-    records: List[IpoRecord] = []
-    today_iso = today.strftime("%Y-%m-%d")
-    resp = _safe_get("https://groww.in/ipo", timeout=10, referer="https://groww.in/")
-    if resp is None:
-        return records
-    try:
-        plain = _clean_html(resp.text)
-        pattern = re.compile(
-            r"([A-Z][A-Za-z0-9&().\s-]{2,55}?)\s+Type\s+(Mainboard|SME)\s+"
-            r"Open Date\.\s*([0-9]{1,2}\s+[A-Za-z]{3}\s+[0-9]{4})\s+"
-            r"Close Date\.\s*([0-9]{1,2}\s+[A-Za-z]{3}\s+[0-9]{4}).*?Issue Price\s*₹?\s*([0-9,.]+)(?:\s*-\s*₹?\s*([0-9,.]+))?",
-            flags=re.IGNORECASE,
-        )
-        for m in pattern.finditer(plain):
-            company = m.group(1).strip()
-            segment = m.group(2).upper()
-            open_dt = _parse_date_iso(m.group(3), today.year)
-            close_dt = _parse_date_iso(m.group(4), today.year)
-            p_low = float(m.group(5).replace(",", ""))
-            p_high = float(m.group(6).replace(",", "")) if m.group(6) else p_low
-            rec = IpoRecord(
-                slug=_canonical_slug(_slugify(company), company),
-                company=company,
-                segment=segment,
-                status=_infer_status(open_dt, close_dt, "", today_iso),
-                price_low=p_low,
-                price_high=p_high,
-                open_date=open_dt,
-                close_date=close_dt,
-                confirmed_dates=_is_iso_date(open_dt),
-            )
-            _add_source(rec, "Groww IPO Dashboard")
-            records.append(rec)
-    except Exception:
-        pass
-    return records
-
-
-def fetch_rss_calendar_ipos(today: dt.date) -> List[IpoRecord]:
-    records: List[IpoRecord] = []
-    today_iso = today.strftime("%Y-%m-%d")
-    feeds = [
-        ("ET Markets IPO RSS", "https://economictimes.indiatimes.com/markets/ipos/fpos/rssfeeds/18076643.cms"),
-        ("Chittorgarh IPO RSS", "https://www.chittorgarh.com/rss/ipo-rss.xml"),
-        (
-            "Google News IPO Calendar",
-            f"https://news.google.com/rss/search?q={urllib.parse.quote('India IPO (opens OR closes OR allotment OR listing) December 2026')}&hl=en-IN&gl=IN&ceid=IN:en",
-        ),
-    ]
-    for src, url in feeds:
-        resp = _safe_get(url, timeout=8)
-        if resp is None:
-            continue
-        try:
-            root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:25]:
-                t_el = item.find("title")
-                if t_el is None or not t_el.text:
-                    continue
-                title = _clean_html(t_el.text)
-                m_co = re.search(r"([A-Z][A-Za-z0-9&().\s-]{2,45}?)\s+IPO\b", title)
-                if not m_co:
-                    continue
-                company = m_co.group(1).strip()
-                if company.lower() in ("india", "sme", "mainboard", "upcoming", "latest", "live"):
-                    continue
-                full_co = f"{company} Limited"
-                slug = _canonical_slug(_slugify(full_co), full_co)
-                m_dates = re.findall(r"\b([0-3]?\d\s+(?:Dec|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov))\b", title, flags=re.IGNORECASE)
-                open_dt = _parse_date_iso(m_dates[0], today.year) if len(m_dates) >= 1 else ""
-                close_dt = _parse_date_iso(m_dates[1], today.year) if len(m_dates) >= 2 else ""
-                m_band = re.findall(r"₹\s*([0-9,.]+)", title)
-                p_low = float(m_band[0].replace(",", "")) if m_band else 0.0
-                p_high = float(m_band[-1].replace(",", "")) if len(m_band) > 1 else p_low
-                rec = IpoRecord(
-                    slug=slug,
-                    company=full_co,
-                    segment="SME" if "sme" in title.lower() else "MAINBOARD",
-                    status=_infer_status(open_dt, close_dt, "", today_iso, raw_status="CLOSED" if "close" in title.lower() else "UPCOMING"),
-                    price_low=p_low,
-                    price_high=p_high,
-                    open_date=open_dt,
-                    close_date=close_dt,
-                    confirmed_dates=_is_iso_date(open_dt),
-                )
-                _add_source(rec, src)
-                records.append(rec)
-        except Exception:
-            pass
-    return records
-
-
-def _backfill_from_text(rec: IpoRecord, text: str, ref_year: int) -> None:
-    if rec.lot_size == 0:
-        m = re.search(r"\blot\s+size\s*(?:of|:)?\s*(\d{2,5})\s*(?:shares|equity)?\b", text, flags=re.IGNORECASE)
-        if m:
-            rec.lot_size = int(m.group(1))
-    if rec.issue_size_cr == 0:
-        m = re.search(r"₹\s*([\d,]+(?:\.\d+)?)\s*(?:cr|crore)\s+IPO\b", text, flags=re.IGNORECASE)
-        if m:
-            rec.issue_size_cr = float(m.group(1).replace(",", ""))
-    if not rec.allotment_date:
-        m = re.search(r"allotment\s+(?:date\s+)?(?:on\s+|is\s+)?([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)", text, flags=re.IGNORECASE)
-        if m:
-            d = _parse_date_iso(m.group(1), ref_year)
-            if _is_iso_date(d):
-                rec.allotment_date = d
-    if not rec.listing_date:
-        m = re.search(r"listing\s+(?:date\s+)?(?:on\s+|is\s+)?([0-3]?\d\s+[A-Za-z]{3,9}(?:\s+\d{4})?)", text, flags=re.IGNORECASE)
-        if m:
-            d = _parse_date_iso(m.group(1), ref_year)
-            if _is_iso_date(d):
-                rec.listing_date = d
-    for target, pat in [
-        ("total_x", r"subscribed\s+(\d+(?:\.\d+)?)\s*(?:times|x)\b"),
-        ("qib_x", r"QIBs?\s+(?:at|portion\s+subscribed|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
-        ("hni_x", r"(?:NIIs?|HNIs?)\s+(?:at|portion\s+subscribed|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
-        ("retail_x", r"Retail\s+(?:leads\s+at|at|portion\s+subscribed|subscribed)\s+(\d+(?:\.\d+)?)\s*(?:times|x)"),
-    ]:
-        m = re.search(pat, text, flags=re.IGNORECASE)
-        if m:
-            val = float(m.group(1))
-            if val <= 5000:
-                setattr(rec, target, max(getattr(rec, target), val))
-
-
-def _norm_tokens(name: str) -> List[str]:
-    s = re.sub(r"\([^)]*\)", " ", (name or "").lower())
-    s = re.sub(
-        r"\b(ipo|limited|ltd|india|industries|technologies|technology|systems|solutions|private|pvt)\b",
-        " ",
-        s,
-    )
-    return [t for t in re.findall(r"[a-z0-9]+", s) if len(t) >= 3]
-
-
-def _extract_gmp_from_text(text: str, upper_price: float) -> Tuple[Optional[float], Optional[float]]:
-    """Best-effort parser for explicit GMP mentions (INR and/or %) with sanity guards."""
-    if not text:
-        return None, None
-    gmp_inr: Optional[float] = None
-    gmp_pct: Optional[float] = None
-
-    m_inr = re.search(
-        r"(?:GMP|grey\s*market\s*premium|kostak|sauda)[^0-9+-₹\n]{0,25}([+-]?\s*₹?\s*\d[\d,]*(?:\.\d+)?)\s*(?:₹|rs\.?|inr)?",
-        text,
-        flags=re.IGNORECASE,
-    )
-    if m_inr:
-        parsed = _parse_float(m_inr.group(1))
-        if parsed is not None:
-            max_abs = max(2500.0, upper_price * 2.0) if upper_price > 0 else 5000.0
-            if -max_abs <= parsed <= max_abs:
-                gmp_inr = round(parsed, 2)
-
-    m_pct = re.search(
-        r"(?:GMP|grey\s*market\s*premium)[^%\n]{0,40}([+-]?\s*\d+(?:\.\d+)?)\s*%",
-        text,
-        flags=re.IGNORECASE,
-    )
-    if m_pct:
-        parsed_pct = _parse_float(m_pct.group(1))
-        if parsed_pct is not None and -90.0 <= parsed_pct <= 400.0:
-            gmp_pct = round(parsed_pct, 2)
-
-    if gmp_inr is None and gmp_pct is not None and upper_price > 0:
-        gmp_inr = round(upper_price * (gmp_pct / 100.0), 2)
-    return gmp_inr, gmp_pct
-
-
-def _domain_label(url: str) -> str:
-    try:
-        host = urllib.parse.urlparse(url).netloc.lower()
-        return re.sub(r"^www\.", "", host) or "web"
-    except Exception:
-        return "web"
-
-
-def _friendly_source_name(url_or_domain: str, fallback: str = "Web") -> str:
-    d = _domain_label(url_or_domain) if "://" in (url_or_domain or "") else (url_or_domain or "").lower()
-    mapping = {
-        "ipo4u.in": "IPO4U",
-        "theipolist.in": "The IPO List",
-        "ipo360.in": "IPO360",
-        "ipomaster.net": "IPO Master",
-        "alphave.in": "Alphave",
-        "investorgain.com": "InvestorGain",
-        "ipowatch.in": "IPOWatch",
-        "gmpipowatch.in": "GMP IPOWatch",
-        "chittorgarh.com": "Chittorgarh",
-        "ipocentral.in": "IPO Central",
-    }
-    for k, v in mapping.items():
-        if k in d:
-            return v
-    if d and d != "web":
-        return d.split(".")[0].upper() if len(d.split(".")[0]) <= 5 else d
-    return fallback
-
-
-def _extract_article_date_from_text(text: str, ref_dt: Optional[dt.datetime] = None) -> str:
-    """Extract article/tracking date like '27 Dec 2026', '17 Dec 2026', or '12 hours ago' into ISO/IST string."""
-    if not text:
-        return ""
-    now_ref = ref_dt or dt.datetime.now(IST)
-    m_full = re.search(
-        r"\b([0-3]?\d)\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*,?\s*(20\d{2})\b",
-        text,
-        flags=re.IGNORECASE,
-    )
-    if m_full:
-        try:
-            d = dt.datetime.strptime(f"{int(m_full.group(1))} {m_full.group(2)[:3].title()} {m_full.group(3)}", "%d %b %Y")
-            return d.strftime("%Y-%m-%d")
-        except Exception:
-            pass
-    m_us = re.search(
-        r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+([0-3]?\d)\s*,?\s*(20\d{2})\b",
-        text,
-        flags=re.IGNORECASE,
-    )
-    if m_us:
-        try:
-            d = dt.datetime.strptime(f"{int(m_us.group(2))} {m_us.group(1)[:3].title()} {m_us.group(3)}", "%d %b %Y")
-            return d.strftime("%Y-%m-%d")
-        except Exception:
-            pass
-    m_rel = re.search(r"\b(\d{1,3})\s*(min|minute|hr|hour|day)s?\s+ago\b", text, flags=re.IGNORECASE)
-    if m_rel:
-        val = int(m_rel.group(1))
-        unit = m_rel.group(2).lower()
-        if unit.startswith("min"):
-            return (now_ref - dt.timedelta(minutes=val)).strftime("%Y-%m-%d %H:%M IST")
-        if unit.startswith("hr") or unit.startswith("hour"):
-            return (now_ref - dt.timedelta(hours=val)).strftime("%Y-%m-%d %H:%M IST")
-        if unit.startswith("day"):
-            return (now_ref - dt.timedelta(days=val)).strftime("%Y-%m-%d")
-    return ""
-
-
-def _search_google_direct_gmp_with_gemini(
-    company: str,
-    upper_price: float,
-    now_ist_str: str,
-) -> List[Dict[str, Any]]:
-    """Run Gemini with Google Search grounding for 'latest gmp of <company>' reading search snippets directly."""
-    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
-    if not api_key:
-        return []
-    prompt = (
-        f'Search Google for: latest gmp of "{company}" IPO. '
-        "Read the Google search result snippets directly (even if the page cannot be opened) and check pages from above. "
-        f"ONLY extract GMP for '{company}' itself (upper band: {upper_price}) — ignore any other IPOs mentioned on the same page. "
-        "Return ONLY valid JSON: "
-        '{"results":[{"source_name":"IPO4U","url":"https://...","gmp_inr":303.0,"gmp_pct":56.22,'
-        '"article_date":"2026-12-27","snippet":"..."}]}. '
-        "Include article_date in YYYY-MM-DD (or YYYY-MM-DD HH:MM IST) whenever shown in the search result or page."
-    )
-    try:
-        resp = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}",
-            json={
-                "tools": [{"google_search": {}}],
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.1},
-            },
-            timeout=18,
-        )
-        if resp.status_code != 200:
-            return []
-        parts = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-        raw_txt = "".join(str(p.get("text") or "") for p in parts).strip()
-        m_json = re.search(r"\{.*\}", raw_txt, flags=re.DOTALL)
-        if not m_json:
-            return []
-        parsed = json.loads(m_json.group(0))
-        out: List[Dict[str, Any]] = []
-        for row in (parsed.get("results") or [])[:10]:
-            gmp_inr = _parse_float(row.get("gmp_inr"))
-            gmp_pct = _parse_float(row.get("gmp_pct"))
-            if gmp_inr is None and gmp_pct is None:
-                continue
-            if gmp_inr is None and gmp_pct is not None and upper_price > 0:
-                gmp_inr = round(upper_price * (gmp_pct / 100.0), 2)
-            implied = round(upper_price + float(gmp_inr), 2) if (gmp_inr is not None and upper_price > 0) else None
-            url = str(row.get("url") or "").strip()
-            src_name = str(row.get("source_name") or "").strip() or _friendly_source_name(url, "Google Search")
-            art_date = str(row.get("article_date") or "").strip() or _extract_article_date_from_text(str(row.get("snippet") or "")) or now_ist_str
-            out.append({
-                "source": f"{src_name} (Google Search AI)",
-                "source_name": src_name,
-                "tier": "google_search_ai",
-                "gmp_inr": gmp_inr,
-                "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
-                "implied_price": implied,
-                "vs_retail_pct": _pct_delta(implied, upper_price),
-                "url": url,
-                "snippet": str(row.get("snippet") or "")[:240],
-                "article_date": art_date,
-                "from_snippet_only": True,
-                "as_of_ist": art_date,
-            })
-        return out
-    except Exception:
-        return []
-
-
-def _extract_gmp_with_gemini(
-    company: str,
-    upper_price: float,
-    excerpts: List[Tuple[str, str, str]],
-    now_ist_str: str,
-) -> List[Dict[str, Any]]:
-    """Optional AI reader over fetched pages/reports (requires GEMINI_API_KEY)."""
-    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
-    if not api_key or not excerpts:
-        return []
-
-    combined = "\n\n".join(
-        f"[{label} | {url}]\n{text[:2500]}" for label, url, text in excerpts[:MAX_WEB_PAGES_PER_IPO]
-    )
-    prompt = (
-        f"Extract unofficial Grey Market Premium (GMP) quotes for '{company}' "
-        f"(upper price band: {upper_price}). Return ONLY JSON: "
-        '{"quotes":[{"source":"...","gmp_inr":0.0,"gmp_pct":0.0,"as_of":"..."}]}. '
-        "Ignore issue price/cap price if not explicitly labeled GMP.\n\n" + combined
-    )
-    try:
-        resp = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}",
-            json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1},
-            },
-            timeout=12,
-        )
-        if resp.status_code != 200:
-            return []
-        raw_txt = (
-            resp.json()
-            .get("candidates", [{}])[0]
-            .get("content", {})
-            .get("parts", [{}])[0]
-            .get("text", "")
-        )
-        parsed = json.loads(raw_txt)
-        out: List[Dict[str, Any]] = []
-        for q in (parsed.get("quotes") or [])[:5]:
-            gmp_inr = _parse_float(q.get("gmp_inr"))
-            gmp_pct = _parse_float(q.get("gmp_pct"))
-            if gmp_inr is None and gmp_pct is None:
-                continue
-            if gmp_inr is None and gmp_pct is not None and upper_price > 0:
-                gmp_inr = round(upper_price * (gmp_pct / 100.0), 2)
-            implied = round(upper_price + float(gmp_inr), 2) if (gmp_inr is not None and upper_price > 0) else None
-            out.append({
-                "source": f"AI Reader · {str(q.get('source') or 'Web Report').strip()} (Unofficial)",
-                "tier": "ai_web_reader",
-                "gmp_inr": gmp_inr,
-                "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
-                "implied_price": implied,
-                "vs_retail_pct": _pct_delta(implied, upper_price),
-                "url": "",
-                "as_of_ist": str(q.get("as_of") or now_ist_str),
-            })
-        return out
-    except Exception:
-        return []
-
-
-def _search_gmp_web_and_read_pages(
-    company: str,
-    upper_price: float,
-    now_ist_str: str,
-    max_pages: int = MAX_WEB_PAGES_PER_IPO,
-) -> List[Dict[str, Any]]:
-    """Discovers up to max_pages web pages across Google News RSS + DuckDuckGo (with targeted GMP domains), reads them, and runs optional AI extraction."""
-    quotes: List[Dict[str, Any]] = []
-    candidate_urls: List[Tuple[str, str]] = []
-    seen_urls = set()
-    page_excerpts: List[Tuple[str, str, str]] = []
-
-    latest_query = f'latest gmp of "{company}"'
-    broad_query = f'"{company}" IPO GMP today grey market premium'
-    site_filter = " OR ".join(f"site:{d}" for d in TARGET_GMP_DOMAINS[:6])
-    targeted_query = f'latest gmp of "{company}" ({site_filter})'
-
-    # 0. Gemini Google Search grounding (reads search result snippets directly & sorts newest first)
-    if os.environ.get("GEMINI_API_KEY"):
-        grounded_quotes = _search_google_direct_gmp_with_gemini(company, upper_price, now_ist_str)
-        quotes.extend(grounded_quotes)
-
-    # 1. Google News RSS search (yields titles/descriptions + pubDate + outbound links)
-    for query in (latest_query, broad_query, targeted_query):
-        gn_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
-        gn_resp = _safe_get(gn_url, timeout=6)
-        if gn_resp is None:
-            continue
-        try:
-            root = ET.fromstring(gn_resp.text)
-            for item in root.findall(".//item")[:8]:
-                title = _clean_html(item.findtext("title") or "")
-                desc = _clean_html(item.findtext("description") or "")
-                link = (item.findtext("link") or "").strip()
-                pub_raw = (item.findtext("pubDate") or "").strip()
-                snippet = f"{title} — {desc}"[:240]
-                art_date = _extract_article_date_from_text(f"{title} {desc}")
-                if not art_date and pub_raw:
-                    try:
-                        parsed_dt = email.utils.parsedate_to_datetime(pub_raw)
-                        if parsed_dt.tzinfo is None:
-                            parsed_dt = parsed_dt.replace(tzinfo=dt.timezone.utc)
-                        art_date = parsed_dt.astimezone(IST).strftime("%Y-%m-%d %H:%M IST")
-                    except Exception:
-                        art_date = now_ist_str
-                src_name = _friendly_source_name(link, "Google News")
-                gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {desc}", upper_price)
-                if gmp_inr is not None or gmp_pct is not None:
-                    implied = round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None
-                    quotes.append({
-                        "source": f"{src_name} (Search Snippet)",
-                        "source_name": src_name,
-                        "tier": "rss_news",
-                        "gmp_inr": gmp_inr,
-                        "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
-                        "implied_price": implied,
-                        "vs_retail_pct": _pct_delta(implied, upper_price),
-                        "url": link,
-                        "snippet": snippet,
-                        "article_date": art_date or now_ist_str,
-                        "from_snippet_only": True,
-                        "as_of_ist": art_date or now_ist_str,
-                    })
-                if link and link not in seen_urls and len(candidate_urls) < max_pages:
-                    seen_urls.add(link)
-                    candidate_urls.append((link, src_name))
-        except Exception:
-            pass
-
-    # 2. DuckDuckGo HTML search (reads direct search result snippets even if target site blocks opening)
-    for query in (latest_query, targeted_query, broad_query):
-        if len(candidate_urls) >= max_pages:
-            break
-        ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(query)}"
-        ddg_resp = _safe_get(ddg_url, timeout=7, referer="https://duckduckgo.com/")
-        if ddg_resp is not None:
-            try:
-                for m in re.finditer(
-                    r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>(?:.*?class="result__snippet"[^>]*>(.*?)</(?:a|div|span)>)?',
-                    ddg_resp.text,
-                    flags=re.IGNORECASE | re.DOTALL,
-                ):
-                    raw_href = m.group(1)
-                    title = _clean_html(m.group(2) or "")
-                    snip = _clean_html(m.group(3) or "")
-                    if "uddg=" in raw_href:
-                        qs = urllib.parse.parse_qs(urllib.parse.urlparse(raw_href).query)
-                        target_url = qs.get("uddg", [""])[0]
-                    else:
-                        target_url = raw_href
-                    if not target_url.startswith("http") or target_url in seen_urls:
-                        continue
-                    src_name = _friendly_source_name(target_url)
-                    art_date = _extract_article_date_from_text(f"{title} {snip}") or now_ist_str
-                    gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {snip}", upper_price)
-                    if gmp_inr is not None or gmp_pct is not None:
-                        implied = round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None
-                        quotes.append({
-                            "source": f"{src_name} (Search Snippet)",
-                            "source_name": src_name,
-                            "tier": "google_search_snippet",
-                            "gmp_inr": gmp_inr,
-                            "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
-                            "implied_price": implied,
-                            "vs_retail_pct": _pct_delta(implied, upper_price),
-                            "url": target_url,
-                            "snippet": f"{title} — {snip}"[:240],
-                            "article_date": art_date,
-                            "from_snippet_only": True,
-                            "as_of_ist": art_date,
-                        })
-                    seen_urls.add(target_url)
-                    candidate_urls.append((target_url, src_name))
-                    if len(candidate_urls) >= max_pages:
-                        break
-            except Exception:
-                pass
-
-    # 3. Read up to max_pages discovered pages with browser-like headers
-    sess = requests.Session()
-    tokens = _norm_tokens(company)
-    for page_url, src_label in candidate_urls[:max_pages]:
-        page_resp = _safe_get(page_url, timeout=6, session=sess)
-        if page_resp is None:
-            continue
-        plain = _clean_html(page_resp.text)[:120000]
-        if tokens and not any(t in plain.lower() for t in tokens[:2]):
-            continue
-        page_excerpts.append((src_label, page_url, plain))
-        gmp_inr, gmp_pct = _extract_gmp_from_text(plain, upper_price)
-        if gmp_inr is not None or gmp_pct is not None:
-            implied = round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None
-            quotes.append({
-                "source": f"{src_label} (Web Page)",
-                "tier": "unofficial_tracker",
-                "gmp_inr": gmp_inr,
-                "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
-                "implied_price": implied,
-                "vs_retail_pct": _pct_delta(implied, upper_price),
-                "url": page_url,
-                "as_of_ist": now_ist_str,
-            })
-
-    # 4. Optional AI extraction over fetched page excerpts when regex missed or GEMINI_API_KEY is configured
-    if page_excerpts and os.environ.get("GEMINI_API_KEY"):
-        ai_quotes = _extract_gmp_with_gemini(company, upper_price, page_excerpts, now_ist_str)
-        quotes.extend(ai_quotes)
-
-    # Deduplicate by (source, gmp_inr, gmp_pct) and sort newest first by article_date / as_of_ist
-    dedup: List[Dict[str, Any]] = []
-    seen_q = set()
-    for q_row in quotes:
-        k = (q_row["source"], q_row.get("gmp_inr"), q_row.get("gmp_pct"))
-        if k not in seen_q:
-            seen_q.add(k)
-            dedup.append(q_row)
-    dedup.sort(key=lambda r: -_parse_ist_timestamp(str(r.get("article_date") or r.get("as_of_ist") or "")))
-    return dedup
-
-
-def _build_gmp_lookup_table() -> List[Dict[str, Any]]:
-    """Parses <tr> rows from public GMP tracker tables into isolated per-IPO entries."""
-    entries: List[Dict[str, Any]] = []
-    seen_keys = set()
-    sources = [
-        ("Investorgain Live GMP", "https://www.investorgain.com/report/live-ipo-gmp/331/"),
-        ("IPOWatch GMP Table", "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"),
-        ("Chittorgarh GMP", "https://www.chittorgarh.com/report/ipo-gmp-grey-market-premium/109/"),
-        ("IPO Master GMP", "https://ipomaster.net/"),
-        ("IPO4U GMP", "https://ipo4u.in/"),
-    ]
-    for src_name, url in sources:
-        resp = _safe_get(url, timeout=8)
-        if resp is None:
-            continue
-        try:
-            rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.IGNORECASE | re.DOTALL)
-            for row_html in rows:
-                cells = [
-                    _clean_html(c)
-                    for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row_html, flags=re.IGNORECASE | re.DOTALL)
-                ]
-                cells = [c for c in cells if c]
-                if len(cells) < 2:
-                    continue
-                co_cell = cells[0]
-                tokens = _norm_tokens(co_cell)
-                if not tokens or any(w in co_cell.lower() for w in ("company", "ipo name", "gmp", "price")):
-                    continue
-
-                gmp_inr: Optional[float] = None
-                gmp_pct: Optional[float] = None
-                for cell in cells[1:5]:
-                    if gmp_inr is None:
-                        m_val = re.match(
-                            r"^[+-]?\s*₹?\s*(\d+(?:\.\d+)?)\s*(?:\(([+-]?\d+(?:\.\d+)?)\s*%\))?$",
-                            cell.strip(),
-                        )
-                        if m_val:
-                            v = float(m_val.group(1))
-                            if -2000 <= v <= 3000:
-                                gmp_inr = round(v, 2)
-                            if m_val.group(2):
-                                gmp_pct = round(float(m_val.group(2)), 2)
-                    if gmp_pct is None:
-                        m_p = re.search(r"([+-]?\d+(?:\.\d+)?)\s*%", cell)
-                        if m_p:
-                            pv = float(m_p.group(1))
-                            if -90.0 <= pv <= 400.0:
-                                gmp_pct = round(pv, 2)
-
-                if gmp_inr is None and gmp_pct is None:
-                    gmp_inr, gmp_pct = _extract_gmp_from_text(f"GMP {' | '.join(cells[1:])}", 0.0)
-
-                if gmp_inr is not None or gmp_pct is not None:
-                    key = f"{src_name}:{' '.join(tokens[:3])}"
-                    if key not in seen_keys:
-                        seen_keys.add(key)
-                        entries.append({
-                            "tokens": set(tokens),
-                            "gmp_inr": gmp_inr,
-                            "gmp_pct": gmp_pct,
-                            "source": f"{src_name} (Unofficial)",
-                            "url": url,
-                        })
-        except Exception:
-            continue
-    return entries
-
-
-def _match_gmp_entries(company: str, entries: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    rec_tokens = set(_norm_tokens(company))
-    if not rec_tokens:
-        return []
-    matches: List[Dict[str, Any]] = []
-    for entry in entries:
-        overlap = len(rec_tokens & entry["tokens"])
-        needed = min(2, len(rec_tokens))
-        if overlap >= needed:
-            matches.append(entry)
-    return matches
-
-
-def fetch_gmp_signals(
-    rec: IpoRecord,
-    now_ist_str: str,
-    has_manual_gmp_override: bool = False,
-    gmp_entries: Optional[List[Dict[str, Any]]] = None,
-    diag: Optional[Dict[str, int]] = None,
-) -> Tuple[IpoRecord, str]:
-    """Row-aware tracker table + extended web search/read + optional AI GMP discovery."""
-    if diag is not None:
-        diag["candidates_checked"] = diag.get("candidates_checked", 0) + 1
-    if rec.status == "LISTED":
-        if diag is not None:
-            diag["skipped_listed"] = diag.get("skipped_listed", 0) + 1
-        return rec, "skipped_listed"
-    if has_manual_gmp_override:
-        if diag is not None:
-            diag["skipped_manual_override"] = diag.get("skipped_manual_override", 0) + 1
-        return rec, "skipped_manual_override"
-
-    upper = rec.price_high if rec.price_high > 0 else rec.price_low
-    collected_quotes: List[Dict[str, Any]] = []
-
-    for matched in _match_gmp_entries(rec.company, gmp_entries or []):
-        gmp_inr = matched.get("gmp_inr")
-        gmp_pct = matched.get("gmp_pct")
-        if gmp_inr is None and gmp_pct is not None and upper > 0:
-            gmp_inr = round(upper * (float(gmp_pct) / 100.0), 2)
-        if gmp_inr is not None or gmp_pct is not None:
-            implied = round(upper + float(gmp_inr), 2) if (gmp_inr is not None and upper > 0) else None
-            collected_quotes.append({
-                "source": str(matched.get("source") or "GMP Table (Unofficial)"),
-                "tier": "unofficial_tracker",
-                "gmp_inr": gmp_inr,
-                "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper),
-                "implied_price": implied,
-                "vs_retail_pct": _pct_delta(implied, upper),
-                "url": str(matched.get("url") or ""),
-                "as_of_ist": now_ist_str,
-            })
-
-    web_quotes = _search_gmp_web_and_read_pages(rec.company, upper, now_ist_str, max_pages=MAX_WEB_PAGES_PER_IPO)
-    collected_quotes.extend(web_quotes)
-
-    if web_quotes:
-        rec.google_search_gmp_results = sorted(
-            web_quotes,
-            key=lambda r: -_parse_ist_timestamp(str(r.get("article_date") or r.get("as_of_ist") or "")),
-        )[:10]
-
-    if collected_quotes:
-        rec.gmp_quotes = collected_quotes
-        inr_vals = [float(q["gmp_inr"]) for q in collected_quotes if q.get("gmp_inr") is not None]
-        pct_vals = [float(q["gmp_pct"]) for q in collected_quotes if q.get("gmp_pct") is not None]
-        if inr_vals:
-            rec.gmp_inr = round(statistics.mean(inr_vals), 2)
-        if pct_vals:
-            rec.gmp_pct = round(statistics.mean(pct_vals), 2)
-        rec.gmp_source = f"Avg of {len(collected_quotes)} unofficial source(s)"
-        rec.gmp_updated_at_ist = now_ist_str
-        for q in collected_quotes:
-            _add_source(rec, q["source"])
-        if diag is not None:
-            if any(q.get("tier") == "ai_web_reader" for q in web_quotes):
-                diag["ai_reader_hits"] = diag.get("ai_reader_hits", 0) + 1
-            if web_quotes:
-                diag["web_search_hits"] = diag.get("web_search_hits", 0) + 1
-            if len(collected_quotes) > len(web_quotes):
-                diag["tracker_hits"] = diag.get("tracker_hits", 0) + 1
-        return rec, "multi_source_hit"
-
-    if diag is not None:
-        diag["unresolved_count"] = diag.get("unresolved_count", 0) + 1
-    return rec, "unresolved"
-
-
-def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> IpoRecord:
-    q = urllib.parse.quote(f'"{rec.company}" IPO subscription OR lot size OR allotment OR listing')
+def fetch_ipo_news_headlines(rec: IpoRecord, now_ist: dt.datetime) -> IpoRecord:
+    """Attach recent news headlines strictly to already-verified IPOs (never creates records or overrides price)."""
+    q = urllib.parse.quote(f'"{rec.company}" IPO subscription OR allotment OR listing')
     url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
     headlines: List[str] = []
-    resp = _safe_get(url, timeout=7)
+    resp = _safe_get(url, timeout=6)
     if resp is not None:
         try:
             root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:8]:
+            for item in root.findall(".//item")[:6]:
                 t_el = item.find("title")
-                d_el = item.find("description")
                 p_el = item.find("pubDate")
                 if t_el is None or not t_el.text:
                     continue
                 title = _clean_html(t_el.text)
-                desc = _clean_html(d_el.text) if d_el is not None and d_el.text else ""
                 age_tag = "recent"
                 if p_el is not None and p_el.text:
                     try:
@@ -1665,15 +2351,9 @@ def fetch_ipo_news_and_extract_signals(rec: IpoRecord, now_ist: dt.datetime) -> 
                     except Exception:
                         pass
                 headlines.append(f"[Google News · {age_tag}] {title}")
-                _backfill_from_text(rec, f"{title} {desc}", now_ist.year)
-                m_list = re.search(r"lists?\s+(?:at|on\s+\w+\s+at)\s*₹?\s*(\d[\d,]*(?:\.\d+)?)", title, flags=re.IGNORECASE)
-                if m_list and rec.actual_listing_price is None and not rec.override_applied:
-                    rec.actual_listing_price = float(m_list.group(1).replace(",", ""))
-                    rec.status = "LISTED"
-            _add_source(rec, "Google News India RSS")
         except Exception:
             pass
-    rec.headlines = headlines[:6]
+    rec.headlines = headlines[:5]
     return rec
 
 
@@ -1684,7 +2364,6 @@ def fetch_actual_listing_price_if_listed(rec: IpoRecord, today: dt.date) -> IpoR
     )
     if not is_due:
         return rec
-
     if rec.actual_listing_price is None:
         try:
             import yfinance as yf
@@ -1702,7 +2381,6 @@ def fetch_actual_listing_price_if_listed(rec: IpoRecord, today: dt.date) -> IpoR
                         break
         except Exception:
             pass
-
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
     if rec.actual_listing_price and upper > 0:
         rec.actual_listing_gain_pct = round(((rec.actual_listing_price - upper) / upper) * 100.0, 2)
@@ -1714,12 +2392,25 @@ def compute_lot_and_qib_tables(rec: IpoRecord) -> IpoRecord:
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
     if upper > 0 and rec.lot_size > 0:
         lot_amt = round(upper * rec.lot_size, 2)
-        shni_lots = max(2, math.ceil(200001.0 / lot_amt))
+        min_lots_retail = 2 if (rec.segment == "SME" and lot_amt < 200000.0) else 1
+        shni_lots = max(min_lots_retail + 1, math.ceil(200001.0 / lot_amt))
         bhni_lots = max(shni_lots + 1, math.ceil(1000001.0 / lot_amt))
         rec.lot_distribution = {
-            "retail": {"min_lots": 1, "min_shares": rec.lot_size, "min_amount_inr": lot_amt},
-            "shni_2l_to_10l": {"min_lots": shni_lots, "min_shares": shni_lots * rec.lot_size, "min_amount_inr": round(shni_lots * lot_amt, 2)},
-            "bhni_10l_plus": {"min_lots": bhni_lots, "min_shares": bhni_lots * rec.lot_size, "min_amount_inr": round(bhni_lots * lot_amt, 2)},
+            "retail": {
+                "min_lots": min_lots_retail,
+                "min_shares": rec.lot_size * min_lots_retail,
+                "min_amount_inr": round(lot_amt * min_lots_retail, 2),
+            },
+            "shni_2l_to_10l": {
+                "min_lots": shni_lots,
+                "min_shares": shni_lots * rec.lot_size,
+                "min_amount_inr": round(shni_lots * lot_amt, 2),
+            },
+            "bhni_10l_plus": {
+                "min_lots": bhni_lots,
+                "min_shares": bhni_lots * rec.lot_size,
+                "min_amount_inr": round(bhni_lots * lot_amt, 2),
+            },
         }
         eff_qib_x = max(1.0, min(rec.qib_x, 500.0))
         rec.qib_interest_cost_per_share = {
@@ -1733,61 +2424,87 @@ def compute_lot_and_qib_tables(rec: IpoRecord) -> IpoRecord:
     return rec
 
 
-def sync_gmp_fields(rec: IpoRecord, updated_at_ist: str = "") -> IpoRecord:
-    """Compute derived unofficial GMP fields separately from Expected Listing Price."""
-    upper = rec.price_high if rec.price_high > 0 else rec.price_low
-    if rec.gmp_inr is not None and upper > 0:
-        rec.gmp_implied_price = round(upper + rec.gmp_inr, 2)
-        rec.gmp_pct = round((rec.gmp_inr / upper) * 100.0, 2)
-    elif rec.gmp_pct is not None and upper > 0:
-        rec.gmp_inr = round(upper * (rec.gmp_pct / 100.0), 2)
-        rec.gmp_implied_price = round(upper + rec.gmp_inr, 2)
-    if (rec.gmp_inr is not None or rec.gmp_pct is not None) and updated_at_ist:
-        if not rec.gmp_updated_at_ist:
-            rec.gmp_updated_at_ist = updated_at_ist
-        if not rec.gmp_source:
-            rec.gmp_source = "Override / Manual"
-    return rec
+def _bidding_day_number(rec: IpoRecord, today: dt.date) -> int:
+    if rec.status == "CLOSED":
+        return 4
+    if rec.status == "UPCOMING":
+        return 0
+    if _is_iso_date(rec.open_date):
+        try:
+            d = (today - dt.date.fromisoformat(rec.open_date)).days + 1
+            return max(1, min(d, 3))
+        except Exception:
+            pass
+    return 2
 
 
 def estimate_pre_open_listing_price(
-    rec: IpoRecord, macro_bias_pct: float = 0.0, open_pipeline_cr: float = 0.0, recent_listing_avg_pct: float = 0.0
+    rec: IpoRecord,
+    today: dt.date,
+    macro_bias_pct: float = 0.0,
+    open_pipeline_cr: float = 0.0,
+    recent_listing_avg_pct: float = 0.0,
+    prev_entry: Optional[Dict[str, Any]] = None,
 ) -> IpoRecord:
+    """
+    Dynamic listing-price model:
+    1) Fundamental + Category-Weighted Live Demand + Macro estimate
+    2) Reliability-weighted blend with verified, fresh, multi-source live GMP
+    3) Tracks delta vs previous run so changing data visibly updates the projection.
+    """
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
     if upper <= 0:
         return rec
+
     anchors = [upper]
     basis = ["Upper Band"]
     if rec.eps_ttm and rec.peer_pe_median and rec.eps_ttm > 0 and rec.peer_pe_median > 0:
         disc = 0.78 if rec.segment == "MAINBOARD" else 0.70
         if rec.issue_size_cr > 0 and rec.ofs_cr >= 0.85 * rec.issue_size_cr:
             disc -= 0.05
-        anchors.append(rec.eps_ttm * rec.peer_pe_median * disc)
+        pe_anchor = rec.eps_ttm * rec.peer_pe_median * disc
+        pe_anchor = max(upper * 0.65, min(upper * 1.85, pe_anchor))
+        anchors.append(pe_anchor)
         basis.append(f"Peer P/E {rec.peer_pe_median:.1f}x")
 
+    # Quality adjustment
     quality_adj = 0.0
     if rec.issue_size_cr > 0 and rec.fresh_issue_cr > 0:
-        fresh_ratio = rec.fresh_issue_cr / rec.issue_size_cr
-        quality_adj += (fresh_ratio - 0.50) * 0.12
+        quality_adj += ((rec.fresh_issue_cr / rec.issue_size_cr) - 0.50) * 0.12
     elif rec.issue_size_cr > 0 and rec.ofs_cr >= 0.95 * rec.issue_size_cr:
         quality_adj -= 0.03
-    if rec.roe_pct is not None:
+    if rec.roe_pct is not None and -50.0 <= rec.roe_pct <= 150.0:
         quality_adj += max(-0.08, min(0.10, (rec.roe_pct - 18.0) * 0.004))
     if rec.debt_to_equity is not None and rec.debt_to_equity > 1.5:
         quality_adj -= 0.06
     quality_adj -= min(0.14, 0.032 * len(rec.risk_flags))
 
+    # Broker consensus
     total_reviews = rec.broker_apply + rec.broker_avoid
     broker_adj = ((rec.broker_apply - rec.broker_avoid) / total_reviews) * 0.08 if total_reviews > 0 else 0.0
 
+    # Category-weighted demand curve (log-scaled so huge SME spikes stay realistic)
+    bid_day = _bidding_day_number(rec, today)
+    eff_hni = rec.hni_x if rec.hni_x > 0 else (round((rec.bhni_x * 2.0 + rec.shni_x) / 3.0, 2) if (rec.bhni_x or rec.shni_x) else 0.0)
     demand_adj = 0.0
-    if rec.total_x > 0:
-        demand_adj += min(0.32, (rec.total_x ** 0.48) * 0.042)
-        if rec.qib_x >= 10.0:
-            demand_adj += 0.08
-        if rec.hni_x >= 15.0:
-            demand_adj += 0.05
-        basis.append(f"Sub {rec.total_x:.1f}x")
+    if rec.total_x > 0 or rec.qib_x > 0 or eff_hni > 0 or rec.retail_x > 0:
+        qib_sig = math.log1p(max(0.0, rec.qib_x)) * 0.038       # Institutional weight (strongest)
+        hni_sig = math.log1p(max(0.0, eff_hni)) * 0.022         # HNI/bNII conviction
+        ret_sig = math.log1p(max(0.0, rec.retail_x)) * 0.015    # Retail momentum
+        tot_sig = math.log1p(max(0.0, rec.total_x)) * 0.020
+        raw_demand = min(0.42, (qib_sig * 0.42 + hni_sig * 0.25 + ret_sig * 0.13 + tot_sig * 0.20) * 1.45)
+        # Early bidding day penalty damping (Day 1 subscriptions naturally lag final demand)
+        if bid_day == 1 and rec.total_x < 1.5:
+            raw_demand = max(raw_demand, 0.0)
+        elif rec.status == "CLOSED" and rec.total_x < 1.0:
+            raw_demand -= 0.045
+        elif rec.status == "CLOSED" and rec.total_x < 2.0:
+            raw_demand -= 0.015
+        demand_adj = max(-0.08, min(0.42, raw_demand))
+        if rec.qib_x >= 1.0:
+            basis.append(f"QIB {rec.qib_x:.1f}x")
+        if rec.total_x > 0:
+            basis.append(f"Sub {rec.total_x:.2f}x")
 
     congestion_adj = -0.025 if open_pipeline_cr >= 8000.0 else (-0.01 if open_pipeline_cr >= 4000.0 else 0.0)
     peer_list_adj = max(-0.04, min(0.04, (recent_listing_avg_pct / 100.0) * 0.20))
@@ -1798,21 +2515,92 @@ def estimate_pre_open_listing_price(
     rec.demand_adj_pct = round(demand_adj * 100.0, 2)
     rec.macro_regime_adj_pct = round(total_macro_adj * 100.0, 2)
 
-    base_price = (sum(anchors) / len(anchors)) * (1.0 + quality_adj + broker_adj + demand_adj + total_macro_adj)
-    spread = 0.14 if rec.total_x == 0 else max(0.08, 0.17 - min(0.08, rec.total_x * 0.0015))
-    rec.expected_listing_bear = round(max(upper * 0.72, base_price * (1.0 - spread)), 2)
-    rec.expected_listing_base = round(max(upper * 0.78, base_price), 2)
-    rec.expected_listing_bull = round(base_price * (1.0 + spread), 2)
+    fund_base = (sum(anchors) / len(anchors)) * (1.0 + quality_adj + broker_adj + demand_adj + total_macro_adj)
+    fund_base = max(upper * 0.78, fund_base)
+    rec.fundamental_expected_listing_base = round(fund_base, 2)
+    rec.fundamental_gain_pct_base = round(((fund_base - upper) / upper) * 100.0, 2)
+
+    # Reliability-weighted blend with verified fresh live GMP
+    gmp_weight = 0.0
+    if rec.gmp_inr is not None and rec.gmp_fresh_source_count > 0:
+        if rec.gmp_fresh_source_count >= 3:
+            gmp_weight = 0.60
+        elif rec.gmp_fresh_source_count == 2:
+            gmp_weight = 0.50
+        else:
+            gmp_weight = 0.38
+        if rec.status == "CLOSED":
+            gmp_weight = min(0.70, gmp_weight + 0.10)  # Grey market post-close sees full final demand
+        if bid_day == 1 and rec.gmp_inr == 0.0:
+            gmp_weight *= 0.50  # Early Day-1 ₹0 GMP can lag initial interest
+        if rec.gmp_spread_inr > 0.15 * upper:
+            gmp_weight *= 0.65  # Reduce weight when trackers disagree sharply
+        gmp_weight = round(gmp_weight, 2)
+
+    if gmp_weight > 0 and rec.gmp_implied_price is not None:
+        blended_base = (1.0 - gmp_weight) * fund_base + gmp_weight * rec.gmp_implied_price
+        rec.prediction_mode = "Combined (Fundamentals + Demand + Live GMP)"
+        basis.append(f"GMP {rec.gmp_pct:+.1f}% ({rec.gmp_fresh_source_count} src, w={int(gmp_weight * 100)}%)")
+    else:
+        blended_base = fund_base
+        rec.prediction_mode = "Fundamentals + Demand Only"
+
+    rec.gmp_weight_used = gmp_weight
+    blended_base = max(upper * 0.75, blended_base)
+
+    # Uncertainty spread shrinks as more data arrives (CLOSED + multi-source GMP = tightest range)
+    spread = 0.13 if rec.status != "CLOSED" else 0.08
+    if rec.gmp_fresh_source_count >= 3 and rec.gmp_spread_inr <= 0.10 * upper:
+        spread -= 0.025
+    elif rec.gmp_fresh_source_count >= 1:
+        spread -= 0.01
+    if rec.segment == "SME":
+        spread += 0.03
+    spread = max(0.055, min(0.18, spread))
+
+    rec.expected_listing_bear = round(max(upper * 0.70, blended_base * (1.0 - spread)), 2)
+    rec.expected_listing_base = round(blended_base, 2)
+    rec.expected_listing_bull = round(blended_base * (1.0 + spread), 2)
     rec.expected_gain_pct_base = round(((rec.expected_listing_base - upper) / upper) * 100.0, 2)
 
     if rec.lot_size > 0:
         gain_per_sh = rec.expected_listing_base - upper
-        rec.expected_retail_lot_gain_inr = round(gain_per_sh * rec.lot_size, 2)
-        shni_shares = rec.lot_distribution.get("shni_2l_to_10l", {}).get("min_shares", rec.lot_size * 14)
-        rec.expected_shni_lot_gain_inr = round(gain_per_sh * shni_shares, 2)
+        ret_sh = rec.lot_distribution.get("retail", {}).get("min_shares", rec.lot_size)
+        shni_sh = rec.lot_distribution.get("shni_2l_to_10l", {}).get("min_shares", rec.lot_size * 14)
+        rec.expected_retail_lot_gain_inr = round(gain_per_sh * ret_sh, 2)
+        rec.expected_shni_lot_gain_inr = round(gain_per_sh * shni_sh, 2)
 
-    rec.confidence_pct = round(min(90.0, 42.0 + (14.0 if len(anchors) > 1 else 0.0) + (18.0 if rec.total_x > 0 else 0.0)), 1)
+    conf = 40.0
+    if len(anchors) > 1:
+        conf += 10.0
+    if rec.total_x > 0:
+        conf += 12.0
+    if rec.qib_x > 0:
+        conf += 8.0
+    if rec.status == "CLOSED":
+        conf += 10.0
+    if rec.gmp_fresh_source_count >= 3:
+        conf += 12.0
+    elif rec.gmp_fresh_source_count >= 1:
+        conf += 6.0
+    if rec.gmp_spread_inr > 0.15 * upper:
+        conf -= 6.0
+    rec.confidence_pct = round(max(30.0, min(92.0, conf)), 1)
     rec.pricing_basis = " · ".join(basis + (["Override"] if rec.override_applied else []))
+
+    # Compute change vs previous run snapshot
+    if prev_entry and prev_entry.get("expected_listing_base") is not None:
+        prev_px = float(prev_entry["expected_listing_base"])
+        rec.prev_expected_listing_base = round(prev_px, 2)
+        delta = round(rec.expected_listing_base - prev_px, 2)
+        rec.expected_listing_delta_inr = delta
+        rec.expected_listing_delta_pct = round((delta / prev_px) * 100.0, 2) if prev_px > 0 else None
+        if abs(delta) < 0.25:
+            rec.prediction_change_trend = "UNCHANGED"
+        else:
+            rec.prediction_change_trend = "UP" if delta > 0 else "DOWN"
+    else:
+        rec.prediction_change_trend = "NEW"
     return rec
 
 
@@ -1822,145 +2610,45 @@ def _attach_retail_deltas(rec_dict: Dict[str, Any]) -> Dict[str, Any]:
     rec_dict["model_bear_vs_retail_pct"] = _pct_delta(rec_dict.get("expected_listing_bear"), retail_price)
     rec_dict["model_base_vs_retail_pct"] = _pct_delta(rec_dict.get("expected_listing_base"), retail_price)
     rec_dict["model_bull_vs_retail_pct"] = _pct_delta(rec_dict.get("expected_listing_bull"), retail_price)
+    rec_dict["fundamental_base_vs_retail_pct"] = _pct_delta(rec_dict.get("fundamental_expected_listing_base"), retail_price)
     rec_dict["gmp_implied_vs_retail_pct"] = _pct_delta(rec_dict.get("gmp_implied_price"), retail_price)
     rec_dict["actual_vs_retail_pct"] = _pct_delta(rec_dict.get("actual_listing_price"), retail_price)
     return rec_dict
 
 
-def _has_manual_gmp_override(override_doc: Dict, slug: str) -> bool:
-    overrides = override_doc.get("overrides") or {}
-    entry = overrides.get(slug)
-    if not isinstance(entry, dict):
-        return False
-    fields = entry.get("fields") or {}
-    cleared = set(entry.get("cleared_fields") or [])
-    if {"gmp_inr", "gmp_pct", "gmp_source"} & cleared:
-        return True
-    return any(fields.get(k) not in (None, "") for k in ("gmp_inr", "gmp_pct", "gmp_source"))
-
-
-
-
-def _parse_ist_timestamp(ts_str: str) -> float:
-    """Parse an IST/HTTP timestamp string to epoch seconds for newest-GMP selection."""
-    if not ts_str:
-        return 0.0
-    s = str(ts_str).strip()
-    s_clean = re.sub(r"\s+IST$", "", s, flags=re.IGNORECASE).strip()
-    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
-        try:
-            dt_obj = dt.datetime.strptime(s_clean, fmt).replace(tzinfo=IST)
-            return dt_obj.timestamp()
-        except Exception:
-            pass
-    try:
-        parsed = email.utils.parsedate_to_datetime(s)
-        if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=dt.timezone.utc)
-        return parsed.timestamp()
-    except Exception:
-        return 0.0
-
-
-def _select_newest_gmp_quote(
-    quotes: List[Dict[str, Any]],
-    upper_price: float,
-    fallback_ts: str = "",
-) -> Optional[Dict[str, Any]]:
-    """Return the freshest quote using tier priority + parsed timestamp as tiebreaker."""
-    if not quotes:
-        return None
-    tier_rank = {
-        "manual_override": 4,
-        "ai_web_reader": 3,
-        "rss_news": 2,
-        "unofficial_tracker": 1,
-    }
-    best: Optional[Dict[str, Any]] = None
-    best_key: Tuple[float, int, int] = (-1.0, -1, -1)
-    for idx, q in enumerate(quotes):
-        has_val = 1 if (q.get("gmp_inr") is not None or q.get("gmp_pct") is not None) else 0
-        if not has_val:
-            continue
-        ts_val = _parse_ist_timestamp(q.get("as_of_ist") or fallback_ts)
-        t_rank = tier_rank.get(str(q.get("tier") or ""), 0)
-        key = (ts_val, t_rank, -idx)
-        if key > best_key:
-            best_key = key
-            best = q
-    if best is None:
-        return None
-    q_inr = best.get("gmp_inr")
-    q_pct = best.get("gmp_pct")
-    q_imp = best.get("implied_price")
-    if q_imp is None and q_inr is not None and upper_price > 0:
-        q_imp = round(upper_price + float(q_inr), 2)
-    return {
-        "source": best.get("source") or "Unofficial GMP",
-        "tier": best.get("tier") or "unofficial_tracker",
-        "gmp_inr": q_inr,
-        "gmp_pct": q_pct if q_pct is not None else _pct_delta(q_inr, upper_price),
-        "implied_price": q_imp,
-        "vs_retail_pct": _pct_delta(q_imp, upper_price),
-        "url": best.get("url") or "",
-        "as_of_ist": best.get("as_of_ist") or fallback_ts,
-    }
-
-
-def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) -> Dict[str, Any]:
+def _build_gmp_rumours_payload(
+    records: List[Dict[str, Any]],
+    source_health: Dict[str, Any],
+    now_ist_str: str,
+) -> Dict[str, Any]:
     by_ipo: Dict[str, Dict[str, Any]] = {}
     source_rollup: Dict[str, Dict[str, Any]] = {}
 
     for rec in records:
-        canon_slug = _canonical_slug(rec["slug"], rec.get("company", ""))
+        canon_slug = rec["slug"]
         upper = float(rec.get("price_high") or rec.get("price_low") or 0.0)
-        quotes: List[Dict[str, Any]] = []
-        for q in (rec.get("gmp_quotes") or []):
-            q_inr = q.get("gmp_inr")
-            q_imp = q.get("implied_price")
-            if q_imp is None and q_inr is not None and upper > 0:
-                q_imp = round(upper + float(q_inr), 2)
-            quotes.append({
-                **q,
-                "implied_price": q_imp,
-                "vs_retail_pct": _pct_delta(q_imp, upper),
-            })
-
-        if not quotes and (rec.get("gmp_inr") is not None or rec.get("gmp_pct") is not None):
-            gmp_inr = rec.get("gmp_inr")
-            gmp_pct = rec.get("gmp_pct")
-            implied = round(upper + float(gmp_inr), 2) if (gmp_inr is not None and upper > 0) else None
-            quotes.append({
-                "source": rec.get("gmp_source") or "Override / Manual",
-                "tier": "manual_override" if rec.get("override_applied") else "unofficial_tracker",
-                "gmp_inr": gmp_inr,
-                "gmp_pct": gmp_pct,
-                "implied_price": implied,
-                "vs_retail_pct": _pct_delta(implied, upper),
-                "url": "",
-                "as_of_ist": rec.get("gmp_updated_at_ist") or now_ist_str,
-            })
-
-        existing = by_ipo.get(canon_slug)
-        if existing:
-            existing_quotes = existing.get("quotes") or []
-            existing_has_px = float(existing.get("price_high") or 0) > 0
-            if (existing_quotes or existing_has_px) and len(existing_quotes) >= len(quotes):
-                continue
+        quotes = list(rec.get("gmp_quotes") or [])
+        if not quotes and rec.get("gmp_inr") is None:
+            continue
 
         for q in quotes:
-            src_name = q["source"]
-            bucket = source_rollup.setdefault(src_name, {"source": src_name, "tier": q.get("tier", "unofficial_tracker"), "count": 0, "gmp_values": []})
+            s_name = q["source"]
+            bucket = source_rollup.setdefault(
+                s_name,
+                {"source": s_name, "tier": q.get("tier", "unofficial_tracker"), "count": 0, "gmp_values": [], "latest_ts": ""},
+            )
             bucket["count"] += 1
             if q.get("gmp_inr") is not None:
                 bucket["gmp_values"].append(float(q["gmp_inr"]))
+            q_ts = str(q.get("as_of_ist") or "")
+            if _parse_ist_timestamp(q_ts) > _parse_ist_timestamp(bucket["latest_ts"]):
+                bucket["latest_ts"] = q_ts
 
-        inr_vals = [float(q["gmp_inr"]) for q in quotes if q.get("gmp_inr") is not None]
-        pct_vals = [float(q["gmp_pct"]) for q in quotes if q.get("gmp_pct") is not None]
-        imp_vals = [float(q["implied_price"]) for q in quotes if q.get("implied_price") is not None]
-        avg_imp = round(statistics.mean(imp_vals), 2) if imp_vals else None
-
+        inr_vals = [float(q["gmp_inr"]) for q in quotes if q.get("gmp_inr") is not None and not q.get("is_stale")]
+        pct_vals = [float(q["gmp_pct"]) for q in quotes if q.get("gmp_pct") is not None and not q.get("is_stale")]
+        imp_vals = [float(q["implied_price"]) for q in quotes if q.get("implied_price") is not None and not q.get("is_stale")]
         newest_quote = _select_newest_gmp_quote(quotes, upper, now_ist_str)
+        med_imp = round(statistics.median(imp_vals), 2) if imp_vals else None
 
         by_ipo[canon_slug] = {
             "slug": canon_slug,
@@ -1970,22 +2658,24 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
             "retail_cutoff_price": upper if upper > 0 else None,
             "model_base_price": rec.get("expected_listing_base"),
             "model_base_vs_retail_pct": _pct_delta(rec.get("expected_listing_base"), upper),
+            "fundamental_base_price": rec.get("fundamental_expected_listing_base"),
+            "gmp_trend_1d_inr": rec.get("gmp_trend_1d_inr"),
             "newest": newest_quote,
-            "google_search_results": sorted(
-                list(rec.get("google_search_gmp_results") or []),
-                key=lambda r: -_parse_ist_timestamp(str(r.get("article_date") or r.get("as_of_ist") or "")),
-            )[:10],
+            "google_search_results": list(rec.get("google_search_gmp_results") or []),
             "quotes": quotes,
             "stats": {
                 "quote_count": len(quotes),
-                "avg_gmp_inr": round(statistics.mean(inr_vals), 2) if inr_vals else None,
+                "fresh_quote_count": len(inr_vals),
                 "median_gmp_inr": round(statistics.median(inr_vals), 2) if inr_vals else None,
+                "avg_gmp_inr": round(statistics.mean(inr_vals), 2) if inr_vals else None,
                 "min_gmp_inr": round(min(inr_vals), 2) if inr_vals else None,
                 "max_gmp_inr": round(max(inr_vals), 2) if inr_vals else None,
                 "spread_inr": round(max(inr_vals) - min(inr_vals), 2) if len(inr_vals) >= 2 else 0.0,
+                "median_gmp_pct": round(statistics.median(pct_vals), 2) if pct_vals else None,
                 "avg_gmp_pct": round(statistics.mean(pct_vals), 2) if pct_vals else None,
-                "avg_implied_price": avg_imp,
-                "avg_vs_retail_pct": _pct_delta(avg_imp, upper),
+                "median_implied_price": med_imp,
+                "avg_implied_price": round(statistics.mean(imp_vals), 2) if imp_vals else None,
+                "avg_vs_retail_pct": _pct_delta(med_imp, upper),
                 "min_vs_retail_pct": _pct_delta(min(imp_vals), upper) if imp_vals else None,
                 "max_vs_retail_pct": _pct_delta(max(imp_vals), upper) if imp_vals else None,
             },
@@ -1998,6 +2688,7 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
                 "tier": b["tier"],
                 "ipos_covered": b["count"],
                 "avg_gmp_inr": round(statistics.mean(b["gmp_values"]), 2) if b["gmp_values"] else None,
+                "last_updated_ist": b["latest_ts"],
             }
             for b in source_rollup.values()
         ],
@@ -2011,6 +2702,8 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
                 "company": entry["company"],
                 "status": entry["status"],
                 "retail_cutoff_price": entry["retail_cutoff_price"],
+                "gmp_median_inr": entry["stats"]["median_gmp_inr"],
+                "source_count": entry["stats"]["fresh_quote_count"],
                 "newest": entry["newest"],
             }
             for entry in by_ipo.values()
@@ -2024,120 +2717,321 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
 
     return {
         "generated_at_ist": now_ist_str,
-        "official_sources_note": "NSE/BSE/SEBI filings publish issue price, subscription, and listing dates—not GMP. All GMP rows are unofficial dealer/tracker quotes or manual overrides.",
-        "top_sources": top_sources[:15],
+        "official_sources_note": (
+            "NSE/BSE/SEBI do not publish GMP. Chittorgarh, InvestorGain, IPOWatch, and IPO Market discontinued live GMP "
+            "after SEBI's Nov 23 & Dec 16, 2026 advisories. Quotes below come only from active unofficial trackers with "
+            "header-verified parsing, sanity checks, and real source timestamps where exposed."
+        ),
+        "source_health": source_health,
+        "top_sources": top_sources,
         "newest_gmp": newest_feed[:20],
         "by_ipo": by_ipo,
     }
 
 
-def run_ipo_monitor(out_dir: str = "output") -> Dict:
+def _update_prediction_history(
+    history_doc: Dict[str, Any],
+    records: List[Dict[str, Any]],
+    now_ist_str: str,
+) -> Dict[str, Any]:
+    hist = history_doc.get("by_ipo") if isinstance(history_doc.get("by_ipo"), dict) else {}
+    for r in records:
+        if r["status"] == "LISTED" or not r.get("prediction_active"):
+            continue
+        slug = r["slug"]
+        series = list(hist.get(slug) or [])
+        point = {
+            "at_ist": now_ist_str,
+            "status": r["status"],
+            "expected_listing_base": r.get("expected_listing_base"),
+            "fundamental_expected_listing_base": r.get("fundamental_expected_listing_base"),
+            "gmp_inr": r.get("gmp_inr"),
+            "gmp_source_count": r.get("gmp_fresh_source_count", 0),
+            "total_x": r.get("total_x", 0.0),
+            "qib_x": r.get("qib_x", 0.0),
+        }
+        # Always append if first entry or values changed or > 30 mins since last point
+        if series:
+            last = series[-1]
+            unchanged = (
+                last.get("expected_listing_base") == point["expected_listing_base"]
+                and last.get("gmp_inr") == point["gmp_inr"]
+                and last.get("total_x") == point["total_x"]
+            )
+            age_min = (
+                (_parse_ist_timestamp(now_ist_str) - _parse_ist_timestamp(str(last.get("at_ist") or ""))) / 60.0
+            )
+            if unchanged and age_min < 30.0:
+                continue
+        series.append(point)
+        hist[slug] = series[-MAX_HISTORY_POINTS_PER_IPO:]
+    return {"updated_at_ist": now_ist_str, "by_ipo": hist}
+
+
+def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
-    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M:%S %Z")
+    now_ist_str = now_ist.strftime("%Y-%m-%d %H:%M IST")
     today = now_ist.date()
-    today_iso = today.strftime("%Y-%m-%d")
 
     macro = fetch_macro_regime()
     override_doc = load_ipo_overrides(out_dir)
+    history_doc = _load_json(os.path.join(out_dir, "prediction_history.json"), {"by_ipo": {}})
+    prev_by_ipo: Dict[str, Any] = history_doc.get("by_ipo") if isinstance(history_doc.get("by_ipo"), dict) else {}
+
     merged_records: Dict[str, IpoRecord] = _load_state(out_dir)
+    seen_live_keys: set = set()
+    raw_gmp_quotes: List[Dict[str, Any]] = []
+    source_health: Dict[str, Any] = {}
 
-    candidates: List[IpoRecord] = []
-    candidates.extend(fetch_nse_live_and_upcoming_ipos(today))
-    candidates.extend(fetch_groww_dashboard_ipos(today))
-    candidates.extend(fetch_rss_calendar_ipos(today))
+    # 1. Fetch all structured live sources concurrently (metadata, dates, subscription, actual listings, GMP)
+    def _run_collectors():
+        results = {}
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            futs = {
+                pool.submit(_fetch_investorgain_live, today, now_ist): "investorgain",
+                pool.submit(_fetch_ipomaster, today, now_ist): "ipomaster",
+                pool.submit(_fetch_alphave, today, now_ist): "alphave",
+                pool.submit(_fetch_ipo360, today, now_ist): "ipo360",
+                pool.submit(_fetch_ipowiz, today, now_ist): "ipowiz",
+                pool.submit(_fetch_ipo4u, today, now_ist): "ipo4u",
+            }
+            for fut in as_completed(futs):
+                name = futs[fut]
+                try:
+                    results[name] = fut.result()
+                except Exception as exc:
+                    results[name] = ([], [], _health_entry("", status="error", note=str(exc)[:100]))
+        return results
 
-    for rec in candidates:
-        c_slug = _canonical_slug(rec.slug, rec.company)
-        rec.slug = c_slug
-        if c_slug in merged_records:
-            _merge_record(merged_records[c_slug], rec)
-        else:
-            merged_records[c_slug] = rec
+    collected = _run_collectors()
+    # InvestorGain returns (records, health); others return (records, gmp_quotes, health)
+    ig_recs, ig_health = collected.get("investorgain", ([], _health_entry("", status="error")))
+    source_health["investorgain.com (metadata)"] = ig_health
+    for rec in ig_recs:
+        _upsert_record(merged_records, rec, seen_live_keys)
 
-    gmp_entries = _build_gmp_lookup_table()
-    gmp_diag: Dict[str, int] = {
+    for src_key, label in (
+        ("ipomaster", "ipomaster.net"),
+        ("alphave", "alphave.in"),
+        ("ipo360", "ipo360.in"),
+        ("ipowiz", "ipowiz.in"),
+        ("ipo4u", "ipo4u.in"),
+    ):
+        recs, quotes, health = collected.get(src_key, ([], [], _health_entry("", status="error")))
+        source_health[label] = health
+        for rec in recs:
+            _upsert_record(merged_records, rec, seen_live_keys)
+        raw_gmp_quotes.extend(quotes)
+
+    # Also record discontinued GMP sources clearly in source_health
+    for disc_dom, disc_note in (
+        ("chittorgarh.com", "Discontinued GMP per SEBI advisory (16 Dec 2026)"),
+        ("ipowatch.in", "Discontinued GMP per SEBI advisory"),
+        ("ipomarket.in", "GMP frozen on 22 Dec 2026 per SEBI advisory"),
+    ):
+        source_health[disc_dom] = _health_entry(f"https://{disc_dom}", status="discontinued", note=disc_note)
+
+    # NSE API backup (metadata/subscription only)
+    for rec in fetch_nse_live_and_upcoming_ipos(today):
+        _upsert_record(merged_records, rec, seen_live_keys)
+
+    # Cold-start fallback ONLY if every live collector returned zero active IPOs
+    if not merged_records:
+        for seed in SEED_LIFECYCLE_IPOS:
+            _upsert_record(merged_records, IpoRecord(**seed), seen_live_keys)
+
+    # Recompute statuses after merging all authoritative sources before GMP validation
+    for rec in merged_records.values():
+        has_lpx = rec.actual_listing_price is not None and rec.actual_listing_price > 0
+        rec.status = _infer_status(
+            rec.open_date, rec.close_date, rec.listing_date, today.strftime("%Y-%m-%d"),
+            raw_status=rec.status, has_listing_price=has_lpx,
+        )
+
+    # 2. Enrich per-IPO detail page timestamps (for active OPEN/CLOSED IPOs only, fast parallel pool)
+    active_company_names = [r.company for r in merged_records.values() if r.status in ("OPEN", "CLOSED")]
+    to_enrich = [
+        q for q in raw_gmp_quotes
+        if q.get("detail_url") and any(_names_match(q["company"], nm) for nm in active_company_names)
+    ]
+    if to_enrich:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(lambda q: _enrich_detail_page_timestamp(q, now_ist), to_enrich))
+
+    # 3. Validate, match, and deduplicate GMP quotes (1 quote per canonical IPO x source domain)
+    quotes_by_slug: Dict[str, Dict[str, Dict[str, Any]]] = {}
+    reject_counts: Dict[str, int] = {}
+    for q in raw_gmp_quotes:
+        src_dom = q.get("source_domain") or "web"
+        match_key = _find_matching_key(merged_records, q.get("company", ""))
+        if match_key is None:
+            continue
+        rec = merged_records[match_key]
+        if rec.status == "LISTED":
+            continue
+        ok, reason, clean_q = _validate_gmp_quote(q, rec, now_ist)
+        if not ok or clean_q is None:
+            reject_counts[reason] = reject_counts.get(reason, 0) + 1
+            if src_dom in source_health:
+                source_health[src_dom]["quotes_rejected"] = source_health[src_dom].get("quotes_rejected", 0) + 1
+            continue
+        bucket = quotes_by_slug.setdefault(match_key, {})
+        existing = bucket.get(src_dom)
+        if existing is None or _parse_ist_timestamp(clean_q["as_of_ist"]) >= _parse_ist_timestamp(existing["as_of_ist"]):
+            bucket[src_dom] = clean_q
+            if src_dom in source_health and existing is None:
+                source_health[src_dom]["quotes_accepted"] = source_health[src_dom].get("quotes_accepted", 0) + 1
+
+    # Optional Gemini search fallback if GEMINI_API_KEY is configured and an active IPO has < 2 live quotes
+    ai_reader_hits = 0
+    if os.environ.get("GEMINI_API_KEY"):
+        for slug, rec in merged_records.items():
+            if rec.status in ("OPEN", "CLOSED") and len(quotes_by_slug.get(slug, {})) < 2:
+                upper = rec.price_high if rec.price_high > 0 else rec.price_low
+                ai_qs = _search_google_direct_gmp_with_gemini(rec.company, upper, now_ist)
+                added = []
+                for aq in ai_qs:
+                    ok, _, clean_q = _validate_gmp_quote(aq, rec, now_ist)
+                    if ok and clean_q:
+                        dom = clean_q["source_domain"]
+                        if dom not in quotes_by_slug.get(slug, {}):
+                            quotes_by_slug.setdefault(slug, {})[dom] = clean_q
+                            added.append(clean_q)
+                if added:
+                    rec.google_search_gmp_results = added
+                    ai_reader_hits += 1
+
+    # Assign validated GMP quotes + median consensus onto each IPO record
+    gmp_diag = {
         "candidates_checked": 0,
-        "web_search_hits": 0,
-        "ai_reader_hits": 0,
         "tracker_hits": 0,
+        "ai_reader_hits": ai_reader_hits,
         "skipped_listed": 0,
         "skipped_manual_override": 0,
         "unresolved_count": 0,
+        "rejected_quotes": reject_counts,
     }
+    for slug, rec in merged_records.items():
+        gmp_diag["candidates_checked"] += 1
+        if rec.status == "LISTED":
+            gmp_diag["skipped_listed"] += 1
+            continue
+        if _has_manual_gmp_override(override_doc, slug):
+            gmp_diag["skipped_manual_override"] += 1
+            continue
+        q_list = list(quotes_by_slug.get(slug, {}).values())
+        q_list.sort(key=lambda x: (-_parse_ist_timestamp(x.get("as_of_ist") or ""), x.get("source") or ""))
+        rec.gmp_quotes = q_list
+        fresh_qs = [q for q in q_list if not q.get("is_stale") and q.get("gmp_inr") is not None]
+        upper = rec.price_high if rec.price_high > 0 else rec.price_low
 
-    def _enrich(slug: str) -> IpoRecord:
-        rec = merged_records[slug]
-        rec = fetch_ipo_news_and_extract_signals(rec, now_ist)
-        rec, _ = fetch_gmp_signals(
-            rec,
-            now_ist_str,
-            has_manual_gmp_override=_has_manual_gmp_override(override_doc, slug),
-            gmp_entries=gmp_entries,
-            diag=gmp_diag,
-        )
-        return rec
+        if fresh_qs and upper > 0:
+            vals = [float(q["gmp_inr"]) for q in fresh_qs]
+            med_inr = round(statistics.median(vals), 2)
+            rec.gmp_inr = med_inr
+            rec.gmp_pct = round((med_inr / upper) * 100.0, 2)
+            rec.gmp_implied_price = round(upper + med_inr, 2)
+            rec.gmp_source_count = len(q_list)
+            rec.gmp_fresh_source_count = len(fresh_qs)
+            rec.gmp_min_inr = round(min(vals), 2)
+            rec.gmp_max_inr = round(max(vals), 2)
+            rec.gmp_spread_inr = round(max(vals) - min(vals), 2) if len(vals) >= 2 else 0.0
+            names = [q["source"] for q in fresh_qs]
+            rec.gmp_source = (
+                f"{names[0]}" if len(names) == 1
+                else f"Median of {len(names)} sources ({', '.join(names)})"
+            )
+            newest_q = _select_newest_gmp_quote(q_list, upper, now_ist_str)
+            if newest_q:
+                rec.gmp_updated_at_ist = newest_q["as_of_ist"]
+                rec.newest_gmp_inr = newest_q["gmp_inr"]
+                rec.newest_gmp_pct = newest_q["gmp_pct"]
+                rec.newest_gmp_implied_price = newest_q["implied_price"]
+                rec.newest_gmp_source = newest_q["source"]
+                rec.newest_gmp_updated_at_ist = newest_q["as_of_ist"]
+                rec.newest_gmp_timestamp_basis = newest_q["timestamp_basis"]
+                rec.newest_gmp_url = newest_q["url"]
+                rec.newest_gmp_vs_retail_pct = newest_q["vs_retail_pct"]
+            trends = [float(q["trend_1d_inr"]) for q in fresh_qs if q.get("trend_1d_inr") is not None]
+            if trends:
+                rec.gmp_trend_1d_inr = round(statistics.median(trends), 2)
+            for q in fresh_qs:
+                _add_source(rec, f"{q['source']} GMP")
+            gmp_diag["tracker_hits"] += 1
+        else:
+            gmp_diag["unresolved_count"] += 1
 
-    enriched_map: Dict[str, IpoRecord] = {}
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {pool.submit(_enrich, slug): slug for slug in list(merged_records.keys())}
-        for fut in as_completed(futures):
-            try:
-                r = fut.result()
-                enriched_map[r.slug] = r
-            except Exception:
-                pass
+    # 4. Apply sanitized manual overrides (preserving explicit manual inputs)
+    override_summary = apply_ipo_overrides(merged_records, override_doc, today.year, today=today)
 
-    # Re-apply manual overrides AFTER enrichment so explicit GMP/field overrides always win
-    override_summary = apply_ipo_overrides(enriched_map, override_doc, today.year, today_iso=today_iso)
-
+    # 5. Fetch news headlines in parallel strictly for active/recent IPOs
     active_objs: List[IpoRecord] = []
-    for rec in enriched_map.values():
+    for slug, rec in list(merged_records.items()):
         rec = fetch_actual_listing_price_if_listed(rec, today)
         rec = compute_lot_and_qib_tables(rec)
-        rec = sync_gmp_fields(rec, now_ist_str)
-        if _should_keep_in_lifecycle(rec, today):
+        if _should_keep_in_lifecycle(rec, today, is_seen_live=(slug in seen_live_keys)):
             active_objs.append(rec)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        active_objs = list(pool.map(lambda r: fetch_ipo_news_headlines(r, now_ist), active_objs))
+
+    # Build recent listings benchmark from ALL real recently listed IPOs discovered (not just 7-day retention)
+    all_recent_listed = [
+        r for r in merged_records.values()
+        if r.status == "LISTED" and r.actual_listing_price is not None and r.price_high > 0
+    ]
+    all_recent_listed.sort(key=lambda r: r.listing_date or "0000-00-00", reverse=True)
+    recent_gains = [
+        round(((r.actual_listing_price - r.price_high) / r.price_high) * 100.0, 2)
+        for r in all_recent_listed[:15]
+        if r.actual_listing_price is not None and r.price_high > 0
+    ]
+    recent_listing_avg_pct = round(statistics.mean(recent_gains), 2) if recent_gains else 0.0
+    recent_listings_benchmark = [
+        {
+            "company": r.company,
+            "listing_date": r.listing_date,
+            "issue_price": r.price_high,
+            "actual_listing_price": r.actual_listing_price,
+            "actual_listing_gain_pct": round(((r.actual_listing_price - r.price_high) / r.price_high) * 100.0, 2),
+            "final_gmp_pct": r.final_gmp_pct_before_listing,
+        }
+        for r in all_recent_listed[:10]
+        if r.actual_listing_price is not None and r.price_high > 0
+    ]
 
     _save_state(out_dir, active_objs)
 
     open_pipeline_cr = sum(r.issue_size_cr for r in active_objs if r.status == "OPEN")
-    recent_gains = [r.actual_listing_gain_pct for r in active_objs if r.status == "LISTED" and r.actual_listing_gain_pct is not None]
-    recent_listing_avg_pct = round(statistics.mean(recent_gains), 2) if recent_gains else 0.0
 
-    records: List[Dict] = []
+    # 6. Dynamic pre-open listing price estimation + change tracking vs previous run
+    records_out: List[Dict[str, Any]] = []
     for rec in active_objs:
-        rec = estimate_pre_open_listing_price(rec, macro["computed_macro_bias_pct"], open_pipeline_cr, recent_listing_avg_pct)
-        rec_dict = _attach_retail_deltas(asdict(rec))
-        retail_px = float(rec_dict.get("retail_cutoff_price") or 0.0)
-        newest_q = _select_newest_gmp_quote(rec_dict.get("gmp_quotes") or [], retail_px, now_ist_str)
-        if newest_q is None and (rec_dict.get("gmp_inr") is not None or rec_dict.get("gmp_pct") is not None):
-            n_inr = rec_dict.get("gmp_inr")
-            n_imp = rec_dict.get("gmp_implied_price")
-            if n_imp is None and n_inr is not None and retail_px > 0:
-                n_imp = round(retail_px + float(n_inr), 2)
-            newest_q = {
-                "source": rec_dict.get("gmp_source") or "Unofficial GMP",
-                "tier": "manual_override" if rec_dict.get("override_applied") else "unofficial_tracker",
-                "gmp_inr": n_inr,
-                "gmp_pct": rec_dict.get("gmp_pct"),
-                "implied_price": n_imp,
-                "vs_retail_pct": _pct_delta(n_imp, retail_px),
-                "url": "",
-                "as_of_ist": rec_dict.get("gmp_updated_at_ist") or now_ist_str,
-            }
-        if newest_q:
-            rec_dict["newest_gmp_inr"] = newest_q.get("gmp_inr")
-            rec_dict["newest_gmp_pct"] = newest_q.get("gmp_pct")
-            rec_dict["newest_gmp_implied_price"] = newest_q.get("implied_price")
-            rec_dict["newest_gmp_source"] = newest_q.get("source") or ""
-            rec_dict["newest_gmp_updated_at_ist"] = newest_q.get("as_of_ist") or ""
-            rec_dict["newest_gmp_url"] = newest_q.get("url") or ""
-            rec_dict["newest_gmp_vs_retail_pct"] = newest_q.get("vs_retail_pct")
-        records.append(rec_dict)
+        series = prev_by_ipo.get(rec.slug) or []
+        prev_entry = series[-1] if isinstance(series, list) and series else None
+        rec = estimate_pre_open_listing_price(
+            rec,
+            today=today,
+            macro_bias_pct=macro["computed_macro_bias_pct"],
+            open_pipeline_cr=open_pipeline_cr,
+            recent_listing_avg_pct=recent_listing_avg_pct,
+            prev_entry=prev_entry,
+        )
+        # Fallback 1-day GMP trend from saved history if detail page didn't expose it
+        if rec.gmp_trend_1d_inr is None and rec.gmp_inr is not None and isinstance(series, list):
+            older = [p for p in series if p.get("gmp_inr") is not None and _age_hours_ist(str(p.get("at_ist") or ""), now_ist) and _age_hours_ist(str(p.get("at_ist") or ""), now_ist) >= 12.0]
+            if older:
+                rec.gmp_trend_1d_inr = round(rec.gmp_inr - float(older[-1]["gmp_inr"]), 2)
+
+        records_out.append(_attach_retail_deltas(asdict(rec)))
 
     order = {"OPEN": 0, "CLOSED": 1, "UPCOMING": 2, "LISTED": 3}
-    records.sort(key=lambda r: (order.get(r["status"], 9), r.get("open_date") or "9999-99-99"))
+    records_out.sort(key=lambda r: (order.get(r["status"], 9), r.get("open_date") or "9999-99-99", r["company"]))
+
+    # Save rolling prediction history
+    new_history = _update_prediction_history(history_doc, records_out, now_ist_str)
+    _save_json(os.path.join(out_dir, "prediction_history.json"), new_history)
 
     payload = {
         "generated_at_ist": now_ist_str,
@@ -2149,29 +3043,40 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict:
         },
         "overrides_meta": override_summary,
         "gmp_diagnostics": gmp_diag,
+        "source_health": source_health,
         "market_bias_pct": macro["computed_macro_bias_pct"],
-        "macro_regime": {**macro, "open_pipeline_cr": round(open_pipeline_cr, 2), "recent_listing_avg_pct": recent_listing_avg_pct},
-        "disclaimer": "Pre-open listing estimates are algorithmic projections from public filings, peer multiples, broker consensus, live subscription, and macro indicators—not unofficial GMP or guaranteed returns. Optional GMP fields reflect separate unofficial tracker/search quotes or manual overrides.",
-        "counts": {
-            "total": len(records),
-            "open": sum(1 for r in records if r["status"] == "OPEN"),
-            "closed": sum(1 for r in records if r["status"] == "CLOSED"),
-            "upcoming": sum(1 for r in records if r["status"] == "UPCOMING"),
-            "listed": sum(1 for r in records if r["status"] == "LISTED"),
+        "macro_regime": {
+            **macro,
+            "open_pipeline_cr": round(open_pipeline_cr, 2),
+            "recent_listing_avg_pct": recent_listing_avg_pct,
+            "recent_listings_count": len(recent_gains),
         },
-        "ipos": records,
+        "recent_listings_benchmark": recent_listings_benchmark,
+        "disclaimer": (
+            "Expected listing prices are dynamic algorithmic estimates combining issue fundamentals, live category-wise "
+            "subscription demand, market conditions, recent listing performance, and (when verified) unofficial live GMP. "
+            "No estimate guarantees the actual listing price."
+        ),
+        "counts": {
+            "total": len(records_out),
+            "open": sum(1 for r in records_out if r["status"] == "OPEN"),
+            "closed": sum(1 for r in records_out if r["status"] == "CLOSED"),
+            "upcoming": sum(1 for r in records_out if r["status"] == "UPCOMING"),
+            "listed": sum(1 for r in records_out if r["status"] == "LISTED"),
+        },
+        "ipos": records_out,
     }
 
-    with open(os.path.join(out_dir, "ipos_latest.json"), "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
-
-    rumours_payload = _build_gmp_rumours_payload(records, now_ist_str)
-    with open(os.path.join(out_dir, "gmp_rumours.json"), "w", encoding="utf-8") as f:
-        json.dump(rumours_payload, f, indent=2, ensure_ascii=False)
-
+    _save_json(os.path.join(out_dir, "ipos_latest.json"), payload)
+    rumours_payload = _build_gmp_rumours_payload(records_out, source_health, now_ist_str)
+    _save_json(os.path.join(out_dir, "gmp_rumours.json"), rumours_payload)
     return payload
 
 
 if __name__ == "__main__":
     res = run_ipo_monitor()
-    print(f"IPO Monitor complete at {res['generated_at_ist']} | {res['counts']} | Overrides={res['overrides_meta']['applied_count']} | GMP={res['gmp_diagnostics']} | MacroBias={res['market_bias_pct']}%")
+    print(
+        f"IPO Monitor complete at {res['generated_at_ist']} | {res['counts']} | "
+        f"Overrides={res['overrides_meta']['applied_count']} | GMP={res['gmp_diagnostics']} | "
+        f"MacroBias={res['market_bias_pct']}% | RecentListAvg={res['macro_regime']['recent_listing_avg_pct']}%"
+    )

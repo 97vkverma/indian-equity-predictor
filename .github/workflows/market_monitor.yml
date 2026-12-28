@@ -3,6 +3,8 @@ name: Indian Equity Event Monitor
 on:
   schedule:
     - cron: "*/30 3-10 * * 1-5"
+    - cron: "0 12,14,16 * * 1-5"
+    - cron: "0 5,13 * * 6,0"
   workflow_dispatch:
     inputs:
       tagged_tickers:
@@ -29,7 +31,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           pip install --upgrade pip
-          pip install requests yfinance numpy
+          pip install requests beautifulsoup4 lxml yfinance numpy
 
       - name: Run Event Monitor
         env:
