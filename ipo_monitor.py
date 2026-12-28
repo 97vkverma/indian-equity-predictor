@@ -291,6 +291,7 @@ class IpoRecord:
     newest_gmp_updated_at_ist: str = ""
     newest_gmp_url: str = ""
     newest_gmp_vs_retail_pct: Optional[float] = None
+    google_search_gmp_results: List[Dict[str, Any]] = field(default_factory=list)
 
     broker_apply: int = 0
     broker_neutral: int = 0
@@ -1127,6 +1128,135 @@ def _domain_label(url: str) -> str:
         return "web"
 
 
+def _friendly_source_name(url_or_domain: str, fallback: str = "Web") -> str:
+    d = _domain_label(url_or_domain) if "://" in (url_or_domain or "") else (url_or_domain or "").lower()
+    mapping = {
+        "ipo4u.in": "IPO4U",
+        "theipolist.in": "The IPO List",
+        "ipo360.in": "IPO360",
+        "ipomaster.net": "IPO Master",
+        "alphave.in": "Alphave",
+        "investorgain.com": "InvestorGain",
+        "ipowatch.in": "IPOWatch",
+        "gmpipowatch.in": "GMP IPOWatch",
+        "chittorgarh.com": "Chittorgarh",
+        "ipocentral.in": "IPO Central",
+    }
+    for k, v in mapping.items():
+        if k in d:
+            return v
+    if d and d != "web":
+        return d.split(".")[0].upper() if len(d.split(".")[0]) <= 5 else d
+    return fallback
+
+
+def _extract_article_date_from_text(text: str, ref_dt: Optional[dt.datetime] = None) -> str:
+    """Extract article/tracking date like '27 Dec 2026', '17 Dec 2026', or '12 hours ago' into ISO/IST string."""
+    if not text:
+        return ""
+    now_ref = ref_dt or dt.datetime.now(IST)
+    m_full = re.search(
+        r"\b([0-3]?\d)\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*,?\s*(20\d{2})\b",
+        text,
+        flags=re.IGNORECASE,
+    )
+    if m_full:
+        try:
+            d = dt.datetime.strptime(f"{int(m_full.group(1))} {m_full.group(2)[:3].title()} {m_full.group(3)}", "%d %b %Y")
+            return d.strftime("%Y-%m-%d")
+        except Exception:
+            pass
+    m_us = re.search(
+        r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+([0-3]?\d)\s*,?\s*(20\d{2})\b",
+        text,
+        flags=re.IGNORECASE,
+    )
+    if m_us:
+        try:
+            d = dt.datetime.strptime(f"{int(m_us.group(2))} {m_us.group(1)[:3].title()} {m_us.group(3)}", "%d %b %Y")
+            return d.strftime("%Y-%m-%d")
+        except Exception:
+            pass
+    m_rel = re.search(r"\b(\d{1,3})\s*(min|minute|hr|hour|day)s?\s+ago\b", text, flags=re.IGNORECASE)
+    if m_rel:
+        val = int(m_rel.group(1))
+        unit = m_rel.group(2).lower()
+        if unit.startswith("min"):
+            return (now_ref - dt.timedelta(minutes=val)).strftime("%Y-%m-%d %H:%M IST")
+        if unit.startswith("hr") or unit.startswith("hour"):
+            return (now_ref - dt.timedelta(hours=val)).strftime("%Y-%m-%d %H:%M IST")
+        if unit.startswith("day"):
+            return (now_ref - dt.timedelta(days=val)).strftime("%Y-%m-%d")
+    return ""
+
+
+def _search_google_direct_gmp_with_gemini(
+    company: str,
+    upper_price: float,
+    now_ist_str: str,
+) -> List[Dict[str, Any]]:
+    """Run Gemini with Google Search grounding for 'latest gmp of <company>' reading search snippets directly."""
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if not api_key:
+        return []
+    prompt = (
+        f'Search Google for: latest gmp of "{company}" IPO. '
+        "Read the Google search result snippets directly (even if the page cannot be opened) and check pages from above. "
+        f"ONLY extract GMP for '{company}' itself (upper band: {upper_price}) — ignore any other IPOs mentioned on the same page. "
+        "Return ONLY valid JSON: "
+        '{"results":[{"source_name":"IPO4U","url":"https://...","gmp_inr":303.0,"gmp_pct":56.22,'
+        '"article_date":"2026-12-27","snippet":"..."}]}. '
+        "Include article_date in YYYY-MM-DD (or YYYY-MM-DD HH:MM IST) whenever shown in the search result or page."
+    )
+    try:
+        resp = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}",
+            json={
+                "tools": [{"google_search": {}}],
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.1},
+            },
+            timeout=18,
+        )
+        if resp.status_code != 200:
+            return []
+        parts = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        raw_txt = "".join(str(p.get("text") or "") for p in parts).strip()
+        m_json = re.search(r"\{.*\}", raw_txt, flags=re.DOTALL)
+        if not m_json:
+            return []
+        parsed = json.loads(m_json.group(0))
+        out: List[Dict[str, Any]] = []
+        for row in (parsed.get("results") or [])[:10]:
+            gmp_inr = _parse_float(row.get("gmp_inr"))
+            gmp_pct = _parse_float(row.get("gmp_pct"))
+            if gmp_inr is None and gmp_pct is None:
+                continue
+            if gmp_inr is None and gmp_pct is not None and upper_price > 0:
+                gmp_inr = round(upper_price * (gmp_pct / 100.0), 2)
+            implied = round(upper_price + float(gmp_inr), 2) if (gmp_inr is not None and upper_price > 0) else None
+            url = str(row.get("url") or "").strip()
+            src_name = str(row.get("source_name") or "").strip() or _friendly_source_name(url, "Google Search")
+            art_date = str(row.get("article_date") or "").strip() or _extract_article_date_from_text(str(row.get("snippet") or "")) or now_ist_str
+            out.append({
+                "source": f"{src_name} (Google Search AI)",
+                "source_name": src_name,
+                "tier": "google_search_ai",
+                "gmp_inr": gmp_inr,
+                "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
+                "implied_price": implied,
+                "vs_retail_pct": _pct_delta(implied, upper_price),
+                "url": url,
+                "snippet": str(row.get("snippet") or "")[:240],
+                "article_date": art_date,
+                "from_snippet_only": True,
+                "as_of_ist": art_date,
+            })
+        return out
+    except Exception:
+        return []
+
+
 def _extract_gmp_with_gemini(
     company: str,
     upper_price: float,
@@ -1202,12 +1332,18 @@ def _search_gmp_web_and_read_pages(
     seen_urls = set()
     page_excerpts: List[Tuple[str, str, str]] = []
 
+    latest_query = f'latest gmp of "{company}"'
     broad_query = f'"{company}" IPO GMP today grey market premium'
     site_filter = " OR ".join(f"site:{d}" for d in TARGET_GMP_DOMAINS[:6])
-    targeted_query = f'"{company}" IPO GMP ({site_filter})'
+    targeted_query = f'latest gmp of "{company}" ({site_filter})'
 
-    # 1. Google News RSS search (yields titles/descriptions + outbound links)
-    for query in (broad_query, targeted_query):
+    # 0. Gemini Google Search grounding (reads search result snippets directly & sorts newest first)
+    if os.environ.get("GEMINI_API_KEY"):
+        grounded_quotes = _search_google_direct_gmp_with_gemini(company, upper_price, now_ist_str)
+        quotes.extend(grounded_quotes)
+
+    # 1. Google News RSS search (yields titles/descriptions + pubDate + outbound links)
+    for query in (latest_query, broad_query, targeted_query):
         gn_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
         gn_resp = _safe_get(gn_url, timeout=6)
         if gn_resp is None:
@@ -1218,35 +1354,57 @@ def _search_gmp_web_and_read_pages(
                 title = _clean_html(item.findtext("title") or "")
                 desc = _clean_html(item.findtext("description") or "")
                 link = (item.findtext("link") or "").strip()
+                pub_raw = (item.findtext("pubDate") or "").strip()
+                snippet = f"{title} — {desc}"[:240]
+                art_date = _extract_article_date_from_text(f"{title} {desc}")
+                if not art_date and pub_raw:
+                    try:
+                        parsed_dt = email.utils.parsedate_to_datetime(pub_raw)
+                        if parsed_dt.tzinfo is None:
+                            parsed_dt = parsed_dt.replace(tzinfo=dt.timezone.utc)
+                        art_date = parsed_dt.astimezone(IST).strftime("%Y-%m-%d %H:%M IST")
+                    except Exception:
+                        art_date = now_ist_str
+                src_name = _friendly_source_name(link, "Google News")
                 gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {desc}", upper_price)
                 if gmp_inr is not None or gmp_pct is not None:
                     implied = round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None
                     quotes.append({
-                        "source": f"Google News RSS ({_domain_label(link)})",
+                        "source": f"{src_name} (Search Snippet)",
+                        "source_name": src_name,
                         "tier": "rss_news",
                         "gmp_inr": gmp_inr,
                         "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
                         "implied_price": implied,
                         "vs_retail_pct": _pct_delta(implied, upper_price),
                         "url": link,
-                        "as_of_ist": now_ist_str,
+                        "snippet": snippet,
+                        "article_date": art_date or now_ist_str,
+                        "from_snippet_only": True,
+                        "as_of_ist": art_date or now_ist_str,
                     })
                 if link and link not in seen_urls and len(candidate_urls) < max_pages:
                     seen_urls.add(link)
-                    candidate_urls.append((link, _domain_label(link)))
+                    candidate_urls.append((link, src_name))
         except Exception:
             pass
 
-    # 2. DuckDuckGo HTML search fallback for direct tracker pages (ipomaster, ipo4u, alphave, investorgain, ipowatch, etc.)
-    for query in (targeted_query, broad_query):
+    # 2. DuckDuckGo HTML search (reads direct search result snippets even if target site blocks opening)
+    for query in (latest_query, targeted_query, broad_query):
         if len(candidate_urls) >= max_pages:
             break
         ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(query)}"
         ddg_resp = _safe_get(ddg_url, timeout=7, referer="https://duckduckgo.com/")
         if ddg_resp is not None:
             try:
-                for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', ddg_resp.text, flags=re.IGNORECASE | re.DOTALL):
+                for m in re.finditer(
+                    r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>(?:.*?class="result__snippet"[^>]*>(.*?)</(?:a|div|span)>)?',
+                    ddg_resp.text,
+                    flags=re.IGNORECASE | re.DOTALL,
+                ):
                     raw_href = m.group(1)
+                    title = _clean_html(m.group(2) or "")
+                    snip = _clean_html(m.group(3) or "")
                     if "uddg=" in raw_href:
                         qs = urllib.parse.parse_qs(urllib.parse.urlparse(raw_href).query)
                         target_url = qs.get("uddg", [""])[0]
@@ -1254,8 +1412,27 @@ def _search_gmp_web_and_read_pages(
                         target_url = raw_href
                     if not target_url.startswith("http") or target_url in seen_urls:
                         continue
+                    src_name = _friendly_source_name(target_url)
+                    art_date = _extract_article_date_from_text(f"{title} {snip}") or now_ist_str
+                    gmp_inr, gmp_pct = _extract_gmp_from_text(f"{title} {snip}", upper_price)
+                    if gmp_inr is not None or gmp_pct is not None:
+                        implied = round(upper_price + gmp_inr, 2) if (gmp_inr is not None and upper_price > 0) else None
+                        quotes.append({
+                            "source": f"{src_name} (Search Snippet)",
+                            "source_name": src_name,
+                            "tier": "google_search_snippet",
+                            "gmp_inr": gmp_inr,
+                            "gmp_pct": gmp_pct if gmp_pct is not None else _pct_delta(gmp_inr, upper_price),
+                            "implied_price": implied,
+                            "vs_retail_pct": _pct_delta(implied, upper_price),
+                            "url": target_url,
+                            "snippet": f"{title} — {snip}"[:240],
+                            "article_date": art_date,
+                            "from_snippet_only": True,
+                            "as_of_ist": art_date,
+                        })
                     seen_urls.add(target_url)
-                    candidate_urls.append((target_url, _domain_label(target_url)))
+                    candidate_urls.append((target_url, src_name))
                     if len(candidate_urls) >= max_pages:
                         break
             except Exception:
@@ -1291,7 +1468,7 @@ def _search_gmp_web_and_read_pages(
         ai_quotes = _extract_gmp_with_gemini(company, upper_price, page_excerpts, now_ist_str)
         quotes.extend(ai_quotes)
 
-    # Deduplicate by (source, gmp_inr, gmp_pct)
+    # Deduplicate by (source, gmp_inr, gmp_pct) and sort newest first by article_date / as_of_ist
     dedup: List[Dict[str, Any]] = []
     seen_q = set()
     for q_row in quotes:
@@ -1299,6 +1476,7 @@ def _search_gmp_web_and_read_pages(
         if k not in seen_q:
             seen_q.add(k)
             dedup.append(q_row)
+    dedup.sort(key=lambda r: -_parse_ist_timestamp(str(r.get("article_date") or r.get("as_of_ist") or "")))
     return dedup
 
 
@@ -1427,6 +1605,12 @@ def fetch_gmp_signals(
 
     web_quotes = _search_gmp_web_and_read_pages(rec.company, upper, now_ist_str, max_pages=MAX_WEB_PAGES_PER_IPO)
     collected_quotes.extend(web_quotes)
+
+    if web_quotes:
+        rec.google_search_gmp_results = sorted(
+            web_quotes,
+            key=lambda r: -_parse_ist_timestamp(str(r.get("article_date") or r.get("as_of_ist") or "")),
+        )[:10]
 
     if collected_quotes:
         rec.gmp_quotes = collected_quotes
@@ -1787,6 +1971,10 @@ def _build_gmp_rumours_payload(records: List[Dict[str, Any]], now_ist_str: str) 
             "model_base_price": rec.get("expected_listing_base"),
             "model_base_vs_retail_pct": _pct_delta(rec.get("expected_listing_base"), upper),
             "newest": newest_quote,
+            "google_search_results": sorted(
+                list(rec.get("google_search_gmp_results") or []),
+                key=lambda r: -_parse_ist_timestamp(str(r.get("article_date") or r.get("as_of_ist") or "")),
+            )[:10],
             "quotes": quotes,
             "stats": {
                 "quote_count": len(quotes),
