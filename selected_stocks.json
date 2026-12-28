@@ -1,5 +1,41 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "BANKINDIA",
+    "BOSCHLTD",
+    "CUPID",
+    "CYIENTDLM",
+    "HDFCBANK",
+    "IDEA",
+    "IEX",
+    "LLOYDSME",
+    "MONEYVIEW",
+    "NAUKRI",
+    "PTCIL",
+    "PVRINOX",
+    "SHILCHAR",
+    "SYRMA",
+    "WAAREERTL",
+    "YESBANK",
+    "ZEEL"
+  ],
+  "baselines": {
+    "BANKINDIA": 159.21,
+    "BOSCHLTD": 2765,
+    "CUPID": 373.65,
+    "CYIENTDLM": 745,
+    "HDFCBANK": 857.55,
+    "IDEA": 10.74,
+    "IEX": 106.79,
+    "LLOYDSME": 1545.3,
+    "MONEYVIEW": 42.51,
+    "NAUKRI": 1149.7,
+    "PTCIL": 24900,
+    "PVRINOX": 1593.9,
+    "SHILCHAR": 3149.6,
+    "SYRMA": 1623.9,
+    "WAAREERTL": 753.1,
+    "YESBANK": 21.2,
+    "ZEEL": 57.83
+  }
 }
