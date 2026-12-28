@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-28 16:20 IST",
+  "updated_at_ist": "2026-12-28 16:41 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -90,6 +90,16 @@
         "gmp_inr": 48.75,
         "gmp_source_count": 4,
         "total_x": 32.85,
+        "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 123.32,
+        "fundamental_expected_listing_base": 113.68,
+        "gmp_inr": 48.75,
+        "gmp_source_count": 4,
+        "total_x": 35.78,
         "qib_x": 0.01
       }
     ],
@@ -183,6 +193,16 @@
         "gmp_source_count": 4,
         "total_x": 0.42,
         "qib_x": 0.17
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 112.1,
+        "fundamental_expected_listing_base": 115.26,
+        "gmp_inr": 4.0,
+        "gmp_source_count": 4,
+        "total_x": 0.43,
+        "qib_x": 0.17
       }
     ],
     "shriram-food-industry": [
@@ -274,6 +294,16 @@
         "gmp_inr": 0.0,
         "gmp_source_count": 4,
         "total_x": 2.45,
+        "qib_x": 15.54
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 59.2,
+        "fundamental_expected_listing_base": 60.15,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 2.663,
         "qib_x": 15.54
       }
     ],
@@ -377,6 +407,16 @@
         "gmp_source_count": 5,
         "total_x": 1.39,
         "qib_x": 0.66
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.25,
+        "fundamental_expected_listing_base": 253.11,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 1.59,
+        "qib_x": 0.66
       }
     ],
     "ndr": [
@@ -473,6 +513,16 @@
         "gmp_source_count": 4,
         "total_x": 1.21,
         "qib_x": 2.464
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 78.8,
+        "fundamental_expected_listing_base": 94.67,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 1.21,
+        "qib_x": 2.464
       }
     ],
     "krishna-buildspace": [
@@ -498,6 +548,16 @@
       },
       {
         "at_ist": "2026-12-28 15:53 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 145.83,
+        "fundamental_expected_listing_base": 164.09,
+        "gmp_inr": 2.0,
+        "gmp_source_count": 4,
+        "total_x": 6.52,
+        "qib_x": 1.904
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
         "status": "CLOSED",
         "expected_listing_base": 145.83,
         "fundamental_expected_listing_base": 164.09,
@@ -547,6 +607,16 @@
         "gmp_source_count": 3,
         "total_x": 1.422,
         "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 90.94,
+        "fundamental_expected_listing_base": 107.15,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 3,
+        "total_x": 1.422,
+        "qib_x": 0.0
       }
     ],
     "sagar-defence-engineering": [
@@ -582,6 +652,16 @@
       },
       {
         "at_ist": "2026-12-28 15:54 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 94.58,
+        "fundamental_expected_listing_base": 90.96,
+        "gmp_inr": 1.0,
+        "gmp_source_count": 5,
+        "total_x": 1.84,
+        "qib_x": 1.47
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
         "status": "CLOSED",
         "expected_listing_base": 94.58,
         "fundamental_expected_listing_base": 90.96,
@@ -631,6 +711,16 @@
         "gmp_source_count": 4,
         "total_x": 45.24,
         "qib_x": 29.01
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 167.49,
+        "fundamental_expected_listing_base": 205.98,
+        "gmp_inr": 9.0,
+        "gmp_source_count": 4,
+        "total_x": 45.24,
+        "qib_x": 29.01
       }
     ],
     "utazzo-services": [
@@ -673,6 +763,16 @@
         "gmp_source_count": 0,
         "total_x": 0.0,
         "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 65.64,
+        "fundamental_expected_listing_base": 65.64,
+        "gmp_inr": null,
+        "gmp_source_count": 0,
+        "total_x": 0.0,
+        "qib_x": 0.0
       }
     ],
     "eco-fuel-systems-india": [
@@ -698,6 +798,16 @@
       },
       {
         "at_ist": "2026-12-28 15:53 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 109.19,
+        "fundamental_expected_listing_base": 104.96,
+        "gmp_inr": 3.0,
+        "gmp_source_count": 4,
+        "total_x": 3.95,
+        "qib_x": 4.35
+      },
+      {
+        "at_ist": "2026-12-28 16:41 IST",
         "status": "CLOSED",
         "expected_listing_base": 109.19,
         "fundamental_expected_listing_base": 104.96,
