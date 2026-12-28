@@ -1,5 +1,11 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "GCSL",
+    "HUBTOWN"
+  ],
+  "baselines": {
+    "GCSL": 703.05,
+    "HUBTOWN": 143.53
+  }
 }
