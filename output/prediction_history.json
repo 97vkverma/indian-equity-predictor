@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-28 15:58 IST",
+  "updated_at_ist": "2026-12-28 16:01 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -60,6 +60,16 @@
         "gmp_inr": 48.75,
         "gmp_source_count": 4,
         "total_x": 31.28,
+        "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-28 16:01 IST",
+        "status": "OPEN",
+        "expected_listing_base": 123.23,
+        "fundamental_expected_listing_base": 113.46,
+        "gmp_inr": 48.75,
+        "gmp_source_count": 4,
+        "total_x": 31.64,
         "qib_x": 0.01
       }
     ],
@@ -123,6 +133,16 @@
         "gmp_source_count": 4,
         "total_x": 0.36,
         "qib_x": 0.06
+      },
+      {
+        "at_ist": "2026-12-28 16:01 IST",
+        "status": "OPEN",
+        "expected_listing_base": 112.08,
+        "fundamental_expected_listing_base": 115.2,
+        "gmp_inr": 4.0,
+        "gmp_source_count": 4,
+        "total_x": 0.4,
+        "qib_x": 0.17
       }
     ],
     "shriram-food-industry": [
@@ -174,6 +194,16 @@
         "gmp_inr": 0.0,
         "gmp_source_count": 4,
         "total_x": 2.381,
+        "qib_x": 15.54
+      },
+      {
+        "at_ist": "2026-12-28 16:01 IST",
+        "status": "OPEN",
+        "expected_listing_base": 59.15,
+        "fundamental_expected_listing_base": 60.08,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 2.4,
         "qib_x": 15.54
       }
     ],
@@ -236,6 +266,16 @@
         "gmp_inr": 5.0,
         "gmp_source_count": 5,
         "total_x": 1.344,
+        "qib_x": 0.66
+      },
+      {
+        "at_ist": "2026-12-28 16:01 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.05,
+        "fundamental_expected_listing_base": 252.63,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 1.35,
         "qib_x": 0.66
       }
     ],
