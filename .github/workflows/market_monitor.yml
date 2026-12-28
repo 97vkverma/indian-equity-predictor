@@ -52,7 +52,16 @@ jobs:
         run: |
           git config user.name "equity-monitor-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add output/
+          for f in \
+            output/nse_universe.json \
+            output/predictions_latest.json \
+            output/alerts_latest.json \
+            output/ipos_state.json \
+            output/prediction_history.json \
+            output/ipos_latest.json \
+            output/gmp_rumours.json; do
+            if [ -f "$f" ]; then git add -- "$f"; fi
+          done
           if ! git diff --staged --quiet; then
             git commit -m "Update predictions, alerts & IPOs [$(date -u +'%Y-%m-%d %H:%M UTC')]"
             for i in 1 2 3; do
