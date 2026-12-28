@@ -277,7 +277,16 @@ class IpoRecord:
 
     actual_listing_price: Optional[float] = None
     actual_listing_gain_pct: Optional[float] = None
+    actual_listing_diff_inr: Optional[float] = None
+    actual_listing_direction: str = ""
+    actual_retail_lot_gain_inr: Optional[float] = None
+    actual_shni_lot_gain_inr: Optional[float] = None
+    actual_listing_summary: str = ""
     final_gmp_pct_before_listing: Optional[float] = None
+    gmp_vs_actual_gap_pct: Optional[float] = None
+    promoter_holding_pre_pct: Optional[float] = None
+    data_last_updated_ist: str = ""
+    detail_enriched: bool = False
     confidence_pct: float = 45.0
     pricing_basis: str = ""
 
@@ -833,9 +842,22 @@ def _upsert_record(records: Dict[str, IpoRecord], incoming: IpoRecord, seen_keys
             elif f_name == "listing_date" and _is_iso_date(target.close_date) and inc_v >= target.close_date and cur_v < target.close_date:
                 setattr(target, f_name, inc_v)
 
+    # Preserve full price band (e.g., 77-81) when an earlier source only reported cap price (81-81)
+    if (
+        incoming.price_low > 0
+        and incoming.price_high > incoming.price_low
+        and (target.price_high == 0 or abs(incoming.price_high - target.price_high) <= 1.0)
+        and (target.price_low == 0 or target.price_low >= target.price_high)
+    ):
+        target.price_low = incoming.price_low
+        target.price_high = incoming.price_high
+
     for num_f in ("price_low", "price_high", "lot_size", "issue_size_cr", "fresh_issue_cr", "ofs_cr"):
         inc_v = getattr(incoming, num_f)
-        if inc_v and getattr(target, num_f) == 0:
+        cur_v = getattr(target, num_f)
+        if inc_v and cur_v == 0:
+            setattr(target, num_f, inc_v)
+        elif num_f == "issue_size_cr" and inc_v >= 5.0 and 0 < cur_v < 5.0:
             setattr(target, num_f, inc_v)
 
     # For subscription, prefer fresher timestamped category breakdown, else max valid value
@@ -1130,7 +1152,7 @@ def _fetch_ipomaster(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoReco
     c_gmpp = _find_col(hdrs, ("gmp %",))
     c_sub = _find_col(hdrs, ("sub",))
     c_px = _find_col(hdrs, ("price",))
-    c_sz = _find_col(hdrs, ("size",))
+    c_sz = _find_col(hdrs, ("issue size", "offer size", "ipo size", "size"), exclude=("lot",))
     c_dt = _find_col(hdrs, ("date",))
     if c_ipo is None or c_gmp is None:
         return records, gmp_quotes, _health_entry(gmp_url, status="schema_changed", note=f"Unexpected headers: {hdrs}")
@@ -1198,7 +1220,7 @@ def _fetch_ipomaster(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoReco
             sc_snii = _find_col(shdrs, ("snii", "shni"))
             sc_ret = _find_col(shdrs, ("retail",))
             sc_tot = _find_col(shdrs, ("total",))
-            sc_sz = _find_col(shdrs, ("size",))
+            sc_sz = _find_col(shdrs, ("issue size", "offer size", "ipo size", "size"), exclude=("lot",))
             if sc_ipo is not None and sc_tot is not None:
                 for row in srows:
                     if len(row) <= max(sc_ipo, sc_tot):
@@ -1308,7 +1330,7 @@ def _fetch_alphave(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord
         c_dt = _find_col(hdrs, ("bidding", "date"))
         c_px = _find_col(hdrs, ("price",))
         c_min = _find_col(hdrs, ("min invest", "lot"))
-        c_sz = _find_col(hdrs, ("size",))
+        c_sz = _find_col(hdrs, ("issue size", "offer size", "ipo size", "size"), exclude=("lot",))
         c_gmp = _find_col(hdrs, ("gmp",))
         c_sub = _find_col(hdrs, ("subscription", "sub"))
         if c_co is None or c_gmp is None:
@@ -1621,7 +1643,7 @@ def _fetch_ipo4u(today: dt.date, now_ist: dt.datetime) -> Tuple[List[IpoRecord],
         c_dt = _find_col(hdrs, ("date",))
         c_px = _find_col(hdrs, ("price",))
         c_lot = _find_col(hdrs, ("lot",))
-        c_sz = _find_col(hdrs, ("size",))
+        c_sz = _find_col(hdrs, ("issue size", "offer size", "ipo size", "size"), exclude=("lot",))
         c_gmp = _find_col(hdrs, ("gmp",))
         c_st = _find_col(hdrs, ("status",))
         if c_co is None or c_gmp is None:
@@ -1764,6 +1786,422 @@ def _enrich_detail_page_timestamp(quote: Dict[str, Any], now_ist: dt.datetime) -
     except Exception:
         pass
     return quote
+
+
+def _pick_full_fy_col(headers: List[str]) -> Optional[int]:
+    """Prefer the latest full financial year column (containing 'mar') over a partial stub quarter."""
+    for idx in range(1, len(headers)):
+        if "mar" in headers[idx].lower():
+            return idx
+    return 1 if len(headers) >= 2 else None
+
+
+def _ipomaster_slug_candidates(rec: IpoRecord) -> List[str]:
+    base = rec.slug
+    cands = [f"{base}-ipo", base]
+    no_india = re.sub(r"-india$", "", base)
+    if no_india != base:
+        cands.append(f"{no_india}-ipo")
+    cands.append(base.replace("eco-fuel", "ecofuel") + "-ipo")
+    cands.append(base.replace("eco-fuel", "ecofuel"))
+    if base == "ndr":
+        cands.extend(["ndr-invit-trust-ipo", "ndr-invit-ipo"])
+    out: List[str] = []
+    for c in cands:
+        if c and c not in out:
+            out.append(c)
+    return out
+
+
+def _alphave_slug_candidates(rec: IpoRecord) -> List[str]:
+    base = rec.slug
+    cands = [base, f"{base}-limited", base.replace("ecofuel", "eco-fuel"), base.replace("eco-fuel", "ecofuel")]
+    if base == "ndr":
+        cands.append("ndr-invit-trust")
+    out: List[str] = []
+    for c in cands:
+        if c and c not in out:
+            out.append(c)
+    return out
+
+
+def _enrich_from_ipomaster_detail(rec: IpoRecord, sess: requests.Session) -> bool:
+    """Parse IPO Master /ipos/<slug> detail page for RHP fundamentals, peers, lot breakup, reservation & subscription."""
+    soup = None
+    hit_url = ""
+    for slug_c in _ipomaster_slug_candidates(rec):
+        u = f"https://ipomaster.net/ipos/{slug_c}"
+        resp = _safe_get(u, timeout=8, referer="https://ipomaster.net/", session=sess)
+        if resp is not None and len(resp.text) > 15000:
+            soup = _make_soup(resp.text)
+            hit_url = u
+            break
+    if soup is None:
+        return False
+
+    txt = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+    low_txt = txt.lower()
+
+    # Price band if floor is missing/collapsed
+    m_band = re.search(r"price\s+band\s*(?:of\s+[^₹]{0,35})?₹\s*([\d,]+(?:\.\d+)?)\s*(?:to|[-–])\s*₹?\s*([\d,]+(?:\.\d+)?)", txt, flags=re.IGNORECASE)
+    if m_band:
+        b_lo, b_hi = _parse_price_band(f"{m_band.group(1)}-{m_band.group(2)}")
+        if b_lo > 0 and b_hi > b_lo and (rec.price_high == 0 or abs(b_hi - rec.price_high) <= 1.0):
+            rec.price_low = b_lo
+            rec.price_high = b_hi
+
+    # Fresh issue vs Offer for Sale (₹ Cr)
+    m_fresh = re.search(r"fresh\s+issue\s+of\s*₹\s*([\d,]+(?:\.\d+)?)\s*Cr", txt, flags=re.IGNORECASE)
+    m_ofs = re.search(r"offer\s+for\s+sale\s+of\s*₹\s*([\d,]+(?:\.\d+)?)\s*Cr", txt, flags=re.IGNORECASE)
+    if m_fresh:
+        fv = float(m_fresh.group(1).replace(",", ""))
+        if 0 < fv < 200000:
+            rec.fresh_issue_cr = round(fv, 2)
+    if m_ofs:
+        ov = float(m_ofs.group(1).replace(",", ""))
+        if 0 < ov < 200000:
+            rec.ofs_cr = round(ov, 2)
+    if rec.fresh_issue_cr == 0 and rec.ofs_cr == 0 and rec.issue_size_cr > 0:
+        if any(p in low_txt for p in ("100% offer for sale", "entirely an offer for sale", "entirely offer for sale")):
+            rec.fresh_issue_cr = 0.0
+            rec.ofs_cr = rec.issue_size_cr
+        elif any(p in low_txt for p in ("100% fresh issue", "entirely a fresh issue", "entirely fresh issue", "no offer for sale")):
+            rec.fresh_issue_cr = rec.issue_size_cr
+            rec.ofs_cr = 0.0
+
+    # Derive complement when only one side is present
+    if rec.issue_size_cr > 0:
+        if rec.fresh_issue_cr > 0 and rec.ofs_cr == 0 and rec.fresh_issue_cr <= rec.issue_size_cr * 1.02:
+            diff = round(max(0.0, rec.issue_size_cr - rec.fresh_issue_cr), 2)
+            if diff >= 0.5:
+                rec.ofs_cr = diff
+        elif rec.ofs_cr > 0 and rec.fresh_issue_cr == 0 and rec.ofs_cr <= rec.issue_size_cr * 1.02:
+            diff = round(max(0.0, rec.issue_size_cr - rec.ofs_cr), 2)
+            if diff >= 0.5:
+                rec.fresh_issue_cr = diff
+
+    # Parse every structured table on the detail page
+    for tbl in soup.find_all("table"):
+        hdrs, rows = _parse_table_with_headers(tbl)
+        if not hdrs:
+            continue
+        h0 = hdrs[0]
+        h_join = " ".join(hdrs)
+
+        # 1) Final GMP summary table (Last GMP | GMP vs upper band)
+        if "last gmp" in h0 or "gmp vs upper band" in h_join:
+            all_kv = [(h0, hdrs[1] if len(hdrs) > 1 else "")] + [
+                (r[0][0].lower(), r[1][0]) for r in rows if len(r) >= 2
+            ]
+            for k, v in all_kv:
+                if "gmp vs upper band" in k and rec.final_gmp_pct_before_listing is None and rec.status == "LISTED":
+                    pv = _parse_float(v)
+                    if pv is not None and -90.0 <= pv <= 400.0:
+                        rec.final_gmp_pct_before_listing = round(pv, 2)
+
+        # 2) EPS / P/E / Promoter holding table
+        elif "eps (pre-issue)" in h0 or ("p/e (pre-issue)" in h_join and not rows):
+            all_kv = [(h0, hdrs[1] if len(hdrs) > 1 else "")] + [
+                (r[0][0].lower(), r[1][0]) for r in rows if len(r) >= 2
+            ]
+            for k, v in all_kv:
+                fv = _parse_float(v)
+                if fv is None:
+                    continue
+                if "eps (pre-issue)" in k and -500 <= fv <= 5000:
+                    rec.eps_ttm = round(fv, 2)
+                elif "p/e (pre-issue)" in k and 0 < fv <= 500:
+                    rec.pe_pre_ipo = round(fv, 2)
+                elif "p/e (post-issue)" in k and 0 < fv <= 500:
+                    rec.pe_post_ipo = round(fv, 2)
+                elif "promoter holding (pre-issue)" in k and 0 <= fv <= 100:
+                    rec.promoter_holding_pre_pct = round(fv, 2)
+
+        # 3) Category Subscription table (Category | Subscribed)
+        elif "category" in h0 and "subscribed" in h_join:
+            for r in rows:
+                if len(r) < 2:
+                    continue
+                cat = r[0][0].lower()
+                sv = _parse_sub_x(r[1][0])
+                if sv is None:
+                    continue
+                is_closed_or_listed = rec.status in ("CLOSED", "LISTED")
+                if "qib" in cat:
+                    rec.qib_x = max(rec.qib_x, sv) if is_closed_or_listed else (rec.qib_x or sv)
+                elif "bnii" in cat or "bhni" in cat:
+                    rec.bhni_x = max(rec.bhni_x, sv) if is_closed_or_listed else (rec.bhni_x or sv)
+                elif "snii" in cat or "shni" in cat:
+                    rec.shni_x = max(rec.shni_x, sv) if is_closed_or_listed else (rec.shni_x or sv)
+                elif "nii" in cat or "hni" in cat or "non-institutional" in cat:
+                    rec.hni_x = max(rec.hni_x, sv) if is_closed_or_listed else (rec.hni_x or sv)
+                elif "retail" in cat:
+                    rec.retail_x = max(rec.retail_x, sv) if is_closed_or_listed else (rec.retail_x or sv)
+                elif "total" in cat:
+                    rec.total_x = max(rec.total_x, sv) if is_closed_or_listed else (rec.total_x or sv)
+
+        # 4) Reservation breakup table (Category | Shares offered | Share of issue)
+        elif "category" in h0 and "share of issue" in h_join:
+            res_map: Dict[str, str] = {}
+            for r in rows:
+                if len(r) >= 3 and r[0][0].strip() and r[2][0].strip():
+                    label = re.sub(r"^[└\s]+", "", r[0][0]).strip()
+                    res_map[label] = r[2][0].strip()
+            if res_map:
+                rec.reservation_breakup = res_map
+
+        # 5) Lot distribution table (Application | Lots | Shares | Amount)
+        elif "application" in h0 and "shares" in h_join and "amount" in h_join:
+            lot_map: Dict[str, Any] = {}
+            for r in rows:
+                if len(r) < 3:
+                    continue
+                lbl = r[0][0].lower()
+                if len(r) >= 4:
+                    lots = int(_parse_float(r[1][0]) or 0)
+                    shares = int(_parse_float(r[2][0]) or 0)
+                    amt = _parse_float(r[3][0]) or 0.0
+                else:
+                    shares = int(_parse_float(r[1][0]) or 0)
+                    amt = _parse_float(r[2][0]) or 0.0
+                    lots = (shares // rec.lot_size) if (rec.lot_size > 0 and shares > 0) else 0
+                if shares <= 0:
+                    continue
+                if "retail (min)" in lbl:
+                    lot_map["retail"] = {"min_lots": lots or 1, "min_shares": shares, "min_amount_inr": round(amt, 2)}
+                elif "retail (max)" in lbl:
+                    lot_map["retail_max"] = {"lots": lots, "shares": shares, "amount_inr": round(amt, 2)}
+                elif "s-hni (min)" in lbl or "shni (min)" in lbl:
+                    lot_map["shni_2l_to_10l"] = {"min_lots": lots, "min_shares": shares, "min_amount_inr": round(amt, 2)}
+                elif "b-hni (min)" in lbl or "bhni (min)" in lbl:
+                    lot_map["bhni_10l_plus"] = {"min_lots": lots, "min_shares": shares, "min_amount_inr": round(amt, 2)}
+            if lot_map:
+                rec.lot_distribution = lot_map
+                if rec.lot_size == 0 and "retail" in lot_map:
+                    r_sh = lot_map["retail"]["min_shares"]
+                    r_lots = max(1, lot_map["retail"]["min_lots"])
+                    rec.lot_size = r_sh // r_lots
+
+        # 6) Financial statements table (Period ended | ...)
+        elif "period ended" in h0:
+            fy_idx = _pick_full_fy_col(hdrs)
+            if fy_idx is not None:
+                for r in rows:
+                    if len(r) <= fy_idx:
+                        continue
+                    metric = r[0][0].lower()
+                    val = _parse_float(r[fy_idx][0])
+                    if val is None or val < -50000 or val > 500000:
+                        continue
+                    if "total income" in metric or "revenue" in metric:
+                        rec.revenue_latest_cr = round(val, 2)
+                    elif "profit after tax" in metric or metric == "pat":
+                        rec.pat_latest_cr = round(val, 2)
+                    elif "ebitda" in metric:
+                        rec.ebitda_latest_cr = round(val, 2)
+                    elif "net worth" in metric:
+                        rec.net_worth_cr = round(val, 2)
+                    elif "borrowing" in metric:
+                        rec.borrowings_cr = round(val, 2)
+                if rec.revenue_latest_cr and rec.revenue_latest_cr > 0 and rec.pat_latest_cr is not None:
+                    rec.pat_margin_pct = round((rec.pat_latest_cr / rec.revenue_latest_cr) * 100.0, 2)
+
+        # 7) KPI table (KPI | ...)
+        elif h0 == "kpi":
+            fy_idx = _pick_full_fy_col(hdrs)
+            if fy_idx is not None:
+                for r in rows:
+                    if len(r) <= fy_idx:
+                        continue
+                    metric = r[0][0].lower()
+                    val = _parse_float(r[fy_idx][0])
+                    if val is None:
+                        continue
+                    if "roe" in metric and -100 <= val <= 250:
+                        rec.roe_pct = round(val, 2)
+                    elif "roce" in metric and -100 <= val <= 250:
+                        rec.roce_pct = round(val, 2)
+                    elif "debt / equity" in metric or "debt/equity" in metric:
+                        if 0 <= val <= 50:
+                            rec.debt_to_equity = round(val, 2)
+                    elif "ronw" in metric and rec.roe_pct is None and -100 <= val <= 250:
+                        rec.roe_pct = round(val, 2)
+
+        # 8) Peer group table (Company | Face value | P/E | EPS | RoNW | NAV)
+        elif "face value" in h_join and "company" in h0:
+            c_fv = _find_col(hdrs, ("face value",))
+            c_pe = _find_col(hdrs, ("p/e",))
+            c_eps = _find_col(hdrs, ("eps (basic)", "eps"))
+            c_ronw = _find_col(hdrs, ("ronw", "roe"))
+            c_nav = _find_col(hdrs, ("nav",))
+            peers_list: List[Dict[str, Any]] = []
+            peer_pes: List[float] = []
+            for r_idx, r in enumerate(rows):
+                if not r:
+                    continue
+                co_nm = r[0][0].strip()
+                fv_val = _parse_float(r[c_fv][0]) if (c_fv is not None and len(r) > c_fv) else None
+                pe_val = _parse_float(r[c_pe][0]) if (c_pe is not None and len(r) > c_pe) else None
+                eps_val = _parse_float(r[c_eps][0]) if (c_eps is not None and len(r) > c_eps) else None
+                ronw_val = _parse_float(r[c_ronw][0]) if (c_ronw is not None and len(r) > c_ronw) else None
+                nav_val = _parse_float(r[c_nav][0]) if (c_nav is not None and len(r) > c_nav) else None
+                if r_idx == 0 and _names_match(co_nm, rec.company):
+                    if fv_val is not None and 1 <= fv_val <= 1000:
+                        rec.face_value = round(fv_val, 2)
+                    if rec.eps_ttm is None and eps_val is not None and -500 <= eps_val <= 5000:
+                        rec.eps_ttm = round(eps_val, 2)
+                    continue
+                peers_list.append({
+                    "company": co_nm,
+                    "face_value": fv_val,
+                    "pe": pe_val,
+                    "eps_basic": eps_val,
+                    "ronw_pct": ronw_val,
+                    "nav": nav_val,
+                })
+                if pe_val is not None and 1.0 <= pe_val <= 150.0:
+                    peer_pes.append(pe_val)
+            if peers_list:
+                rec.peers = peers_list
+            if peer_pes:
+                rec.peer_pe_median = round(statistics.median(peer_pes), 2)
+
+    rec.detail_enriched = True
+    _add_source(rec, "IPO Master Details")
+    return bool(hit_url)
+
+
+def _enrich_from_alphave_detail(rec: IpoRecord, sess: requests.Session, today: dt.date) -> bool:
+    """Fill registrar, lead managers, sector, and any missing dates/subscription/financials from Alphave."""
+    soup = None
+    for slug_c in _alphave_slug_candidates(rec):
+        u = f"https://www.alphave.in/ipo/{slug_c}"
+        resp = _safe_get(u, timeout=8, referer="https://www.alphave.in/ipo", session=sess)
+        if resp is not None and len(resp.text) > 15000:
+            soup = _make_soup(resp.text)
+            break
+    if soup is None:
+        return False
+
+    txt = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+
+    bad_prose_tokens = ("are from", "can show", "whether", "exchange's", "application", "allotted", "lead manager", "you will need", "pan,")
+    entity_tokens = (
+        "limited", "ltd", "services", "capital", "advisors", "securities", "financial",
+        "sharegistry", "intime", "kfintech", "bigshare", "skyline", "maashitla", "purva",
+        "mas ", "cameo", "alankit", "beetal", "adroit", "integrated", "bank", "equirus",
+        "axis", "kotak", "icici", "motilal", "pantomath", "hem ", "choice", "iifl",
+        "jm ", "dam ", "nuvama", "sbi", "horizon", "bajaj", "kfin", "link",
+    )
+
+    def _clean_entity(raw_e: str) -> str:
+        s = re.sub(r"([a-z])(Limited|Ltd\b)", r"\1 \2", raw_e)
+        s = re.sub(r"\s+", " ", s).strip(" -·|,.")
+        if not s or _is_placeholder(s) or not s[0].isupper():
+            return ""
+        low_s = s.lower()
+        if any(bp in low_s for bp in bad_prose_tokens):
+            return ""
+        if not any(et in low_s for et in entity_tokens):
+            return ""
+        return s
+
+    # Registrar (reject non-entity FAQ prose and normalize spacing)
+    if rec.registrar and not _clean_entity(rec.registrar):
+        rec.registrar = ""
+    if not rec.registrar:
+        m_reg = re.search(
+            r"\bRegistrar\s+([A-Z][A-Za-z0-9 &().,'-]{4,95}?)\s+(?:Lead\s+managers?|Offer\s+document|Red\s+Herring|Draft\s+Red|About|FAQs|Website)\b",
+            txt,
+        )
+        if m_reg:
+            reg_clean = _clean_entity(m_reg.group(1))
+            if reg_clean:
+                rec.registrar = reg_clean
+
+    # Lead managers (reject non-entity FAQ prose)
+    if rec.lead_managers:
+        rec.lead_managers = [e for e in (_clean_entity(x) for x in rec.lead_managers) if e]
+    if not rec.lead_managers:
+        m_lm = re.search(
+            r"\bLead\s+managers?\s+([A-Z][A-Za-z0-9 &().,'-]{4,180}?)\s+(?:Offer\s+document|Red\s+Herring|Draft\s+Red|About|FAQs|Registrar|Promoters)\b",
+            txt,
+        )
+        if m_lm:
+            parts = [_clean_entity(p) for p in re.split(r"\s*,\s*|\s*;\s*", m_lm.group(1))]
+            parts = [p for p in parts if p]
+            if parts:
+                rec.lead_managers = parts[:6]
+
+    # Sector tag if shown (e.g., "MAHARAJA · Packaging · BSE")
+    if rec.sector == "Indian Equity":
+        m_sec = re.search(r"·\s*([A-Z][A-Za-z &/-]{3,35}?)\s*·\s*(?:NSE|BSE)\b", txt)
+        if m_sec and m_sec.group(1).strip().lower() not in {"mainboard", "sme", "open", "closed", "listed", "upcoming"}:
+            rec.sector = m_sec.group(1).strip()
+
+    # Listing price fallback for newly listed IPOs
+    if rec.status == "LISTED" and rec.actual_listing_price is None:
+        m_lp = re.search(r"\bListing\s+price\s*₹\s*([\d,]+(?:\.\d+)?)", txt, flags=re.IGNORECASE)
+        if m_lp:
+            lp = float(m_lp.group(1).replace(",", ""))
+            if lp > 0:
+                rec.actual_listing_price = round(lp, 2)
+
+    # Tables fallback (financials, subscription, lot distribution)
+    for tbl in soup.find_all("table"):
+        hdrs, rows = _parse_table_with_headers(tbl)
+        if not hdrs:
+            continue
+        h0 = hdrs[0]
+        h_join = " ".join(hdrs)
+        if "₹ crore" in h0 or "crore" in h0:
+            last_idx = len(hdrs) - 1
+            if last_idx >= 1:
+                for r in rows:
+                    if len(r) <= last_idx:
+                        continue
+                    metric = r[0][0].lower()
+                    val = _parse_float(r[last_idx][0])
+                    if val is None:
+                        continue
+                    if "revenue" in metric and rec.revenue_latest_cr is None:
+                        rec.revenue_latest_cr = round(val, 2)
+                    elif ("net profit" in metric or "pat" in metric) and rec.pat_latest_cr is None:
+                        rec.pat_latest_cr = round(val, 2)
+                    elif "net worth" in metric and rec.net_worth_cr is None:
+                        rec.net_worth_cr = round(val, 2)
+                if rec.revenue_latest_cr and rec.revenue_latest_cr > 0 and rec.pat_latest_cr is not None and rec.pat_margin_pct is None:
+                    rec.pat_margin_pct = round((rec.pat_latest_cr / rec.revenue_latest_cr) * 100.0, 2)
+        elif h0 == "day" and "qib" in h_join and "total" in h_join:
+            c_qib = _find_col(hdrs, ("qib",))
+            c_nii = _find_col(hdrs, ("nii", "hni"))
+            c_ret = _find_col(hdrs, ("retail",))
+            c_tot = _find_col(hdrs, ("total",))
+            if rows:
+                last_r = rows[-1]
+                is_closed = rec.status in ("CLOSED", "LISTED")
+                for attr, ci in (("qib_x", c_qib), ("hni_x", c_nii), ("retail_x", c_ret), ("total_x", c_tot)):
+                    if ci is not None and len(last_r) > ci:
+                        sv = _parse_sub_x(last_r[ci][0])
+                        if sv is not None and sv > 0:
+                            cur = getattr(rec, attr)
+                            setattr(rec, attr, max(cur, sv) if is_closed else (cur or sv))
+
+    _add_source(rec, "Alphave Details")
+    return True
+
+
+def _enrich_ipo_details(rec: IpoRecord, today: dt.date) -> IpoRecord:
+    sess = requests.Session()
+    try:
+        _enrich_from_ipomaster_detail(rec, sess)
+    except Exception:
+        pass
+    try:
+        _enrich_from_alphave_detail(rec, sess, today)
+    except Exception:
+        pass
+    return rec
 
 
 # ---------------------------------------------------------------------------
@@ -2160,11 +2598,20 @@ def apply_ipo_overrides(
 
         # Skip auto-saved bogus 'Rumours Avg (Unofficial)' GMP overrides
         skip_gmp = str(explicit_fields.get("gmp_source") or "").strip().lower() == "rumours avg (unofficial)"
+        verified_rhp_fields = {
+            "face_value", "eps_ttm", "pe_pre_ipo", "pe_post_ipo", "peer_pe_median",
+            "roe_pct", "roce_pct", "debt_to_equity", "revenue_latest_cr", "ebitda_latest_cr",
+            "pat_latest_cr", "pat_margin_pct", "net_worth_cr", "borrowings_cr",
+            "issue_size_cr", "fresh_issue_cr", "ofs_cr", "lot_size",
+        }
 
         for k, v in explicit_fields.items():
             if k not in allowed_fields:
                 continue
             if skip_gmp and k in {"gmp_inr", "gmp_pct", "gmp_implied_price", "gmp_source"}:
+                continue
+            # Keep verified live RHP numbers intact when already populated by detail-page enrichment
+            if rec.detail_enriched and k in verified_rhp_fields and getattr(rec, k) not in (None, 0, 0.0):
                 continue
             # Preserve already-fetched real issue size if override value looks like share count
             if k in {"issue_size_cr", "fresh_issue_cr", "ofs_cr"} and getattr(rec, k) > 0:
@@ -2395,23 +2842,24 @@ def compute_lot_and_qib_tables(rec: IpoRecord) -> IpoRecord:
         min_lots_retail = 2 if (rec.segment == "SME" and lot_amt < 200000.0) else 1
         shni_lots = max(min_lots_retail + 1, math.ceil(200001.0 / lot_amt))
         bhni_lots = max(shni_lots + 1, math.ceil(1000001.0 / lot_amt))
-        rec.lot_distribution = {
-            "retail": {
-                "min_lots": min_lots_retail,
-                "min_shares": rec.lot_size * min_lots_retail,
-                "min_amount_inr": round(lot_amt * min_lots_retail, 2),
-            },
-            "shni_2l_to_10l": {
-                "min_lots": shni_lots,
-                "min_shares": shni_lots * rec.lot_size,
-                "min_amount_inr": round(shni_lots * lot_amt, 2),
-            },
-            "bhni_10l_plus": {
-                "min_lots": bhni_lots,
-                "min_shares": bhni_lots * rec.lot_size,
-                "min_amount_inr": round(bhni_lots * lot_amt, 2),
-            },
-        }
+        if not rec.lot_distribution:
+            rec.lot_distribution = {
+                "retail": {
+                    "min_lots": min_lots_retail,
+                    "min_shares": rec.lot_size * min_lots_retail,
+                    "min_amount_inr": round(lot_amt * min_lots_retail, 2),
+                },
+                "shni_2l_to_10l": {
+                    "min_lots": shni_lots,
+                    "min_shares": shni_lots * rec.lot_size,
+                    "min_amount_inr": round(shni_lots * lot_amt, 2),
+                },
+                "bhni_10l_plus": {
+                    "min_lots": bhni_lots,
+                    "min_shares": bhni_lots * rec.lot_size,
+                    "min_amount_inr": round(bhni_lots * lot_amt, 2),
+                },
+            }
         eff_qib_x = max(1.0, min(rec.qib_x, 500.0))
         rec.qib_interest_cost_per_share = {
             f"{rate}%": round(upper * (rate / 100.0) * (7.0 / 365.0) * eff_qib_x, 2)
@@ -2458,12 +2906,17 @@ def estimate_pre_open_listing_price(
 
     anchors = [upper]
     basis = ["Upper Band"]
-    if rec.eps_ttm and rec.peer_pe_median and rec.eps_ttm > 0 and rec.peer_pe_median > 0:
-        disc = 0.78 if rec.segment == "MAINBOARD" else 0.70
+    if rec.peer_pe_median and rec.peer_pe_median > 0 and (
+        (rec.pe_post_ipo and rec.pe_post_ipo > 0) or (rec.eps_ttm and rec.eps_ttm > 0)
+    ):
+        disc = 0.80 if rec.segment == "MAINBOARD" else 0.72
         if rec.issue_size_cr > 0 and rec.ofs_cr >= 0.85 * rec.issue_size_cr:
             disc -= 0.05
-        pe_anchor = rec.eps_ttm * rec.peer_pe_median * disc
-        pe_anchor = max(upper * 0.65, min(upper * 1.85, pe_anchor))
+        if rec.pe_post_ipo and rec.pe_post_ipo > 0:
+            pe_anchor = upper * ((rec.peer_pe_median * disc) / rec.pe_post_ipo)
+        else:
+            pe_anchor = float(rec.eps_ttm) * rec.peer_pe_median * disc
+        pe_anchor = max(upper * 0.78, min(upper * 1.35, pe_anchor))
         anchors.append(pe_anchor)
         basis.append(f"Peer P/E {rec.peer_pe_median:.1f}x")
 
@@ -2604,7 +3057,7 @@ def estimate_pre_open_listing_price(
     return rec
 
 
-def _attach_retail_deltas(rec_dict: Dict[str, Any]) -> Dict[str, Any]:
+def _attach_retail_deltas(rec_dict: Dict[str, Any], fallback_ts: str = "") -> Dict[str, Any]:
     retail_price = float(rec_dict.get("price_high") or rec_dict.get("price_low") or 0.0)
     rec_dict["retail_cutoff_price"] = retail_price if retail_price > 0 else None
     rec_dict["model_bear_vs_retail_pct"] = _pct_delta(rec_dict.get("expected_listing_bear"), retail_price)
@@ -2613,6 +3066,49 @@ def _attach_retail_deltas(rec_dict: Dict[str, Any]) -> Dict[str, Any]:
     rec_dict["fundamental_base_vs_retail_pct"] = _pct_delta(rec_dict.get("fundamental_expected_listing_base"), retail_price)
     rec_dict["gmp_implied_vs_retail_pct"] = _pct_delta(rec_dict.get("gmp_implied_price"), retail_price)
     rec_dict["actual_vs_retail_pct"] = _pct_delta(rec_dict.get("actual_listing_price"), retail_price)
+
+    act_px = rec_dict.get("actual_listing_price")
+    if act_px is not None and retail_price > 0:
+        diff_inr = round(float(act_px) - retail_price, 2)
+        gain_pct = round((diff_inr / retail_price) * 100.0, 2)
+        rec_dict["actual_listing_gain_pct"] = gain_pct
+        rec_dict["actual_vs_retail_pct"] = gain_pct
+        rec_dict["actual_listing_diff_inr"] = diff_inr
+        if abs(diff_inr) < 0.05:
+            direction = "FLAT"
+        else:
+            direction = "ABOVE" if diff_inr > 0 else "BELOW"
+        rec_dict["actual_listing_direction"] = direction
+
+        lot_dist = rec_dict.get("lot_distribution") or {}
+        ret_sh = int((lot_dist.get("retail") or {}).get("min_shares") or rec_dict.get("lot_size") or 0)
+        shni_sh = int((lot_dist.get("shni_2l_to_10l") or {}).get("min_shares") or 0)
+        ret_gain = round(diff_inr * ret_sh, 2) if ret_sh > 0 else None
+        shni_gain = round(diff_inr * shni_sh, 2) if shni_sh > 0 else None
+        rec_dict["actual_retail_lot_gain_inr"] = ret_gain
+        rec_dict["actual_shni_lot_gain_inr"] = shni_gain
+
+        lot_txt = f" · {ret_gain:+,.2f} per retail lot ({ret_sh} sh)" if ret_gain is not None else ""
+        rec_dict["actual_listing_summary"] = (
+            f"Listed at ₹{float(act_px):.2f} ({diff_inr:+.2f} / {gain_pct:+.2f}% {direction} "
+            f"retail cut-off ₹{retail_price:.2f}{lot_txt})"
+        )
+
+        fgmp = rec_dict.get("final_gmp_pct_before_listing")
+        if fgmp is not None:
+            rec_dict["gmp_vs_actual_gap_pct"] = round(gain_pct - float(fgmp), 2)
+
+    # Freshest live source timestamp across GMP and subscription
+    ts_candidates = [
+        str(rec_dict.get("newest_gmp_updated_at_ist") or ""),
+        str(rec_dict.get("gmp_updated_at_ist") or ""),
+        str(rec_dict.get("subscription_updated_at_ist") or ""),
+        fallback_ts,
+    ]
+    ts_candidates = [t for t in ts_candidates if t]
+    if ts_candidates:
+        ts_candidates.sort(key=lambda t: -_parse_ist_timestamp(t))
+        rec_dict["data_last_updated_ist"] = ts_candidates[0]
     return rec_dict
 
 
@@ -2962,23 +3458,35 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
         else:
             gmp_diag["unresolved_count"] += 1
 
-    # 4. Apply sanitized manual overrides (preserving explicit manual inputs)
-    override_summary = apply_ipo_overrides(merged_records, override_doc, today.year, today=today)
-
-    # 5. Fetch news headlines in parallel strictly for active/recent IPOs
+    # 4. Identify lifecycle IPOs (active + recently listed within retention window) and enrich full details in parallel
     active_objs: List[IpoRecord] = []
     for slug, rec in list(merged_records.items()):
         rec = fetch_actual_listing_price_if_listed(rec, today)
-        rec = compute_lot_and_qib_tables(rec)
         if _should_keep_in_lifecycle(rec, today, is_seen_live=(slug in seen_live_keys)):
             active_objs.append(rec)
 
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        active_objs = list(pool.map(lambda r: _enrich_ipo_details(r, today), active_objs))
+
+    # Re-index enriched records so overrides apply cleanly without clobbering verified live RHP data
+    enriched_map: Dict[str, IpoRecord] = {r.slug: r for r in active_objs}
+    override_summary = apply_ipo_overrides(enriched_map, override_doc, today.year, today=today)
+    active_objs = []
+    for slug, rec in enriched_map.items():
+        rec = fetch_actual_listing_price_if_listed(rec, today)
+        rec = compute_lot_and_qib_tables(rec)
+        if _should_keep_in_lifecycle(rec, today, is_seen_live=(slug in seen_live_keys or rec.detail_enriched)):
+            active_objs.append(rec)
+
+    # 5. Fetch news headlines in parallel strictly for active/recent IPOs
     with ThreadPoolExecutor(max_workers=6) as pool:
         active_objs = list(pool.map(lambda r: fetch_ipo_news_headlines(r, now_ist), active_objs))
 
-    # Build recent listings benchmark from ALL real recently listed IPOs discovered (not just 7-day retention)
+    # Build recent listings benchmark from enriched + all real recently listed IPOs discovered
+    bench_map: Dict[str, IpoRecord] = dict(merged_records)
+    bench_map.update({r.slug: r for r in active_objs})
     all_recent_listed = [
-        r for r in merged_records.values()
+        r for r in bench_map.values()
         if r.status == "LISTED" and r.actual_listing_price is not None and r.price_high > 0
     ]
     all_recent_listed.sort(key=lambda r: r.listing_date or "0000-00-00", reverse=True)
@@ -2994,10 +3502,15 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
             "listing_date": r.listing_date,
             "issue_price": r.price_high,
             "actual_listing_price": r.actual_listing_price,
+            "actual_listing_diff_inr": round(r.actual_listing_price - r.price_high, 2),
             "actual_listing_gain_pct": round(((r.actual_listing_price - r.price_high) / r.price_high) * 100.0, 2),
+            "actual_listing_direction": (
+                "FLAT" if abs(r.actual_listing_price - r.price_high) < 0.05
+                else ("ABOVE" if r.actual_listing_price > r.price_high else "BELOW")
+            ),
             "final_gmp_pct": r.final_gmp_pct_before_listing,
         }
-        for r in all_recent_listed[:10]
+        for r in all_recent_listed[:13]
         if r.actual_listing_price is not None and r.price_high > 0
     ]
 
@@ -3020,11 +3533,16 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
         )
         # Fallback 1-day GMP trend from saved history if detail page didn't expose it
         if rec.gmp_trend_1d_inr is None and rec.gmp_inr is not None and isinstance(series, list):
-            older = [p for p in series if p.get("gmp_inr") is not None and _age_hours_ist(str(p.get("at_ist") or ""), now_ist) and _age_hours_ist(str(p.get("at_ist") or ""), now_ist) >= 12.0]
+            older = [
+                p for p in series
+                if p.get("gmp_inr") is not None
+                and _age_hours_ist(str(p.get("at_ist") or ""), now_ist) is not None
+                and _age_hours_ist(str(p.get("at_ist") or ""), now_ist) >= 12.0
+            ]
             if older:
                 rec.gmp_trend_1d_inr = round(rec.gmp_inr - float(older[-1]["gmp_inr"]), 2)
 
-        records_out.append(_attach_retail_deltas(asdict(rec)))
+        records_out.append(_attach_retail_deltas(asdict(rec), now_ist_str))
 
     order = {"OPEN": 0, "CLOSED": 1, "UPCOMING": 2, "LISTED": 3}
     records_out.sort(key=lambda r: (order.get(r["status"], 9), r.get("open_date") or "9999-99-99", r["company"]))
