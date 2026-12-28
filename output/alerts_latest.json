@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-28 09:50:43 IST",
+  "generated_at_ist": "2026-12-28 09:58:33 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -11,244 +11,107 @@
     "WHIRLPOOL",
     "YESBANK"
   ],
-  "tagged_pre_fall_alerts": [
-    {
-      "symbol": "YESBANK",
-      "name": "YES Bank",
-      "sector": "Private Banking",
-      "cohort": "WEALTH_DESTROYER",
-      "is_tagged": true,
-      "is_custom_demat": false,
-      "ltp": 20.07,
-      "tagged_baseline_price": 19.69,
-      "since_tagged_change_inr": 0.38,
-      "since_tagged_change_pct": 1.93,
-      "day_change_pct": 1.93,
-      "ret_1m_pct": 12.06,
-      "vol_ratio": 2.36,
-      "sma_20": 18.15,
-      "support_10d": 17.56,
-      "resistance_10d": 20.24,
-      "event_score": -0.008,
-      "cause_effect_score": 0.0,
-      "profit_score": 0.36,
-      "pre_fall_risk_score": 38.8,
-      "fall_warning_level": "WATCH",
-      "surge_radar_score": 4.5,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [
-        "Momentum above 20-DMA (₹18.15)",
-        "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -0.53,
-          "target_price": 19.96,
-          "downside_risk_pct": 73.2,
-          "confidence_pct": 66.9
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -0.46,
-          "target_price": 19.98,
-          "downside_risk_pct": 70.7,
-          "confidence_pct": 65.2
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 1.45,
-          "target_price": 20.36,
-          "downside_risk_pct": 66.0,
-          "confidence_pct": 66.0
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 1.78,
-          "target_price": 20.43,
-          "downside_risk_pct": 66.5,
-          "confidence_pct": 65.6
-        }
-      },
-      "matched_analogs": [
-        "[2015 · Q1 2015] RBI Surprise Repo Cuts (8.00% to 7.50%) (Repo 8.00% -> 7.50%, CPI < 5.5%)",
-        "[2018 · Sep 2018] IL&FS Liquidity Freeze & YES Bank CEO Exit (~29% YES Bank crash, CP liquidity freeze)",
-        "[2020 · Jan-Feb 2020] 7.6% CPI Spike, DDT Abolition & COVID-19 Outbreak (CPI 7.6%, DDT 15%+ abolished, Autos -14.3%, Metals -13.2%)",
-        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
-        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)"
-      ],
-      "key_2026_events": [
-        "Q2 FY27 PAT ₹1,080 Cr (+65% YoY), GNPA 1.2%, NNPA 0.2%, CET-I 13.7%, advances ₹3,09,510 Cr (+23.7% YoY)"
-      ],
-      "key_historical_events": [
-        "SMBC 20%->24.2% strategic stake & 2022 ARC cleanup"
-      ],
-      "financial_numbers": [
-        "Q2 FY27 PAT: ₹1,080 Cr (+65.0% YoY)",
-        "GNPA: 1.2%, CET-I: 13.7%"
-      ],
-      "event_impacts": [
-        "+ +65% YoY PAT growth, 1.2% GNPA & SMBC backing",
-        "2015 POLICY_RATE_BUDGET: Lowers borrowing costs & supports NIMs",
-        "2018 GOVERNANCE_DEBT: Funding squeeze for leveraged NBFCs/banks",
-        "2020 MACRO_SHOCK: Defensive healthcare/IT rotation vs cyclical drawdown",
-        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
-        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
-        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout"
-      ],
-      "all_granular_numbers": [
-        "Q2 FY27 PAT: ₹1,080 Cr (+65.0% YoY)",
-        "GNPA: 1.2%, CET-I: 13.7%",
-        "$8.1 b",
-        "-62%",
-        "$8.1 B",
-        "51%",
-        "1%",
-        "ROCE/ROE: 6.0%",
-        "Rev Growth: +22.7%",
-        "PAT Growth: +65.0%",
-        "Gov Score: +0.60",
-        "Debt Health: +0.45",
-        "Reg Risk: 0.25"
-      ],
-      "recent_headlines": [
-        "[Yahoo Finance · 3.5h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-        "[Corporate Filings & Reports · 3.7h ago] SMBC likely to lift Yes Bank stake to 60-62% at Rs 18-19.50 a share; announcement expected on Dec 30 - Moneycontrol.com",
-        "[Corporate Filings & Reports · 16.3h ago] Japan's Sumitomo Mitsui Plans To Acquire Yes Bank In $8.1 Billion-Deal: Report - NDTV Profit",
-        "[Corporate Filings & Reports · 1.6h ago] Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
-        "[Corporate Filings & Reports · 0.7h ago] SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders - Livemint",
-        "[Corporate Filings & Reports · 3.6h ago] Yes Bank to weigh fund-raise as SMFG looks to hike stake - The Times of India"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Economic Times Markets",
-        "Yahoo Finance"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Credit/Debt Stress] \"Yes Bank takeover: From 2020 rescue to SMFG's 51% plan - Insolvency Tracker\" -> Impact: Downgrade or insolvency event pressures solvency and funding"
-      ]
-    }
-  ],
+  "tagged_pre_fall_alerts": [],
   "rapid_rise_alerts": [],
   "alerts": [
     {
-      "symbol": "YESBANK",
-      "name": "YES Bank",
-      "sector": "Private Banking",
-      "cohort": "WEALTH_DESTROYER",
-      "is_tagged": true,
+      "symbol": "NDTV",
+      "name": "NDTV LTD",
+      "sector": "Communication Services",
+      "cohort": "UNIVERSAL_DEMAT",
+      "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 20.07,
-      "tagged_baseline_price": 19.69,
-      "since_tagged_change_inr": 0.38,
-      "since_tagged_change_pct": 1.93,
-      "day_change_pct": 1.93,
-      "ret_1m_pct": 12.06,
-      "vol_ratio": 2.36,
-      "sma_20": 18.15,
-      "support_10d": 17.56,
-      "resistance_10d": 20.24,
-      "event_score": -0.008,
+      "ltp": 58.53,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -0.95,
+      "ret_1m_pct": -5.89,
+      "vol_ratio": 0.27,
+      "sma_20": 60.88,
+      "support_10d": 57.5,
+      "resistance_10d": 69.99,
+      "event_score": -0.448,
       "cause_effect_score": 0.0,
-      "profit_score": 0.36,
-      "pre_fall_risk_score": 38.8,
+      "profit_score": -4.41,
+      "pre_fall_risk_score": 46.2,
       "fall_warning_level": "WATCH",
-      "surge_radar_score": 4.5,
+      "surge_radar_score": 0.0,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
-      "surge_reasons": [
-        "Momentum above 20-DMA (₹18.15)",
-        "PAT growth +65.0% YoY -> Impact: Earnings compounding tailwind"
-      ],
+      "surge_reasons": [],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -0.53,
-          "target_price": 19.96,
-          "downside_risk_pct": 73.2,
-          "confidence_pct": 66.9
+          "expected_return_pct": -2.71,
+          "target_price": 56.94,
+          "downside_risk_pct": 87.1,
+          "confidence_pct": 78.4
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -0.46,
-          "target_price": 19.98,
-          "downside_risk_pct": 70.7,
-          "confidence_pct": 65.2
+          "expected_return_pct": -5.06,
+          "target_price": 55.57,
+          "downside_risk_pct": 84.6,
+          "confidence_pct": 76.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.45,
-          "target_price": 20.36,
-          "downside_risk_pct": 66.0,
-          "confidence_pct": 66.0
+          "expected_return_pct": -6.57,
+          "target_price": 54.68,
+          "downside_risk_pct": 79.0,
+          "confidence_pct": 73.0
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 1.78,
-          "target_price": 20.43,
-          "downside_risk_pct": 66.5,
-          "confidence_pct": 65.6
+          "expected_return_pct": -10.05,
+          "target_price": 52.65,
+          "downside_risk_pct": 79.4,
+          "confidence_pct": 73.3
         }
       },
       "matched_analogs": [
-        "[2015 · Q1 2015] RBI Surprise Repo Cuts (8.00% to 7.50%) (Repo 8.00% -> 7.50%, CPI < 5.5%)",
-        "[2018 · Sep 2018] IL&FS Liquidity Freeze & YES Bank CEO Exit (~29% YES Bank crash, CP liquidity freeze)",
-        "[2020 · Jan-Feb 2020] 7.6% CPI Spike, DDT Abolition & COVID-19 Outbreak (CPI 7.6%, DDT 15%+ abolished, Autos -14.3%, Metals -13.2%)",
-        "[2020 · Mar-Apr 2020] Lockdown Crash (-23.25% Nifty), RBI 4.40% Cut, TLTROs & WTI <$0 (Nifty -23.25% Mar -> +14.68% Apr, Repo 4.40%, CRR 3.00%, WTI -$37.63/bbl)",
-        "[2020 · May-Aug 2020] RBI Repo 4.00%, Jio ₹1.52L Cr PE Wave & COVID Loan Restructuring (Repo 4.00%, Jio ₹1,52,056 Cr raised, Aug FPI +₹47,080 Cr)"
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
       ],
       "key_2026_events": [
-        "Q2 FY27 PAT ₹1,080 Cr (+65% YoY), GNPA 1.2%, NNPA 0.2%, CET-I 13.7%, advances ₹3,09,510 Cr (+23.7% YoY)"
+        "Live NSE/BSE demat equity (NDTV) evaluated via fundamentals, 5-source news & cause-effect engine"
       ],
-      "key_historical_events": [
-        "SMBC 20%->24.2% strategic stake & 2022 ARC cleanup"
-      ],
+      "key_historical_events": [],
       "financial_numbers": [
-        "Q2 FY27 PAT: ₹1,080 Cr (+65.0% YoY)",
-        "GNPA: 1.2%, CET-I: 13.7%"
+        "Market Cap: ₹660.36 Cr",
+        "Rev Growth: +5.9% YoY",
+        "OPM: -55.7%"
       ],
       "event_impacts": [
-        "+ +65% YoY PAT growth, 1.2% GNPA & SMBC backing",
-        "2015 POLICY_RATE_BUDGET: Lowers borrowing costs & supports NIMs",
-        "2018 GOVERNANCE_DEBT: Funding squeeze for leveraged NBFCs/banks",
-        "2020 MACRO_SHOCK: Defensive healthcare/IT rotation vs cyclical drawdown",
-        "2020 MACRO_SHOCK: Liquidity backstop & low crude fueled V-shaped recovery",
-        "2020 CAPEX_ORDER_QIP: Bank QIPs, defence indigenization & metals re-rated strongly",
-        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout"
+        "Evaluated across live technicals, 5-source news & 2015–2026 cause-and-effect rules",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Q2 FY27 PAT: ₹1,080 Cr (+65.0% YoY)",
-        "GNPA: 1.2%, CET-I: 13.7%",
-        "$8.1 b",
-        "-62%",
-        "$8.1 B",
-        "51%",
-        "1%",
-        "ROCE/ROE: 6.0%",
-        "Rev Growth: +22.7%",
-        "PAT Growth: +65.0%",
-        "Gov Score: +0.60",
-        "Debt Health: +0.45",
-        "Reg Risk: 0.25"
+        "Market Cap: ₹660.36 Cr",
+        "Rev Growth: +5.9% YoY",
+        "OPM: -55.7%",
+        "77%",
+        "20%",
+        "ROCE/ROE: -43.0%",
+        "Rev Growth: +5.9%",
+        "PAT Growth: +10.0%",
+        "Gov Score: +0.65",
+        "Debt Health: +0.25",
+        "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 3.5h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-        "[Corporate Filings & Reports · 3.7h ago] SMBC likely to lift Yes Bank stake to 60-62% at Rs 18-19.50 a share; announcement expected on Dec 30 - Moneycontrol.com",
-        "[Corporate Filings & Reports · 16.3h ago] Japan's Sumitomo Mitsui Plans To Acquire Yes Bank In $8.1 Billion-Deal: Report - NDTV Profit",
-        "[Corporate Filings & Reports · 1.6h ago] Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
-        "[Corporate Filings & Reports · 0.7h ago] SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders - Livemint",
-        "[Corporate Filings & Reports · 3.6h ago] Yes Bank to weigh fund-raise as SMFG looks to hike stake - The Times of India"
+        "[Google News India · 68.5h ago] Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News India · 68.5h ago] HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News Market Catalysts · 0.2h ago] Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Economic Times Markets",
-        "Yahoo Finance"
+        "Google News India",
+        "Google News Market Catalysts"
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "[Credit/Debt Stress] \"Yes Bank takeover: From 2020 rescue to SMFG's 51% plan - Insolvency Tracker\" -> Impact: Downgrade or insolvency event pressures solvency and funding"
+        "[Earnings/Guidance] \"Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit\" -> Impact: Profit drop, wider loss, or guidance cut pressures near-term price",
+        "Trading below 20-DMA (₹60.88)"
       ]
     }
   ]
