@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
   "reserved_admin_username": "vikram",
-  "revision": 1,
+  "revision": 2,
   "updated_by_username": "vikram",
-  "updated_at_ist": "2026-12-28 19:27:36 IST",
+  "updated_at_ist": "2026-12-28 19:29:29 IST",
+  "access_rules": {
+    "admin_can_change_admin_password": true,
+    "admin_can_change_viewer_password": true,
+    "viewer_can_change_passwords": false,
+    "protected_admin_cannot_be_revoked_or_removed": true,
+    "allow_plain_text_passwords": false
+  },
   "users": {
     "vikram": {
       "username": "vikram",
@@ -11,10 +18,13 @@
       "role": "admin",
       "status": "approved",
       "protected": true,
+      "password_changeable_by_admin": true,
       "salt": "",
       "password_hash": "9321b7c251309926026d88944c1ef01dda44f6b5eb5e13a7b76f40f4b35f4d14",
       "hash_algorithm": "sha256",
-      "updated_at_ist": "2026-12-28 19:27:36 IST"
+      "version": 1,
+      "password_updated_at_ist": "",
+      "updated_at_ist": "2026-12-28 19:29:29 IST"
     },
     "viewer": {
       "username": "viewer",
@@ -22,11 +32,13 @@
       "role": "viewer",
       "status": "pending",
       "protected": false,
+      "password_changeable_by_admin": true,
       "salt": "",
       "password_hash": "656d604dfdba41a262963cce53699bbc56cd7a2c0da1ad5ead45fc49214159d6",
       "hash_algorithm": "sha256",
       "version": 3,
-      "updated_at_ist": "2026-12-28 19:27:36 IST"
+      "password_updated_at_ist": "",
+      "updated_at_ist": "2026-12-28 19:29:29 IST"
     }
   }
 }
