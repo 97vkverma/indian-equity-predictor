@@ -1,14 +1,13 @@
 {
-  "generated_at_ist": "2026-12-28 10:20:43 IST",
+  "generated_at_ist": "2026-12-28 10:27:57 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
+    "PTCIL",
     "CUPID",
+    "WAAREERTL",
     "IDEA",
     "IEX",
-    "PTCIL",
-    "WAAREERTL",
-    "WHIRLPOOL",
     "YESBANK"
   ],
   "tagged_pre_fall_alerts": [],
@@ -21,12 +20,12 @@
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 58.77,
+      "ltp": 58.75,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -0.54,
-      "ret_1m_pct": -5.5,
+      "day_change_pct": -0.58,
+      "ret_1m_pct": -5.53,
       "vol_ratio": 0.31,
       "sma_20": 60.89,
       "support_10d": 57.5,
@@ -43,29 +42,29 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": -2.65,
-          "target_price": 57.21,
+          "expected_return_pct": -2.66,
+          "target_price": 57.19,
           "downside_risk_pct": 86.7,
           "confidence_pct": 78.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": -4.97,
-          "target_price": 55.85,
+          "expected_return_pct": -4.98,
+          "target_price": 55.82,
           "downside_risk_pct": 84.3,
           "confidence_pct": 76.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": -6.46,
-          "target_price": 54.97,
+          "expected_return_pct": -6.47,
+          "target_price": 54.95,
           "downside_risk_pct": 78.7,
           "confidence_pct": 72.9
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": -9.94,
-          "target_price": 52.93,
+          "expected_return_pct": -9.95,
+          "target_price": 52.9,
           "downside_risk_pct": 79.2,
           "confidence_pct": 73.2
         }
@@ -78,7 +77,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹662.51 Cr",
+        "Market Cap: ₹662.85 Cr",
         "Rev Growth: +5.9% YoY",
         "OPM: -55.7%"
       ],
@@ -87,7 +86,7 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹662.51 Cr",
+        "Market Cap: ₹662.85 Cr",
         "Rev Growth: +5.9% YoY",
         "OPM: -55.7%",
         "77%",
@@ -100,9 +99,9 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 68.8h ago] Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "[Google News India · 68.8h ago] HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "[Google News Market Catalysts · 0.6h ago] Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit"
+        "[Google News India · 69.0h ago] Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News India · 69.0h ago] HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "[Google News Market Catalysts · 0.7h ago] Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit"
       ],
       "news_sources_checked": [
         "Google News India",
