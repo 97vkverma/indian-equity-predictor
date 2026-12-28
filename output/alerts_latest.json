@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-28 14:40:45 IST",
+  "generated_at_ist": "2026-12-28 14:50:56 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -19,58 +19,58 @@
       "cohort": "TOP_25_WINNER",
       "is_tagged": false,
       "is_custom_demat": false,
-      "ltp": 1020.15,
+      "ltp": 1017.5,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 5.24,
-      "ret_1m_pct": 3.61,
-      "vol_ratio": 9.71,
-      "sma_20": 985.71,
+      "day_change_pct": 4.97,
+      "ret_1m_pct": 3.34,
+      "vol_ratio": 9.84,
+      "sma_20": 985.57,
       "support_10d": 890.0,
       "resistance_10d": 1062.15,
       "event_score": 0.379,
       "cause_effect_score": 0.0,
-      "profit_score": 4.78,
+      "profit_score": 4.71,
       "pre_fall_risk_score": 3.5,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 82.2,
+      "surge_radar_score": 82.0,
       "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Order/Contract] \"Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors - Livemint\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
-        "Volume breakout: +5.24% on 9.71x volume accumulation",
-        "Momentum above 20-DMA (₹985.71)",
-        "Blended 1W upside +3.26% (Target ₹1053.41) -> Impact: Short-term breakout upside"
+        "Volume breakout: +4.97% on 9.84x volume accumulation",
+        "Momentum above 20-DMA (₹985.57)",
+        "Blended 1W upside +3.21% (Target ₹1050.16) -> Impact: Short-term breakout upside"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 3.26,
-          "target_price": 1053.41,
-          "downside_risk_pct": 27.4,
-          "confidence_pct": 81.4
+          "expected_return_pct": 3.21,
+          "target_price": 1050.16,
+          "downside_risk_pct": 27.8,
+          "confidence_pct": 81.1
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 5.78,
-          "target_price": 1079.11,
-          "downside_risk_pct": 31.6,
-          "confidence_pct": 78.6
+          "expected_return_pct": 5.71,
+          "target_price": 1075.6,
+          "downside_risk_pct": 31.9,
+          "confidence_pct": 78.4
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.0,
-          "target_price": 1091.56,
-          "downside_risk_pct": 39.1,
-          "confidence_pct": 73.6
+          "expected_return_pct": 6.9,
+          "target_price": 1087.71,
+          "downside_risk_pct": 39.3,
+          "confidence_pct": 73.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 10.02,
-          "target_price": 1122.37,
-          "downside_risk_pct": 39.6,
-          "confidence_pct": 73.2
+          "expected_return_pct": 9.91,
+          "target_price": 1118.33,
+          "downside_risk_pct": 39.8,
+          "confidence_pct": 73.1
         }
       },
       "matched_analogs": [
@@ -110,12 +110,12 @@
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Corporate Filings & Reports · 4.0h ago] Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors - Livemint",
-        "[Corporate Filings & Reports · 3.4h ago] Olectra Greentech shares rally 8.5% after bagging Rs 800 crore order to supply 700 electric buses to... - Moneycontrol.com",
-        "[Corporate Filings & Reports · 4.9h ago] Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order - Business Standard",
-        "[Corporate Filings & Reports · 5.5h ago] Olectra Greentech shares soar 8% after firm secures Rs 800 crore order to supply 700 e-buses to BMTC - The Economic Times",
-        "[Corporate Filings & Reports · 4.9h ago] Olectra Greentech Shares Jump 8% After Bengaluru's BMTC Awards 700-Bus Order, Volumes Surge 18-Fold - NDTV Profit",
-        "[Corporate Filings & Reports · 5.0h ago] Olectra Greentech shares surged 8% on BMTC order for 700 electric buses; key details - Business Today"
+        "[Corporate Filings & Reports · 4.1h ago] Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors - Livemint",
+        "[Corporate Filings & Reports · 3.6h ago] Olectra Greentech shares rally 8.5% after bagging Rs 800 crore order to supply 700 electric buses to... - Moneycontrol.com",
+        "[Corporate Filings & Reports · 5.7h ago] Olectra Greentech shares soar 8% after firm secures Rs 800 crore order to supply 700 e-buses to BMTC - The Economic Times",
+        "[Corporate Filings & Reports · 5.1h ago] Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order - Business Standard",
+        "[Corporate Filings & Reports · 5.1h ago] Olectra Greentech shares surged 8% on BMTC order for 700 electric buses; key details - Business Today",
+        "[Corporate Filings & Reports · 5.0h ago] Olectra Greentech Shares Jump 8% After Bengaluru's BMTC Awards 700-Bus Order, Volumes Surge 18-Fold - NDTV Profit"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports"
@@ -124,103 +124,5 @@
       "fall_reasons": []
     }
   ],
-  "alerts": [
-    {
-      "symbol": "NDTV",
-      "name": "NDTV LTD",
-      "sector": "Communication Services",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "ltp": 58.95,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": -0.24,
-      "ret_1m_pct": -5.21,
-      "vol_ratio": 0.52,
-      "sma_20": 60.9,
-      "support_10d": 57.5,
-      "resistance_10d": 69.99,
-      "event_score": -0.448,
-      "cause_effect_score": 0.0,
-      "profit_score": -4.28,
-      "pre_fall_risk_score": 45.9,
-      "fall_warning_level": "WATCH",
-      "surge_radar_score": 0.0,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -2.62,
-          "target_price": 57.41,
-          "downside_risk_pct": 86.4,
-          "confidence_pct": 78.0
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -4.91,
-          "target_price": 56.06,
-          "downside_risk_pct": 84.1,
-          "confidence_pct": 76.4
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": -6.38,
-          "target_price": 55.19,
-          "downside_risk_pct": 78.6,
-          "confidence_pct": 72.7
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": -9.85,
-          "target_price": 53.14,
-          "downside_risk_pct": 79.1,
-          "confidence_pct": 73.1
-        }
-      },
-      "matched_analogs": [
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (NDTV) evaluated via fundamentals, 5-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹665.10 Cr",
-        "Rev Growth: +5.9% YoY",
-        "OPM: -55.7%"
-      ],
-      "event_impacts": [
-        "Evaluated across live technicals, 5-source news & 2015–2026 cause-and-effect rules",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹665.10 Cr",
-        "Rev Growth: +5.9% YoY",
-        "OPM: -55.7%",
-        "77%",
-        "20%",
-        "ROCE/ROE: -43.0%",
-        "Rev Growth: +5.9%",
-        "PAT Growth: +10.0%",
-        "Gov Score: +0.65",
-        "Debt Health: +0.25",
-        "Reg Risk: 0.22"
-      ],
-      "recent_headlines": [
-        "[Google News Market Catalysts · 4.9h ago] Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit"
-      ],
-      "news_sources_checked": [
-        "Google News Market Catalysts"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Earnings/Guidance] \"Cyient DLM's 77% Rally Hits A Wall, Shares Crash 20% As Guidance Cut Triggers Fresh Earnings Worries - NDTV Profit\" -> Impact: Profit drop, wider loss, or guidance cut pressures near-term price",
-        "Trading below 20-DMA (₹60.90)"
-      ]
-    }
-  ]
+  "alerts": []
 }
