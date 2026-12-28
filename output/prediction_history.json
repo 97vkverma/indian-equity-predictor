@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-28 16:41 IST",
+  "updated_at_ist": "2026-12-28 16:49 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -100,6 +100,16 @@
         "gmp_inr": 48.75,
         "gmp_source_count": 4,
         "total_x": 35.78,
+        "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-28 16:49 IST",
+        "status": "OPEN",
+        "expected_listing_base": 123.33,
+        "fundamental_expected_listing_base": 113.71,
+        "gmp_inr": 48.75,
+        "gmp_source_count": 4,
+        "total_x": 36.29,
         "qib_x": 0.01
       }
     ],
@@ -305,6 +315,16 @@
         "gmp_source_count": 4,
         "total_x": 2.663,
         "qib_x": 15.54
+      },
+      {
+        "at_ist": "2026-12-28 16:49 IST",
+        "status": "OPEN",
+        "expected_listing_base": 59.2,
+        "fundamental_expected_listing_base": 60.15,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 2.706,
+        "qib_x": 15.54
       }
     ],
     "transline-technologies": [
@@ -417,6 +437,16 @@
         "gmp_source_count": 5,
         "total_x": 1.59,
         "qib_x": 0.66
+      },
+      {
+        "at_ist": "2026-12-28 16:49 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.25,
+        "fundamental_expected_listing_base": 253.12,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 1.596,
+        "qib_x": 0.66
       }
     ],
     "ndr": [
@@ -442,6 +472,16 @@
       },
       {
         "at_ist": "2026-12-28 16:15 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 145.04,
+        "fundamental_expected_listing_base": 145.08,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 1,
+        "total_x": 1.3,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-28 16:49 IST",
         "status": "CLOSED",
         "expected_listing_base": 145.04,
         "fundamental_expected_listing_base": 145.08,
