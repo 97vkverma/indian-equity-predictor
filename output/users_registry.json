@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "reserved_admin_username": "vikram",
-  "revision": 6,
+  "revision": 7,
   "updated_by_username": "vikram",
-  "updated_at_ist": "2026-12-28 20:01:33 IST",
+  "updated_at_ist": "2026-12-28 20:02:13 IST",
   "access_rules": {
     "username_only_sync": true,
     "credentials_managed_in_account_credentials": true,
@@ -33,24 +33,6 @@
       "bound_at_ist": "",
       "last_seen_ist": "",
       "updated_at_ist": "2026-12-28 19:40:30 IST"
-    },
-    "viewer": {
-      "username": "viewer",
-      "user_id": "viewer",
-      "role": "viewer",
-      "status": "approved",
-      "protected": false,
-      "password_changeable_by_admin": true,
-      "salt": "",
-      "password_hash": "656d604dfdba41a262963cce53699bbc56cd7a2c0da1ad5ead45fc49214159d6",
-      "hash_algorithm": "sha256",
-      "version": 3,
-      "password_updated_at_ist": "",
-      "bound_device_id": "",
-      "bound_device_label": "",
-      "bound_at_ist": "",
-      "last_seen_ist": "",
-      "updated_at_ist": "2026-12-28 20:01:33 IST"
     },
     "deepak": {
       "username": "deepak",
