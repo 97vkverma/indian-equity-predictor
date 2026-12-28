@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       action:
-        description: "What to do with this username"
+        description: "Action: approve, pending, revoke, remove, bind (lock to 1 app), or unlock (release device)"
         required: true
         default: "approve"
         type: choice
@@ -17,9 +17,26 @@ on:
           - pending
           - revoke
           - remove
+          - bind
+          - unlock
+      device_id:
+        description: "Optional device ID (required for bind; leave blank on unlock for Admin reset)"
+        required: false
+        default: ""
+        type: string
+      device_label:
+        description: "Optional friendly device label (e.g. Android Phone)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
+
+# Queue writes one at a time so two devices cannot bind the same username simultaneously.
+concurrency:
+  group: users-registry-write
+  cancel-in-progress: false
 
 jobs:
   update-registry:
@@ -37,12 +54,16 @@ jobs:
         env:
           TARGET_USERNAME: ${{ github.event.inputs.username }}
           TARGET_ACTION: ${{ github.event.inputs.action }}
+          TARGET_DEVICE_ID: ${{ github.event.inputs.device_id }}
+          TARGET_DEVICE_LABEL: ${{ github.event.inputs.device_label }}
           UPDATED_BY: "vikram"
         run: |
           python manage_users.py \
             --registry output/users_registry.json \
             --username "$TARGET_USERNAME" \
             --action "$TARGET_ACTION" \
+            --device-id "$TARGET_DEVICE_ID" \
+            --device-label "$TARGET_DEVICE_LABEL" \
             --updated-by "$UPDATED_BY"
 
       - name: Commit updated registry

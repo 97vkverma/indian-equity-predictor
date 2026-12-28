@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
   "reserved_admin_username": "vikram",
-  "revision": 3,
+  "revision": 4,
   "updated_by_username": "vikram",
-  "updated_at_ist": "2026-12-28 19:36:53 IST",
+  "updated_at_ist": "2026-12-28 19:40:30 IST",
   "access_rules": {
     "username_only_sync": true,
     "credentials_managed_in_account_credentials": true,
+    "single_device_per_username": true,
+    "admin_can_release_device_lock": true,
     "admin_can_change_admin_password": true,
     "admin_can_change_viewer_password": true,
     "viewer_can_change_passwords": false,
@@ -26,7 +28,11 @@
       "hash_algorithm": "sha256",
       "version": 1,
       "password_updated_at_ist": "",
-      "updated_at_ist": "2026-12-28 19:29:29 IST"
+      "bound_device_id": "",
+      "bound_device_label": "",
+      "bound_at_ist": "",
+      "last_seen_ist": "",
+      "updated_at_ist": "2026-12-28 19:40:30 IST"
     },
     "viewer": {
       "username": "viewer",
@@ -40,7 +46,11 @@
       "hash_algorithm": "sha256",
       "version": 3,
       "password_updated_at_ist": "",
-      "updated_at_ist": "2026-12-28 19:29:29 IST"
+      "bound_device_id": "",
+      "bound_device_label": "",
+      "bound_at_ist": "",
+      "last_seen_ist": "",
+      "updated_at_ist": "2026-12-28 19:40:30 IST"
     }
   }
 }
