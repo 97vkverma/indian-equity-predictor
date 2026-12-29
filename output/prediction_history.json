@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-29 14:21 IST",
+  "updated_at_ist": "2026-12-29 14:41 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -421,6 +421,16 @@
         "gmp_source_count": 4,
         "total_x": 138.52,
         "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 123.17,
+        "fundamental_expected_listing_base": 115.18,
+        "gmp_inr": 47.5,
+        "gmp_source_count": 5,
+        "total_x": 146.35,
+        "qib_x": 0.01
       }
     ],
     "oswal-cables": [
@@ -832,6 +842,16 @@
         "gmp_inr": 2.5,
         "gmp_source_count": 4,
         "total_x": 1.05,
+        "qib_x": 0.29
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 110.98,
+        "fundamental_expected_listing_base": 115.46,
+        "gmp_inr": 2.0,
+        "gmp_source_count": 5,
+        "total_x": 1.08,
         "qib_x": 0.29
       }
     ],
@@ -1275,6 +1295,16 @@
         "gmp_source_count": 4,
         "total_x": 4.84,
         "qib_x": 15.74
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 58.27,
+        "fundamental_expected_listing_base": 60.18,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 5,
+        "total_x": 4.94,
+        "qib_x": 15.74
       }
     ],
     "transline-technologies": [
@@ -1717,6 +1747,16 @@
         "gmp_source_count": 4,
         "total_x": 2.712,
         "qib_x": 0.67
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.26,
+        "fundamental_expected_listing_base": 253.15,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 2.8,
+        "qib_x": 0.74
       }
     ],
     "ndr": [
@@ -2046,6 +2086,16 @@
         "expected_listing_base": 143.95,
         "fundamental_expected_listing_base": 143.95,
         "gmp_inr": null,
+        "gmp_source_count": 1,
+        "total_x": 1.3,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 144.46,
+        "fundamental_expected_listing_base": 143.97,
+        "gmp_inr": 0.0,
         "gmp_source_count": 1,
         "total_x": 1.3,
         "qib_x": 0.0
@@ -2817,6 +2867,16 @@
         "gmp_source_count": 2,
         "total_x": 1.422,
         "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 90.72,
+        "fundamental_expected_listing_base": 106.39,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 3,
+        "total_x": 1.422,
+        "qib_x": 0.0
       }
     ],
     "sagar-defence-engineering": [
@@ -3137,6 +3197,16 @@
         "fundamental_expected_listing_base": 90.28,
         "gmp_inr": 0.5,
         "gmp_source_count": 4,
+        "total_x": 1.84,
+        "qib_x": 1.47
+      },
+      {
+        "at_ist": "2026-12-29 14:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 96.04,
+        "fundamental_expected_listing_base": 90.29,
+        "gmp_inr": 0.5,
+        "gmp_source_count": 5,
         "total_x": 1.84,
         "qib_x": 1.47
       }
