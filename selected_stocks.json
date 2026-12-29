@@ -1,5 +1,9 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "JPL"
+  ],
+  "baselines": {
+    "JPL": 1375.8
+  }
 }
