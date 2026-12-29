@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-29 07:21 IST",
+  "updated_at_ist": "2026-12-29 07:41 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -187,6 +187,16 @@
         "status": "OPEN",
         "expected_listing_base": 123.23,
         "fundamental_expected_listing_base": 113.45,
+        "gmp_inr": 48.75,
+        "gmp_source_count": 4,
+        "total_x": 37.07,
+        "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 109.54,
+        "fundamental_expected_listing_base": 77.93,
         "gmp_inr": 48.75,
         "gmp_source_count": 4,
         "total_x": 37.07,
@@ -379,6 +389,16 @@
         "status": "OPEN",
         "expected_listing_base": 111.96,
         "fundamental_expected_listing_base": 114.91,
+        "gmp_inr": 4.0,
+        "gmp_source_count": 4,
+        "total_x": 0.43,
+        "qib_x": 0.17
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 106.15,
+        "fundamental_expected_listing_base": 96.25,
         "gmp_inr": 4.0,
         "gmp_source_count": 4,
         "total_x": 0.43,
@@ -595,6 +615,16 @@
         "gmp_source_count": 4,
         "total_x": 2.821,
         "qib_x": 15.6
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 58.24,
+        "fundamental_expected_listing_base": 61.44,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 2.821,
+        "qib_x": 15.6
       }
     ],
     "transline-technologies": [
@@ -797,6 +827,16 @@
         "gmp_source_count": 5,
         "total_x": 1.63,
         "qib_x": 0.66
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 259.5,
+        "fundamental_expected_listing_base": 229.94,
+        "gmp_inr": 6.0,
+        "gmp_source_count": 5,
+        "total_x": 1.63,
+        "qib_x": 0.66
       }
     ],
     "ndr": [
@@ -905,6 +945,16 @@
         "status": "CLOSED",
         "expected_listing_base": 144.81,
         "fundamental_expected_listing_base": 144.63,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 1,
+        "total_x": 1.3,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 137.4,
+        "fundamental_expected_listing_base": 128.83,
         "gmp_inr": 0.0,
         "gmp_source_count": 1,
         "total_x": 1.3,
@@ -1145,6 +1195,16 @@
         "gmp_source_count": 4,
         "total_x": 6.52,
         "qib_x": 1.904
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 140.5,
+        "fundamental_expected_listing_base": 150.48,
+        "gmp_inr": 2.0,
+        "gmp_source_count": 4,
+        "total_x": 6.52,
+        "qib_x": 1.904
       }
     ],
     "maharaja-polyfab": [
@@ -1263,6 +1323,16 @@
         "status": "CLOSED",
         "expected_listing_base": 90.85,
         "fundamental_expected_listing_base": 106.84,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 3,
+        "total_x": 1.422,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 82.85,
+        "fundamental_expected_listing_base": 78.24,
         "gmp_inr": 0.0,
         "gmp_source_count": 3,
         "total_x": 1.422,
@@ -1389,6 +1459,16 @@
         "gmp_source_count": 5,
         "total_x": 1.84,
         "qib_x": 1.47
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 90.57,
+        "fundamental_expected_listing_base": 83.95,
+        "gmp_inr": 1.0,
+        "gmp_source_count": 5,
+        "total_x": 1.84,
+        "qib_x": 1.47
       }
     ],
     "supreet-chemicals": [
@@ -1511,6 +1591,16 @@
         "gmp_source_count": 4,
         "total_x": 45.24,
         "qib_x": 29.01
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 159.23,
+        "fundamental_expected_listing_base": 194.15,
+        "gmp_inr": 8.5,
+        "gmp_source_count": 4,
+        "total_x": 45.24,
+        "qib_x": 29.01
       }
     ],
     "utazzo-services": [
@@ -1629,6 +1719,16 @@
         "status": "CLOSED",
         "expected_listing_base": 65.47,
         "fundamental_expected_listing_base": 65.47,
+        "gmp_inr": null,
+        "gmp_source_count": 0,
+        "total_x": 0.0,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-29 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 63.25,
+        "fundamental_expected_listing_base": 63.25,
         "gmp_inr": null,
         "gmp_source_count": 0,
         "total_x": 0.0,
