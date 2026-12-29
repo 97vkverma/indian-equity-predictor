@@ -1,5 +1,11 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "BANDHANBNK",
+    "STYLEBAAZA"
+  ],
+  "baselines": {
+    "BANDHANBNK": 145.41,
+    "STYLEBAAZA": 567.4
+  }
 }
