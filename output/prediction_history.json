@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-29 10:26 IST",
+  "updated_at_ist": "2026-12-29 10:41 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -271,6 +271,16 @@
         "gmp_source_count": 4,
         "total_x": 59.29,
         "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-29 10:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 122.87,
+        "fundamental_expected_listing_base": 114.43,
+        "gmp_inr": 47.5,
+        "gmp_source_count": 4,
+        "total_x": 67.54,
+        "qib_x": 0.01
       }
     ],
     "oswal-cables": [
@@ -532,6 +542,16 @@
         "gmp_inr": 4.0,
         "gmp_source_count": 4,
         "total_x": 0.56,
+        "qib_x": 0.17
+      },
+      {
+        "at_ist": "2026-12-29 10:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 112.06,
+        "fundamental_expected_listing_base": 115.16,
+        "gmp_inr": 4.0,
+        "gmp_source_count": 4,
+        "total_x": 0.61,
         "qib_x": 0.17
       }
     ],
@@ -825,6 +845,16 @@
         "gmp_source_count": 4,
         "total_x": 3.274,
         "qib_x": 15.67
+      },
+      {
+        "at_ist": "2026-12-29 10:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 58.26,
+        "fundamental_expected_listing_base": 60.16,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 4,
+        "total_x": 3.423,
+        "qib_x": 15.67
       }
     ],
     "transline-technologies": [
@@ -1117,6 +1147,16 @@
         "gmp_source_count": 5,
         "total_x": 1.843,
         "qib_x": 0.66
+      },
+      {
+        "at_ist": "2026-12-29 10:41 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.16,
+        "fundamental_expected_listing_base": 252.91,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 1.943,
+        "qib_x": 0.66
       }
     ],
     "ndr": [
@@ -1295,6 +1335,16 @@
         "status": "CLOSED",
         "expected_listing_base": 144.81,
         "fundamental_expected_listing_base": 144.64,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 1,
+        "total_x": 1.3,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-29 10:41 IST",
+        "status": "CLOSED",
+        "expected_listing_base": 144.8,
+        "fundamental_expected_listing_base": 144.62,
         "gmp_inr": 0.0,
         "gmp_source_count": 1,
         "total_x": 1.3,
