@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-29 14:41 IST",
+  "generated_at_ist": "2026-12-29 15:01 IST",
   "official_sources_note": "NSE/BSE/SEBI do not publish GMP. Chittorgarh, InvestorGain, IPOWatch, and IPO Market discontinued live GMP after SEBI's Nov 23 & Dec 16, 2026 advisories. Quotes below come only from active unofficial trackers with header-verified parsing, sanity checks, and real source timestamps where exposed.",
   "source_health": {
     "investorgain.com (metadata)": {
@@ -17,7 +17,7 @@
       "rows_parsed": 20,
       "quotes_accepted": 8,
       "quotes_rejected": 0,
-      "source_updated_at_ist": "2026-12-29 14:39 IST",
+      "source_updated_at_ist": "2026-12-29 14:59 IST",
       "note": ""
     },
     "alphave.in": {
@@ -26,7 +26,7 @@
       "rows_parsed": 9,
       "quotes_accepted": 9,
       "quotes_rejected": 0,
-      "source_updated_at_ist": "2026-12-29 14:38 IST",
+      "source_updated_at_ist": "2026-12-29 15:00 IST",
       "note": ""
     },
     "ipo360.in": {
@@ -35,7 +35,7 @@
       "rows_parsed": 10,
       "quotes_accepted": 8,
       "quotes_rejected": 0,
-      "source_updated_at_ist": "2026-12-29 14:36 IST",
+      "source_updated_at_ist": "2026-12-29 14:57 IST",
       "note": ""
     },
     "ipowiz.in": {
@@ -44,7 +44,7 @@
       "rows_parsed": 11,
       "quotes_accepted": 9,
       "quotes_rejected": 0,
-      "source_updated_at_ist": "2026-12-29 14:32 IST",
+      "source_updated_at_ist": "2026-12-29 14:47 IST",
       "note": ""
     },
     "ipo4u.in": {
@@ -90,35 +90,35 @@
       "tier": "unofficial_tracker",
       "ipos_covered": 9,
       "avg_gmp_inr": 7.5,
-      "last_updated_ist": "2026-12-29 14:15 IST"
+      "last_updated_ist": "2026-12-29 14:40 IST"
     },
     {
       "source": "IPOwiz",
       "tier": "unofficial_tracker",
       "ipos_covered": 9,
-      "avg_gmp_inr": 7.44,
-      "last_updated_ist": "2026-12-29 14:32 IST"
+      "avg_gmp_inr": 7.56,
+      "last_updated_ist": "2026-12-29 14:47 IST"
     },
     {
       "source": "IPO Master",
       "tier": "unofficial_tracker",
       "ipos_covered": 8,
-      "avg_gmp_inr": 8.44,
-      "last_updated_ist": "2026-12-29 14:36 IST"
+      "avg_gmp_inr": 8.5,
+      "last_updated_ist": "2026-12-29 15:01 IST"
     },
     {
       "source": "IPO360",
       "tier": "unofficial_tracker",
       "ipos_covered": 8,
       "avg_gmp_inr": 8.44,
-      "last_updated_ist": "2026-12-29 14:36 IST"
+      "last_updated_ist": "2026-12-29 14:57 IST"
     },
     {
       "source": "IPO4U",
       "tier": "unofficial_tracker",
       "ipos_covered": 5,
       "avg_gmp_inr": 11.0,
-      "last_updated_ist": "2026-12-29 14:41 IST"
+      "last_updated_ist": "2026-12-29 15:01 IST"
     }
   ],
   "newest_gmp": [
@@ -127,19 +127,39 @@
       "company": "Conceptia Technologies Limited",
       "status": "OPEN",
       "retail_cutoff_price": 81.0,
-      "gmp_median_inr": 47.5,
+      "gmp_median_inr": 50.0,
       "source_count": 5,
       "newest": {
-        "source": "IPO360",
+        "source": "IPO Master",
         "tier": "unofficial_tracker",
         "gmp_inr": 50.0,
         "gmp_pct": 61.73,
         "implied_price": 131.0,
         "vs_retail_pct": 61.73,
-        "url": "https://www.ipo360.in/company/conceptia-technologies-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "url": "https://ipomaster.net/ipo/conceptia-technologies-ipo/gmp",
+        "as_of_ist": "2026-12-29 15:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.01
+      }
+    },
+    {
+      "slug": "transline-technologies",
+      "company": "Transline Technologies Limited",
+      "status": "OPEN",
+      "retail_cutoff_price": 265.0,
+      "gmp_median_inr": 5.0,
+      "source_count": 5,
+      "newest": {
+        "source": "IPO Master",
+        "tier": "unofficial_tracker",
+        "gmp_inr": 4.0,
+        "gmp_pct": 1.51,
+        "implied_price": 269.0,
+        "vs_retail_pct": 1.51,
+        "url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
+        "as_of_ist": "2026-12-29 15:00 IST",
+        "timestamp_basis": "source_page",
+        "age_hours": 0.03
       }
     },
     {
@@ -157,9 +177,9 @@
         "implied_price": 138.0,
         "vs_retail_pct": 1.47,
         "url": "https://www.ipo360.in/company/krishna-buildspace-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       }
     },
     {
@@ -177,9 +197,9 @@
         "implied_price": 84.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipo360.in/company/maharaja-polyfab-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       }
     },
     {
@@ -190,16 +210,16 @@
       "gmp_median_inr": 2.0,
       "source_count": 5,
       "newest": {
-        "source": "IPO Master",
+        "source": "IPO360",
         "tier": "unofficial_tracker",
-        "gmp_inr": 4.0,
-        "gmp_pct": 3.77,
-        "implied_price": 110.0,
-        "vs_retail_pct": 3.77,
-        "url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "gmp_inr": 2.0,
+        "gmp_pct": 1.89,
+        "implied_price": 108.0,
+        "vs_retail_pct": 1.89,
+        "url": "https://www.ipo360.in/company/oswal-cables-limited-ipo",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       }
     },
     {
@@ -217,9 +237,9 @@
         "implied_price": 98.5,
         "vs_retail_pct": 0.51,
         "url": "https://www.ipo360.in/company/sagar-defence-engineering-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       }
     },
     {
@@ -230,16 +250,16 @@
       "gmp_median_inr": 0.0,
       "source_count": 5,
       "newest": {
-        "source": "IPO Master",
+        "source": "IPO360",
         "tier": "unofficial_tracker",
         "gmp_inr": 0.0,
         "gmp_pct": 0.0,
         "implied_price": 57.0,
         "vs_retail_pct": 0.0,
-        "url": "https://ipomaster.net/ipo/shriram-food-industry-ipo/gmp",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "url": "https://www.ipo360.in/company/shriram-food-industry-limited-ipo",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       }
     },
     {
@@ -247,7 +267,7 @@
       "company": "Supreet Chemicals Limited",
       "status": "CLOSED",
       "retail_cutoff_price": 142.0,
-      "gmp_median_inr": 8.0,
+      "gmp_median_inr": 8.5,
       "source_count": 4,
       "newest": {
         "source": "IPO360",
@@ -257,29 +277,9 @@
         "implied_price": 150.0,
         "vs_retail_pct": 5.63,
         "url": "https://www.ipo360.in/company/supreet-chemicals-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
-      }
-    },
-    {
-      "slug": "transline-technologies",
-      "company": "Transline Technologies Limited",
-      "status": "OPEN",
-      "retail_cutoff_price": 265.0,
-      "gmp_median_inr": 5.0,
-      "source_count": 5,
-      "newest": {
-        "source": "IPO360",
-        "tier": "unofficial_tracker",
-        "gmp_inr": 5.0,
-        "gmp_pct": 1.89,
-        "implied_price": 270.0,
-        "vs_retail_pct": 1.89,
-        "url": "https://www.ipo360.in/company/transline-technologies-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
-        "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       }
     },
     {
@@ -297,9 +297,9 @@
         "implied_price": 145.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipowiz.in/ipo/gmp/ndr-invit-trust-invit",
-        "as_of_ist": "2026-12-29 14:32 IST",
+        "as_of_ist": "2026-12-29 14:47 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.16
+        "age_hours": 0.24
       }
     }
   ],
@@ -310,24 +310,39 @@
       "status": "OPEN",
       "price_high": 81.0,
       "retail_cutoff_price": 81.0,
-      "model_base_price": 123.17,
-      "model_base_vs_retail_pct": 52.06,
-      "fundamental_base_price": 115.18,
-      "gmp_trend_1d_inr": 2.0,
+      "model_base_price": 124.66,
+      "model_base_vs_retail_pct": 53.9,
+      "fundamental_base_price": 115.15,
+      "gmp_trend_1d_inr": 3.25,
       "newest": {
-        "source": "IPO360",
+        "source": "IPO Master",
         "tier": "unofficial_tracker",
         "gmp_inr": 50.0,
         "gmp_pct": 61.73,
         "implied_price": 131.0,
         "vs_retail_pct": 61.73,
-        "url": "https://www.ipo360.in/company/conceptia-technologies-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "url": "https://ipomaster.net/ipo/conceptia-technologies-ipo/gmp",
+        "as_of_ist": "2026-12-29 15:01 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.01
       },
       "google_search_results": [],
       "quotes": [
+        {
+          "source": "IPO Master",
+          "source_domain": "ipomaster.net",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 50.0,
+          "gmp_pct": 61.73,
+          "implied_price": 131.0,
+          "vs_retail_pct": 61.73,
+          "url": "https://ipomaster.net/ipo/conceptia-technologies-ipo/gmp",
+          "as_of_ist": "2026-12-29 15:01 IST",
+          "timestamp_basis": "source_page",
+          "age_hours": 0.01,
+          "is_stale": false,
+          "trend_1d_inr": 4.0
+        },
         {
           "source": "IPO4U",
           "source_domain": "ipo4u.in",
@@ -337,7 +352,7 @@
           "implied_price": 128.5,
           "vs_retail_pct": 58.64,
           "url": "https://www.ipo4u.in/",
-          "as_of_ist": "2026-12-29 14:41 IST",
+          "as_of_ist": "2026-12-29 15:01 IST",
           "timestamp_basis": "fetch_time",
           "age_hours": 0.01,
           "is_stale": false
@@ -351,25 +366,10 @@
           "implied_price": 131.0,
           "vs_retail_pct": 61.73,
           "url": "https://www.ipo360.in/company/conceptia-technologies-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
+          "as_of_ist": "2026-12-29 14:57 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.08,
           "is_stale": false
-        },
-        {
-          "source": "IPO Master",
-          "source_domain": "ipomaster.net",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 47.5,
-          "gmp_pct": 58.64,
-          "implied_price": 128.5,
-          "vs_retail_pct": 58.64,
-          "url": "https://ipomaster.net/ipo/conceptia-technologies-ipo/gmp",
-          "as_of_ist": "2026-12-29 14:33 IST",
-          "timestamp_basis": "source_page",
-          "age_hours": 0.14,
-          "is_stale": false,
-          "trend_1d_inr": 1.5
         },
         {
           "source": "IPOwiz",
@@ -380,9 +380,9 @@
           "implied_price": 126.0,
           "vs_retail_pct": 55.56,
           "url": "https://www.ipowiz.in/ipo/gmp/conceptia-technologies-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -394,9 +394,9 @@
           "implied_price": 131.0,
           "vs_retail_pct": 61.73,
           "url": "https://www.alphave.in/ipo/conceptia-technologies/gmp",
-          "as_of_ist": "2026-12-29 13:25 IST",
+          "as_of_ist": "2026-12-29 14:40 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 1.27,
+          "age_hours": 0.36,
           "is_stale": false,
           "trend_1d_inr": 2.5
         }
@@ -404,16 +404,16 @@
       "stats": {
         "quote_count": 5,
         "fresh_quote_count": 5,
-        "median_gmp_inr": 47.5,
-        "avg_gmp_inr": 48.0,
+        "median_gmp_inr": 50.0,
+        "avg_gmp_inr": 48.5,
         "min_gmp_inr": 45.0,
         "max_gmp_inr": 50.0,
         "spread_inr": 5.0,
-        "median_gmp_pct": 58.64,
-        "avg_gmp_pct": 59.26,
-        "median_implied_price": 128.5,
-        "avg_implied_price": 129.0,
-        "avg_vs_retail_pct": 58.64,
+        "median_gmp_pct": 61.73,
+        "avg_gmp_pct": 59.88,
+        "median_implied_price": 131.0,
+        "avg_implied_price": 129.5,
+        "avg_vs_retail_pct": 61.73,
         "min_vs_retail_pct": 55.56,
         "max_vs_retail_pct": 61.73
       }
@@ -424,21 +424,21 @@
       "status": "OPEN",
       "price_high": 106.0,
       "retail_cutoff_price": 106.0,
-      "model_base_price": 110.98,
-      "model_base_vs_retail_pct": 4.7,
-      "fundamental_base_price": 115.46,
-      "gmp_trend_1d_inr": -1.0,
+      "model_base_price": 110.96,
+      "model_base_vs_retail_pct": 4.68,
+      "fundamental_base_price": 115.4,
+      "gmp_trend_1d_inr": -3.0,
       "newest": {
-        "source": "IPO Master",
+        "source": "IPO360",
         "tier": "unofficial_tracker",
-        "gmp_inr": 4.0,
-        "gmp_pct": 3.77,
-        "implied_price": 110.0,
-        "vs_retail_pct": 3.77,
-        "url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "gmp_inr": 2.0,
+        "gmp_pct": 1.89,
+        "implied_price": 108.0,
+        "vs_retail_pct": 1.89,
+        "url": "https://www.ipo360.in/company/oswal-cables-limited-ipo",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       },
       "google_search_results": [],
       "quotes": [
@@ -451,25 +451,10 @@
           "implied_price": 109.0,
           "vs_retail_pct": 2.83,
           "url": "https://www.ipo4u.in/",
-          "as_of_ist": "2026-12-29 14:41 IST",
+          "as_of_ist": "2026-12-29 15:01 IST",
           "timestamp_basis": "fetch_time",
           "age_hours": 0.01,
           "is_stale": false
-        },
-        {
-          "source": "IPO Master",
-          "source_domain": "ipomaster.net",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 4.0,
-          "gmp_pct": 3.77,
-          "implied_price": 110.0,
-          "vs_retail_pct": 3.77,
-          "url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
-          "as_of_ist": "2026-12-29 14:36 IST",
-          "timestamp_basis": "source_page",
-          "age_hours": 0.09,
-          "is_stale": false,
-          "trend_1d_inr": -1.0
         },
         {
           "source": "IPO360",
@@ -480,9 +465,9 @@
           "implied_price": 108.0,
           "vs_retail_pct": 1.89,
           "url": "https://www.ipo360.in/company/oswal-cables-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
+          "as_of_ist": "2026-12-29 14:57 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.08,
           "is_stale": false
         },
         {
@@ -494,10 +479,25 @@
           "implied_price": 108.0,
           "vs_retail_pct": 1.89,
           "url": "https://www.ipowiz.in/ipo/gmp/oswal-cables-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
+        },
+        {
+          "source": "IPO Master",
+          "source_domain": "ipomaster.net",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 2.0,
+          "gmp_pct": 1.89,
+          "implied_price": 108.0,
+          "vs_retail_pct": 1.89,
+          "url": "https://ipomaster.net/ipo/oswal-cables-ipo/gmp",
+          "as_of_ist": "2026-12-29 14:45 IST",
+          "timestamp_basis": "source_page",
+          "age_hours": 0.28,
+          "is_stale": false,
+          "trend_1d_inr": -3.0
         },
         {
           "source": "Alphave",
@@ -510,7 +510,7 @@
           "url": "https://www.alphave.in/ipo/oswal-cables/gmp",
           "as_of_ist": "2026-12-29 14:15 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.44,
+          "age_hours": 0.78,
           "is_stale": false
         }
       ],
@@ -518,17 +518,17 @@
         "quote_count": 5,
         "fresh_quote_count": 5,
         "median_gmp_inr": 2.0,
-        "avg_gmp_inr": 2.6,
+        "avg_gmp_inr": 2.2,
         "min_gmp_inr": 2.0,
-        "max_gmp_inr": 4.0,
-        "spread_inr": 2.0,
+        "max_gmp_inr": 3.0,
+        "spread_inr": 1.0,
         "median_gmp_pct": 1.89,
-        "avg_gmp_pct": 2.45,
+        "avg_gmp_pct": 2.08,
         "median_implied_price": 108.0,
-        "avg_implied_price": 108.6,
+        "avg_implied_price": 108.2,
         "avg_vs_retail_pct": 1.89,
         "min_vs_retail_pct": 1.89,
-        "max_vs_retail_pct": 3.77
+        "max_vs_retail_pct": 2.83
       }
     },
     "shriram-food-industry": {
@@ -537,21 +537,21 @@
       "status": "OPEN",
       "price_high": 57.0,
       "retail_cutoff_price": 57.0,
-      "model_base_price": 58.27,
-      "model_base_vs_retail_pct": 2.23,
-      "fundamental_base_price": 60.18,
+      "model_base_price": 58.26,
+      "model_base_vs_retail_pct": 2.21,
+      "fundamental_base_price": 60.15,
       "gmp_trend_1d_inr": -2.25,
       "newest": {
-        "source": "IPO Master",
+        "source": "IPO360",
         "tier": "unofficial_tracker",
         "gmp_inr": 0.0,
         "gmp_pct": 0.0,
         "implied_price": 57.0,
         "vs_retail_pct": 0.0,
-        "url": "https://ipomaster.net/ipo/shriram-food-industry-ipo/gmp",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "url": "https://www.ipo360.in/company/shriram-food-industry-limited-ipo",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       },
       "google_search_results": [],
       "quotes": [
@@ -564,9 +564,37 @@
           "implied_price": 57.0,
           "vs_retail_pct": 0.0,
           "url": "https://www.ipo4u.in/",
-          "as_of_ist": "2026-12-29 14:41 IST",
+          "as_of_ist": "2026-12-29 15:01 IST",
           "timestamp_basis": "fetch_time",
           "age_hours": 0.01,
+          "is_stale": false
+        },
+        {
+          "source": "IPO360",
+          "source_domain": "ipo360.in",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 0.0,
+          "gmp_pct": 0.0,
+          "implied_price": 57.0,
+          "vs_retail_pct": 0.0,
+          "url": "https://www.ipo360.in/company/shriram-food-industry-limited-ipo",
+          "as_of_ist": "2026-12-29 14:57 IST",
+          "timestamp_basis": "source_page",
+          "age_hours": 0.08,
+          "is_stale": false
+        },
+        {
+          "source": "IPOwiz",
+          "source_domain": "ipowiz.in",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 3.0,
+          "gmp_pct": 5.26,
+          "implied_price": 60.0,
+          "vs_retail_pct": 5.26,
+          "url": "https://www.ipowiz.in/ipo/gmp/shriram-food-industry-ipo",
+          "as_of_ist": "2026-12-29 14:47 IST",
+          "timestamp_basis": "source_page",
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -580,37 +608,9 @@
           "url": "https://ipomaster.net/ipo/shriram-food-industry-ipo/gmp",
           "as_of_ist": "2026-12-29 14:36 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.43,
           "is_stale": false,
           "trend_1d_inr": 0.0
-        },
-        {
-          "source": "IPO360",
-          "source_domain": "ipo360.in",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 0.0,
-          "gmp_pct": 0.0,
-          "implied_price": 57.0,
-          "vs_retail_pct": 0.0,
-          "url": "https://www.ipo360.in/company/shriram-food-industry-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
-          "timestamp_basis": "source_page",
-          "age_hours": 0.09,
-          "is_stale": false
-        },
-        {
-          "source": "IPOwiz",
-          "source_domain": "ipowiz.in",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 3.0,
-          "gmp_pct": 5.26,
-          "implied_price": 60.0,
-          "vs_retail_pct": 5.26,
-          "url": "https://www.ipowiz.in/ipo/gmp/shriram-food-industry-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
-          "timestamp_basis": "source_page",
-          "age_hours": 0.16,
-          "is_stale": false
         },
         {
           "source": "Alphave",
@@ -623,7 +623,7 @@
           "url": "https://www.alphave.in/ipo/shriram-food-industry/gmp",
           "as_of_ist": "2026-12-29 14:15 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.44,
+          "age_hours": 0.78,
           "is_stale": false,
           "trend_1d_inr": -4.5
         }
@@ -651,21 +651,21 @@
       "status": "OPEN",
       "price_high": 265.0,
       "retail_cutoff_price": 265.0,
-      "model_base_price": 263.26,
+      "model_base_price": 263.25,
       "model_base_vs_retail_pct": -0.66,
-      "fundamental_base_price": 253.15,
+      "fundamental_base_price": 253.13,
       "gmp_trend_1d_inr": 0.0,
       "newest": {
-        "source": "IPO360",
+        "source": "IPO Master",
         "tier": "unofficial_tracker",
-        "gmp_inr": 5.0,
-        "gmp_pct": 1.89,
-        "implied_price": 270.0,
-        "vs_retail_pct": 1.89,
-        "url": "https://www.ipo360.in/company/transline-technologies-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "gmp_inr": 4.0,
+        "gmp_pct": 1.51,
+        "implied_price": 269.0,
+        "vs_retail_pct": 1.51,
+        "url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
+        "as_of_ist": "2026-12-29 15:00 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.03
       },
       "google_search_results": [],
       "quotes": [
@@ -678,23 +678,9 @@
           "implied_price": 269.0,
           "vs_retail_pct": 1.51,
           "url": "https://www.ipo4u.in/",
-          "as_of_ist": "2026-12-29 14:41 IST",
+          "as_of_ist": "2026-12-29 15:01 IST",
           "timestamp_basis": "fetch_time",
           "age_hours": 0.01,
-          "is_stale": false
-        },
-        {
-          "source": "IPO360",
-          "source_domain": "ipo360.in",
-          "tier": "unofficial_tracker",
-          "gmp_inr": 5.0,
-          "gmp_pct": 1.89,
-          "implied_price": 270.0,
-          "vs_retail_pct": 1.89,
-          "url": "https://www.ipo360.in/company/transline-technologies-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
-          "timestamp_basis": "source_page",
-          "age_hours": 0.09,
           "is_stale": false
         },
         {
@@ -706,11 +692,25 @@
           "implied_price": 269.0,
           "vs_retail_pct": 1.51,
           "url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
-          "as_of_ist": "2026-12-29 14:33 IST",
+          "as_of_ist": "2026-12-29 15:00 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.14,
+          "age_hours": 0.03,
           "is_stale": false,
           "trend_1d_inr": -1.0
+        },
+        {
+          "source": "IPO360",
+          "source_domain": "ipo360.in",
+          "tier": "unofficial_tracker",
+          "gmp_inr": 5.0,
+          "gmp_pct": 1.89,
+          "implied_price": 270.0,
+          "vs_retail_pct": 1.89,
+          "url": "https://www.ipo360.in/company/transline-technologies-limited-ipo",
+          "as_of_ist": "2026-12-29 14:57 IST",
+          "timestamp_basis": "source_page",
+          "age_hours": 0.08,
+          "is_stale": false
         },
         {
           "source": "IPOwiz",
@@ -721,9 +721,9 @@
           "implied_price": 271.0,
           "vs_retail_pct": 2.26,
           "url": "https://www.ipowiz.in/ipo/gmp/transline-technologies-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -735,9 +735,9 @@
           "implied_price": 270.0,
           "vs_retail_pct": 1.89,
           "url": "https://www.alphave.in/ipo/transline-technologies/gmp",
-          "as_of_ist": "2026-12-29 13:25 IST",
+          "as_of_ist": "2026-12-29 14:40 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 1.27,
+          "age_hours": 0.36,
           "is_stale": false,
           "trend_1d_inr": 1.0
         }
@@ -765,9 +765,9 @@
       "status": "CLOSED",
       "price_high": 145.0,
       "retail_cutoff_price": 145.0,
-      "model_base_price": 144.46,
-      "model_base_vs_retail_pct": -0.37,
-      "fundamental_base_price": 143.97,
+      "model_base_price": 144.4,
+      "model_base_vs_retail_pct": -0.41,
+      "fundamental_base_price": 143.84,
       "gmp_trend_1d_inr": 0.0,
       "newest": {
         "source": "IPOwiz",
@@ -777,9 +777,9 @@
         "implied_price": 145.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipowiz.in/ipo/gmp/ndr-invit-trust-invit",
-        "as_of_ist": "2026-12-29 14:32 IST",
+        "as_of_ist": "2026-12-29 14:47 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.16
+        "age_hours": 0.24
       },
       "google_search_results": [],
       "quotes": [
@@ -792,9 +792,9 @@
           "implied_price": 145.0,
           "vs_retail_pct": 0.0,
           "url": "https://www.ipowiz.in/ipo/gmp/ndr-invit-trust-invit",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -808,7 +808,7 @@
           "url": "https://www.alphave.in/ipo/ndr-invit-trust/gmp",
           "as_of_ist": "2026-12-22 21:20 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 161.36,
+          "age_hours": 161.69,
           "is_stale": true
         }
       ],
@@ -835,9 +835,9 @@
       "status": "CLOSED",
       "price_high": 136.0,
       "retail_cutoff_price": 136.0,
-      "model_base_price": 145.51,
-      "model_base_vs_retail_pct": 6.99,
-      "fundamental_base_price": 163.05,
+      "model_base_price": 145.48,
+      "model_base_vs_retail_pct": 6.97,
+      "fundamental_base_price": 162.93,
       "gmp_trend_1d_inr": -1.0,
       "newest": {
         "source": "IPO360",
@@ -847,9 +847,9 @@
         "implied_price": 138.0,
         "vs_retail_pct": 1.47,
         "url": "https://www.ipo360.in/company/krishna-buildspace-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       },
       "google_search_results": [],
       "quotes": [
@@ -862,9 +862,9 @@
           "implied_price": 138.0,
           "vs_retail_pct": 1.47,
           "url": "https://www.ipo360.in/company/krishna-buildspace-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
+          "as_of_ist": "2026-12-29 14:57 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.08,
           "is_stale": false
         },
         {
@@ -876,9 +876,9 @@
           "implied_price": 138.0,
           "vs_retail_pct": 1.47,
           "url": "https://www.ipowiz.in/ipo/gmp/krishna-buildspace-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -892,7 +892,7 @@
           "url": "https://www.alphave.in/ipo/krishna-buildspace/gmp",
           "as_of_ist": "2026-12-29 14:15 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.44,
+          "age_hours": 0.78,
           "is_stale": false
         },
         {
@@ -906,7 +906,7 @@
           "url": "https://ipomaster.net/ipo/krishna-buildspace-ipo/gmp",
           "as_of_ist": "2026-12-29 13:30 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 1.19,
+          "age_hours": 1.53,
           "is_stale": false,
           "trend_1d_inr": -1.0
         }
@@ -934,9 +934,9 @@
       "status": "CLOSED",
       "price_high": 84.0,
       "retail_cutoff_price": 84.0,
-      "model_base_price": 90.72,
-      "model_base_vs_retail_pct": 8.0,
-      "fundamental_base_price": 106.39,
+      "model_base_price": 90.69,
+      "model_base_vs_retail_pct": 7.96,
+      "fundamental_base_price": 106.3,
       "gmp_trend_1d_inr": 0.0,
       "newest": {
         "source": "IPO360",
@@ -946,9 +946,9 @@
         "implied_price": 84.0,
         "vs_retail_pct": 0.0,
         "url": "https://www.ipo360.in/company/maharaja-polyfab-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       },
       "google_search_results": [],
       "quotes": [
@@ -961,9 +961,9 @@
           "implied_price": 84.0,
           "vs_retail_pct": 0.0,
           "url": "https://www.ipo360.in/company/maharaja-polyfab-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
+          "as_of_ist": "2026-12-29 14:57 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.08,
           "is_stale": false
         },
         {
@@ -975,9 +975,9 @@
           "implied_price": 84.0,
           "vs_retail_pct": 0.0,
           "url": "https://www.ipowiz.in/ipo/gmp/maharaja-polyfab-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -991,7 +991,7 @@
           "url": "https://www.alphave.in/ipo/maharaja-polyfab/gmp",
           "as_of_ist": "2026-12-29 14:15 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.44,
+          "age_hours": 0.78,
           "is_stale": false
         },
         {
@@ -1005,7 +1005,7 @@
           "url": "https://ipomaster.net/ipo/maharaja-polyfab-ipo/gmp",
           "as_of_ist": "2026-12-24 18:25 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 116.27,
+          "age_hours": 116.61,
           "is_stale": true
         }
       ],
@@ -1032,9 +1032,9 @@
       "status": "CLOSED",
       "price_high": 98.0,
       "retail_cutoff_price": 98.0,
-      "model_base_price": 96.04,
-      "model_base_vs_retail_pct": -2.0,
-      "fundamental_base_price": 90.29,
+      "model_base_price": 96.01,
+      "model_base_vs_retail_pct": -2.03,
+      "fundamental_base_price": 90.21,
       "gmp_trend_1d_inr": 0.0,
       "newest": {
         "source": "IPO360",
@@ -1044,9 +1044,9 @@
         "implied_price": 98.5,
         "vs_retail_pct": 0.51,
         "url": "https://www.ipo360.in/company/sagar-defence-engineering-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       },
       "google_search_results": [],
       "quotes": [
@@ -1059,7 +1059,7 @@
           "implied_price": 98.5,
           "vs_retail_pct": 0.51,
           "url": "https://www.ipo4u.in/",
-          "as_of_ist": "2026-12-29 14:41 IST",
+          "as_of_ist": "2026-12-29 15:01 IST",
           "timestamp_basis": "fetch_time",
           "age_hours": 0.01,
           "is_stale": false
@@ -1073,9 +1073,9 @@
           "implied_price": 98.5,
           "vs_retail_pct": 0.51,
           "url": "https://www.ipo360.in/company/sagar-defence-engineering-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
+          "as_of_ist": "2026-12-29 14:57 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.08,
           "is_stale": false
         },
         {
@@ -1087,9 +1087,9 @@
           "implied_price": 99.0,
           "vs_retail_pct": 1.02,
           "url": "https://www.ipowiz.in/ipo/gmp/sagar-defence-engineering-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -1103,7 +1103,7 @@
           "url": "https://www.alphave.in/ipo/sagar-defence-engineering/gmp",
           "as_of_ist": "2026-12-29 14:15 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.44,
+          "age_hours": 0.78,
           "is_stale": false
         },
         {
@@ -1117,7 +1117,7 @@
           "url": "https://ipomaster.net/ipo/sagar-defence-engineering-ipo/gmp",
           "as_of_ist": "2026-12-29 13:30 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 1.19,
+          "age_hours": 1.53,
           "is_stale": false,
           "trend_1d_inr": 0.0
         }
@@ -1145,9 +1145,9 @@
       "status": "CLOSED",
       "price_high": 142.0,
       "retail_cutoff_price": 142.0,
-      "model_base_price": 166.41,
-      "model_base_vs_retail_pct": 17.19,
-      "fundamental_base_price": 204.7,
+      "model_base_price": 166.72,
+      "model_base_vs_retail_pct": 17.41,
+      "fundamental_base_price": 204.55,
       "gmp_trend_1d_inr": 1.0,
       "newest": {
         "source": "IPO360",
@@ -1157,9 +1157,9 @@
         "implied_price": 150.0,
         "vs_retail_pct": 5.63,
         "url": "https://www.ipo360.in/company/supreet-chemicals-limited-ipo",
-        "as_of_ist": "2026-12-29 14:36 IST",
+        "as_of_ist": "2026-12-29 14:57 IST",
         "timestamp_basis": "source_page",
-        "age_hours": 0.09
+        "age_hours": 0.08
       },
       "google_search_results": [],
       "quotes": [
@@ -1172,23 +1172,23 @@
           "implied_price": 150.0,
           "vs_retail_pct": 5.63,
           "url": "https://www.ipo360.in/company/supreet-chemicals-limited-ipo",
-          "as_of_ist": "2026-12-29 14:36 IST",
+          "as_of_ist": "2026-12-29 14:57 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.09,
+          "age_hours": 0.08,
           "is_stale": false
         },
         {
           "source": "IPOwiz",
           "source_domain": "ipowiz.in",
           "tier": "unofficial_tracker",
-          "gmp_inr": 8.0,
-          "gmp_pct": 5.63,
-          "implied_price": 150.0,
-          "vs_retail_pct": 5.63,
+          "gmp_inr": 9.0,
+          "gmp_pct": 6.34,
+          "implied_price": 151.0,
+          "vs_retail_pct": 6.34,
           "url": "https://www.ipowiz.in/ipo/gmp/supreet-chemicals-ipo",
-          "as_of_ist": "2026-12-29 14:32 IST",
+          "as_of_ist": "2026-12-29 14:47 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.16,
+          "age_hours": 0.24,
           "is_stale": false
         },
         {
@@ -1202,7 +1202,7 @@
           "url": "https://www.alphave.in/ipo/supreet-chemicals/gmp",
           "as_of_ist": "2026-12-29 14:15 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 0.44,
+          "age_hours": 0.78,
           "is_stale": false
         },
         {
@@ -1216,7 +1216,7 @@
           "url": "https://ipomaster.net/ipo/supreet-chemicals-ipo/gmp",
           "as_of_ist": "2026-12-29 13:30 IST",
           "timestamp_basis": "source_page",
-          "age_hours": 1.19,
+          "age_hours": 1.53,
           "is_stale": false,
           "trend_1d_inr": 1.0
         }
@@ -1224,16 +1224,16 @@
       "stats": {
         "quote_count": 4,
         "fresh_quote_count": 4,
-        "median_gmp_inr": 8.0,
-        "avg_gmp_inr": 8.25,
+        "median_gmp_inr": 8.5,
+        "avg_gmp_inr": 8.5,
         "min_gmp_inr": 8.0,
         "max_gmp_inr": 9.0,
         "spread_inr": 1.0,
-        "median_gmp_pct": 5.63,
-        "avg_gmp_pct": 5.81,
-        "median_implied_price": 150.0,
-        "avg_implied_price": 150.25,
-        "avg_vs_retail_pct": 5.63,
+        "median_gmp_pct": 5.98,
+        "avg_gmp_pct": 5.98,
+        "median_implied_price": 150.5,
+        "avg_implied_price": 150.5,
+        "avg_vs_retail_pct": 5.99,
         "min_vs_retail_pct": 5.63,
         "max_vs_retail_pct": 6.34
       }
