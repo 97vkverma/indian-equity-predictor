@@ -20,7 +20,7 @@ import requests
 
 IST = ZoneInfo("Asia/Kolkata")
 MAX_CUSTOM_SELECTED = 25
-MAX_DYNAMIC_DISCOVERY = 50
+MAX_DYNAMIC_DISCOVERY = 60
 
 HORIZONS = {
     "1W": {"days": 5,   "event_w": 0.44, "mom_w": 0.26, "fund_w": 0.15, "regime_w": 0.15, "scale": 0.045},
@@ -243,7 +243,7 @@ FALLBACK_NSE_UNIVERSE: Dict[str, str] = {
     "SBIN": "State Bank of India", "BHARTIARTL": "Bharti Airtel", "ITC": "ITC",
     "LT": "Larsen & Toubro", "AXISBANK": "Axis Bank", "KOTAKBANK": "Kotak Mahindra Bank",
     "BAJFINANCE": "Bajaj Finance", "BAJAJFINSV": "Bajaj Finserv", "SUNPHARMA": "Sun Pharmaceutical",
-    "MARUTI": "Maruti Suzuki India", "M&M": "Mahindra & Mahindra", "TATAMOTORS": "Tata Motors",
+    "MARUTI": "Maruti Suzuki India", "M&M": "Mahindra & Mahindra", "TMPV": "Tata Motors Passenger Vehicles", "TMCV": "Tata Motors Limited",
     "TATASTEEL": "Tata Steel", "NTPC": "NTPC", "POWERGRID": "Power Grid Corporation",
     "ONGC": "Oil & Natural Gas Corporation", "COALINDIA": "Coal India", "HAL": "Hindustan Aeronautics",
     "BEL": "Bharat Electronics", "MAZDOCK": "Mazagon Dock Shipbuilders", "COCHINSHIP": "Cochin Shipyard",
@@ -626,17 +626,35 @@ COMPENDIUM_STOCKS: List[StockProfile] = [
 # ---------------------------------------------------------------------------
 # 3. UNIVERSAL DEMAT UNIVERSE DISCOVERY (ALL NSE/BSE ELIGIBLE EQUITIES)
 # ---------------------------------------------------------------------------
-def fetch_demat_universe() -> Tuple[Dict[str, str], List[str]]:
+def fetch_demat_universe(out_dir: str = "output") -> Tuple[Dict[str, str], List[str]]:
     """
     Fetches ALL demat-eligible equities from BOTH NSE (`EQUITY_L.csv`) and BSE.
-    Returns (full_directory, active_nse_eq_symbols) so Stage 1 can scan all active
-    NSE EQ demat stocks (~2,470) while retaining the full NSE+BSE directory.
+    Falls back to the cached `output/nse_universe.json` when NSE/BSE blocks cloud
+    IPs (e.g. GitHub Actions) so Stage 1 still scans all ~2,470 NSE EQ stocks.
     """
     directory: Dict[str, str] = dict(FALLBACK_NSE_UNIVERSE)
     for st in COMPENDIUM_STOCKS:
         directory[st.symbol.upper()] = st.name
     nse_eq_symbols: List[str] = []
     seen_eq: Set[str] = set()
+    cached_eq_symbols: List[str] = []
+
+    cache_path = os.path.join(out_dir, "nse_universe.json")
+    if os.path.exists(cache_path):
+        try:
+            with open(cache_path, "r", encoding="utf-8") as cf:
+                cached = json.load(cf)
+            for row in (cached.get("equities") or []):
+                sym = str(row.get("symbol") or "").strip().upper()
+                name = str(row.get("name") or "").strip()
+                if sym and sym != "TATAMOTORS":
+                    directory[sym] = name or sym
+            for raw_sym in (cached.get("nse_eq_symbols") or []):
+                sym = str(raw_sym).strip().upper()
+                if sym and sym != "TATAMOTORS" and sym not in cached_eq_symbols and re.match(r"^[A-Z0-9&-]{2,15}$", sym):
+                    cached_eq_symbols.append(sym)
+        except Exception:
+            pass
 
     try:
         nse_url = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
@@ -660,6 +678,15 @@ def fetch_demat_universe() -> Tuple[Dict[str, str], List[str]]:
     except Exception:
         pass
 
+    if not nse_eq_symbols:
+        if cached_eq_symbols:
+            nse_eq_symbols = list(cached_eq_symbols)
+        else:
+            # Build clean ticker list from cached NSE+BSE directory when live CSV is blocked
+            nse_eq_symbols = [
+                sym for sym in sorted(directory.keys())
+                if re.match(r"^[A-Z][A-Z0-9&-]{1,14}$", sym) and "-RE" not in sym and not sym.isdigit()
+            ][:2800]
     if not nse_eq_symbols:
         nse_eq_symbols = sorted(FALLBACK_NSE_UNIVERSE.keys())
 
@@ -736,23 +763,26 @@ def _scan_spark_batch(batch: List[str]) -> Tuple[List[Dict], bool]:
                 ret_3m = ((ltp - base_3m) / base_3m) * 100.0 if base_3m else 0.0
                 sma_20 = float(np.mean(closes[-20:]))
                 sma_50 = float(np.mean(closes[-50:])) if len(closes) >= 50 else sma_20
+                hi_20 = float(max(closes[-21:-1])) if len(closes) >= 21 else float(max(closes[:-1]))
                 hi_52 = float(meta.get("fiftyTwoWeekHigh") or max(closes))
                 pct_of_hi = (ltp / hi_52) if hi_52 > 0 else 0.5
                 rsi = _compute_rsi_14(closes)
 
                 # Short-term ("next days") quantitative breakout & trend score
                 score = (
-                    0.28 * (max(-15.0, min(15.0, day_chg)) / 4.0)
+                    0.26 * (max(-15.0, min(15.0, day_chg)) / 4.0)
                     + 0.28 * (max(-25.0, min(25.0, ret_5d)) / 8.0)
                     + 0.24 * (max(-35.0, min(45.0, ret_1m)) / 15.0)
-                    + 0.20 * (max(-45.0, min(70.0, ret_3m)) / 25.0)
+                    + 0.22 * (max(-45.0, min(70.0, ret_3m)) / 25.0)
                 )
                 if ltp > sma_20:
                     score += 0.45
                 if ltp > sma_50:
                     score += 0.40
                 if sma_20 > sma_50:
-                    score += 0.30
+                    score += 0.35
+                if ltp > hi_20 and day_chg > 0:
+                    score += 0.45
                 if pct_of_hi >= 0.72:
                     score += 0.50 * min(1.0, (pct_of_hi - 0.65) / 0.35)
                 elif pct_of_hi < 0.45:
@@ -761,13 +791,27 @@ def _scan_spark_batch(batch: List[str]) -> Tuple[List[Dict], bool]:
                     if 52.0 <= rsi <= 74.0:
                         score += 0.40
                     elif rsi > 82.0:
-                        score -= 0.45
+                        score -= 0.50
                     elif rsi < 30.0:
                         score -= 0.25
                 if daily_val_inr >= 5e8:  # >= ₹50 Cr liquidity
                     score += 0.45
                 elif daily_val_inr >= 1e8:  # >= ₹10 Cr liquidity
                     score += 0.25
+
+                # Fresh rapid-rise starter score (catches stocks JUST breaking out before +40% rally!)
+                fresh_breakout = (
+                    day_chg >= 2.0
+                    and day_chg <= 16.0
+                    and ltp >= hi_20 * 0.995
+                    and ltp > sma_20
+                    and daily_val_inr >= 5e7
+                    and (rsi is None or rsi <= 78.0)
+                )
+                starter_score = (
+                    day_chg * 0.8 + max(0.0, ret_5d) * 0.35 + (1.0 if ltp > sma_50 else 0.0)
+                    + (0.8 if daily_val_inr >= 2e8 else 0.0)
+                ) if fresh_breakout else -1.0
 
                 parsed.append({
                     "symbol": sym,
@@ -778,6 +822,8 @@ def _scan_spark_batch(batch: List[str]) -> Tuple[List[Dict], bool]:
                     "ret_3m": ret_3m,
                     "daily_val_inr": daily_val_inr,
                     "score": score,
+                    "fresh_breakout": fresh_breakout,
+                    "starter_score": starter_score,
                 })
             return parsed, True
         except Exception:
@@ -790,12 +836,13 @@ def _scan_spark_batch(batch: List[str]) -> Tuple[List[Dict], bool]:
 def scan_full_demat_universe(
     nse_eq_symbols: List[str],
     exclude_symbols: Set[str],
-    top_n: int = 34,
-    crash_n: int = 8,
+    top_n: int = 30,
+    starter_n: int = 12,
+    crash_n: int = 12,
 ) -> Tuple[List[str], List[str], Dict]:
     """
     Stage-1 scan across ALL active NSE EQ demat stocks (~2,470) via batched Yahoo spark calls.
-    Returns (top_breakout_candidates, sharp_crash_candidates, scan_stats).
+    Returns (top_and_fresh_breakout_candidates, sharp_crash_candidates, scan_stats).
     """
     t0 = time.time()
     clean_syms = [s for s in nse_eq_symbols if s and s not in exclude_symbols and "-RE" not in s]
@@ -817,11 +864,22 @@ def scan_full_demat_universe(
             except Exception:
                 batches_failed += 1
 
-    # Top liquid profitable / breakout setups for next days
-    top_picks = [
+    # Top liquid profitable / trend leaders
+    trend_picks = [
         r["symbol"]
         for r in sorted(rows, key=lambda x: x["score"], reverse=True)[:top_n]
     ]
+    # Fresh rapid-rise breakout starters (just crossing 20-day high on strong liquidity!)
+    starters = [
+        r["symbol"]
+        for r in sorted(
+            [r for r in rows if r["fresh_breakout"] and r["symbol"] not in trend_picks],
+            key=lambda x: x["starter_score"],
+            reverse=True,
+        )[:starter_n]
+    ]
+    top_picks = trend_picks + starters
+
     # Sharp liquid sell-offs across the full market for Fall Alerts
     crash_pool = [
         r for r in rows
@@ -838,6 +896,8 @@ def scan_full_demat_universe(
         "batches_ok": batches_ok,
         "batches_failed": batches_failed,
         "demat_liquid_qualified": len(rows),
+        "trend_candidates_selected": len(trend_picks),
+        "fresh_breakout_starters_selected": len(starters),
         "top_candidates_selected": len(top_picks),
         "crash_candidates_selected": len(crash_picks),
         "elapsed_sec": round(time.time() - t0, 2),
@@ -1277,11 +1337,52 @@ def _fetch_yahoo_chart_ohlcv(yf_sym: str) -> Optional[Tuple[List[float], List[fl
     return None
 
 
+def fetch_nifty_benchmark() -> Dict:
+    """Fetch Nifty 50 (^NSEI) 6M history once per run for Relative Strength & market regime."""
+    bench = {
+        "nifty_last": 0.0,
+        "nifty_5d_pct": 0.0,
+        "nifty_1m_pct": 0.0,
+        "nifty_3m_pct": 0.0,
+        "nifty_above_50dma": False,
+        "regime": "NEUTRAL",
+    }
+    ohlcv = _fetch_yahoo_chart_ohlcv("^NSEI")
+    if ohlcv is not None:
+        closes = ohlcv[0]
+        if len(closes) >= 2:
+            last = closes[-1]
+            b5 = closes[-6] if len(closes) >= 6 else closes[0]
+            b1m = closes[-22] if len(closes) >= 22 else closes[0]
+            b3m = closes[-64] if len(closes) >= 64 else closes[0]
+            sma50 = float(np.mean(closes[-50:])) if len(closes) >= 50 else float(np.mean(closes))
+            r5 = ((last - b5) / b5) * 100.0 if b5 else 0.0
+            r1m = ((last - b1m) / b1m) * 100.0 if b1m else 0.0
+            r3m = ((last - b3m) / b3m) * 100.0 if b3m else 0.0
+            above_50 = last >= sma50
+            if r1m >= 2.0 and above_50:
+                regime = "BULLISH"
+            elif r1m <= -3.0 or (not above_50 and r5 <= -1.5):
+                regime = "RISK_OFF"
+            else:
+                regime = "NEUTRAL"
+            bench = {
+                "nifty_last": round(last, 2),
+                "nifty_5d_pct": round(r5, 2),
+                "nifty_1m_pct": round(r1m, 2),
+                "nifty_3m_pct": round(r3m, 2),
+                "nifty_above_50dma": above_50,
+                "regime": regime,
+            }
+    return bench
+
+
 def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
     fallback_ltp = stock.ref_price if stock.ref_price > 0 else 0.0
     data = {
         "ltp": fallback_ltp,
         "day_change_pct": 0.0,
+        "ret_5d_pct": 0.0,
         "ret_1m_pct": 0.0,
         "ret_3m_pct": 0.0,
         "ret_6m_pct": 0.0,
@@ -1290,13 +1391,20 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
         "sma_20": fallback_ltp,
         "sma_50": fallback_ltp,
         "rsi_14": None,
+        "atr_14_pct": None,
+        "volatility_20d_pct": None,
+        "close_pos_in_range": 0.5,
         "support_10d": round(fallback_ltp * 0.96, 2) if fallback_ltp else 0.0,
         "resistance_10d": round(fallback_ltp * 1.04, 2) if fallback_ltp else 0.0,
         "below_20dma": False,
         "below_50dma": False,
+        "above_50dma": False,
+        "golden_cross_20_50": False,
         "above_20dma_breakout": False,
         "broke_10d_low": False,
+        "broke_20d_low": False,
         "broke_10d_high": False,
+        "breakout_20d_high": False,
         "distribution_warning": False,
         "accumulation_breakout": False,
         "tech_warning_reasons": [],
@@ -1310,10 +1418,12 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
         resolved_yf = yf_sym
         ltp = closes[-1]
         prev = closes[-2]
+        base_5d = closes[-6] if len(closes) >= 6 else closes[0]
         base_1m = closes[-22] if len(closes) >= 22 else closes[0]
         base_3m = closes[-64] if len(closes) >= 64 else closes[0]
         base_6m = closes[0]
         day_chg = ((ltp - prev) / prev) * 100.0 if prev else 0.0
+        ret_5d = ((ltp - base_5d) / base_5d) * 100.0 if base_5d else 0.0
         ret_1m = ((ltp - base_1m) / base_1m) * 100.0 if base_1m else 0.0
         ret_3m = ((ltp - base_3m) / base_3m) * 100.0 if base_3m else 0.0
         ret_6m = ((ltp - base_6m) / base_6m) * 100.0 if base_6m else 0.0
@@ -1329,41 +1439,83 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
                 if avg_vol > 0:
                     vol_ratio = float(vols[-1] / avg_vol)
 
+        # ATR-14 % and annualized 20-day volatility for real stop-loss & risk-adjusted ranking
+        atr_14_pct = None
+        if len(closes) >= 15 and len(highs) == len(closes) and len(lows) == len(closes):
+            trs = []
+            for idx in range(-14, 0):
+                h_i, l_i, pc = highs[idx], lows[idx], closes[idx - 1]
+                trs.append(max(h_i - l_i, abs(h_i - pc), abs(l_i - pc)))
+            if trs and ltp > 0:
+                atr_14_pct = round((float(np.mean(trs)) / ltp) * 100.0, 2)
+
+        vol_20d_pct = None
+        if len(closes) >= 21:
+            rets = np.diff(closes[-21:]) / np.array(closes[-21:-1])
+            vol_20d_pct = round(float(np.std(rets)) * (252.0 ** 0.5) * 100.0, 1)
+
+        # Close position within today's high-low range (1.0 = closed at highs, 0.0 = closed at lows)
+        day_hi = highs[-1] if highs else ltp
+        day_lo = lows[-1] if lows else ltp
+        close_pos = round((ltp - day_lo) / (day_hi - day_lo), 2) if (day_hi - day_lo) > 0 else 0.5
+
         sma_20 = float(np.mean(closes[-20:])) if len(closes) >= 20 else float(np.mean(closes))
         sma_50 = float(np.mean(closes[-50:])) if len(closes) >= 50 else sma_20
         rsi_14 = _compute_rsi_14(closes)
         prior_10d_low = float(min(lows[-11:-1])) if len(lows) >= 11 else float(min(lows[:-1]))
+        prior_20d_low = float(min(lows[-21:-1])) if len(lows) >= 21 else prior_10d_low
         prior_10d_high = float(max(highs[-11:-1])) if len(highs) >= 11 else float(max(highs[:-1]))
+        prior_20d_high = float(max(highs[-21:-1])) if len(highs) >= 21 else prior_10d_high
 
         below_20dma = ltp < (sma_20 * 0.985)
         below_50dma = len(closes) >= 50 and ltp < (sma_50 * 0.98)
+        above_50dma = len(closes) >= 50 and ltp > (sma_50 * 1.01)
+        golden_cross = len(closes) >= 50 and sma_20 > (sma_50 * 1.005)
         above_20dma_breakout = ltp > (sma_20 * 1.015) and day_chg > 0
         broke_10d_low = ltp < prior_10d_low
+        broke_20d_low = len(lows) >= 21 and ltp < prior_20d_low
         broke_10d_high = ltp > prior_10d_high
-        distribution_warning = (day_chg <= -1.5 and vol_ratio >= 1.55) or (day_chg <= -4.5 and vol_ratio >= 1.2)
-        accumulation_breakout = (day_chg >= 2.0 and vol_ratio >= 1.60)
+        breakout_20d_high = len(highs) >= 21 and ltp > prior_20d_high and day_chg > 0
+        distribution_warning = (
+            (day_chg <= -1.5 and vol_ratio >= 1.55)
+            or (day_chg <= -4.0 and vol_ratio >= 1.2)
+            or (day_chg <= -2.5 and close_pos <= 0.20 and vol_ratio >= 1.3)
+        )
+        accumulation_breakout = (
+            (day_chg >= 2.0 and vol_ratio >= 1.60 and close_pos >= 0.55)
+            or (day_chg >= 3.5 and vol_ratio >= 1.80)
+        )
 
         tech_warnings = []
         if distribution_warning:
             tech_warnings.append(f"Heavy selling / distribution: {day_chg:+.2f}% on {vol_ratio:.2f}x volume")
-        if broke_10d_low:
+        if broke_20d_low:
+            tech_warnings.append(f"Broke 20-day support low (₹{prior_20d_low:.2f})")
+        elif broke_10d_low:
             tech_warnings.append(f"Broke 10-day support low (₹{prior_10d_low:.2f})")
         if below_20dma and day_chg < 0:
             tech_warnings.append(f"Trading below 20-DMA (₹{sma_20:.2f})")
         if below_50dma and ret_1m <= -5.0:
             tech_warnings.append(f"Below 50-DMA (₹{sma_50:.2f}) with 1M drop {ret_1m:+.1f}%")
+        if day_chg <= -1.5 and close_pos <= 0.20:
+            tech_warnings.append("Weak closing near day's low (sellers in control)")
 
         tech_bullish = []
         if accumulation_breakout:
             tech_bullish.append(f"Volume breakout: {day_chg:+.2f}% on {vol_ratio:.2f}x volume accumulation")
-        if broke_10d_high:
+        if breakout_20d_high:
+            tech_bullish.append(f"Cleared 20-day resistance high (₹{prior_20d_high:.2f})")
+        elif broke_10d_high:
             tech_bullish.append(f"Cleared 10-day resistance high (₹{prior_10d_high:.2f})")
         if above_20dma_breakout:
             tech_bullish.append(f"Momentum above 20-DMA (₹{sma_20:.2f})")
+        if golden_cross and above_50dma and day_chg > 0:
+            tech_bullish.append(f"Trend aligned (20-DMA > 50-DMA ₹{sma_50:.2f})")
 
         data = {
             "ltp": round(ltp, 2),
             "day_change_pct": round(day_chg, 2),
+            "ret_5d_pct": round(ret_5d, 2),
             "ret_1m_pct": round(ret_1m, 2),
             "ret_3m_pct": round(ret_3m, 2),
             "ret_6m_pct": round(ret_6m, 2),
@@ -1372,13 +1524,20 @@ def fetch_live_market_snapshot(stock: StockProfile) -> Tuple[Dict, str]:
             "sma_20": round(sma_20, 2),
             "sma_50": round(sma_50, 2),
             "rsi_14": rsi_14,
+            "atr_14_pct": atr_14_pct,
+            "volatility_20d_pct": vol_20d_pct,
+            "close_pos_in_range": close_pos,
             "support_10d": round(prior_10d_low, 2),
             "resistance_10d": round(prior_10d_high, 2),
             "below_20dma": below_20dma,
             "below_50dma": below_50dma,
+            "above_50dma": above_50dma,
+            "golden_cross_20_50": golden_cross,
             "above_20dma_breakout": above_20dma_breakout,
             "broke_10d_low": broke_10d_low,
+            "broke_20d_low": broke_20d_low,
             "broke_10d_high": broke_10d_high,
+            "breakout_20d_high": breakout_20d_high,
             "distribution_warning": distribution_warning,
             "accumulation_breakout": accumulation_breakout,
             "tech_warning_reasons": tech_warnings,
@@ -1774,7 +1933,13 @@ def predict_horizons(
     is_tagged: bool,
     is_custom: bool = False,
     tagged_baseline_price: Optional[float] = None,
+    nifty_bench: Optional[Dict] = None,
 ) -> Dict:
+    bench = nifty_bench or {}
+    nifty_1m = float(bench.get("nifty_1m_pct") or 0.0)
+    nifty_3m = float(bench.get("nifty_3m_pct") or 0.0)
+    nifty_regime = str(bench.get("regime") or "NEUTRAL")
+
     event_score, analogs, granular_notes = compute_event_score(stock, news_info)
 
     roce_norm = 0.0
@@ -1782,24 +1947,38 @@ def predict_horizons(
         roce_norm = max(-0.8, min(1.0, (stock.roce_pct - 12.0) / 35.0))
     fund_score = max(-1.0, min(1.0, 0.45 * roce_norm + 0.35 * stock.margin_signal + 0.20 * stock.debt_health))
 
+    is_live = market["source"] == "yfinance_live"
+    rs_1m = round(market["ret_1m_pct"] - nifty_1m, 2) if is_live else 0.0
+    rs_3m = round(market.get("ret_3m_pct", 0.0) - nifty_3m, 2) if is_live else 0.0
+    close_pos = float(market.get("close_pos_in_range", 0.5))
+
     mom_raw = (
-        0.45 * (market["ret_1m_pct"] / 15.0)
-        + 0.25 * (market.get("ret_3m_pct", 0.0) / 25.0)
-        + 0.30 * (market["day_change_pct"] / 4.0)
+        0.18 * (market.get("ret_5d_pct", 0.0) / 8.0)
+        + 0.30 * (market["ret_1m_pct"] / 15.0)
+        + 0.18 * (market.get("ret_3m_pct", 0.0) / 25.0)
+        + 0.20 * (market["day_change_pct"] / 4.0)
+        + 0.14 * (rs_1m / 12.0)
     )
+    if market.get("golden_cross_20_50") and market.get("above_50dma"):
+        mom_raw += 0.10
+    if market["day_change_pct"] >= 1.5 and close_pos >= 0.72:
+        mom_raw += 0.08
+    elif market["day_change_pct"] <= -1.5 and close_pos <= 0.22:
+        mom_raw -= 0.08
+
     rsi = market.get("rsi_14")
-    if rsi is not None and rsi > 78.0 and mom_raw > 0:
-        mom_raw *= 0.80  # avoid blindly chasing overextended parabolic moves
+    if rsi is not None and rsi > 80.0 and mom_raw > 0:
+        mom_raw *= 0.78  # avoid chasing parabolic exhaustion spikes
     vol_boost = 1.15 if market["vol_ratio"] >= 1.5 else (0.85 if market["vol_ratio"] < 0.6 else 1.0)
     mom_score = max(-1.0, min(1.0, mom_raw * vol_boost))
 
-    regime_score = (0.25 * stock.debt_health) - (0.30 * stock.regulatory_risk) + (0.15 if stock.cohort != "WEALTH_DESTROYER" else -0.25)
+    regime_adj = 0.08 if nifty_regime == "BULLISH" else (-0.08 if nifty_regime == "RISK_OFF" else 0.0)
+    regime_score = (0.25 * stock.debt_health) - (0.30 * stock.regulatory_risk) + (0.15 if stock.cohort != "WEALTH_DESTROYER" else -0.25) + regime_adj
     regime_score = max(-1.0, min(1.0, regime_score))
 
     ltp = market["ltp"]
     horizon_forecasts = {}
     news_shock = news_info.get("news_shock_score", 0.0)
-    is_live = market["source"] == "yfinance_live"
 
     for h_key, cfg in HORIZONS.items():
         composite = (
@@ -1814,6 +1993,8 @@ def predict_horizons(
         elif h_key == "1M":
             composite += 0.10 * news_shock
 
+        if nifty_regime == "RISK_OFF" and composite > 0:
+            composite *= 0.90
         if stock.cohort == "WEALTH_DESTROYER" and composite > 0:
             composite *= 0.65
 
@@ -1829,7 +2010,8 @@ def predict_horizons(
                     - composite * 36.0
                     + stock.regulatory_risk * 14.0
                     + max(0.0, -stock.governance_score) * 18.0
-                    + max(0.0, -news_shock) * 22.0,
+                    + max(0.0, -news_shock) * 22.0
+                    + (4.0 if nifty_regime == "RISK_OFF" else 0.0),
                 ),
             ),
             1,
@@ -1847,13 +2029,30 @@ def predict_horizons(
             "confidence_pct": confidence,
         }
 
+    # ATR-based dynamic stop-loss & risk-reward ratio (based on 1M expected upside vs stop distance)
+    atr_pct = market.get("atr_14_pct")
+    sup_10d = float(market.get("support_10d") or 0.0)
+    suggested_stop_loss = None
+    risk_reward_ratio = None
+    if ltp > 0:
+        atr_stop = ltp * (1.0 - max(0.035, min(0.11, (atr_pct or 3.0) * 1.8 / 100.0)))
+        sup_stop = sup_10d * 0.99 if (0 < sup_10d < ltp) else atr_stop
+        stop_val = max(atr_stop, sup_stop) if (sup_stop >= ltp * 0.89 and sup_stop <= ltp * 0.975) else atr_stop
+        suggested_stop_loss = round(min(ltp * 0.975, max(ltp * 0.85, stop_val)), 2)
+        stop_dist_pct = ((ltp - suggested_stop_loss) / ltp) * 100.0
+        if stop_dist_pct > 0 and horizon_forecasts["1M"]["expected_return_pct"] > 0:
+            risk_reward_ratio = round(horizon_forecasts["1M"]["expected_return_pct"] / stop_dist_pct, 2)
+
     neg_news_strength = news_info.get("negative_news_strength", 0.0)
     pre_fall_risk_score = 0.0
     pre_fall_risk_score += max(max(0.0, -news_shock), 0.75 * neg_news_strength) * 46.0
     pre_fall_risk_score += 18.0 if market.get("distribution_warning") else 0.0
-    pre_fall_risk_score += 12.0 if market.get("broke_10d_low") else 0.0
+    pre_fall_risk_score += 14.0 if market.get("broke_20d_low") else (10.0 if market.get("broke_10d_low") else 0.0)
     pre_fall_risk_score += 8.0 if (market.get("below_20dma") and market["day_change_pct"] < 0) else 0.0
     pre_fall_risk_score += 6.0 if (market.get("below_50dma") and market["ret_1m_pct"] <= -5.0) else 0.0
+    pre_fall_risk_score += 6.0 if (market["day_change_pct"] <= -1.5 and close_pos <= 0.20) else 0.0
+    pre_fall_risk_score += 6.0 if (is_live and rs_1m <= -8.0) else 0.0
+    pre_fall_risk_score += 5.0 if (rsi is not None and rsi < 38.0 and market["day_change_pct"] < 0) else 0.0
     pre_fall_risk_score += max(0.0, -horizon_forecasts["1W"]["expected_return_pct"]) * 3.0
     pre_fall_risk_score += stock.regulatory_risk * 14.0
     pre_fall_risk_score += max(0.0, -stock.governance_score) * 16.0
@@ -1869,10 +2068,28 @@ def predict_horizons(
     else:
         fall_warning_level = "LOW"
 
+    early_warning_flags: List[str] = []
+    if market.get("distribution_warning"):
+        early_warning_flags.append("HEAVY_SELLING_VOLUME")
+    if market.get("broke_20d_low"):
+        early_warning_flags.append("BROKE_20D_SUPPORT")
+    elif market.get("broke_10d_low"):
+        early_warning_flags.append("BROKE_10D_SUPPORT")
+    if market.get("below_50dma") and market["ret_1m_pct"] <= -5.0:
+        early_warning_flags.append("BELOW_50DMA_DOWNTREND")
+    if market["day_change_pct"] <= -1.5 and close_pos <= 0.20:
+        early_warning_flags.append("CLOSED_NEAR_DAY_LOW")
+    if is_live and rs_1m <= -8.0:
+        early_warning_flags.append("LAGGING_NIFTY_SHARPLY")
+    if news_info.get("negative_triggers"):
+        early_warning_flags.append("NEGATIVE_NEWS_CATALYST")
+
     fall_reasons: List[str] = []
     fall_reasons.extend(news_info.get("negative_triggers", []))
     fall_reasons.extend(market.get("tech_warning_reasons", []))
     fall_reasons.extend([n for n in news_info.get("cause_effect_notes", []) if "Headwind" in n])
+    if is_live and rs_1m <= -8.0:
+        fall_reasons.append(f"Underperforming Nifty 50 by {rs_1m:+.1f}% over 1M -> Impact: Relative weakness warning")
 
     if horizon_forecasts["1W"]["expected_return_pct"] <= -3.5:
         fall_reasons.append(f"Projected 1W drop {horizon_forecasts['1W']['expected_return_pct']}% (pre-fall threshold <= -3.5%) -> Impact: Near-term downside momentum")
@@ -1888,6 +2105,8 @@ def predict_horizons(
         or horizon_forecasts["1M"]["expected_return_pct"] <= -8.0
     )
 
+    # Volatility- & RS-adjusted profitability score for Top 20 ranking
+    vol_20d = market.get("volatility_20d_pct")
     profit_score = (
         (0.30 * horizon_forecasts["1W"]["expected_return_pct"]
          + 0.30 * horizon_forecasts["1M"]["expected_return_pct"]
@@ -1895,24 +2114,43 @@ def predict_horizons(
          + 0.15 * horizon_forecasts["6M"]["expected_return_pct"])
         * (horizon_forecasts["1M"]["confidence_pct"] / 100.0)
     )
-    if profit_score > 0 and fall_warning_level in ("CRITICAL", "ELEVATED"):
-        profit_score *= 0.40
-    elif profit_score > 0 and major_fall_alert:
-        profit_score *= 0.65
+    if profit_score > 0:
+        if is_live and rs_1m >= 5.0:
+            profit_score *= 1.08
+        if market.get("golden_cross_20_50") and market.get("above_50dma"):
+            profit_score *= 1.06
+        if vol_20d is not None and vol_20d > 65.0:
+            profit_score *= 0.88  # prefer cleaner risk-adjusted returns over erratic whipsaws
+        if fall_warning_level in ("CRITICAL", "ELEVATED"):
+            profit_score *= 0.35
+        elif major_fall_alert:
+            profit_score *= 0.65
     profit_score = round(profit_score, 2)
 
     pos_news_strength = news_info.get("positive_news_strength", 0.0)
     surge_radar_score = 0.0
-    surge_radar_score += pos_news_strength * 40.0
-    surge_radar_score += max(0.0, news_info.get("cause_effect_score", 0.0)) * 12.0
-    surge_radar_score += 18.0 if market.get("accumulation_breakout") else 0.0
-    surge_radar_score += 10.0 if market.get("broke_10d_high") else 0.0
+    surge_radar_score += pos_news_strength * 36.0
+    surge_radar_score += max(0.0, news_info.get("cause_effect_score", 0.0)) * 10.0
+    surge_radar_score += 20.0 if market.get("accumulation_breakout") else 0.0
+    surge_radar_score += 12.0 if market.get("breakout_20d_high") else (8.0 if market.get("broke_10d_high") else 0.0)
     surge_radar_score += 8.0 if market.get("above_20dma_breakout") else 0.0
-    surge_radar_score += max(0.0, horizon_forecasts["1W"]["expected_return_pct"]) * 3.2
-    surge_radar_score += max(0.0, horizon_forecasts["1M"]["expected_return_pct"]) * 1.3
-    surge_radar_score += max(0.0, fund_score) * 10.0
+    surge_radar_score += 6.0 if (market["day_change_pct"] >= 1.5 and close_pos >= 0.72) else 0.0
+    surge_radar_score += 6.0 if (is_live and rs_1m >= 5.0 and market["day_change_pct"] >= 0.5) else 0.0
+    surge_radar_score += max(0.0, horizon_forecasts["1W"]["expected_return_pct"]) * 3.0
+    surge_radar_score += max(0.0, horizon_forecasts["1M"]["expected_return_pct"]) * 1.2
+    surge_radar_score += max(0.0, fund_score) * 8.0
     if news_shock < 0:
         surge_radar_score *= 0.45
+
+    # Prevent yesterday's positive headlines from putting a stock that is FALLING sharply today into Surge Radar!
+    selling_override = (
+        market["day_change_pct"] <= -3.5
+        or (market["day_change_pct"] <= -2.0 and market["vol_ratio"] >= 1.5)
+        or fall_warning_level in ("CRITICAL", "ELEVATED")
+    )
+    if selling_override:
+        surge_radar_score *= 0.25
+
     surge_radar_score = round(min(100.0, surge_radar_score), 1)
 
     if surge_radar_score >= 70.0:
@@ -1925,19 +2163,35 @@ def predict_horizons(
         surge_level = "LOW"
 
     surge_reasons: List[str] = []
-    surge_reasons.extend(news_info.get("positive_triggers", []))
-    surge_reasons.extend([n for n in news_info.get("cause_effect_notes", []) if "Tailwind" in n])
-    surge_reasons.extend(market.get("tech_bullish_reasons", []))
-    if horizon_forecasts["1W"]["expected_return_pct"] >= 3.0:
-        surge_reasons.append(f"Blended 1W upside +{horizon_forecasts['1W']['expected_return_pct']:.2f}% (Target ₹{horizon_forecasts['1W']['target_price']:.2f}) -> Impact: Short-term breakout upside")
-    if stock.pat_growth_pct >= 50.0:
-        surge_reasons.append(f"PAT growth +{stock.pat_growth_pct:.1f}% YoY -> Impact: Earnings compounding tailwind")
+    if not selling_override:
+        surge_reasons.extend(news_info.get("positive_triggers", []))
+        surge_reasons.extend([n for n in news_info.get("cause_effect_notes", []) if "Tailwind" in n])
+        surge_reasons.extend(market.get("tech_bullish_reasons", []))
+        if is_live and rs_1m >= 5.0:
+            surge_reasons.append(f"Beating Nifty 50 by {rs_1m:+.1f}% over 1M -> Impact: Relative institutional strength")
+        if horizon_forecasts["1W"]["expected_return_pct"] >= 3.0:
+            surge_reasons.append(f"Blended 1W upside +{horizon_forecasts['1W']['expected_return_pct']:.2f}% (Target ₹{horizon_forecasts['1W']['target_price']:.2f}) -> Impact: Short-term breakout upside")
+        if stock.pat_growth_pct >= 50.0:
+            surge_reasons.append(f"PAT growth +{stock.pat_growth_pct:.1f}% YoY -> Impact: Earnings compounding tailwind")
 
-    rapid_rise_alert = (
+    rapid_rise_alert = (not selling_override) and (
         surge_radar_score >= 50.0
-        or (pos_news_strength >= 0.60 and horizon_forecasts["1W"]["expected_return_pct"] >= 2.0)
-        or (bool(market.get("accumulation_breakout")) and market["day_change_pct"] >= 5.0 and neg_news_strength < 0.3)
+        or (pos_news_strength >= 0.60 and market["day_change_pct"] >= 1.0 and horizon_forecasts["1W"]["expected_return_pct"] >= 1.8)
+        or (bool(market.get("accumulation_breakout")) and market["day_change_pct"] >= 4.5 and neg_news_strength < 0.3)
     )
+
+    if fall_warning_level == "CRITICAL":
+        entry_signal = "AVOID"
+    elif fall_warning_level == "ELEVATED" or selling_override:
+        entry_signal = "CAUTION"
+    elif rapid_rise_alert and (market.get("breakout_20d_high") or market.get("accumulation_breakout")):
+        entry_signal = "BREAKOUT"
+    elif rapid_rise_alert or (profit_score >= 3.5 and is_live and rs_1m >= 3.0):
+        entry_signal = "ACCUMULATION"
+    elif profit_score >= 2.0 and not major_fall_alert:
+        entry_signal = "MOMENTUM"
+    else:
+        entry_signal = "WATCH"
 
     since_tagged_change_inr = None
     since_tagged_change_pct = None
@@ -1954,6 +2208,9 @@ def predict_horizons(
             f"Rev Growth: {stock.rev_growth_pct:+.1f}%",
             f"PAT Growth: {stock.pat_growth_pct:+.1f}%",
             f"RSI(14): {rsi}" if rsi is not None else "",
+            f"ATR(14): {atr_pct}%" if atr_pct is not None else "",
+            f"RS vs Nifty 1M: {rs_1m:+.1f}%" if is_live else "",
+            f"Stop Loss: ₹{suggested_stop_loss}" if suggested_stop_loss is not None else "",
             f"Gov Score: {stock.governance_score:+.2f}",
             f"Debt Health: {stock.debt_health:+.2f}",
             f"Reg Risk: {stock.regulatory_risk:.2f}",
@@ -1975,16 +2232,26 @@ def predict_horizons(
         "since_tagged_change_inr": since_tagged_change_inr,
         "since_tagged_change_pct": since_tagged_change_pct,
         "day_change_pct": market["day_change_pct"],
+        "ret_5d_pct": market.get("ret_5d_pct", 0.0),
         "ret_1m_pct": market["ret_1m_pct"],
         "ret_3m_pct": market.get("ret_3m_pct", 0.0),
         "ret_6m_pct": market.get("ret_6m_pct", 0.0),
         "pct_from_6m_high": market.get("pct_from_6m_high", 0.0),
+        "relative_strength_1m_vs_nifty": rs_1m,
+        "relative_strength_3m_vs_nifty": rs_3m,
         "vol_ratio": market["vol_ratio"],
         "sma_20": market["sma_20"],
         "sma_50": market.get("sma_50", market["sma_20"]),
         "rsi_14": rsi,
+        "atr_14_pct": atr_pct,
+        "volatility_20d_pct": vol_20d,
+        "close_pos_in_range": close_pos,
         "support_10d": market["support_10d"],
         "resistance_10d": market["resistance_10d"],
+        "suggested_stop_loss": suggested_stop_loss,
+        "risk_reward_ratio": risk_reward_ratio,
+        "entry_signal": entry_signal,
+        "early_warning_flags": early_warning_flags,
         "event_score": round(event_score, 3),
         "cause_effect_score": news_info.get("cause_effect_score", 0.0),
         "profit_score": profit_score,
@@ -2000,7 +2267,7 @@ def predict_horizons(
         "key_historical_events": stock.key_historical_events,
         "financial_numbers": stock.financial_numbers,
         "event_impacts": stock.event_impacts + granular_notes,
-        "all_granular_numbers": all_numbers[:16],
+        "all_granular_numbers": all_numbers[:18],
         "recent_headlines": news_info.get("recent_headlines", []),
         "news_sources_checked": news_info.get("sources_checked", []),
         "major_fall_alert": major_fall_alert,
@@ -2014,6 +2281,7 @@ def _evaluate_profile(
     baselines: Dict[str, float],
     market_feed_items: List[Tuple[str, Optional[float], str]],
     is_custom: bool = False,
+    nifty_bench: Optional[Dict] = None,
 ) -> Dict:
     sym_up = stock.symbol.upper()
     is_tagged = sym_up in tagged_set
@@ -2026,6 +2294,7 @@ def _evaluate_profile(
         is_tagged=is_tagged,
         is_custom=is_custom,
         tagged_baseline_price=baselines.get(sym_up),
+        nifty_bench=nifty_bench,
     )
 
 
@@ -2053,9 +2322,10 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     os.makedirs(out_dir, exist_ok=True)
     now_ist = dt.datetime.now(IST)
 
-    demat_directory, nse_eq_symbols = fetch_demat_universe()
+    demat_directory, nse_eq_symbols = fetch_demat_universe(out_dir)
     selected_symbols, baselines = load_user_selected_data(tagged_cli, out_dir)
     tagged_set = set(selected_symbols)
+    nifty_bench = fetch_nifty_benchmark()
 
     market_feed_items, feed_counts = fetch_market_wide_breakout_feed(now_ist)
 
@@ -2063,8 +2333,9 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     stage1_top, stage1_crashes, stage1_stats = scan_full_demat_universe(
         nse_eq_symbols,
         exclude_symbols=core_symbols | tagged_set,
-        top_n=34,
-        crash_n=8,
+        top_n=30,
+        starter_n=12,
+        crash_n=12,
     )
     stage1_set = set(stage1_top) | set(stage1_crashes)
     supp_movers, discovery_stats = discover_live_demat_movers(
@@ -2090,7 +2361,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {
-            pool.submit(_evaluate_profile, prof, tagged_set, baselines, market_feed_items, is_cust): prof.symbol
+            pool.submit(_evaluate_profile, prof, tagged_set, baselines, market_feed_items, is_cust, nifty_bench): prof.symbol
             for prof, is_cust in tasks
         }
         for fut in as_completed(futures):
@@ -2131,12 +2402,16 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
     }
 
     news_surge_radar = sorted(
-        [r for r in all_results if r["surge_radar_score"] >= 34.0 or r["rapid_rise_alert"]],
+        [r for r in all_results if (r["surge_radar_score"] >= 34.0 or r["rapid_rise_alert"]) and r["entry_signal"] not in ("AVOID", "CAUTION")],
         key=lambda x: x["surge_radar_score"],
         reverse=True,
     )[:20]
     if not news_surge_radar:
-        news_surge_radar = sorted(all_results, key=lambda x: x["surge_radar_score"], reverse=True)[:15]
+        news_surge_radar = sorted(
+            [r for r in all_results if r["entry_signal"] not in ("AVOID", "CAUTION")] or all_results,
+            key=lambda x: x["surge_radar_score"],
+            reverse=True,
+        )[:15]
 
     custom_results = [r for r in all_results if r["is_custom_demat"]]
     tagged_details = sorted(
@@ -2157,6 +2432,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
         "invalid_price_dropped": invalid_price_dropped,
         "stocks_with_headlines": sum(1 for r in all_results if r.get("recent_headlines")),
         "macro_ce_active_count": sum(1 for r in all_results if r.get("cause_effect_score", 0.0) != 0.0),
+        "nifty_benchmark": nifty_bench,
         "stage1_scan": stage1_stats,
         "discovery": discovery_stats,
         "feeds": feed_counts,
@@ -2169,6 +2445,7 @@ def run_cycle(tagged_cli: str, out_dir: str) -> Dict:
             {
                 "generated_at_ist": now_ist.strftime("%Y-%m-%d %H:%M:%S %Z"),
                 "total_demat_equities": len(nse_dir_list),
+                "nse_eq_symbols": sorted(set(nse_eq_symbols)),
                 "equities": nse_dir_list,
             },
             f,

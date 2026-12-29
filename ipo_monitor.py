@@ -2895,123 +2895,164 @@ def estimate_pre_open_listing_price(
     prev_entry: Optional[Dict[str, Any]] = None,
 ) -> IpoRecord:
     """
-    Dynamic listing-price model:
-    1) Fundamental + Category-Weighted Live Demand + Macro estimate
-    2) Reliability-weighted blend with verified, fresh, multi-source live GMP
+    Calibrated dynamic listing-price model:
+    1) Segment-aware (SME vs Mainboard) Peer Valuation + Quality + Institutional Demand + Macro estimate
+       (prevents small-base SME ROE/peer-multiple inflation and penalizes retail-only traps with weak QIB)
+    2) Reliability-weighted blend with verified, fresh, agreeing multi-source live GMP
     3) Tracks delta vs previous run so changing data visibly updates the projection.
     """
     upper = rec.price_high if rec.price_high > 0 else rec.price_low
     if upper <= 0:
         return rec
 
-    anchors = [upper]
+    is_sme = rec.segment == "SME"
     basis = ["Upper Band"]
+
+    # 1. Segment-aware Peer P/E valuation adjustment (capped tighter on SME; demand-gated below 5x)
+    pe_adj = 0.0
+    has_pe_anchor = False
     if rec.peer_pe_median and rec.peer_pe_median > 0 and (
         (rec.pe_post_ipo and rec.pe_post_ipo > 0) or (rec.eps_ttm and rec.eps_ttm > 0)
     ):
-        disc = 0.80 if rec.segment == "MAINBOARD" else 0.72
+        has_pe_anchor = True
+        eff_pe = rec.pe_post_ipo if (rec.pe_post_ipo and rec.pe_post_ipo > 0) else (upper / float(rec.eps_ttm))
+        disc = 0.58 if is_sme else 0.72
         if rec.issue_size_cr > 0 and rec.ofs_cr >= 0.85 * rec.issue_size_cr:
             disc -= 0.05
-        if rec.pe_post_ipo and rec.pe_post_ipo > 0:
-            pe_anchor = upper * ((rec.peer_pe_median * disc) / rec.pe_post_ipo)
-        else:
-            pe_anchor = float(rec.eps_ttm) * rec.peer_pe_median * disc
-        pe_anchor = max(upper * 0.78, min(upper * 1.35, pe_anchor))
-        anchors.append(pe_anchor)
+        ratio = (rec.peer_pe_median * disc) / eff_pe if eff_pe > 0 else 1.0
+        pe_cap = 0.06 if is_sme else 0.12
+        pe_slope = 0.12 if is_sme else 0.22
+        pe_adj = max(-0.10, min(pe_cap, (ratio - 1.0) * pe_slope))
+        if rec.total_x < 5.0 and pe_adj > 0:
+            pe_adj = min(pe_adj, 0.02)
         basis.append(f"Peer P/E {rec.peer_pe_median:.1f}x")
 
-    # Quality adjustment
+    # 2. Quality adjustment (muted on SME because tiny bases inflate ROE)
     quality_adj = 0.0
     if rec.issue_size_cr > 0 and rec.fresh_issue_cr > 0:
-        quality_adj += ((rec.fresh_issue_cr / rec.issue_size_cr) - 0.50) * 0.12
+        quality_adj += ((rec.fresh_issue_cr / rec.issue_size_cr) - 0.50) * 0.04
     elif rec.issue_size_cr > 0 and rec.ofs_cr >= 0.95 * rec.issue_size_cr:
-        quality_adj -= 0.03
+        quality_adj -= 0.02
     if rec.roe_pct is not None and -50.0 <= rec.roe_pct <= 150.0:
-        quality_adj += max(-0.08, min(0.10, (rec.roe_pct - 18.0) * 0.004))
+        roe_scale = 0.0008 if is_sme else 0.0020
+        roe_cap = 0.04 if is_sme else 0.06
+        quality_adj += max(-0.04, min(roe_cap, (rec.roe_pct - 18.0) * roe_scale))
     if rec.debt_to_equity is not None and rec.debt_to_equity > 1.5:
-        quality_adj -= 0.06
-    quality_adj -= min(0.14, 0.032 * len(rec.risk_flags))
+        quality_adj -= 0.03
+    quality_adj -= min(0.12, 0.03 * len(rec.risk_flags))
 
-    # Broker consensus
+    # 3. Broker consensus
     total_reviews = rec.broker_apply + rec.broker_avoid
-    broker_adj = ((rec.broker_apply - rec.broker_avoid) / total_reviews) * 0.08 if total_reviews > 0 else 0.0
+    broker_adj = ((rec.broker_apply - rec.broker_avoid) / total_reviews) * 0.06 if total_reviews > 0 else 0.0
 
-    # Category-weighted demand curve (log-scaled so huge SME spikes stay realistic)
+    # 4. Institutional-anchored demand curve (log-scaled; penalizes retail-only SME frenzy without QIB)
     bid_day = _bidding_day_number(rec, today)
     eff_hni = rec.hni_x if rec.hni_x > 0 else (round((rec.bhni_x * 2.0 + rec.shni_x) / 3.0, 2) if (rec.bhni_x or rec.shni_x) else 0.0)
+    retail_frenzy_trap = (rec.qib_x < 1.0 and rec.retail_x >= 10.0)
     demand_adj = 0.0
     if rec.total_x > 0 or rec.qib_x > 0 or eff_hni > 0 or rec.retail_x > 0:
-        qib_sig = math.log1p(max(0.0, rec.qib_x)) * 0.038       # Institutional weight (strongest)
-        hni_sig = math.log1p(max(0.0, eff_hni)) * 0.022         # HNI/bNII conviction
-        ret_sig = math.log1p(max(0.0, rec.retail_x)) * 0.015    # Retail momentum
-        tot_sig = math.log1p(max(0.0, rec.total_x)) * 0.020
-        raw_demand = min(0.42, (qib_sig * 0.42 + hni_sig * 0.25 + ret_sig * 0.13 + tot_sig * 0.20) * 1.45)
-        # Early bidding day penalty damping (Day 1 subscriptions naturally lag final demand)
-        if bid_day == 1 and rec.total_x < 1.5:
-            raw_demand = max(raw_demand, 0.0)
+        qib_sig = math.log1p(max(0.0, rec.qib_x))
+        hni_sig = math.log1p(max(0.0, eff_hni))
+        tot_sig = math.log1p(max(0.0, rec.total_x))
+        if is_sme:
+            raw_demand = -0.055 + 0.014 * qib_sig + 0.016 * tot_sig
+            if retail_frenzy_trap:
+                raw_demand -= 0.14  # classic SME retail-only hype trap without QIB backing
+                basis.append("Low QIB Trap Risk")
+            elif rec.qib_x < 1.5 and rec.total_x < 5.0:
+                raw_demand -= 0.03
+            elif rec.retail_x < 1.0 and rec.total_x < 10.0:
+                raw_demand -= 0.05
+        else:
+            raw_demand = -0.075 + 0.046 * qib_sig + 0.016 * hni_sig + 0.014 * tot_sig
+            if rec.qib_x < 2.0 and rec.total_x < 3.0:
+                raw_demand -= 0.04
+            elif rec.retail_x < 1.0 and rec.qib_x < 10.0:
+                raw_demand -= 0.03
+            elif retail_frenzy_trap:
+                raw_demand -= 0.08
+                basis.append("Low QIB Warning")
+
+        # Early bidding-day damping (Day-1 books naturally lag final institutional bids)
+        if bid_day == 1:
+            raw_demand = max(0.0 if rec.total_x < 1.5 else raw_demand, raw_demand * 0.50)
         elif rec.status == "CLOSED" and rec.total_x < 1.0:
-            raw_demand -= 0.045
+            raw_demand -= 0.04
         elif rec.status == "CLOSED" and rec.total_x < 2.0:
             raw_demand -= 0.015
-        demand_adj = max(-0.08, min(0.42, raw_demand))
+
+        # Large-issue dampener (mega mainboard issues move less in % than mid/small issues)
+        if rec.issue_size_cr >= 2000.0 and raw_demand > 0.15:
+            raw_demand *= 0.85
+
+        demand_adj = max(-0.18, min(0.45, raw_demand))
         if rec.qib_x >= 1.0:
             basis.append(f"QIB {rec.qib_x:.1f}x")
         if rec.total_x > 0:
             basis.append(f"Sub {rec.total_x:.2f}x")
 
+    # Dampen valuation/quality upside when live total demand is weak
+    if rec.total_x > 0 and rec.total_x < 3.0 and (pe_adj + quality_adj) > 0:
+        pe_adj *= 0.25
+        quality_adj *= 0.25
+
     congestion_adj = -0.025 if open_pipeline_cr >= 8000.0 else (-0.01 if open_pipeline_cr >= 4000.0 else 0.0)
-    peer_list_adj = max(-0.04, min(0.04, (recent_listing_avg_pct / 100.0) * 0.20))
+    peer_list_adj = max(-0.04, min(0.04, (recent_listing_avg_pct / 100.0) * 0.18))
     total_macro_adj = (macro_bias_pct / 100.0) + congestion_adj + peer_list_adj
 
-    rec.quality_adj_pct = round(quality_adj * 100.0, 2)
+    rec.quality_adj_pct = round((quality_adj + pe_adj) * 100.0, 2)
     rec.broker_adj_pct = round(broker_adj * 100.0, 2)
     rec.demand_adj_pct = round(demand_adj * 100.0, 2)
     rec.macro_regime_adj_pct = round(total_macro_adj * 100.0, 2)
 
-    fund_base = (sum(anchors) / len(anchors)) * (1.0 + quality_adj + broker_adj + demand_adj + total_macro_adj)
-    fund_base = max(upper * 0.78, fund_base)
+    fund_pct = max(-0.22, min(0.55, pe_adj + quality_adj + broker_adj + demand_adj + total_macro_adj))
+    fund_base = upper * (1.0 + fund_pct)
     rec.fundamental_expected_listing_base = round(fund_base, 2)
     rec.fundamental_gain_pct_base = round(((fund_base - upper) / upper) * 100.0, 2)
 
-    # Reliability-weighted blend with verified fresh live GMP
+    # Reliability-weighted blend with verified, fresh, agreeing multi-source live GMP
     gmp_weight = 0.0
     if rec.gmp_inr is not None and rec.gmp_fresh_source_count > 0:
         if rec.gmp_fresh_source_count >= 3:
-            gmp_weight = 0.60
+            gmp_weight = 0.72
         elif rec.gmp_fresh_source_count == 2:
-            gmp_weight = 0.50
+            gmp_weight = 0.62
         else:
-            gmp_weight = 0.38
+            gmp_weight = 0.45
         if rec.status == "CLOSED":
-            gmp_weight = min(0.70, gmp_weight + 0.10)  # Grey market post-close sees full final demand
+            gmp_weight = min(0.80, gmp_weight + 0.08)  # Grey market post-close incorporates full final QIB/NII book
         if bid_day == 1 and rec.gmp_inr == 0.0:
             gmp_weight *= 0.50  # Early Day-1 ₹0 GMP can lag initial interest
         if rec.gmp_spread_inr > 0.15 * upper:
-            gmp_weight *= 0.65  # Reduce weight when trackers disagree sharply
+            gmp_weight *= 0.55  # Reduce weight sharply when trackers disagree
+        if retail_frenzy_trap and rec.gmp_inr > 0:
+            gmp_weight *= 0.85  # Be slightly more cautious when GMP stays hot without QIB backing
         gmp_weight = round(gmp_weight, 2)
 
     if gmp_weight > 0 and rec.gmp_implied_price is not None:
         blended_base = (1.0 - gmp_weight) * fund_base + gmp_weight * rec.gmp_implied_price
-        rec.prediction_mode = "Combined (Fundamentals + Demand + Live GMP)"
+        rec.prediction_mode = "Combined (Calibrated Fundamentals + Demand + Live GMP)"
         basis.append(f"GMP {rec.gmp_pct:+.1f}% ({rec.gmp_fresh_source_count} src, w={int(gmp_weight * 100)}%)")
     else:
         blended_base = fund_base
-        rec.prediction_mode = "Fundamentals + Demand Only"
+        rec.prediction_mode = "Calibrated Fundamentals + Demand Only"
 
     rec.gmp_weight_used = gmp_weight
-    blended_base = max(upper * 0.75, blended_base)
+    blended_base = max(upper * 0.72, blended_base)
 
-    # Uncertainty spread shrinks as more data arrives (CLOSED + multi-source GMP = tightest range)
-    spread = 0.13 if rec.status != "CLOSED" else 0.08
+    # Uncertainty spread shrinks as more data arrives (CLOSED + agreeing multi-source GMP = tightest range)
+    spread = 0.12 if rec.status != "CLOSED" else 0.075
     if rec.gmp_fresh_source_count >= 3 and rec.gmp_spread_inr <= 0.10 * upper:
-        spread -= 0.025
+        spread -= 0.02
     elif rec.gmp_fresh_source_count >= 1:
-        spread -= 0.01
-    if rec.segment == "SME":
+        spread -= 0.008
+    if is_sme:
         spread += 0.03
-    spread = max(0.055, min(0.18, spread))
+    if retail_frenzy_trap:
+        spread += 0.04
+    spread = max(0.05, min(0.20, spread))
 
-    rec.expected_listing_bear = round(max(upper * 0.70, blended_base * (1.0 - spread)), 2)
+    rec.expected_listing_bear = round(max(upper * 0.68, blended_base * (1.0 - spread)), 2)
     rec.expected_listing_base = round(blended_base, 2)
     rec.expected_listing_bull = round(blended_base * (1.0 + spread), 2)
     rec.expected_gain_pct_base = round(((rec.expected_listing_base - upper) / upper) * 100.0, 2)
@@ -3023,9 +3064,9 @@ def estimate_pre_open_listing_price(
         rec.expected_retail_lot_gain_inr = round(gain_per_sh * ret_sh, 2)
         rec.expected_shni_lot_gain_inr = round(gain_per_sh * shni_sh, 2)
 
-    conf = 40.0
-    if len(anchors) > 1:
-        conf += 10.0
+    conf = 42.0
+    if has_pe_anchor:
+        conf += 8.0
     if rec.total_x > 0:
         conf += 12.0
     if rec.qib_x > 0:
@@ -3037,8 +3078,10 @@ def estimate_pre_open_listing_price(
     elif rec.gmp_fresh_source_count >= 1:
         conf += 6.0
     if rec.gmp_spread_inr > 0.15 * upper:
-        conf -= 6.0
-    rec.confidence_pct = round(max(30.0, min(92.0, conf)), 1)
+        conf -= 8.0
+    if retail_frenzy_trap:
+        conf -= 8.0
+    rec.confidence_pct = round(max(28.0, min(92.0, conf)), 1)
     rec.pricing_basis = " · ".join(basis + (["Override"] if rec.override_applied else []))
 
     # Compute change vs previous run snapshot
@@ -3098,6 +3141,32 @@ def _attach_retail_deltas(rec_dict: Dict[str, Any], fallback_ts: str = "") -> Di
         if fgmp is not None:
             rec_dict["gmp_vs_actual_gap_pct"] = round(gain_pct - float(fgmp), 2)
 
+    # Additive conviction & probability signals for Pulse UI
+    qib_v = float(rec_dict.get("qib_x") or 0.0)
+    ret_v = float(rec_dict.get("retail_x") or 0.0)
+    rec_dict["retail_frenzy_warning"] = bool(qib_v < 1.0 and ret_v >= 10.0)
+
+    conf_v = float(rec_dict.get("confidence_pct") or 0.0)
+    if conf_v >= 78.0:
+        rec_dict["pricing_conviction"] = "HIGH"
+    elif conf_v >= 60.0:
+        rec_dict["pricing_conviction"] = "MEDIUM"
+    else:
+        rec_dict["pricing_conviction"] = "LOW"
+
+    base_pct = rec_dict.get("model_base_vs_retail_pct")
+    bear_px = rec_dict.get("expected_listing_bear")
+    bull_px = rec_dict.get("expected_listing_bull")
+    if base_pct is not None and retail_price > 0:
+        half_spread = 8.0
+        if bear_px is not None and bull_px is not None and float(bull_px) > float(bear_px):
+            half_spread = ((float(bull_px) - float(bear_px)) / 2.0 / retail_price) * 100.0
+        scale = max(4.0, half_spread)
+        prob = 100.0 / (1.0 + math.exp(-max(-20.0, min(20.0, float(base_pct) / scale))))
+        rec_dict["listing_gain_probability_pct"] = round(max(5.0, min(95.0, prob)), 1)
+    else:
+        rec_dict["listing_gain_probability_pct"] = None
+
     # Freshest live source timestamp across GMP and subscription
     ts_candidates = [
         str(rec_dict.get("newest_gmp_updated_at_ist") or ""),
@@ -3110,6 +3179,75 @@ def _attach_retail_deltas(rec_dict: Dict[str, Any], fallback_ts: str = "") -> Di
         ts_candidates.sort(key=lambda t: -_parse_ist_timestamp(t))
         rec_dict["data_last_updated_ist"] = ts_candidates[0]
     return rec_dict
+
+
+def _compute_model_accuracy_summary(
+    records_out: List[Dict[str, Any]],
+    benchmark: List[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """Backtests calibrated fundamental, final-GMP, and blended estimates against recently listed IPOs."""
+    bench_gmp_by_key: Dict[str, float] = {}
+    for b in benchmark:
+        key = re.sub(r"[^a-z0-9]", "", str(b.get("company") or "").lower())
+        fg = b.get("final_gmp_pct")
+        if key and fg is not None:
+            bench_gmp_by_key[key] = float(fg)
+
+    fund_errs: List[float] = []
+    gmp_errs: List[float] = []
+    blend_errs: List[float] = []
+    fund_dir_ok = 0
+    gmp_dir_ok = 0
+    blend_dir_ok = 0
+    n_fund = 0
+    n_gmp = 0
+
+    for r in records_out:
+        if r.get("status") != "LISTED":
+            continue
+        act_pct = r.get("actual_listing_gain_pct")
+        if act_pct is None:
+            continue
+        act_pct = float(act_pct)
+        act_pos = act_pct > 0
+
+        fund_pct = r.get("fundamental_base_vs_retail_pct")
+        if fund_pct is not None:
+            fp = float(fund_pct)
+            fund_errs.append(abs(fp - act_pct))
+            if (fp > 0) == act_pos:
+                fund_dir_ok += 1
+            n_fund += 1
+
+        key = re.sub(r"[^a-z0-9]", "", str(r.get("company") or "").lower())
+        fg = r.get("final_gmp_pct_before_listing")
+        if fg is None and key in bench_gmp_by_key:
+            fg = bench_gmp_by_key[key]
+        if fg is not None:
+            gp = float(fg)
+            gmp_errs.append(abs(gp - act_pct))
+            if (gp > 0) == act_pos:
+                gmp_dir_ok += 1
+            n_gmp += 1
+            if fund_pct is not None:
+                frenzy = bool(r.get("retail_frenzy_warning"))
+                w_gmp = 0.72 * (0.85 if frenzy else 1.0)
+                bp = (1.0 - w_gmp) * float(fund_pct) + w_gmp * gp
+                blend_errs.append(abs(bp - act_pct))
+                if (bp > 0) == act_pos:
+                    blend_dir_ok += 1
+
+    n_blend = len(blend_errs)
+    return {
+        "sample_size": n_fund,
+        "gmp_sample_size": n_gmp,
+        "fundamental_mae_pct": round(statistics.mean(fund_errs), 2) if fund_errs else None,
+        "gmp_only_mae_pct": round(statistics.mean(gmp_errs), 2) if gmp_errs else None,
+        "blended_mae_pct": round(statistics.mean(blend_errs), 2) if blend_errs else None,
+        "fundamental_direction_acc_pct": round((fund_dir_ok / n_fund) * 100.0, 1) if n_fund else None,
+        "gmp_direction_acc_pct": round((gmp_dir_ok / n_gmp) * 100.0, 1) if n_gmp else None,
+        "blended_direction_acc_pct": round((blend_dir_ok / n_blend) * 100.0, 1) if n_blend else None,
+    }
 
 
 def _build_gmp_rumours_payload(
@@ -3570,6 +3708,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
             "recent_listings_count": len(recent_gains),
         },
         "recent_listings_benchmark": recent_listings_benchmark,
+        "model_accuracy_summary": _compute_model_accuracy_summary(records_out, recent_listings_benchmark),
         "disclaimer": (
             "Expected listing prices are dynamic algorithmic estimates combining issue fundamentals, live category-wise "
             "subscription demand, market conditions, recent listing performance, and (when verified) unofficial live GMP. "
