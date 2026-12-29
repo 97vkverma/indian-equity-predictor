@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-29 16:13 IST",
+  "updated_at_ist": "2026-12-29 16:21 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -491,6 +491,16 @@
         "gmp_source_count": 5,
         "total_x": 170.88,
         "qib_x": 0.01
+      },
+      {
+        "at_ist": "2026-12-29 16:21 IST",
+        "status": "OPEN",
+        "expected_listing_base": 121.88,
+        "fundamental_expected_listing_base": 115.69,
+        "gmp_inr": 45.0,
+        "gmp_source_count": 5,
+        "total_x": 172.47,
+        "qib_x": 0.01
       }
     ],
     "oswal-cables": [
@@ -972,6 +982,16 @@
         "gmp_inr": 2.0,
         "gmp_source_count": 5,
         "total_x": 1.28,
+        "qib_x": 0.46
+      },
+      {
+        "at_ist": "2026-12-29 16:21 IST",
+        "status": "OPEN",
+        "expected_listing_base": 111.35,
+        "fundamental_expected_listing_base": 116.38,
+        "gmp_inr": 2.0,
+        "gmp_source_count": 5,
+        "total_x": 1.34,
         "qib_x": 0.46
       }
     ],
@@ -1485,6 +1505,16 @@
         "gmp_source_count": 5,
         "total_x": 5.292,
         "qib_x": 15.74
+      },
+      {
+        "at_ist": "2026-12-29 16:21 IST",
+        "status": "OPEN",
+        "expected_listing_base": 58.36,
+        "fundamental_expected_listing_base": 60.4,
+        "gmp_inr": 0.0,
+        "gmp_source_count": 5,
+        "total_x": 5.453,
+        "qib_x": 15.74
       }
     ],
     "transline-technologies": [
@@ -1996,6 +2026,16 @@
         "gmp_inr": 5.0,
         "gmp_source_count": 5,
         "total_x": 3.052,
+        "qib_x": 0.78
+      },
+      {
+        "at_ist": "2026-12-29 16:21 IST",
+        "status": "OPEN",
+        "expected_listing_base": 263.68,
+        "fundamental_expected_listing_base": 254.19,
+        "gmp_inr": 5.0,
+        "gmp_source_count": 5,
+        "total_x": 3.071,
         "qib_x": 0.78
       }
     ],
