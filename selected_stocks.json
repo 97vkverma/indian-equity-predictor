@@ -1,5 +1,9 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "UNOMINDA"
+  ],
+  "baselines": {
+    "UNOMINDA": 1390
+  }
 }
