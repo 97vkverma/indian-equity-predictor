@@ -1,5 +1,15 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "AONESTEELS",
+    "IRCTC",
+    "MICEL",
+    "MOMSBELIEF"
+  ],
+  "baselines": {
+    "AONESTEELS": 519.25,
+    "IRCTC": 425.35,
+    "MICEL": 28.58,
+    "MOMSBELIEF": 190.85
+  }
 }
