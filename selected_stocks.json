@@ -1,13 +1,37 @@
 {
   "max_stocks": 25,
   "symbols": [
+    "ADANIENSOL",
     "AETHER",
     "ALIVUS",
-    "EMAMILTD"
+    "BLSPOLY",
+    "EMAMILTD",
+    "JSLL",
+    "NDLVENTURE",
+    "PANORAMA",
+    "PATANJALI",
+    "PAYTM",
+    "SAREGAMA",
+    "SBC",
+    "TDPOWERSYS",
+    "TECHNOCRAF",
+    "TFCILTD"
   ],
   "baselines": {
+    "ADANIENSOL": 1204,
     "AETHER": 2170,
     "ALIVUS": 1547.6,
-    "EMAMILTD": 436
+    "BLSPOLY": 222.6,
+    "EMAMILTD": 436,
+    "JSLL": 222.8,
+    "NDLVENTURE": 123.9,
+    "PANORAMA": 44.48,
+    "PATANJALI": 252.45,
+    "PAYTM": 1660.7,
+    "SAREGAMA": 527.55,
+    "SBC": 63.7,
+    "TDPOWERSYS": 579.65,
+    "TECHNOCRAF": 397.7,
+    "TFCILTD": 124.87
   }
 }
