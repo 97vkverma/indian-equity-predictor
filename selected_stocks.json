@@ -1,9 +1,11 @@
 {
   "max_stocks": 25,
   "symbols": [
-    "AETHER"
+    "AETHER",
+    "EMAMILTD"
   ],
   "baselines": {
-    "AETHER": 2170
+    "AETHER": 2170,
+    "EMAMILTD": 436
   }
 }
