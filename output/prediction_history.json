@@ -1,17 +1,7 @@
 {
-  "updated_at_ist": "2026-12-30 13:41 IST",
+  "updated_at_ist": "2026-12-30 14:01 IST",
   "by_ipo": {
     "conceptia-technologies": [
-      {
-        "at_ist": "2026-12-29 07:21 IST",
-        "status": "OPEN",
-        "expected_listing_base": 123.23,
-        "fundamental_expected_listing_base": 113.45,
-        "gmp_inr": 48.75,
-        "gmp_source_count": 4,
-        "total_x": 37.07,
-        "qib_x": 0.01
-      },
       {
         "at_ist": "2026-12-29 07:41 IST",
         "status": "OPEN",
@@ -777,19 +767,27 @@
         "pricing_basis": "Upper Band · Peer P/E 119.9x · QIB 71.9x · Sub 597.15x · GMP +55.6% (5 src, w=60%)",
         "total_x": 597.15,
         "qib_x": 71.88
+      },
+      {
+        "at_ist": "2026-12-30 14:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 109.07,
+        "expected_listing_base": 126.09,
+        "expected_listing_bull": 143.11,
+        "fundamental_expected_listing_base": 126.23,
+        "gmp_inr": 45.0,
+        "gmp_pct": 55.56,
+        "gmp_implied_price": 126.0,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 119.9x · QIB 75.5x · Sub 642.18x · GMP +55.6% (5 src, w=60%)",
+        "total_x": 642.18,
+        "qib_x": 75.54
       }
     ],
     "oswal-cables": [
-      {
-        "at_ist": "2026-12-29 07:01 IST",
-        "status": "OPEN",
-        "expected_listing_base": 112.74,
-        "fundamental_expected_listing_base": 115.48,
-        "gmp_inr": 4.0,
-        "gmp_source_count": 2,
-        "total_x": 0.43,
-        "qib_x": 0.17
-      },
       {
         "at_ist": "2026-12-29 07:21 IST",
         "status": "OPEN",
@@ -1555,19 +1553,27 @@
         "pricing_basis": "Upper Band · Peer P/E 38.6x · Sub 3.14x · GMP +1.9% (5 src, w=60%)",
         "total_x": 3.14,
         "qib_x": 0.5
+      },
+      {
+        "at_ist": "2026-12-30 14:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 99.74,
+        "expected_listing_base": 111.44,
+        "expected_listing_bull": 123.14,
+        "fundamental_expected_listing_base": 116.59,
+        "gmp_inr": 2.0,
+        "gmp_pct": 1.89,
+        "gmp_implied_price": 108.0,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 38.6x · Sub 3.32x · GMP +1.9% (5 src, w=60%)",
+        "total_x": 3.32,
+        "qib_x": 0.5
       }
     ],
     "shriram-food-industry": [
-      {
-        "at_ist": "2026-12-29 08:21 IST",
-        "status": "OPEN",
-        "expected_listing_base": 58.29,
-        "fundamental_expected_listing_base": 61.62,
-        "gmp_inr": 0.0,
-        "gmp_source_count": 4,
-        "total_x": 2.821,
-        "qib_x": 15.6
-      },
       {
         "at_ist": "2026-12-29 09:01 IST",
         "status": "OPEN",
@@ -2341,19 +2347,27 @@
         "pricing_basis": "Upper Band · Peer P/E 11.5x · QIB 16.5x · Sub 9.01x · GMP +0.0% (5 src, w=60%)",
         "total_x": 9.01,
         "qib_x": 16.52
+      },
+      {
+        "at_ist": "2026-12-30 14:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 52.16,
+        "expected_listing_base": 58.28,
+        "expected_listing_bull": 64.4,
+        "fundamental_expected_listing_base": 60.21,
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "gmp_implied_price": 57.0,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 11.5x · QIB 16.5x · Sub 9.29x · GMP +0.0% (5 src, w=60%)",
+        "total_x": 9.29,
+        "qib_x": 16.52
       }
     ],
     "transline-technologies": [
-      {
-        "at_ist": "2026-12-29 09:01 IST",
-        "status": "OPEN",
-        "expected_listing_base": 259.73,
-        "fundamental_expected_listing_base": 230.76,
-        "gmp_inr": 6.0,
-        "gmp_source_count": 5,
-        "total_x": 1.63,
-        "qib_x": 0.66
-      },
       {
         "at_ist": "2026-12-29 09:12 IST",
         "status": "OPEN",
@@ -3135,19 +3149,27 @@
         "pricing_basis": "Upper Band · Peer P/E 16.4x · Sub 6.76x · GMP +1.0% (5 src, w=60%)",
         "total_x": 6.76,
         "qib_x": 0.97
+      },
+      {
+        "at_ist": "2026-12-30 14:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 235.01,
+        "expected_listing_base": 262.58,
+        "expected_listing_bull": 290.15,
+        "fundamental_expected_listing_base": 254.83,
+        "gmp_inr": 2.75,
+        "gmp_pct": 1.04,
+        "gmp_implied_price": 267.75,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 16.4x · Sub 7.12x · GMP +1.0% (5 src, w=60%)",
+        "total_x": 7.12,
+        "qib_x": 0.97
       }
     ],
     "ndr": [
-      {
-        "at_ist": "2026-12-28 20:16 IST",
-        "status": "CLOSED",
-        "expected_listing_base": 145.04,
-        "fundamental_expected_listing_base": 145.08,
-        "gmp_inr": 0.0,
-        "gmp_source_count": 1,
-        "total_x": 1.3,
-        "qib_x": 0.0
-      },
       {
         "at_ist": "2026-12-28 21:07 IST",
         "status": "CLOSED",
@@ -3903,6 +3925,24 @@
         "expected_listing_base": 143.66,
         "expected_listing_bull": 153.72,
         "fundamental_expected_listing_base": 142.43,
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "gmp_implied_price": 145.0,
+        "gmp_weight_used": 0.48,
+        "gmp_source_count": 1,
+        "confidence_pct": 68.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Sub 1.30x · GMP +0.0% (1 src, w=48%)",
+        "total_x": 1.3,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-30 14:01 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 133.69,
+        "expected_listing_base": 143.76,
+        "expected_listing_bull": 153.82,
+        "fundamental_expected_listing_base": 142.61,
         "gmp_inr": 0.0,
         "gmp_pct": 0.0,
         "gmp_implied_price": 145.0,
@@ -5749,16 +5789,6 @@
     ],
     "utazzo-services": [
       {
-        "at_ist": "2026-12-28 16:41 IST",
-        "status": "CLOSED",
-        "expected_listing_base": 65.64,
-        "fundamental_expected_listing_base": 65.64,
-        "gmp_inr": null,
-        "gmp_source_count": 0,
-        "total_x": 0.0,
-        "qib_x": 0.0
-      },
-      {
         "at_ist": "2026-12-28 17:13 IST",
         "status": "CLOSED",
         "expected_listing_base": 65.64,
@@ -6513,6 +6543,24 @@
         "expected_listing_base": 64.62,
         "expected_listing_bull": 71.73,
         "fundamental_expected_listing_base": 64.62,
+        "gmp_inr": null,
+        "gmp_pct": null,
+        "gmp_implied_price": null,
+        "gmp_weight_used": 0.0,
+        "gmp_source_count": 0,
+        "confidence_pct": 60.0,
+        "prediction_mode": "Fundamentals + Demand Only",
+        "pricing_basis": "Upper Band · Peer P/E 15.2x",
+        "total_x": 0.0,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-30 14:01 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 57.57,
+        "expected_listing_base": 64.69,
+        "expected_listing_bull": 71.8,
+        "fundamental_expected_listing_base": 64.69,
         "gmp_inr": null,
         "gmp_pct": null,
         "gmp_implied_price": null,
