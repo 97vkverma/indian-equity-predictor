@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-30 12:22:05 IST",
+  "generated_at_ist": "2026-12-30 12:40:40 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [
@@ -8,16 +8,16 @@
     "EMAMILTD"
   ],
   "data_quality": {
-    "live_price_count": 105,
+    "live_price_count": 102,
     "fallback_price_count": 0,
     "invalid_price_dropped": 0,
-    "stocks_with_headlines": 80,
-    "macro_ce_active_count": 24,
+    "stocks_with_headlines": 78,
+    "macro_ce_active_count": 22,
     "nifty_benchmark": {
-      "nifty_last": 25205.0,
-      "nifty_5d_pct": -1.02,
-      "nifty_1m_pct": -3.62,
-      "nifty_3m_pct": 8.92,
+      "nifty_last": 25178.5,
+      "nifty_5d_pct": -1.13,
+      "nifty_1m_pct": -3.72,
+      "nifty_3m_pct": 8.81,
       "nifty_above_50dma": true,
       "regime": "RISK_OFF"
     },
@@ -26,21 +26,21 @@
       "demat_universe_total": 2473,
       "batches_ok": 122,
       "batches_failed": 0,
-      "demat_liquid_qualified": 1161,
+      "demat_liquid_qualified": 1199,
       "trend_candidates_selected": 30,
-      "fresh_breakout_starters_selected": 7,
-      "top_candidates_selected": 37,
+      "fresh_breakout_starters_selected": 4,
+      "top_candidates_selected": 34,
       "crash_candidates_selected": 12,
-      "elapsed_sec": 1.98,
+      "elapsed_sec": 1.3,
       "status": "ok"
     },
     "discovery": {
       "nse_gainers": 10,
       "nse_losers": 10,
-      "nse_active": 6,
+      "nse_active": 7,
       "status": "ok",
       "rss_movers": 3,
-      "total_discovered": 29
+      "total_discovered": 30
     },
     "feeds": {
       "Google News Market Catalysts": 30,
@@ -62,29 +62,29 @@
       "is_tagged": true,
       "is_custom_demat": true,
       "price_source": "yfinance_live",
-      "ltp": 2179.3,
+      "ltp": 2175.0,
       "tagged_baseline_price": 2170.0,
-      "since_tagged_change_inr": 9.3,
-      "since_tagged_change_pct": 0.43,
-      "day_change_pct": 6.81,
-      "ret_5d_pct": 7.33,
-      "ret_1m_pct": 23.73,
-      "ret_3m_pct": 32.38,
-      "ret_6m_pct": 60.35,
-      "pct_from_6m_high": -0.85,
-      "relative_strength_1m_vs_nifty": 27.35,
-      "relative_strength_3m_vs_nifty": 23.46,
-      "vol_ratio": 2.04,
-      "sma_20": 1964.52,
-      "sma_50": 1742.39,
-      "rsi_14": 68.3,
-      "atr_14_pct": 3.42,
-      "volatility_20d_pct": 41.8,
-      "close_pos_in_range": 0.81,
+      "since_tagged_change_inr": 5.0,
+      "since_tagged_change_pct": 0.23,
+      "day_change_pct": 6.6,
+      "ret_5d_pct": 7.12,
+      "ret_1m_pct": 23.48,
+      "ret_3m_pct": 32.12,
+      "ret_6m_pct": 60.03,
+      "pct_from_6m_high": -1.05,
+      "relative_strength_1m_vs_nifty": 27.2,
+      "relative_strength_3m_vs_nifty": 23.31,
+      "vol_ratio": 2.11,
+      "sma_20": 1964.3,
+      "sma_50": 1742.3,
+      "rsi_14": 68.0,
+      "atr_14_pct": 3.43,
+      "volatility_20d_pct": 41.4,
+      "close_pos_in_range": 0.77,
       "support_10d": 1865.5,
       "resistance_10d": 2112.3,
-      "suggested_stop_loss": 2045.14,
-      "risk_reward_ratio": 0.8,
+      "suggested_stop_loss": 2040.72,
+      "risk_reward_ratio": 0.79,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
       "event_score": 0.485,
@@ -98,36 +98,36 @@
       "surge_reasons": [
         "[Price/Technical Breakout] \"Aether Industries Ltd Hits All-Time High of Rs 2,160 as Momentum Builds Across Timeframes\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
         "[Price/Technical Breakout] \"Aether Industries Share Price Near All-Time High Analysis\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
-        "Volume breakout: +6.81% on 2.04x volume accumulation",
+        "Volume breakout: +6.60% on 2.11x volume accumulation",
         "Cleared 20-day resistance high (₹2112.30)",
-        "Momentum above 20-DMA (₹1964.52)"
+        "Momentum above 20-DMA (₹1964.30)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.73,
-          "target_price": 2238.79,
+          "target_price": 2234.38,
           "downside_risk_pct": 35.2,
           "confidence_pct": 77.4
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 4.9,
-          "target_price": 2286.09,
+          "target_price": 2281.57,
           "downside_risk_pct": 38.5,
           "confidence_pct": 75.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 7.16,
-          "target_price": 2335.34,
+          "target_price": 2330.73,
           "downside_risk_pct": 42.4,
           "confidence_pct": 73.0
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 9.82,
-          "target_price": 2393.31,
+          "target_price": 2388.59,
           "downside_risk_pct": 43.5,
           "confidence_pct": 72.3
         }
@@ -142,13 +142,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹28,948.58 Cr",
+        "Market Cap: ₹28,894.15 Cr",
         "ROE: 10.1%",
         "Rev Growth: +26.2% YoY",
         "Earnings Growth: +25.6% YoY",
         "OPM: 25.3%",
         "Debt/Equity: 26.0%",
-        "P/E: 116.2x"
+        "P/E: 120.0x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+25.6% YoY) supports upside momentum",
@@ -157,29 +157,29 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹28,948.58 Cr",
+        "Market Cap: ₹28,894.15 Cr",
         "ROE: 10.1%",
         "Rev Growth: +26.2% YoY",
         "Earnings Growth: +25.6% YoY",
         "OPM: 25.3%",
         "Debt/Equity: 26.0%",
-        "P/E: 116.2x",
+        "P/E: 120.0x",
         "ROCE/ROE: 10.1%",
         "Rev Growth: +26.2%",
         "PAT Growth: +25.6%",
-        "RSI(14): 68.3",
-        "ATR(14): 3.42%",
-        "RS vs Nifty 1M: +27.4%",
-        "Stop Loss: ₹2045.14",
+        "RSI(14): 68.0",
+        "ATR(14): 3.43%",
+        "RS vs Nifty 1M: +27.2%",
+        "Stop Loss: ₹2040.72",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 2.8h ago] Aether Industries Ltd Hits All-Time High of Rs 2,160 as Momentum Builds Across Timeframes (MarketsMojo)",
-        "[Google News India · 26.5h ago] Aether Industries Share Price Near All-Time High Analysis (Univest)",
-        "[Google News India · 55.4h ago] Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More (NDTV Profit)",
-        "[Google News India · 22.5h ago] Aether Tower Defense codes (December 2026) (Destructoid)"
+        "[Google News India · 3.1h ago] Aether Industries Ltd Hits All-Time High of Rs 2,160 as Momentum Builds Across Timeframes (MarketsMojo)",
+        "[Google News India · 26.8h ago] Aether Industries Share Price Near All-Time High Analysis (Univest)",
+        "[Google News India · 55.7h ago] Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More (NDTV Profit)",
+        "[Google News India · 22.8h ago] Aether Tower Defense codes (December 2026) (Destructoid)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -195,74 +195,74 @@
       "is_tagged": true,
       "is_custom_demat": true,
       "price_source": "yfinance_live",
-      "ltp": 427.7,
+      "ltp": 430.05,
       "tagged_baseline_price": 436.0,
-      "since_tagged_change_inr": -8.3,
-      "since_tagged_change_pct": -1.9,
-      "day_change_pct": 5.03,
-      "ret_5d_pct": 4.67,
-      "ret_1m_pct": 3.22,
-      "ret_3m_pct": 9.53,
-      "ret_6m_pct": 5.79,
-      "pct_from_6m_high": -4.5,
-      "relative_strength_1m_vs_nifty": 6.84,
-      "relative_strength_3m_vs_nifty": 0.61,
-      "vol_ratio": 6.01,
-      "sma_20": 412.13,
-      "sma_50": 401.47,
-      "rsi_14": 55.3,
-      "atr_14_pct": 2.75,
-      "volatility_20d_pct": 26.9,
-      "close_pos_in_range": 0.11,
+      "since_tagged_change_inr": -5.95,
+      "since_tagged_change_pct": -1.36,
+      "day_change_pct": 5.61,
+      "ret_5d_pct": 5.25,
+      "ret_1m_pct": 3.79,
+      "ret_3m_pct": 10.13,
+      "ret_6m_pct": 6.37,
+      "pct_from_6m_high": -3.97,
+      "relative_strength_1m_vs_nifty": 7.51,
+      "relative_strength_3m_vs_nifty": 1.32,
+      "vol_ratio": 6.22,
+      "sma_20": 412.24,
+      "sma_50": 401.51,
+      "rsi_14": 56.6,
+      "atr_14_pct": 2.73,
+      "volatility_20d_pct": 28.3,
+      "close_pos_in_range": 0.21,
       "support_10d": 396.0,
       "resistance_10d": 415.0,
-      "suggested_stop_loss": 406.53,
-      "risk_reward_ratio": 0.81,
+      "suggested_stop_loss": 408.92,
+      "risk_reward_ratio": 0.84,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
       "event_score": 0.254,
       "cause_effect_score": 0.0,
-      "profit_score": 4.03,
+      "profit_score": 4.16,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 85.9,
+      "surge_radar_score": 90.3,
       "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
         "[Sharp Rally] \"Emami Shares Surge Nearly 8% Intraday in a Weak Market\" -> Impact: Strong headline-backed surge indicates heavy buyer momentum",
         "[Corporate Action/Capex] \"Emami extinguishes 73 lakh buyback shares, capital falls to 42.92 crore\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
-        "Volume breakout: +5.03% on 6.01x volume accumulation",
-        "Cleared 10-day resistance high (₹415.00)",
-        "Momentum above 20-DMA (₹412.13)"
+        "Volume breakout: +5.61% on 6.22x volume accumulation",
+        "Cleared 20-day resistance high (₹427.95)",
+        "Momentum above 20-DMA (₹412.24)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.13,
-          "target_price": 436.81,
-          "downside_risk_pct": 40.0,
-          "confidence_pct": 74.4
+          "expected_return_pct": 2.21,
+          "target_price": 439.55,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 74.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.0,
-          "target_price": 444.81,
-          "downside_risk_pct": 41.9,
-          "confidence_pct": 73.3
+          "expected_return_pct": 4.13,
+          "target_price": 447.81,
+          "downside_risk_pct": 41.4,
+          "confidence_pct": 73.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.3,
-          "target_price": 454.65,
-          "downside_risk_pct": 44.1,
-          "confidence_pct": 71.9
+          "expected_return_pct": 6.47,
+          "target_price": 457.87,
+          "downside_risk_pct": 43.8,
+          "confidence_pct": 72.1
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 9.28,
-          "target_price": 467.39,
-          "downside_risk_pct": 44.2,
-          "confidence_pct": 71.9
+          "expected_return_pct": 9.46,
+          "target_price": 470.73,
+          "downside_risk_pct": 44.0,
+          "confidence_pct": 72.0
         }
       },
       "matched_analogs": [
@@ -273,43 +273,43 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹18,356.88 Cr",
+        "Market Cap: ₹18,457.75 Cr",
         "ROE: 25.5%",
         "Rev Growth: +36.2% YoY",
         "Earnings Growth: -2.9% YoY",
         "OPM: 20.2%",
         "Debt/Equity: 7.9%",
-        "P/E: 25.1x"
+        "P/E: 25.2x"
       ],
       "event_impacts": [
         "Evaluated across live 6M technicals, multi-source news & 2015–2026 cause-and-effect rules",
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹18,356.88 Cr",
+        "Market Cap: ₹18,457.75 Cr",
         "ROE: 25.5%",
         "Rev Growth: +36.2% YoY",
         "Earnings Growth: -2.9% YoY",
         "OPM: 20.2%",
         "Debt/Equity: 7.9%",
-        "P/E: 25.1x",
+        "P/E: 25.2x",
         "8%",
         "ROCE/ROE: 25.5%",
         "Rev Growth: +36.2%",
         "PAT Growth: -2.9%",
-        "RSI(14): 55.3",
-        "ATR(14): 2.75%",
-        "RS vs Nifty 1M: +6.8%",
-        "Stop Loss: ₹406.53",
+        "RSI(14): 56.6",
+        "ATR(14): 2.73%",
+        "RS vs Nifty 1M: +7.5%",
+        "Stop Loss: ₹408.92",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 22.7h ago] Emami Shares Surge Nearly 8% Intraday in a Weak Market (Equitypandit)",
-        "[Google News India · 25.9h ago] Emami Ltd. Share Price today: stock rises on key metrics (Univest)",
-        "[Google News India · 31.6h ago] Emami extinguishes 73 lakh buyback shares, capital falls to 42.92 crore (scanx.trade)",
-        "[Google News India · 22.1h ago] Pritesh Sadani named Head of Performance Marketing, E-commerce at Emami (Exchange4Media)"
+        "[Google News India · 23.0h ago] Emami Shares Surge Nearly 8% Intraday in a Weak Market (Equitypandit)",
+        "[Google News India · 26.2h ago] Emami Ltd. Share Price today: stock rises on key metrics (Univest)",
+        "[Google News India · 31.9h ago] Emami extinguishes 73 lakh buyback shares, capital falls to 42.92 crore (scanx.trade)",
+        "[Google News India · 22.4h ago] Pritesh Sadani named Head of Performance Marketing, E-commerce at Emami (Exchange4Media)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -325,37 +325,37 @@
       "is_tagged": true,
       "is_custom_demat": true,
       "price_source": "yfinance_live",
-      "ltp": 1545.9,
+      "ltp": 1541.8,
       "tagged_baseline_price": 1547.6,
-      "since_tagged_change_inr": -1.7,
-      "since_tagged_change_pct": -0.11,
-      "day_change_pct": 2.36,
-      "ret_5d_pct": 5.41,
-      "ret_1m_pct": 9.41,
-      "ret_3m_pct": 12.84,
-      "ret_6m_pct": 33.67,
-      "pct_from_6m_high": -3.01,
-      "relative_strength_1m_vs_nifty": 13.03,
-      "relative_strength_3m_vs_nifty": 3.92,
-      "vol_ratio": 0.67,
-      "sma_20": 1437.63,
-      "sma_50": 1417.37,
-      "rsi_14": 76.7,
-      "atr_14_pct": 3.25,
-      "volatility_20d_pct": 23.3,
-      "close_pos_in_range": 0.23,
+      "since_tagged_change_inr": -5.8,
+      "since_tagged_change_pct": -0.37,
+      "day_change_pct": 2.09,
+      "ret_5d_pct": 5.13,
+      "ret_1m_pct": 9.12,
+      "ret_3m_pct": 12.54,
+      "ret_6m_pct": 33.32,
+      "pct_from_6m_high": -3.27,
+      "relative_strength_1m_vs_nifty": 12.84,
+      "relative_strength_3m_vs_nifty": 3.73,
+      "vol_ratio": 0.72,
+      "sma_20": 1437.43,
+      "sma_50": 1417.29,
+      "rsi_14": 76.3,
+      "atr_14_pct": 3.26,
+      "volatility_20d_pct": 23.1,
+      "close_pos_in_range": 0.17,
       "support_10d": 1381.5,
       "resistance_10d": 1525.0,
-      "suggested_stop_loss": 1455.46,
-      "risk_reward_ratio": 0.81,
+      "suggested_stop_loss": 1451.33,
+      "risk_reward_ratio": 0.79,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
       "event_score": 0.355,
       "cause_effect_score": 0.55,
-      "profit_score": 4.87,
+      "profit_score": 4.82,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 79.0,
+      "surge_radar_score": 78.8,
       "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
@@ -363,36 +363,36 @@
         "[Price/Technical Breakout] \"Broad-Based Technical Strength Lifts Alivus Life Sciences Ltd to 52-Week High of Rs 1591.55\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
         "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
         "Cleared 20-day resistance high (₹1525.00)",
-        "Momentum above 20-DMA (₹1437.63)"
+        "Momentum above 20-DMA (₹1437.43)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.49,
-          "target_price": 1584.39,
-          "downside_risk_pct": 37.2,
-          "confidence_pct": 76.1
+          "expected_return_pct": 2.45,
+          "target_price": 1579.57,
+          "downside_risk_pct": 37.5,
+          "confidence_pct": 76.0
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 4.71,
-          "target_price": 1618.71,
-          "downside_risk_pct": 39.3,
-          "confidence_pct": 74.9
+          "expected_return_pct": 4.65,
+          "target_price": 1613.49,
+          "downside_risk_pct": 39.4,
+          "confidence_pct": 74.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.44,
-          "target_price": 1660.91,
-          "downside_risk_pct": 41.8,
-          "confidence_pct": 73.4
+          "expected_return_pct": 7.38,
+          "target_price": 1655.58,
+          "downside_risk_pct": 41.9,
+          "confidence_pct": 73.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.06,
-          "target_price": 1716.88,
-          "downside_risk_pct": 41.8,
-          "confidence_pct": 73.4
+          "expected_return_pct": 10.99,
+          "target_price": 1711.24,
+          "downside_risk_pct": 41.9,
+          "confidence_pct": 73.3
         }
       },
       "matched_analogs": [
@@ -404,13 +404,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹19,013.58 Cr",
+        "Market Cap: ₹18,909.05 Cr",
         "ROE: 20.2%",
         "Rev Growth: +16.0% YoY",
         "Earnings Growth: +50.8% YoY",
         "OPM: 31.3%",
         "Debt/Equity: 1.5%",
-        "P/E: 28.4x"
+        "P/E: 28.2x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+50.8% YoY) supports upside momentum",
@@ -419,160 +419,29 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹19,013.58 Cr",
+        "Market Cap: ₹18,909.05 Cr",
         "ROE: 20.2%",
         "Rev Growth: +16.0% YoY",
         "Earnings Growth: +50.8% YoY",
         "OPM: 31.3%",
         "Debt/Equity: 1.5%",
-        "P/E: 28.4x",
+        "P/E: 28.2x",
         "ROCE/ROE: 20.2%",
         "Rev Growth: +16.0%",
         "PAT Growth: +50.8%",
-        "RSI(14): 76.7",
-        "ATR(14): 3.25%",
-        "RS vs Nifty 1M: +13.0%",
-        "Stop Loss: ₹1455.46",
+        "RSI(14): 76.3",
+        "ATR(14): 3.26%",
+        "RS vs Nifty 1M: +12.8%",
+        "Stop Loss: ₹1451.33",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 23.5h ago] ALIVUS Share Price Near 52-Week High: Price Action View (Univest)",
-        "[Google News India · 1.8h ago] Broad-Based Technical Strength Lifts Alivus Life Sciences Ltd to 52-Week High of Rs 1591.55 (MarketsMojo)"
+        "[Google News India · 23.8h ago] ALIVUS Share Price Near 52-Week High: Price Action View (Univest)",
+        "[Google News India · 2.1h ago] Broad-Based Technical Strength Lifts Alivus Life Sciences Ltd to 52-Week High of Rs 1591.55 (MarketsMojo)"
       ],
       "news_sources_checked": [
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
-      "symbol": "JNPR",
-      "name": "JUNIPER GREEN ENERGY LTD",
-      "sector": "Utilities",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 254.1,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 3.84,
-      "ret_5d_pct": -0.5,
-      "ret_1m_pct": 6.29,
-      "ret_3m_pct": -4.49,
-      "ret_6m_pct": -2.16,
-      "pct_from_6m_high": -10.69,
-      "relative_strength_1m_vs_nifty": 9.91,
-      "relative_strength_3m_vs_nifty": -13.41,
-      "vol_ratio": 2.99,
-      "sma_20": 246.2,
-      "sma_50": 247.09,
-      "rsi_14": 58.1,
-      "atr_14_pct": 3.67,
-      "volatility_20d_pct": 31.4,
-      "close_pos_in_range": 0.51,
-      "support_10d": 239.0,
-      "resistance_10d": 259.28,
-      "suggested_stop_loss": 237.31,
-      "risk_reward_ratio": 0.34,
-      "entry_signal": "BREAKOUT",
-      "early_warning_flags": [],
-      "event_score": 0.201,
-      "cause_effect_score": 0.0,
-      "profit_score": 1.64,
-      "pre_fall_risk_score": 11.5,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 76.7,
-      "surge_level": "EXPLOSIVE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "[Order/Contract] \"Juniper Green Energy Commissions 6.60 MW Wind Capacity on December 29, 2026; Operational Capacity Reaches ~3,068 MWp\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
-        "[Order/Contract] \"Juniper Green Energy signs SJVN PPA for 300 MW project, expects ₹265 crore annual revenue\" -> Impact: Fresh order win or expanding order book improves revenue visibility",
-        "Volume breakout: +3.84% on 2.99x volume accumulation",
-        "Momentum above 20-DMA (₹246.20)",
-        "Beating Nifty 50 by +9.9% over 1M -> Impact: Relative institutional strength"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 1.39,
-          "target_price": 257.63,
-          "downside_risk_pct": 45.9,
-          "confidence_pct": 70.8
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 2.22,
-          "target_price": 259.74,
-          "downside_risk_pct": 48.7,
-          "confidence_pct": 69.1
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 2.48,
-          "target_price": 260.4,
-          "downside_risk_pct": 52.0,
-          "confidence_pct": 67.1
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 3.29,
-          "target_price": 262.46,
-          "downside_risk_pct": 52.5,
-          "confidence_pct": 66.8
-        }
-      },
-      "matched_analogs": [
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (JNPR) evaluated via fundamentals, multi-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹14,454.03 Cr",
-        "Rev Growth: +136.2% YoY",
-        "OPM: 59.9%",
-        "Debt/Equity: 283.9%",
-        "P/E: 134.4x"
-      ],
-      "event_impacts": [
-        "- Elevated leverage increases sensitivity to policy rate hikes",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹14,454.03 Cr",
-        "Rev Growth: +136.2% YoY",
-        "OPM: 59.9%",
-        "Debt/Equity: 283.9%",
-        "P/E: 134.4x",
-        "₹339 cr",
-        "162%",
-        "7 GWp",
-        "300 MW",
-        "500 MW",
-        "6.60 MW",
-        "068 MWp",
-        "₹265 cr",
-        "Rev Growth: +136.2%",
-        "PAT Growth: +0.0%",
-        "RSI(14): 58.1",
-        "ATR(14): 3.67%",
-        "RS vs Nifty 1M: +9.9%"
-      ],
-      "recent_headlines": [
-        "[Google News India · 30.7h ago] JUNIPER GREEN ENERGY LTD Share Price (Upstox)",
-        "[Google News India · 30.6h ago] Juniper Green Energy Q2FY27: EBITDA up 162% YoY to ₹339 crore (scanx.trade)",
-        "[Google News India · 11.7h ago] Juniper Green Energy to Close Trading Window From January 1, 2027 (The Globe and Mail)",
-        "[Google News India · 15.5h ago] Juniper Green Energy Crosses 7 GWp With 300 MW SJVN PPA, Signing 500 MW in Just Over a Month (TipRanks)",
-        "[Google News India · 11.3h ago] Juniper Green Energy Commissions 6.60 MW Wind Capacity on December 29, 2026; Operational Capacity Reaches ~3,068 MWp (TipRanks)",
-        "[Corporate Filings & Reports · 16.2h ago] Juniper Green Energy crosses 7 GWp with SJVN PPA (Multibagg AI)"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -586,74 +455,74 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 3096.1,
+      "ltp": 3097.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.83,
-      "ret_5d_pct": 6.06,
-      "ret_1m_pct": 18.28,
-      "ret_3m_pct": 17.02,
-      "ret_6m_pct": 15.8,
-      "pct_from_6m_high": -1.29,
-      "relative_strength_1m_vs_nifty": 21.9,
-      "relative_strength_3m_vs_nifty": 8.1,
-      "vol_ratio": 0.59,
-      "sma_20": 2813.47,
-      "sma_50": 2601.7,
+      "day_change_pct": 0.86,
+      "ret_5d_pct": 6.09,
+      "ret_1m_pct": 18.32,
+      "ret_3m_pct": 17.05,
+      "ret_6m_pct": 15.84,
+      "pct_from_6m_high": -1.27,
+      "relative_strength_1m_vs_nifty": 22.04,
+      "relative_strength_3m_vs_nifty": 8.24,
+      "vol_ratio": 0.61,
+      "sma_20": 2813.52,
+      "sma_50": 2601.71,
       "rsi_14": 74.3,
       "atr_14_pct": 3.81,
       "volatility_20d_pct": 42.1,
-      "close_pos_in_range": 0.39,
+      "close_pos_in_range": 0.4,
       "support_10d": 2825.0,
       "resistance_10d": 3090.5,
-      "suggested_stop_loss": 2883.77,
-      "risk_reward_ratio": 0.47,
+      "suggested_stop_loss": 2884.61,
+      "risk_reward_ratio": 0.51,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
       "event_score": 0.222,
       "cause_effect_score": 0.0,
-      "profit_score": 2.77,
+      "profit_score": 2.98,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 66.1,
+      "surge_radar_score": 66.8,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "[Price/Technical Breakout] \"Broad-Based Technical Strength Lifts Endurance Technologies Ltd. to 52-Week High of Rs 3088\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
         "[Price/Technical Breakout] \"Endurance Technologies Ltd. Hits All-Time High of Rs 3,081 as Momentum Builds Across Timeframes\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
+        "[Price/Technical Breakout] \"Broad-Based Technical Strength Lifts Endurance Technologies Ltd. to 52-Week High of Rs 3088\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
         "Cleared 20-day resistance high (₹3090.50)",
-        "Momentum above 20-DMA (₹2813.47)",
-        "Trend aligned (20-DMA > 50-DMA ₹2601.70)"
+        "Momentum above 20-DMA (₹2813.52)",
+        "Trend aligned (20-DMA > 50-DMA ₹2601.71)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.96,
-          "target_price": 3156.78,
-          "downside_risk_pct": 41.4,
-          "confidence_pct": 73.6
+          "expected_return_pct": 2.1,
+          "target_price": 3162.04,
+          "downside_risk_pct": 40.3,
+          "confidence_pct": 74.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.25,
-          "target_price": 3196.72,
-          "downside_risk_pct": 44.8,
-          "confidence_pct": 71.5
+          "expected_return_pct": 3.47,
+          "target_price": 3204.47,
+          "downside_risk_pct": 43.9,
+          "confidence_pct": 72.0
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.12,
-          "target_price": 3223.66,
-          "downside_risk_pct": 48.6,
-          "confidence_pct": 69.2
+          "expected_return_pct": 4.41,
+          "target_price": 3233.58,
+          "downside_risk_pct": 48.0,
+          "confidence_pct": 69.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.29,
-          "target_price": 3259.88,
-          "downside_risk_pct": 49.8,
-          "confidence_pct": 68.5
+          "expected_return_pct": 5.59,
+          "target_price": 3270.12,
+          "downside_risk_pct": 49.3,
+          "confidence_pct": 68.7
         }
       },
       "matched_analogs": [
@@ -664,7 +533,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹43,532.34 Cr",
+        "Market Cap: ₹43,561.88 Cr",
         "ROE: 15.1%",
         "Rev Growth: +33.6% YoY",
         "Earnings Growth: +20.7% YoY",
@@ -677,32 +546,31 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹43,532.34 Cr",
+        "Market Cap: ₹43,561.88 Cr",
         "ROE: 15.1%",
         "Rev Growth: +33.6% YoY",
         "Earnings Growth: +20.7% YoY",
         "OPM: 7.7%",
         "Debt/Equity: 18.8%",
         "P/E: 42.8x",
-        "2.71%",
         "ROCE/ROE: 15.1%",
         "Rev Growth: +33.6%",
         "PAT Growth: +20.7%",
         "RSI(14): 74.3",
         "ATR(14): 3.81%",
-        "RS vs Nifty 1M: +21.9%",
-        "Stop Loss: ₹2883.77",
+        "RS vs Nifty 1M: +22.0%",
+        "Stop Loss: ₹2884.61",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 3.7h ago] Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... (Moneycontrol.com)",
-        "[Google News India · 3.7h ago] Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30? (TradingView)",
-        "[Google News India · 64.8h ago] ENDURANCE Share Price Today - Endurance Technologies on NSE/BSE (scanx.trade)",
-        "[Google News India · 22.2h ago] Endurance Technologies Share Price rises 2.71% to Rs 2,935.3 (Univest)",
-        "[Google News India · 23.2h ago] Broad-Based Technical Strength Lifts Endurance Technologies Ltd. to 52-Week High of Rs 3088 (MarketsMojo)",
-        "[Google News India · 49.7h ago] Weekly CFO churn: Hyundai, Scimplify, Bharat Biotech appoint new CFOs; Endurance CFO to exit (cfo.economictimes.indiatimes.com)"
+        "[Google News India · 4.0h ago] Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... (Moneycontrol.com)",
+        "[Google News India · 4.0h ago] Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30? (TradingView)",
+        "[Google News India · 65.1h ago] ENDURANCE Share Price Today - Endurance Technologies on NSE/BSE (scanx.trade)",
+        "[Google News India · 24.3h ago] Endurance Technologies Ltd. Hits All-Time High of Rs 3,081 as Momentum Builds Across Timeframes (MarketsMojo)",
+        "[Google News India · 50.0h ago] Weekly CFO churn: Hyundai, Scimplify, Bharat Biotech appoint new CFOs; Endurance CFO to exit (cfo.economictimes.indiatimes.com)",
+        "[Google News India · 27.5h ago] 10 Stocks to Buy Today, 29 Dec 2026: Endurance, Star Health, Max (Univest)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -718,72 +586,72 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 4307.0,
+      "ltp": 4308.8,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 5.94,
-      "ret_5d_pct": 3.19,
-      "ret_1m_pct": 10.15,
-      "ret_3m_pct": 1.71,
-      "ret_6m_pct": -4.31,
-      "pct_from_6m_high": -13.08,
-      "relative_strength_1m_vs_nifty": 13.77,
-      "relative_strength_3m_vs_nifty": -7.21,
-      "vol_ratio": 6.1,
-      "sma_20": 4028.58,
-      "sma_50": 3985.39,
+      "day_change_pct": 5.98,
+      "ret_5d_pct": 3.23,
+      "ret_1m_pct": 10.2,
+      "ret_3m_pct": 1.76,
+      "ret_6m_pct": -4.27,
+      "pct_from_6m_high": -13.04,
+      "relative_strength_1m_vs_nifty": 13.92,
+      "relative_strength_3m_vs_nifty": -7.05,
+      "vol_ratio": 6.27,
+      "sma_20": 4028.67,
+      "sma_50": 3985.43,
       "rsi_14": 71.7,
       "atr_14_pct": 3.23,
-      "volatility_20d_pct": 31.3,
-      "close_pos_in_range": 0.38,
+      "volatility_20d_pct": 31.4,
+      "close_pos_in_range": 0.39,
       "support_10d": 3803.8,
       "resistance_10d": 4299.5,
-      "suggested_stop_loss": 4056.59,
+      "suggested_stop_loss": 4058.29,
       "risk_reward_ratio": 0.68,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
       "event_score": 0.114,
       "cause_effect_score": 0.0,
-      "profit_score": 4.56,
+      "profit_score": 4.57,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
       "surge_radar_score": 62.1,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +5.94% on 6.10x volume accumulation",
+        "Volume breakout: +5.98% on 6.27x volume accumulation",
         "Cleared 20-day resistance high (₹4299.50)",
-        "Momentum above 20-DMA (₹4028.58)",
-        "Trend aligned (20-DMA > 50-DMA ₹3985.39)",
-        "Beating Nifty 50 by +13.8% over 1M -> Impact: Relative institutional strength"
+        "Momentum above 20-DMA (₹4028.67)",
+        "Trend aligned (20-DMA > 50-DMA ₹3985.43)",
+        "Beating Nifty 50 by +13.9% over 1M -> Impact: Relative institutional strength"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.79,
-          "target_price": 4384.1,
+          "expected_return_pct": 1.8,
+          "target_price": 4386.36,
           "downside_risk_pct": 42.7,
           "confidence_pct": 72.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.96,
-          "target_price": 4477.56,
-          "downside_risk_pct": 42.1,
+          "expected_return_pct": 3.97,
+          "target_price": 4479.86,
+          "downside_risk_pct": 42.0,
           "confidence_pct": 73.2
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 7.72,
-          "target_price": 4639.5,
+          "expected_return_pct": 7.74,
+          "target_price": 4642.3,
           "downside_risk_pct": 41.2,
           "confidence_pct": 73.7
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 11.88,
-          "target_price": 4818.67,
+          "expected_return_pct": 11.9,
+          "target_price": 4821.55,
           "downside_risk_pct": 40.6,
           "confidence_pct": 74.1
         }
@@ -798,7 +666,7 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹13,582.13 Cr",
+        "Market Cap: ₹13,582.76 Cr",
         "ROE: 40.7%",
         "Rev Growth: +23.5% YoY",
         "Earnings Growth: +9.1% YoY",
@@ -813,7 +681,7 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹13,582.13 Cr",
+        "Market Cap: ₹13,582.76 Cr",
         "ROE: 40.7%",
         "Rev Growth: +23.5% YoY",
         "Earnings Growth: +9.1% YoY",
@@ -825,8 +693,8 @@
         "PAT Growth: +9.1%",
         "RSI(14): 71.7",
         "ATR(14): 3.23%",
-        "RS vs Nifty 1M: +13.8%",
-        "Stop Loss: ₹4056.59",
+        "RS vs Nifty 1M: +13.9%",
+        "Stop Loss: ₹4058.29",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
@@ -845,133 +713,130 @@
       "fall_reasons": []
     },
     {
-      "symbol": "HONASA",
-      "name": "HONASA CONSUMER LIMITED",
-      "sector": "Consumer Defensive",
+      "symbol": "CPPLUS",
+      "name": "ADITYA INFOTECH LIMITED",
+      "sector": "Industrials",
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 579.05,
+      "ltp": 4544.7,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.83,
-      "ret_5d_pct": 3.43,
-      "ret_1m_pct": 12.97,
-      "ret_3m_pct": 22.43,
-      "ret_6m_pct": 26.46,
-      "pct_from_6m_high": -0.88,
-      "relative_strength_1m_vs_nifty": 16.59,
-      "relative_strength_3m_vs_nifty": 13.51,
-      "vol_ratio": 0.24,
-      "sma_20": 551.01,
-      "sma_50": 509.07,
-      "rsi_14": 65.1,
-      "atr_14_pct": 3.65,
-      "volatility_20d_pct": 33.0,
-      "close_pos_in_range": 0.97,
-      "support_10d": 522.6,
-      "resistance_10d": 584.2,
-      "suggested_stop_loss": 541.01,
-      "risk_reward_ratio": 0.58,
-      "entry_signal": "ACCUMULATION",
+      "day_change_pct": 3.27,
+      "ret_5d_pct": 8.34,
+      "ret_1m_pct": 5.4,
+      "ret_3m_pct": 23.25,
+      "ret_6m_pct": 24.61,
+      "pct_from_6m_high": -2.93,
+      "relative_strength_1m_vs_nifty": 9.12,
+      "relative_strength_3m_vs_nifty": 14.44,
+      "vol_ratio": 1.87,
+      "sma_20": 4377.33,
+      "sma_50": 4179.63,
+      "rsi_14": 50.7,
+      "atr_14_pct": 3.53,
+      "volatility_20d_pct": 42.3,
+      "close_pos_in_range": 0.95,
+      "support_10d": 4150.1,
+      "resistance_10d": 4508.9,
+      "suggested_stop_loss": 4255.93,
+      "risk_reward_ratio": 0.59,
+      "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
-      "event_score": 0.363,
+      "event_score": 0.319,
       "cause_effect_score": 0.0,
-      "profit_score": 3.46,
+      "profit_score": 3.79,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 61.3,
+      "surge_radar_score": 61.1,
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "[Price/Technical Breakout] \"Honasa Consumer Ltd Hits All-Time High of Rs 598 as Momentum Builds Across Timeframes\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
-        "[M&A/Stake Hike] \"Honasa Consumer to acquire majority stake in Fang Oral for Rs 85 crore\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
-        "Momentum above 20-DMA (₹551.01)",
-        "Trend aligned (20-DMA > 50-DMA ₹509.07)",
-        "Beating Nifty 50 by +16.6% over 1M -> Impact: Relative institutional strength"
+        "Volume breakout: +3.27% on 1.87x volume accumulation",
+        "Cleared 10-day resistance high (₹4508.90)",
+        "Momentum above 20-DMA (₹4377.33)",
+        "Trend aligned (20-DMA > 50-DMA ₹4179.63)",
+        "Beating Nifty 50 by +9.1% over 1M -> Impact: Relative institutional strength"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.2,
-          "target_price": 591.79,
-          "downside_risk_pct": 39.5,
-          "confidence_pct": 74.7
+          "expected_return_pct": 1.95,
+          "target_price": 4633.32,
+          "downside_risk_pct": 41.5,
+          "confidence_pct": 73.5
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.8,
-          "target_price": 601.05,
-          "downside_risk_pct": 42.7,
-          "confidence_pct": 72.8
+          "expected_return_pct": 3.75,
+          "target_price": 4715.13,
+          "downside_risk_pct": 42.9,
+          "confidence_pct": 72.7
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 5.17,
-          "target_price": 608.99,
-          "downside_risk_pct": 46.5,
-          "confidence_pct": 70.5
+          "expected_return_pct": 6.22,
+          "target_price": 4827.38,
+          "downside_risk_pct": 44.3,
+          "confidence_pct": 71.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 7.05,
-          "target_price": 619.87,
-          "downside_risk_pct": 47.3,
-          "confidence_pct": 70.0
+          "expected_return_pct": 8.59,
+          "target_price": 4935.09,
+          "downside_risk_pct": 45.2,
+          "confidence_pct": 71.3
         }
       },
       "matched_analogs": [
+        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
+        "[2024 · 22 Jan & 4 Jun 2024] ZEEL-Sony Merger Termination & Election Verdict Volatility (ZEEL -33% Jan 22, Nifty -5.93% Jun 4)",
         "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
       ],
       "key_2026_events": [
-        "Live NSE/BSE demat equity (HONASA) evaluated via fundamentals, multi-source news & cause-effect engine"
+        "Live NSE/BSE demat equity (CPPLUS) evaluated via fundamentals, multi-source news & cause-effect engine"
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹18,889.99 Cr",
-        "ROE: 20.6%",
-        "Rev Growth: +35.9% YoY",
-        "Earnings Growth: +85.8% YoY",
-        "OPM: 11.0%",
-        "Debt/Equity: 8.7%",
-        "P/E: 68.0x"
+        "Market Cap: ₹55,788.93 Cr",
+        "ROE: 22.6%",
+        "Rev Growth: +89.9% YoY",
+        "Earnings Growth: +151.1% YoY",
+        "OPM: 14.8%",
+        "Debt/Equity: 11.4%",
+        "P/E: 90.4x"
       ],
       "event_impacts": [
-        "+ Live earnings growth (+85.8% YoY) supports upside momentum",
+        "+ Live earnings growth (+151.1% YoY) supports upside momentum",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
+        "2024 GOVERNANCE_DEBT: Governance/deal failures punished; infra rebounds on continuity",
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹18,889.99 Cr",
-        "ROE: 20.6%",
-        "Rev Growth: +35.9% YoY",
-        "Earnings Growth: +85.8% YoY",
-        "OPM: 11.0%",
-        "Debt/Equity: 8.7%",
-        "P/E: 68.0x",
-        "₹85 cr",
-        "25%",
-        "33%",
-        "₹685",
-        "51%",
-        "₹85 Cr",
-        "26%",
-        "ROCE/ROE: 20.6%",
-        "Rev Growth: +35.9%",
-        "PAT Growth: +85.8%",
-        "RSI(14): 65.1"
+        "Market Cap: ₹55,788.93 Cr",
+        "ROE: 22.6%",
+        "Rev Growth: +89.9% YoY",
+        "Earnings Growth: +151.1% YoY",
+        "OPM: 14.8%",
+        "Debt/Equity: 11.4%",
+        "P/E: 90.4x",
+        "ROCE/ROE: 22.6%",
+        "Rev Growth: +89.9%",
+        "PAT Growth: +151.1%",
+        "RSI(14): 50.7",
+        "ATR(14): 3.53%",
+        "RS vs Nifty 1M: +9.1%",
+        "Stop Loss: ₹4255.93",
+        "Gov Score: +0.60",
+        "Debt Health: +0.75",
+        "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 0.7h ago] Honasa to gain Fang Oral control through ₹85 crore purchase (Multibagg AI)",
-        "[Google News India · 57.2h ago] HONASA Share Price Today - Mamaearth on NSE/BSE (scanx.trade)",
-        "[Google News India · 44.1h ago] Honasa Consumer, Marico are Elara Capital's top FMCG picks for 2027; sees 25% earnings growth (CNBC TV18)",
-        "[Google News India · 43.2h ago] Honasa Consumer - Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month (The Economic Times)",
-        "[Google News India · 50.7h ago] Honasa Consumer Ltd Hits All-Time High of Rs 598 as Momentum Builds Across Timeframes (MarketsMojo)",
-        "[Google News India · 50.0h ago] Honasa Consumer gets ₹685 target from Elara Capital; analyst sees faster margin growth (CNBC TV18)"
+        "[Google News India · 0.8h ago] CP Plus CPPLUS Trading Window Closed Q3 FY27 Results (Kalkine India)"
       ],
       "news_sources_checked": [
-        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -985,28 +850,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 5591.7,
+      "ltp": 5521.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 4.52,
-      "ret_5d_pct": 6.09,
-      "ret_1m_pct": 17.91,
-      "ret_3m_pct": 21.41,
-      "ret_6m_pct": 74.95,
-      "pct_from_6m_high": -0.06,
-      "relative_strength_1m_vs_nifty": 21.53,
-      "relative_strength_3m_vs_nifty": 12.49,
-      "vol_ratio": 1.92,
-      "sma_20": 5266.43,
-      "sma_50": 4759.92,
-      "rsi_14": 68.0,
-      "atr_14_pct": 3.38,
-      "volatility_20d_pct": 26.3,
-      "close_pos_in_range": 0.99,
+      "day_change_pct": 3.2,
+      "ret_5d_pct": 4.75,
+      "ret_1m_pct": 16.42,
+      "ret_3m_pct": 19.88,
+      "ret_6m_pct": 72.74,
+      "pct_from_6m_high": -1.52,
+      "relative_strength_1m_vs_nifty": 20.14,
+      "relative_strength_3m_vs_nifty": 11.07,
+      "vol_ratio": 2.51,
+      "sma_20": 5262.9,
+      "sma_50": 4758.51,
+      "rsi_14": 65.8,
+      "atr_14_pct": 3.43,
+      "volatility_20d_pct": 24.1,
+      "close_pos_in_range": 0.77,
       "support_10d": 5172.5,
       "resistance_10d": 5500.0,
-      "suggested_stop_loss": 5251.5,
+      "suggested_stop_loss": 5180.13,
       "risk_reward_ratio": 0.43,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
@@ -1019,38 +884,38 @@
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Volume breakout: +4.52% on 1.92x volume accumulation",
+        "Volume breakout: +3.20% on 2.51x volume accumulation",
         "Cleared 20-day resistance high (₹5500.00)",
-        "Momentum above 20-DMA (₹5266.43)",
-        "Trend aligned (20-DMA > 50-DMA ₹4759.92)",
-        "Beating Nifty 50 by +21.5% over 1M -> Impact: Relative institutional strength"
+        "Momentum above 20-DMA (₹5262.90)",
+        "Trend aligned (20-DMA > 50-DMA ₹4758.51)",
+        "Beating Nifty 50 by +20.1% over 1M -> Impact: Relative institutional strength"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 1.41,
-          "target_price": 5670.54,
+          "target_price": 5598.85,
           "downside_risk_pct": 45.8,
           "confidence_pct": 70.9
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 2.64,
-          "target_price": 5739.32,
+          "target_price": 5666.75,
           "downside_risk_pct": 47.1,
           "confidence_pct": 70.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 4.26,
-          "target_price": 5829.91,
+          "target_price": 5756.19,
           "downside_risk_pct": 48.3,
           "confidence_pct": 69.4
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 5.72,
-          "target_price": 5911.55,
+          "target_price": 5836.8,
           "downside_risk_pct": 49.2,
           "confidence_pct": 68.8
         }
@@ -1063,44 +928,44 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹34,913.62 Cr",
+        "Market Cap: ₹34,510.84 Cr",
         "ROE: 12.6%",
         "Rev Growth: +32.3% YoY",
         "Earnings Growth: +51.3% YoY",
         "OPM: 13.3%",
         "Debt/Equity: 24.1%",
-        "P/E: 90.8x"
+        "P/E: 86.4x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+51.3% YoY) supports upside momentum",
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹34,913.62 Cr",
+        "Market Cap: ₹34,510.84 Cr",
         "ROE: 12.6%",
         "Rev Growth: +32.3% YoY",
         "Earnings Growth: +51.3% YoY",
         "OPM: 13.3%",
         "Debt/Equity: 24.1%",
-        "P/E: 90.8x",
+        "P/E: 86.4x",
         "446%",
         "ROCE/ROE: 12.6%",
         "Rev Growth: +32.3%",
         "PAT Growth: +51.3%",
-        "RSI(14): 68.0",
-        "ATR(14): 3.38%",
-        "RS vs Nifty 1M: +21.5%",
-        "Stop Loss: ₹5251.5",
+        "RSI(14): 65.8",
+        "ATR(14): 3.43%",
+        "RS vs Nifty 1M: +20.1%",
+        "Stop Loss: ₹5180.13",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 1.6h ago] SANSERA ENGINEERING LTD (SANSERA-BL.NS) Stock Price, News, Quote & History (Yahoo! Finance Canada)",
-        "[Google News India · 50.2h ago] Sansera Engineering Ltd is Rated Hold (MarketsMojo)",
-        "[Google News India · 49.2h ago] Sansera Engineering Aerospace Push: Backlog, Q2 Results, Risks (Univest)",
-        "[Google News India · 50.7h ago] Sansera Engineering: From the road to the skies (Moneycontrol.com)",
-        "[Google News India · 23.2h ago] Sterlite Tech, Cupid, Sansera, Rubicon, MTAR shares: Top five 2026 multibaggers with up to 446% returns (Business Today)"
+        "[Google News India · 1.9h ago] SANSERA ENGINEERING LTD (SANSERA-BL.NS) Stock Price, News, Quote & History (Yahoo! Finance Canada)",
+        "[Google News India · 50.5h ago] Sansera Engineering Ltd is Rated Hold (MarketsMojo)",
+        "[Google News India · 49.5h ago] Sansera Engineering Aerospace Push: Backlog, Q2 Results, Risks (Univest)",
+        "[Google News India · 51.0h ago] Sansera Engineering: From the road to the skies (Moneycontrol.com)",
+        "[Google News India · 23.5h ago] Sterlite Tech, Cupid, Sansera, Rubicon, MTAR shares: Top five 2026 multibaggers with up to 446% returns (Business Today)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -1116,28 +981,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 952.5,
+      "ltp": 951.4,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 2.49,
-      "ret_5d_pct": 18.82,
-      "ret_1m_pct": 31.96,
-      "ret_3m_pct": 50.69,
-      "ret_6m_pct": 99.69,
-      "pct_from_6m_high": -4.54,
-      "relative_strength_1m_vs_nifty": 35.58,
-      "relative_strength_3m_vs_nifty": 41.77,
-      "vol_ratio": 9.76,
-      "sma_20": 781.34,
-      "sma_50": 690.02,
+      "day_change_pct": 2.37,
+      "ret_5d_pct": 18.69,
+      "ret_1m_pct": 31.81,
+      "ret_3m_pct": 50.51,
+      "ret_6m_pct": 99.45,
+      "pct_from_6m_high": -4.66,
+      "relative_strength_1m_vs_nifty": 35.53,
+      "relative_strength_3m_vs_nifty": 41.7,
+      "vol_ratio": 9.87,
+      "sma_20": 781.29,
+      "sma_50": 689.99,
       "rsi_14": 89.0,
       "atr_14_pct": 4.74,
-      "volatility_20d_pct": 52.2,
-      "close_pos_in_range": 0.44,
+      "volatility_20d_pct": 52.1,
+      "close_pos_in_range": 0.43,
       "support_10d": 726.05,
       "resistance_10d": 968.0,
-      "suggested_stop_loss": 871.23,
+      "suggested_stop_loss": 870.23,
       "risk_reward_ratio": 0.42,
       "entry_signal": "ACCUMULATION",
       "early_warning_flags": [],
@@ -1150,38 +1015,38 @@
       "surge_level": "HIGH",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "[Corporate Action/Capex] \"Sheetal Cool Products Limited (NSE:SCPL) Sets Record Date for Sub-division and 5:1 Bonus Issue\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"Sheetal Cool Products (NSE:SCPL): What Are the Record Date Details for Its Stock Split and Bonus Issue?\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"Sheetal Cool Products Fixes January 7, 2027 as Record Date for Share Sub-Division and 5:1 Bonus Issue | EquityBulls\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
         "[Price/Technical Breakout] \"Broad-Based Technical Strength Lifts Sheetal Cool Products Ltd to 52-Week High of Rs 998.95\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
-        "[Corporate Action/Capex] \"Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
-        "Momentum above 20-DMA (₹781.34)",
-        "Trend aligned (20-DMA > 50-DMA ₹690.02)"
+        "Momentum above 20-DMA (₹781.29)",
+        "Trend aligned (20-DMA > 50-DMA ₹689.99)"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 2.25,
-          "target_price": 973.93,
+          "target_price": 972.81,
           "downside_risk_pct": 39.1,
           "confidence_pct": 75.0
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 3.56,
-          "target_price": 986.41,
+          "target_price": 985.27,
           "downside_risk_pct": 43.6,
           "confidence_pct": 72.3
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 4.05,
-          "target_price": 991.08,
+          "target_price": 989.93,
           "downside_risk_pct": 48.7,
           "confidence_pct": 69.1
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 4.73,
-          "target_price": 997.55,
+          "target_price": 996.4,
           "downside_risk_pct": 50.5,
           "confidence_pct": 68.0
         }
@@ -1219,18 +1084,17 @@
         "PAT Growth: +102.6%",
         "RSI(14): 89.0",
         "ATR(14): 4.74%",
-        "RS vs Nifty 1M: +35.6%",
-        "Stop Loss: ₹871.23",
+        "RS vs Nifty 1M: +35.5%",
+        "Stop Loss: ₹870.23",
         "Gov Score: +0.60",
         "Debt Health: +0.25",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 22.3h ago] Sheetal Cool Products Limited (NSE:SCPL) Sets Record Date for Sub-division and 5:1 Bonus Issue (Kalkine India)",
-        "[Google News India · 42.7h ago] Sheetal Cool Products (NSE:SCPL): What Are the Record Date Details for Its Stock Split and Bonus Issue? (Kalkine India)",
-        "[Google News India · 17.3h ago] Sheetal Cool Products Fixes January 7, 2027 as Record Date for Share Sub-Division and 5:1 Bonus Issue | EquityBulls (Howl.Link)",
-        "[Google News India · 0.7h ago] Broad-Based Technical Strength Lifts Sheetal Cool Products Ltd to 52-Week High of Rs 998.95 (MarketsMojo)",
-        "[Corporate Filings & Reports · 42.6h ago] Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue (scanx.trade)"
+        "[Google News India · 43.0h ago] Sheetal Cool Products (NSE:SCPL): What Are the Record Date Details for Its Stock Split and Bonus Issue? (Kalkine India)",
+        "[Google News India · 17.6h ago] Sheetal Cool Products Fixes January 7, 2027 as Record Date for Share Sub-Division and 5:1 Bonus Issue | EquityBulls (Howl.Link)",
+        "[Google News India · 1.0h ago] Broad-Based Technical Strength Lifts Sheetal Cool Products Ltd to 52-Week High of Rs 998.95 (MarketsMojo)",
+        "[Corporate Filings & Reports · 42.9h ago] Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue (scanx.trade)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -1240,129 +1104,265 @@
       "fall_reasons": []
     },
     {
-      "symbol": "GENESYS",
-      "name": "GENESYS INTL CORPN LTD",
-      "sector": "Technology",
+      "symbol": "TRENT",
+      "name": "TRENT LTD",
+      "sector": "Consumer Cyclical",
       "cohort": "UNIVERSAL_DEMAT",
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 169.31,
+      "ltp": 3316.7,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 15.15,
-      "ret_5d_pct": 14.73,
-      "ret_1m_pct": 3.99,
-      "ret_3m_pct": -40.21,
-      "ret_6m_pct": -46.99,
-      "pct_from_6m_high": -52.14,
-      "relative_strength_1m_vs_nifty": 7.61,
-      "relative_strength_3m_vs_nifty": -49.13,
-      "vol_ratio": 63.35,
-      "sma_20": 158.88,
-      "sma_50": 175.54,
-      "rsi_14": 49.6,
-      "atr_14_pct": 5.52,
-      "volatility_20d_pct": 61.8,
-      "close_pos_in_range": 0.79,
-      "support_10d": 143.15,
-      "resistance_10d": 169.88,
-      "suggested_stop_loss": 152.49,
-      "risk_reward_ratio": 0.18,
+      "day_change_pct": 1.61,
+      "ret_5d_pct": 2.84,
+      "ret_1m_pct": 0.23,
+      "ret_3m_pct": 24.25,
+      "ret_6m_pct": 1.04,
+      "pct_from_6m_high": -4.28,
+      "relative_strength_1m_vs_nifty": 3.95,
+      "relative_strength_3m_vs_nifty": 15.44,
+      "vol_ratio": 0.75,
+      "sma_20": 3262.24,
+      "sma_50": 3150.01,
+      "rsi_14": 52.2,
+      "atr_14_pct": 2.56,
+      "volatility_20d_pct": 23.8,
+      "close_pos_in_range": 0.48,
+      "support_10d": 3104.5,
+      "resistance_10d": 3286.3,
+      "suggested_stop_loss": 3163.87,
+      "risk_reward_ratio": 0.65,
+      "entry_signal": "ACCUMULATION",
+      "early_warning_flags": [],
+      "event_score": 0.21,
+      "cause_effect_score": 0.0,
+      "profit_score": 2.68,
+      "pre_fall_risk_score": 3.1,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 53.1,
+      "surge_level": "HIGH",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "[Price/Technical Breakout] \"Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst\" -> Impact: Price breakout above resistance/moving averages signals buyers in control",
+        "Cleared 10-day resistance high (₹3286.30)",
+        "Momentum above 20-DMA (₹3262.24)",
+        "Trend aligned (20-DMA > 50-DMA ₹3150.01)"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 1.6,
+          "target_price": 3369.77,
+          "downside_risk_pct": 44.2,
+          "confidence_pct": 71.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.99,
+          "target_price": 3415.87,
+          "downside_risk_pct": 45.7,
+          "confidence_pct": 70.9
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 4.62,
+          "target_price": 3469.93,
+          "downside_risk_pct": 47.6,
+          "confidence_pct": 69.8
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 6.86,
+          "target_price": 3544.23,
+          "downside_risk_pct": 47.6,
+          "confidence_pct": 69.8
+        }
+      },
+      "matched_analogs": [
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Live NSE/BSE demat equity (TRENT) evaluated via fundamentals, multi-source news & cause-effect engine"
+      ],
+      "key_historical_events": [],
+      "financial_numbers": [
+        "Market Cap: ₹176,835.83 Cr",
+        "ROE: 27.1%",
+        "Rev Growth: +21.9% YoY",
+        "Earnings Growth: +23.1% YoY",
+        "OPM: 12.0%",
+        "Debt/Equity: 29.5%",
+        "P/E: 93.3x"
+      ],
+      "event_impacts": [
+        "Evaluated across live 6M technicals, multi-source news & 2015–2026 cause-and-effect rules",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Market Cap: ₹176,835.83 Cr",
+        "ROE: 27.1%",
+        "Rev Growth: +21.9% YoY",
+        "Earnings Growth: +23.1% YoY",
+        "OPM: 12.0%",
+        "Debt/Equity: 29.5%",
+        "P/E: 93.3x",
+        "3%",
+        "1.65%",
+        "2.83%",
+        "ROCE/ROE: 27.1%",
+        "Rev Growth: +21.9%",
+        "PAT Growth: +23.1%",
+        "RSI(14): 52.2",
+        "ATR(14): 2.56%",
+        "RS vs Nifty 1M: +4.0%",
+        "Stop Loss: ₹3163.87",
+        "Gov Score: +0.60"
+      ],
+      "recent_headlines": [
+        "[Google News India · 1.2h ago] Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst (Livemint)",
+        "[Google News India · 2.9h ago] Sensex up 533 points as Trent leads gains (BusinessLine)",
+        "[Google News India · 0.5h ago] Nifty 50 Top Gainers & Losers December 30, 2026 at 12:00 PM, : Trent Up 1.65%, BSE Down 2.83% (HDFC Sky)",
+        "[Google News India · 18.9h ago] Trent, Bajaj Auto, BEL, Tata Consumer top gainers and losers on Nifty and Sensex on Tuesday (The Economic Times)",
+        "[Google News India · 57.1h ago] Severn Trent (LSE:SVT) Stock Looks Above Fair Value Today (Yahoo Finance)",
+        "[Google News India · 25.9h ago] Brandon “Trent” Harrison — The Exponent Telegram (WV News)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "name": "GUJARAT FLUOROCHEM LTD",
+      "sector": "Basic Materials",
+      "cohort": "UNIVERSAL_DEMAT",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 5603.2,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 6.64,
+      "ret_5d_pct": 2.51,
+      "ret_1m_pct": 13.85,
+      "ret_3m_pct": 26.16,
+      "ret_6m_pct": 41.35,
+      "pct_from_6m_high": -2.55,
+      "relative_strength_1m_vs_nifty": 17.57,
+      "relative_strength_3m_vs_nifty": 17.35,
+      "vol_ratio": 3.82,
+      "sma_20": 5450.22,
+      "sma_50": 4939.02,
+      "rsi_14": 50.8,
+      "atr_14_pct": 3.27,
+      "volatility_20d_pct": 40.1,
+      "close_pos_in_range": 0.99,
+      "support_10d": 5198.8,
+      "resistance_10d": 5655.0,
+      "suggested_stop_loss": 5273.4,
+      "risk_reward_ratio": 0.56,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
-      "event_score": -0.102,
-      "cause_effect_score": 0.55,
-      "profit_score": 1.42,
+      "event_score": 0.258,
+      "cause_effect_score": 0.0,
+      "profit_score": 3.15,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
       "surge_radar_score": 50.9,
       "surge_level": "MODERATE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
-        "Volume breakout: +15.15% on 63.35x volume accumulation",
-        "Momentum above 20-DMA (₹158.88)",
-        "Beating Nifty 50 by +7.6% over 1M -> Impact: Relative institutional strength"
+        "Volume breakout: +6.64% on 3.82x volume accumulation",
+        "Momentum above 20-DMA (₹5450.22)",
+        "Trend aligned (20-DMA > 50-DMA ₹4939.02)",
+        "Beating Nifty 50 by +17.6% over 1M -> Impact: Relative institutional strength"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.08,
-          "target_price": 171.14,
-          "downside_risk_pct": 48.5,
-          "confidence_pct": 69.3
+          "expected_return_pct": 1.76,
+          "target_price": 5701.82,
+          "downside_risk_pct": 43.0,
+          "confidence_pct": 72.6
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 1.8,
-          "target_price": 172.36,
-          "downside_risk_pct": 50.3,
-          "confidence_pct": 68.2
+          "expected_return_pct": 3.27,
+          "target_price": 5786.42,
+          "downside_risk_pct": 44.7,
+          "confidence_pct": 71.6
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 2.47,
-          "target_price": 173.49,
-          "downside_risk_pct": 52.0,
-          "confidence_pct": 67.1
+          "expected_return_pct": 5.19,
+          "target_price": 5894.01,
+          "downside_risk_pct": 46.4,
+          "confidence_pct": 70.5
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 2.97,
-          "target_price": 174.34,
-          "downside_risk_pct": 53.0,
-          "confidence_pct": 66.5
+          "expected_return_pct": 6.89,
+          "target_price": 5989.26,
+          "downside_risk_pct": 47.5,
+          "confidence_pct": 69.8
         }
       },
       "matched_analogs": [
-        "[2022 · Feb-May 2022] Russia-Ukraine War, Crude >$125 & RBI 225 bps Rate Hikes (Brent >$125/bbl, Repo +225 bps to 6.25%)",
+        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
+        "[2021 · Feb-Aug 2021] Budget Capex (+34.5% to ₹5.54L Cr) & Steel/Iron-Ore Supercycle (Capex ₹5.54 Lakh Cr (+34.5%))",
         "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
       ],
       "key_2026_events": [
-        "Live NSE/BSE demat equity (GENESYS) evaluated via fundamentals, multi-source news & cause-effect engine"
+        "Live NSE/BSE demat equity (FLUOROCHEM) evaluated via fundamentals, multi-source news & cause-effect engine"
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹1,132.85 Cr",
-        "ROE: 3.3%",
-        "Rev Growth: +14.3% YoY",
-        "Earnings Growth: -67.7% YoY",
-        "OPM: 10.2%",
-        "Debt/Equity: 20.6%",
-        "P/E: 38.2x"
+        "Market Cap: ₹61,551.16 Cr",
+        "ROE: 8.3%",
+        "Rev Growth: +45.5% YoY",
+        "Earnings Growth: +35.6% YoY",
+        "OPM: 17.6%",
+        "Debt/Equity: 26.2%",
+        "P/E: 91.1x"
       ],
       "event_impacts": [
-        "- Weak earnings growth (-67.7% YoY) increases drawdown sensitivity",
-        "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
-        "2022 MACRO_SHOCK: Power tariff upside vs IT valuation compression",
+        "+ Live earnings growth (+35.6% YoY) supports upside momentum",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
+        "2021 CAPEX_ORDER_QIP: Strong EBITDA & cash-flow compounding",
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹1,132.85 Cr",
-        "ROE: 3.3%",
-        "Rev Growth: +14.3% YoY",
-        "Earnings Growth: -67.7% YoY",
-        "OPM: 10.2%",
-        "Debt/Equity: 20.6%",
-        "P/E: 38.2x",
-        "ROCE/ROE: 3.3%",
-        "Rev Growth: +14.3%",
-        "PAT Growth: -67.7%",
-        "RSI(14): 49.6",
-        "ATR(14): 5.52%",
-        "RS vs Nifty 1M: +7.6%",
-        "Stop Loss: ₹152.49",
+        "Market Cap: ₹61,551.16 Cr",
+        "ROE: 8.3%",
+        "Rev Growth: +45.5% YoY",
+        "Earnings Growth: +35.6% YoY",
+        "OPM: 17.6%",
+        "Debt/Equity: 26.2%",
+        "P/E: 91.1x",
+        "ROCE/ROE: 8.3%",
+        "Rev Growth: +45.5%",
+        "PAT Growth: +35.6%",
+        "RSI(14): 50.8",
+        "ATR(14): 3.27%",
+        "RS vs Nifty 1M: +17.6%",
+        "Stop Loss: ₹5273.4",
         "Gov Score: +0.60",
         "Debt Health: +0.75",
         "Reg Risk: 0.22"
       ],
-      "recent_headlines": [
-        "[Google News India · 64.8h ago] Top Public Sector Leaders to Watch in 2027: Genesys' Jason Schick (WashingtonExec)"
-      ],
+      "recent_headlines": [],
       "news_sources_checked": [
-        "Google News India"
+        "Yahoo Finance",
+        "Google News India",
+        "Corporate Filings & Reports",
+        "ET Markets",
+        "Livemint",
+        "Business Standard",
+        "Moneycontrol"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1387,9 +1387,9 @@
       "ret_3m_pct": 3.93,
       "ret_6m_pct": 47.74,
       "pct_from_6m_high": -40.93,
-      "relative_strength_1m_vs_nifty": -29.56,
-      "relative_strength_3m_vs_nifty": -4.99,
-      "vol_ratio": 1.65,
+      "relative_strength_1m_vs_nifty": -29.46,
+      "relative_strength_3m_vs_nifty": -4.88,
+      "vol_ratio": 1.69,
       "sma_20": 424.19,
       "sma_50": 380.98,
       "rsi_14": 12.5,
@@ -1474,12 +1474,12 @@
         "250%",
         "23%",
         "15%",
+        "26%",
+        "37%",
         "8%",
         "4.5%",
         "304%",
         "5%",
-        "492%",
-        "6%",
         "ROCE/ROE: 28.0%",
         "Rev Growth: +122.5%",
         "PAT Growth: +135.1%",
@@ -1487,12 +1487,12 @@
         "ATR(14): 10.61%"
       ],
       "recent_headlines": [
-        "[Google News India · 0.4h ago] Cupid Share Price Crashes Around 20% After Rebound as Stock Faces Fresh Selling Pressure Despite Over 250% Gains in 2026 (Kotak Neo)",
-        "[Google News India · 0.9h ago] Cupid shares: Multibagger stock hits 20% lower circuit despite Sensex, Nifty rally | What should investors do? (Livemint)",
-        "[Google News India · 0.5h ago] Cupid shares crash 23% to their lowest level in 3 months on December 30 – what’s behind the fall? (Upstox)",
-        "[Google News India · 1.7h ago] Stock Crash: Cupid shares tank 20% on F&O debut, most after January 2 this year (CNBC TV18)",
-        "[Google News India · 1.2h ago] Rs 11,740 cr F&O shocker! Cupid crashes 23% to record its worst day since listing. What lies ahead? (The Economic Times)",
-        "[Google News India · 1.9h ago] Cupid shares tumble 15% on NSE F&O debut day (NewsBytes)"
+        "[Google News India · 0.7h ago] Cupid Share Price Crashes Around 20% After Rebound as Stock Faces Fresh Selling Pressure Despite Over 250% Gains in 2026 (Kotak Neo)",
+        "[Google News India · 1.2h ago] Cupid shares: Multibagger stock hits 20% lower circuit despite Sensex, Nifty rally | What should investors do? (Livemint)",
+        "[Google News India · 0.8h ago] Cupid shares crash 23% to their lowest level in 3 months on December 30 – what’s behind the fall? (Upstox)",
+        "[Google News India · 2.0h ago] Stock Crash: Cupid shares tank 20% on F&O debut, most after January 2 this year (CNBC TV18)",
+        "[Google News India · 1.5h ago] Rs 11,740 cr F&O shocker! Cupid crashes 23% to record its worst day since listing. What lies ahead? (The Economic Times)",
+        "[Google News India · 2.2h ago] Cupid shares tumble 15% on NSE F&O debut day (NewsBytes)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -1507,12 +1507,12 @@
         "[Sharp Sell-Off] \"Stock Crash: Cupid shares tank 20% on F&O debut, most after January 2 this year\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Sharp Sell-Off] \"Cupid shares tumble 15% on NSE F&O debut day\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Technical Breakdown] \"Cupid hits 20% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
-        "Heavy selling / distribution: -26.02% on 1.65x volume",
+        "Heavy selling / distribution: -26.02% on 1.69x volume",
         "Broke 20-day support low (₹371.00)",
         "Trading below 20-DMA (₹424.19)",
         "Below 50-DMA (₹380.98) with 1M drop -33.2%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -29.6% over 1M -> Impact: Relative weakness warning"
+        "Underperforming Nifty 50 by -29.5% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -1533,15 +1533,15 @@
       "ret_3m_pct": -29.52,
       "ret_6m_pct": -30.5,
       "pct_from_6m_high": -36.35,
-      "relative_strength_1m_vs_nifty": -10.04,
-      "relative_strength_3m_vs_nifty": -38.44,
-      "vol_ratio": 0.85,
+      "relative_strength_1m_vs_nifty": -9.94,
+      "relative_strength_3m_vs_nifty": -38.33,
+      "vol_ratio": 0.97,
       "sma_20": 11.29,
       "sma_50": 11.81,
       "rsi_14": 8.8,
       "atr_14_pct": 3.48,
       "volatility_20d_pct": 24.1,
-      "close_pos_in_range": 0.0,
+      "close_pos_in_range": 0.02,
       "support_10d": 10.47,
       "resistance_10d": 11.89,
       "suggested_stop_loss": 9.42,
@@ -1623,19 +1623,19 @@
         "PAT Growth: -59.2%",
         "RSI(14): 8.8",
         "ATR(14): 3.48%",
-        "RS vs Nifty 1M: -10.0%",
+        "RS vs Nifty 1M: -9.9%",
         "Stop Loss: ₹9.42",
         "Gov Score: +0.35",
         "Debt Health: -0.85",
         "Reg Risk: 0.70"
       ],
       "recent_headlines": [
-        "[Google News India · 18.1h ago] Vodafone Idea Share Price news: today’s fall and valuation (Univest)",
-        "[Google News India · 32.9h ago] Vodafone Idea Q1 Results: Earnings call scheduled for Aug 11 (scanx.trade)",
-        "[Google News India · 22.6h ago] Vodafone Idea, LIC among 22 stocks to be hit with 15% margin hike from January 1 - Check full list (CNBC TV18)",
-        "[Google News India · 48.3h ago] Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data (IndiaIPO)",
-        "[Google News India · 23.3h ago] Trending Stocks Today, December 29, 2026: Oyo Parent Oravel Stays, Ola Electric, YES Bank, Vodafone Idea (HDFC Sky)",
-        "[Google News India · 45.4h ago] Vodafone Idea Ltd. Sees Sharp Open Interest Surge Amid Bearish Market Signals (MarketsMojo)"
+        "[Google News India · 18.4h ago] Vodafone Idea Share Price news: today’s fall and valuation (Univest)",
+        "[Google News India · 33.2h ago] Vodafone Idea Q1 Results: Earnings call scheduled for Aug 11 (scanx.trade)",
+        "[Google News India · 22.9h ago] Vodafone Idea, LIC among 22 stocks to be hit with 15% margin hike from January 1 - Check full list (CNBC TV18)",
+        "[Google News India · 48.6h ago] Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data (IndiaIPO)",
+        "[Google News India · 23.6h ago] Trending Stocks Today, December 29, 2026: Oyo Parent Oravel Stays, Ola Electric, YES Bank, Vodafone Idea (HDFC Sky)",
+        "[Google News India · 45.7h ago] Vodafone Idea Ltd. Sees Sharp Open Interest Surge Amid Bearish Market Signals (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -1648,9 +1648,150 @@
         "Trading below 20-DMA (₹11.29)",
         "Below 50-DMA (₹11.81) with 1M drop -13.7%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -10.0% over 1M -> Impact: Relative weakness warning",
+        "Underperforming Nifty 50 by -9.9% over 1M -> Impact: Relative weakness warning",
         "Projected 1W drop -3.63% (pre-fall threshold <= -3.5%) -> Impact: Near-term downside momentum",
         "High regulatory risk (0.70) with negative 1W drift -> Impact: Policy/rule overhang"
+      ]
+    },
+    {
+      "symbol": "PATANJALI",
+      "name": "PATANJALI FOODS LIMITED",
+      "sector": "Consumer Defensive",
+      "cohort": "UNIVERSAL_DEMAT",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 250.4,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -15.69,
+      "ret_5d_pct": -16.76,
+      "ret_1m_pct": -36.37,
+      "ret_3m_pct": -38.01,
+      "ret_6m_pct": -39.08,
+      "pct_from_6m_high": -42.46,
+      "relative_strength_1m_vs_nifty": -32.65,
+      "relative_strength_3m_vs_nifty": -46.82,
+      "vol_ratio": 2.39,
+      "sma_20": 339.76,
+      "sma_50": 369.69,
+      "rsi_14": 12.2,
+      "atr_14_pct": 9.32,
+      "volatility_20d_pct": 80.9,
+      "close_pos_in_range": 0.2,
+      "support_10d": 291.1,
+      "resistance_10d": 356.7,
+      "suggested_stop_loss": 222.86,
+      "risk_reward_ratio": null,
+      "entry_signal": "AVOID",
+      "early_warning_flags": [
+        "HEAVY_SELLING_VOLUME",
+        "BROKE_20D_SUPPORT",
+        "BELOW_50DMA_DOWNTREND",
+        "CLOSED_NEAR_DAY_LOW",
+        "LAGGING_NIFTY_SHARPLY",
+        "NEGATIVE_NEWS_CATALYST"
+      ],
+      "event_score": -0.229,
+      "cause_effect_score": 0.0,
+      "profit_score": -1.65,
+      "pre_fall_risk_score": 91.0,
+      "fall_warning_level": "CRITICAL",
+      "surge_radar_score": 0.0,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -1.82,
+          "target_price": 245.84,
+          "downside_risk_pct": 80.9,
+          "confidence_pct": 72.9
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -2.7,
+          "target_price": 243.64,
+          "downside_risk_pct": 76.6,
+          "confidence_pct": 70.3
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -2.6,
+          "target_price": 243.89,
+          "downside_risk_pct": 71.7,
+          "confidence_pct": 67.3
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": -2.31,
+          "target_price": 244.62,
+          "downside_risk_pct": 69.6,
+          "confidence_pct": 66.0
+        }
+      },
+      "matched_analogs": [
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Live NSE/BSE demat equity (PATANJALI) evaluated via fundamentals, multi-source news & cause-effect engine"
+      ],
+      "key_historical_events": [],
+      "financial_numbers": [
+        "Market Cap: ₹27,289.76 Cr",
+        "ROE: 14.7%",
+        "Rev Growth: +15.6% YoY",
+        "Earnings Growth: -18.7% YoY",
+        "OPM: 3.7%",
+        "Debt/Equity: 22.2%",
+        "P/E: 14.6x"
+      ],
+      "event_impacts": [
+        "- Weak earnings growth (-18.7% YoY) increases drawdown sensitivity",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Market Cap: ₹27,289.76 Cr",
+        "ROE: 14.7%",
+        "Rev Growth: +15.6% YoY",
+        "Earnings Growth: -18.7% YoY",
+        "OPM: 3.7%",
+        "Debt/Equity: 22.2%",
+        "P/E: 14.6x",
+        "18%",
+        "46%",
+        "ROCE/ROE: 14.7%",
+        "Rev Growth: +15.6%",
+        "PAT Growth: -18.7%",
+        "RSI(14): 12.2",
+        "ATR(14): 9.32%",
+        "RS vs Nifty 1M: -32.6%",
+        "Stop Loss: ₹222.86",
+        "Gov Score: +0.60",
+        "Debt Health: +0.75"
+      ],
+      "recent_headlines": [
+        "[Google News India · 0.3h ago] Patanjali Foods share price tanks 18% in sharp, sudden fall - This is the next major trigger (CNBC TV18)",
+        "[Google News India · 0.2h ago] Patanjali Foods share price tanks 18% in sharp, sudden fall - This is the next major trigger - CNBC TV18 (LinkedIn)",
+        "[Google News India · 3.1h ago] ITC, Dabur, Patanjali Foods down up to 46% in 2026: Are beaten-down FMCG stocks worth buying for 2027? (The Economic Times)",
+        "[Google News India · 0.9h ago] Patanjali Foods Ltd Hits Intraday Low Amid Price Pressure on 30 Dec 2026 (MarketsMojo)",
+        "[Google News India · 40.8h ago] Patanjali Foods Share Price Near Yearly Low With Sector View (Univest)",
+        "[Google News India · 23.2h ago] Patanjali Foods Ltd. 52 Week Low Streak: PATANJALI Slides (Univest)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Technical Breakdown] \"Patanjali Foods Ltd Falls to 52-Week Low of Rs 292 as Sell-Off Deepens\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
+        "Heavy selling / distribution: -15.69% on 2.39x volume",
+        "Broke 20-day support low (₹291.10)",
+        "Trading below 20-DMA (₹339.76)",
+        "Below 50-DMA (₹369.69) with 1M drop -36.4%",
+        "Weak closing near day's low (sellers in control)",
+        "Underperforming Nifty 50 by -32.6% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -1671,8 +1812,8 @@
       "ret_3m_pct": -25.61,
       "ret_6m_pct": -38.49,
       "pct_from_6m_high": -55.37,
-      "relative_strength_1m_vs_nifty": -36.19,
-      "relative_strength_3m_vs_nifty": -34.53,
+      "relative_strength_1m_vs_nifty": -36.09,
+      "relative_strength_3m_vs_nifty": -34.42,
       "vol_ratio": 1.04,
       "sma_20": 220.63,
       "sma_50": 194.18,
@@ -1772,12 +1913,12 @@
         "ATR(14): 15.68%"
       ],
       "recent_headlines": [
-        "[Google News India · 0.5h ago] Lower circuits: HFCL, Sterlite, TFCIL, Sri Lotus, Hubtown tank up to 20% (Business Standard)",
-        "[Google News India · 1.0h ago] Hubtown shares hit 52-week low; stock tumbles 54% in six sessions (Business Today)",
-        "[Google News India · 47.5h ago] Hubtown stock tanks 51% in four days, nears 52-week low; here's why (Business Standard)",
-        "[Google News India · 46.1h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four... (Moneycontrol.com)",
-        "[Google News India · 19.6h ago] Hubtown Share Price Target 2027 to 2030 (Univest)",
-        "[Google News India · 46.1h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four days (TradingView)"
+        "[Google News India · 0.8h ago] Lower circuits: HFCL, Sterlite, TFCIL, Sri Lotus, Hubtown tank up to 20% (Business Standard)",
+        "[Google News India · 0.6h ago] Hubtown shares hit 52 week low; stock tumbles 54% in six sessions (IndiaIPO)",
+        "[Google News India · 47.8h ago] Hubtown stock tanks 51% in four days, nears 52-week low; here's why (Business Standard)",
+        "[Google News India · 46.4h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four... (Moneycontrol.com)",
+        "[Google News India · 19.9h ago] Hubtown Share Price Target 2027 to 2030 (Univest)",
+        "[Google News India · 46.4h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four days (TradingView)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -1785,7 +1926,7 @@
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "[Sharp Sell-Off] \"Hubtown shares hit 52-week low; stock tumbles 54% in six sessions\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
+        "[Sharp Sell-Off] \"Hubtown shares hit 52 week low; stock tumbles 54% in six sessions\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Sharp Sell-Off] \"Hubtown stock tanks 51% in four days, nears 52-week low; here's why\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Sharp Sell-Off] \"Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four...\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Sharp Sell-Off] \"Hubtown Stock Crashes Nearly 54% in Four Days: Is the Sell-Off Driven by Fear or Fundamental Concerns?\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
@@ -1793,276 +1934,7 @@
         "Trading below 20-DMA (₹220.63)",
         "Below 50-DMA (₹194.18) with 1M drop -39.8%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -36.2% over 1M -> Impact: Relative weakness warning"
-      ]
-    },
-    {
-      "symbol": "PATANJALI",
-      "name": "PATANJALI FOODS LIMITED",
-      "sector": "Consumer Defensive",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 252.0,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": -15.15,
-      "ret_5d_pct": -16.22,
-      "ret_1m_pct": -35.96,
-      "ret_3m_pct": -37.62,
-      "ret_6m_pct": -38.69,
-      "pct_from_6m_high": -42.1,
-      "relative_strength_1m_vs_nifty": -32.34,
-      "relative_strength_3m_vs_nifty": -46.54,
-      "vol_ratio": 2.13,
-      "sma_20": 339.84,
-      "sma_50": 369.73,
-      "rsi_14": 12.3,
-      "atr_14_pct": 9.26,
-      "volatility_20d_pct": 79.7,
-      "close_pos_in_range": 0.23,
-      "support_10d": 291.1,
-      "resistance_10d": 356.7,
-      "suggested_stop_loss": 224.28,
-      "risk_reward_ratio": null,
-      "entry_signal": "AVOID",
-      "early_warning_flags": [
-        "HEAVY_SELLING_VOLUME",
-        "BROKE_20D_SUPPORT",
-        "BELOW_50DMA_DOWNTREND",
-        "LAGGING_NIFTY_SHARPLY",
-        "NEGATIVE_NEWS_CATALYST"
-      ],
-      "event_score": -0.229,
-      "cause_effect_score": 0.0,
-      "profit_score": -1.65,
-      "pre_fall_risk_score": 85.0,
-      "fall_warning_level": "CRITICAL",
-      "surge_radar_score": 0.0,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -1.82,
-          "target_price": 247.41,
-          "downside_risk_pct": 80.9,
-          "confidence_pct": 72.9
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -2.7,
-          "target_price": 245.2,
-          "downside_risk_pct": 76.6,
-          "confidence_pct": 70.3
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": -2.6,
-          "target_price": 245.45,
-          "downside_risk_pct": 71.7,
-          "confidence_pct": 67.3
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": -2.31,
-          "target_price": 246.18,
-          "downside_risk_pct": 69.6,
-          "confidence_pct": 66.0
-        }
-      },
-      "matched_analogs": [
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (PATANJALI) evaluated via fundamentals, multi-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹27,507.39 Cr",
-        "ROE: 14.7%",
-        "Rev Growth: +15.6% YoY",
-        "Earnings Growth: -18.7% YoY",
-        "OPM: 3.7%",
-        "Debt/Equity: 22.2%",
-        "P/E: 14.7x"
-      ],
-      "event_impacts": [
-        "- Weak earnings growth (-18.7% YoY) increases drawdown sensitivity",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹27,507.39 Cr",
-        "ROE: 14.7%",
-        "Rev Growth: +15.6% YoY",
-        "Earnings Growth: -18.7% YoY",
-        "OPM: 3.7%",
-        "Debt/Equity: 22.2%",
-        "P/E: 14.7x",
-        "46%",
-        "ROCE/ROE: 14.7%",
-        "Rev Growth: +15.6%",
-        "PAT Growth: -18.7%",
-        "RSI(14): 12.3",
-        "ATR(14): 9.26%",
-        "RS vs Nifty 1M: -32.3%",
-        "Stop Loss: ₹224.28",
-        "Gov Score: +0.60",
-        "Debt Health: +0.75",
-        "Reg Risk: 0.22"
-      ],
-      "recent_headlines": [
-        "[Google News India · 2.8h ago] ITC, Dabur, Patanjali Foods down up to 46% in 2026: Are beaten-down FMCG stocks worth buying for 2027? (The Economic Times)",
-        "[Google News India · 40.5h ago] Patanjali Foods Share Price Near Yearly Low With Sector View (Univest)",
-        "[Google News India · 0.6h ago] Patanjali Foods Ltd Hits Intraday Low Amid Price Pressure on 30 Dec 2026 (MarketsMojo)",
-        "[Google News India · 22.9h ago] Patanjali Foods Ltd. 52 Week Low Streak: PATANJALI Slides (Univest)",
-        "[Google News India · 53.1h ago] Patanjali Foods Faces Mustard Oil Sales Ban At Agra Depot Following Regulatory Notice (Sahi)",
-        "[Google News India · 25.1h ago] Patanjali Foods Ltd Falls to 52-Week Low of Rs 292 as Sell-Off Deepens (MarketsMojo)"
-      ],
-      "news_sources_checked": [
-        "Google News India"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Technical Breakdown] \"Patanjali Foods Ltd Falls to 52-Week Low of Rs 292 as Sell-Off Deepens\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
-        "Heavy selling / distribution: -15.15% on 2.13x volume",
-        "Broke 20-day support low (₹291.10)",
-        "Trading below 20-DMA (₹339.84)",
-        "Below 50-DMA (₹369.73) with 1M drop -36.0%",
-        "Underperforming Nifty 50 by -32.3% over 1M -> Impact: Relative weakness warning"
-      ]
-    },
-    {
-      "symbol": "ABFRL",
-      "name": "Aditya Birla Fashion & Retail",
-      "sector": "Consumer Retail",
-      "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 32.19,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": -2.81,
-      "ret_5d_pct": -4.34,
-      "ret_1m_pct": -18.36,
-      "ret_3m_pct": -34.49,
-      "ret_6m_pct": -44.56,
-      "pct_from_6m_high": -49.78,
-      "relative_strength_1m_vs_nifty": -14.74,
-      "relative_strength_3m_vs_nifty": -43.41,
-      "vol_ratio": 0.49,
-      "sma_20": 35.41,
-      "sma_50": 37.97,
-      "rsi_14": 21.4,
-      "atr_14_pct": 3.89,
-      "volatility_20d_pct": 28.2,
-      "close_pos_in_range": 0.02,
-      "support_10d": 32.21,
-      "resistance_10d": 35.74,
-      "suggested_stop_loss": 29.94,
-      "risk_reward_ratio": null,
-      "entry_signal": "AVOID",
-      "early_warning_flags": [
-        "BROKE_20D_SUPPORT",
-        "BELOW_50DMA_DOWNTREND",
-        "CLOSED_NEAR_DAY_LOW",
-        "LAGGING_NIFTY_SHARPLY",
-        "NEGATIVE_NEWS_CATALYST"
-      ],
-      "event_score": -0.336,
-      "cause_effect_score": 0.0,
-      "profit_score": -3.3,
-      "pre_fall_risk_score": 80.8,
-      "fall_warning_level": "CRITICAL",
-      "surge_radar_score": 0.0,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -2.38,
-          "target_price": 31.42,
-          "downside_risk_pct": 88.2,
-          "confidence_pct": 75.7
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -4.12,
-          "target_price": 30.86,
-          "downside_risk_pct": 84.8,
-          "confidence_pct": 73.5
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": -5.64,
-          "target_price": 30.37,
-          "downside_risk_pct": 80.8,
-          "confidence_pct": 71.1
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": -7.49,
-          "target_price": 29.78,
-          "downside_risk_pct": 79.5,
-          "confidence_pct": 70.3
-        }
-      },
-      "matched_analogs": [
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "FY26 net loss -₹351.49 Cr; Q2 FY27 rev ₹2,030 Cr (+2% YoY), EBITDA ₹67 Cr (-43% YoY); down -50.07% YTD 2026"
-      ],
-      "key_historical_events": [
-        "ABLBL demerger (May 2025) & new-format launch drag"
-      ],
-      "financial_numbers": [
-        "FY26 net loss: -₹351.49 Cr",
-        "Q2 EBITDA: ₹67 Cr (-43% YoY)"
-      ],
-      "event_impacts": [
-        "- -43% Q2 EBITDA drop & persistent net losses weigh on price",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "FY26 net loss: -₹351.49 Cr",
-        "Q2 EBITDA: ₹67 Cr (-43% YoY)",
-        "58%",
-        "₹376 cr",
-        "28%",
-        "ROCE/ROE: -4.0%",
-        "Rev Growth: +2.0%",
-        "PAT Growth: -35.0%",
-        "RSI(14): 21.4",
-        "ATR(14): 3.89%",
-        "RS vs Nifty 1M: -14.7%",
-        "Stop Loss: ₹29.94",
-        "Gov Score: +0.65",
-        "Debt Health: +0.25",
-        "Reg Risk: 0.20"
-      ],
-      "recent_headlines": [
-        "[Yahoo Finance · 28.8h ago] Why AB Fashion And Retail (NSEI:ABFRL) Bears Were Right Before A 58% Drop",
-        "[Google News India · 14.6h ago] Aditya Birla Fashion Q2 loss widens 28% to ₹376 crore; festive shift hits margins (scanx.trade)"
-      ],
-      "news_sources_checked": [
-        "Google News India",
-        "Yahoo Finance"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Earnings/Guidance] \"Aditya Birla Fashion Q2 loss widens 28% to ₹376 crore; festive shift hits margins\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price",
-        "Broke 20-day support low (₹32.21)",
-        "Trading below 20-DMA (₹35.41)",
-        "Below 50-DMA (₹37.97) with 1M drop -18.4%",
-        "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -14.7% over 1M -> Impact: Relative weakness warning"
+        "Underperforming Nifty 50 by -36.1% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -2073,28 +1945,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 573.05,
+      "ltp": 572.1,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -3.88,
-      "ret_5d_pct": -13.0,
-      "ret_1m_pct": -27.86,
-      "ret_3m_pct": -31.2,
-      "ret_6m_pct": -43.72,
-      "pct_from_6m_high": -46.04,
-      "relative_strength_1m_vs_nifty": -24.24,
+      "day_change_pct": -4.04,
+      "ret_5d_pct": -13.15,
+      "ret_1m_pct": -27.98,
+      "ret_3m_pct": -31.31,
+      "ret_6m_pct": -43.82,
+      "pct_from_6m_high": -46.13,
+      "relative_strength_1m_vs_nifty": -24.26,
       "relative_strength_3m_vs_nifty": -40.12,
-      "vol_ratio": 0.87,
-      "sma_20": 685.83,
-      "sma_50": 709.89,
+      "vol_ratio": 0.96,
+      "sma_20": 685.79,
+      "sma_50": 709.87,
       "rsi_14": 2.4,
-      "atr_14_pct": 4.16,
-      "volatility_20d_pct": 19.8,
-      "close_pos_in_range": 0.02,
+      "atr_14_pct": 4.19,
+      "volatility_20d_pct": 20.0,
+      "close_pos_in_range": 0.05,
       "support_10d": 580.1,
       "resistance_10d": 723.85,
-      "suggested_stop_loss": 530.14,
+      "suggested_stop_loss": 528.95,
       "risk_reward_ratio": null,
       "entry_signal": "AVOID",
       "early_warning_flags": [
@@ -2117,28 +1989,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -1.64,
-          "target_price": 563.65,
+          "target_price": 562.72,
           "downside_risk_pct": 81.3,
           "confidence_pct": 72.0
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": -1.73,
-          "target_price": 563.14,
+          "target_price": 562.2,
           "downside_risk_pct": 74.7,
           "confidence_pct": 68.0
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 0.37,
-          "target_price": 575.17,
+          "target_price": 574.22,
           "downside_risk_pct": 67.4,
           "confidence_pct": 64.5
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 2.88,
-          "target_price": 589.55,
+          "target_price": 588.58,
           "downside_risk_pct": 64.1,
           "confidence_pct": 66.4
         }
@@ -2174,18 +2046,18 @@
         "Rev Growth: +36.5%",
         "PAT Growth: -30.0%",
         "RSI(14): 2.4",
-        "ATR(14): 4.16%",
-        "RS vs Nifty 1M: -24.2%",
-        "Stop Loss: ₹530.14",
+        "ATR(14): 4.19%",
+        "RS vs Nifty 1M: -24.3%",
+        "Stop Loss: ₹528.95",
         "Gov Score: +0.80",
         "Debt Health: +0.70",
         "Reg Risk: 0.20"
       ],
       "recent_headlines": [
-        "[Google News India · 0.8h ago] Five Consecutive Losses Push Waaree Renewable Technologies Ltd to a New 52-Week Low (MarketsMojo)",
-        "[Google News India · 23.5h ago] Waaree Renewable Technologies ESG Rating 66.90 Grade B Disclosed (Kalkine India)",
-        "[Google News India · 60.4h ago] Stocks To Watch Today: SBI, Infosys, Bank of Baroda, Waaree Renewable Tech, Bharat Forge, NTPC Green, Eternal & More (NDTV Profit)",
-        "[Google News India · 53.4h ago] Waaree Renewable Subsidiary Associated Power Structures Receives Transmission Line Package TL-01 NOA (Sahi)"
+        "[Google News India · 1.1h ago] Five Consecutive Losses Push Waaree Renewable Technologies Ltd to a New 52-Week Low (MarketsMojo)",
+        "[Google News India · 23.8h ago] Waaree Renewable Technologies ESG Rating 66.90 Grade B Disclosed (Kalkine India)",
+        "[Google News India · 60.7h ago] Stocks To Watch Today: SBI, Infosys, Bank of Baroda, Waaree Renewable Tech, Bharat Forge, NTPC Green, Eternal & More (NDTV Profit)",
+        "[Google News India · 53.8h ago] Waaree Renewable Subsidiary Associated Power Structures Receives Transmission Line Package TL-01 NOA (Sahi)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -2194,10 +2066,10 @@
       "fall_reasons": [
         "[Technical Breakdown] \"Five Consecutive Losses Push Waaree Renewable Technologies Ltd to a New 52-Week Low\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
         "Broke 20-day support low (₹580.10)",
-        "Trading below 20-DMA (₹685.83)",
-        "Below 50-DMA (₹709.89) with 1M drop -27.9%",
+        "Trading below 20-DMA (₹685.79)",
+        "Below 50-DMA (₹709.87) with 1M drop -28.0%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -24.2% over 1M -> Impact: Relative weakness warning"
+        "Underperforming Nifty 50 by -24.3% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -2218,8 +2090,8 @@
       "ret_3m_pct": -61.43,
       "ret_6m_pct": -32.36,
       "pct_from_6m_high": -65.41,
-      "relative_strength_1m_vs_nifty": -55.48,
-      "relative_strength_3m_vs_nifty": -70.35,
+      "relative_strength_1m_vs_nifty": -55.38,
+      "relative_strength_3m_vs_nifty": -70.24,
       "vol_ratio": 3.15,
       "sma_20": 218.56,
       "sma_50": 232.94,
@@ -2311,7 +2183,7 @@
         "PAT Growth: +8.0%",
         "RSI(14): 5.2",
         "ATR(14): 12.73%",
-        "RS vs Nifty 1M: -55.5%",
+        "RS vs Nifty 1M: -55.4%",
         "Stop Loss: ₹97.1",
         "Gov Score: +0.60",
         "Debt Health: -0.25",
@@ -2334,7 +2206,7 @@
         "Trading below 20-DMA (₹218.56)",
         "Below 50-DMA (₹232.94) with 1M drop -59.1%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -55.5% over 1M -> Impact: Relative weakness warning"
+        "Underperforming Nifty 50 by -55.4% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -2355,8 +2227,8 @@
       "ret_3m_pct": -24.8,
       "ret_6m_pct": -4.16,
       "pct_from_6m_high": -36.54,
-      "relative_strength_1m_vs_nifty": -14.37,
-      "relative_strength_3m_vs_nifty": -33.72,
+      "relative_strength_1m_vs_nifty": -14.27,
+      "relative_strength_3m_vs_nifty": -33.61,
       "vol_ratio": 1.37,
       "sma_20": 60.36,
       "sma_50": 59.54,
@@ -2449,19 +2321,19 @@
         "PAT Growth: +312.5%",
         "RSI(14): 31.9",
         "ATR(14): 11.42%",
-        "RS vs Nifty 1M: -14.4%",
+        "RS vs Nifty 1M: -14.3%",
         "Stop Loss: ₹39.59",
         "Gov Score: +0.60",
         "Debt Health: -0.25",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 21.6h ago] Moneycontrol Pro Panorama | A taxing holiday season (Moneycontrol.com)",
-        "[Google News India · 8.6h ago] PANORAMA: Shiffrin wins 111th Alpine World Cup gold in 1-2 U.S. finish; LA84 Foundation video summarizes busy 2026 (The Sports Examiner)",
-        "[Google News India · 45.5h ago] Moneycontrol Pro Panorama | Cashing out (Moneycontrol.com)",
-        "[Google News India · 37.1h ago] A Panorama of Sudan’s Investment Sector (2026): A Year of Challenges and a Fierce Race to Attract Investors (Sudan Horizon)",
-        "[Google News India · 7.2h ago] Canoga Park vs Panorama - Boys Varsity Volleyball 04/05/2027 | Watch Live & On Demand (NFHS Network)",
-        "[Google News India · 8.5h ago] Panorama Student to be Legislative Page This Session (Raccoon Valley Radio)"
+        "[Google News India · 21.9h ago] Moneycontrol Pro Panorama | A taxing holiday season (Moneycontrol.com)",
+        "[Google News India · 8.9h ago] PANORAMA: Shiffrin wins 111th Alpine World Cup gold in 1-2 U.S. finish; LA84 Foundation video summarizes busy 2026 (The Sports Examiner)",
+        "[Google News India · 45.8h ago] Moneycontrol Pro Panorama | Cashing out (Moneycontrol.com)",
+        "[Google News India · 37.4h ago] A Panorama of Sudan’s Investment Sector (2026): A Year of Challenges and a Fierce Race to Attract Investors (Sudan Horizon)",
+        "[Google News India · 8.8h ago] Panorama Student to be Legislative Page This Session (Raccoon Valley Radio)",
+        "[Google News India · 30.1h ago] PANORAMA: U.S. tops world sports rankings for 12th straight time; German minister optimistic for 2036 Games for Munich (The Sports Examiner)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -2473,7 +2345,7 @@
         "Trading below 20-DMA (₹60.36)",
         "Below 50-DMA (₹59.54) with 1M drop -18.0%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -14.4% over 1M -> Impact: Relative weakness warning"
+        "Underperforming Nifty 50 by -14.3% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -2484,28 +2356,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 54.39,
+      "ltp": 54.79,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -5.72,
-      "ret_5d_pct": -9.21,
-      "ret_1m_pct": -19.05,
-      "ret_3m_pct": -29.24,
-      "ret_6m_pct": -47.45,
-      "pct_from_6m_high": -53.64,
-      "relative_strength_1m_vs_nifty": -15.43,
-      "relative_strength_3m_vs_nifty": -38.16,
-      "vol_ratio": 0.94,
-      "sma_20": 64.3,
-      "sma_50": 66.88,
-      "rsi_14": 4.9,
-      "atr_14_pct": 4.28,
-      "volatility_20d_pct": 28.0,
-      "close_pos_in_range": 0.03,
+      "day_change_pct": -5.03,
+      "ret_5d_pct": -8.55,
+      "ret_1m_pct": -18.46,
+      "ret_3m_pct": -28.72,
+      "ret_6m_pct": -47.07,
+      "pct_from_6m_high": -53.3,
+      "relative_strength_1m_vs_nifty": -14.74,
+      "relative_strength_3m_vs_nifty": -37.53,
+      "vol_ratio": 1.0,
+      "sma_20": 64.32,
+      "sma_50": 66.89,
+      "rsi_14": 5.0,
+      "atr_14_pct": 4.25,
+      "volatility_20d_pct": 26.6,
+      "close_pos_in_range": 0.13,
       "support_10d": 57.29,
       "resistance_10d": 69.01,
-      "suggested_stop_loss": 50.2,
+      "suggested_stop_loss": 50.6,
       "risk_reward_ratio": null,
       "entry_signal": "CAUTION",
       "early_warning_flags": [
@@ -2528,28 +2400,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -2.0,
-          "target_price": 53.3,
+          "target_price": 53.69,
           "downside_risk_pct": 78.3,
           "confidence_pct": 73.8
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": -3.5,
-          "target_price": 52.49,
+          "target_price": 52.87,
           "downside_risk_pct": 75.6,
           "confidence_pct": 72.1
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": -5.05,
-          "target_price": 51.64,
+          "target_price": 52.02,
           "downside_risk_pct": 72.7,
           "confidence_pct": 70.3
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": -6.38,
-          "target_price": 50.92,
+          "target_price": 51.29,
           "downside_risk_pct": 71.2,
           "confidence_pct": 69.4
         }
@@ -2581,19 +2453,19 @@
         "ROCE/ROE: 7.0%",
         "Rev Growth: -2.0%",
         "PAT Growth: -15.0%",
-        "RSI(14): 4.9",
-        "ATR(14): 4.28%",
-        "RS vs Nifty 1M: -15.4%",
-        "Stop Loss: ₹50.2",
+        "RSI(14): 5.0",
+        "ATR(14): 4.25%",
+        "RS vs Nifty 1M: -14.7%",
+        "Stop Loss: ₹50.6",
         "Gov Score: +0.45",
         "Debt Health: +0.55",
         "Reg Risk: 0.35"
       ],
       "recent_headlines": [
-        "[Google News India · 48.3h ago] Zee Entertainment stock down 3%, hits multiyear low on huge volume (Business Standard)",
-        "[Google News India · 30.0h ago] Zee Entertainment files offer for ₹6,000 crore equity buyback (scanx.trade)",
-        "[Google News India · 50.7h ago] Zee Entertainment Enterprises Ltd. (ZEEL): ZEEL 52 Week Low Streak Extends for Second Straight Session (Univest)",
-        "[Google News India · 44.2h ago] Zee Entertainment ZEEL Trading Window Closed Q3 FY27 (Kalkine India)"
+        "[Google News India · 48.6h ago] Zee Entertainment stock down 3%, hits multiyear low on huge volume (Business Standard)",
+        "[Google News India · 30.3h ago] Zee Entertainment files offer for ₹6,000 crore equity buyback (scanx.trade)",
+        "[Google News India · 51.0h ago] Zee Entertainment Enterprises Ltd. (ZEEL): ZEEL 52 Week Low Streak Extends for Second Straight Session (Univest)",
+        "[Google News India · 44.5h ago] Zee Entertainment ZEEL Trading Window Closed Q3 FY27 (Kalkine India)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -2602,146 +2474,10 @@
       "fall_reasons": [
         "[Technical Breakdown] \"Zee Entertainment stock down 3%, hits multiyear low on huge volume\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
         "Broke 20-day support low (₹57.29)",
-        "Trading below 20-DMA (₹64.30)",
-        "Below 50-DMA (₹66.88) with 1M drop -19.1%",
+        "Trading below 20-DMA (₹64.32)",
+        "Below 50-DMA (₹66.89) with 1M drop -18.5%",
         "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -15.4% over 1M -> Impact: Relative weakness warning"
-      ]
-    },
-    {
-      "symbol": "GYFTR",
-      "name": "GYFTR LIMITED",
-      "sector": "Industrials",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 166.54,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": -13.21,
-      "ret_5d_pct": -19.07,
-      "ret_1m_pct": -24.0,
-      "ret_3m_pct": -1.84,
-      "ret_6m_pct": -1.58,
-      "pct_from_6m_high": -28.83,
-      "relative_strength_1m_vs_nifty": -20.38,
-      "relative_strength_3m_vs_nifty": -10.76,
-      "vol_ratio": 7.47,
-      "sma_20": 206.63,
-      "sma_50": 199.21,
-      "rsi_14": 15.9,
-      "atr_14_pct": 5.84,
-      "volatility_20d_pct": 51.1,
-      "close_pos_in_range": 0.18,
-      "support_10d": 190.5,
-      "resistance_10d": 219.61,
-      "suggested_stop_loss": 149.03,
-      "risk_reward_ratio": null,
-      "entry_signal": "CAUTION",
-      "early_warning_flags": [
-        "HEAVY_SELLING_VOLUME",
-        "BROKE_20D_SUPPORT",
-        "BELOW_50DMA_DOWNTREND",
-        "CLOSED_NEAR_DAY_LOW",
-        "LAGGING_NIFTY_SHARPLY"
-      ],
-      "event_score": -0.157,
-      "cause_effect_score": 0.0,
-      "profit_score": -1.7,
-      "pre_fall_risk_score": 70.3,
-      "fall_warning_level": "ELEVATED",
-      "surge_radar_score": 0.0,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -1.42,
-          "target_price": 164.18,
-          "downside_risk_pct": 68.5,
-          "confidence_pct": 71.0
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -2.37,
-          "target_price": 162.59,
-          "downside_risk_pct": 66.1,
-          "confidence_pct": 69.5
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": -3.13,
-          "target_price": 161.33,
-          "downside_risk_pct": 63.5,
-          "confidence_pct": 67.9
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": -3.48,
-          "target_price": 160.74,
-          "downside_risk_pct": 61.9,
-          "confidence_pct": 66.9
-        }
-      },
-      "matched_analogs": [
-        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
-        "[2024 · 22 Jan & 4 Jun 2024] ZEEL-Sony Merger Termination & Election Verdict Volatility (ZEEL -33% Jan 22, Nifty -5.93% Jun 4)",
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (GYFTR) evaluated via fundamentals, multi-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹1,279.63 Cr",
-        "Earnings Growth: -93.1% YoY",
-        "OPM: -1.2%",
-        "Debt/Equity: 0.3%",
-        "P/E: 64.1x"
-      ],
-      "event_impacts": [
-        "- Weak earnings growth (-93.1% YoY) increases drawdown sensitivity",
-        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
-        "2024 GOVERNANCE_DEBT: Governance/deal failures punished; infra rebounds on continuity",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹1,279.63 Cr",
-        "Earnings Growth: -93.1% YoY",
-        "OPM: -1.2%",
-        "Debt/Equity: 0.3%",
-        "P/E: 64.1x",
-        "Rev Growth: +0.0%",
-        "PAT Growth: -93.1%",
-        "RSI(14): 15.9",
-        "ATR(14): 5.84%",
-        "RS vs Nifty 1M: -20.4%",
-        "Stop Loss: ₹149.03",
-        "Gov Score: +0.60",
-        "Debt Health: +0.75",
-        "Reg Risk: 0.22"
-      ],
-      "recent_headlines": [],
-      "news_sources_checked": [
-        "Yahoo Finance",
-        "Google News India",
-        "Corporate Filings & Reports",
-        "ET Markets",
-        "Livemint",
-        "Business Standard",
-        "Moneycontrol"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "Heavy selling / distribution: -13.21% on 7.47x volume",
-        "Broke 20-day support low (₹190.50)",
-        "Trading below 20-DMA (₹206.63)",
-        "Below 50-DMA (₹199.21) with 1M drop -24.0%",
-        "Weak closing near day's low (sellers in control)",
-        "Underperforming Nifty 50 by -20.4% over 1M -> Impact: Relative weakness warning"
+        "Underperforming Nifty 50 by -14.7% over 1M -> Impact: Relative weakness warning"
       ]
     },
     {
@@ -2762,8 +2498,8 @@
       "ret_3m_pct": 37.95,
       "ret_6m_pct": 83.01,
       "pct_from_6m_high": -29.97,
-      "relative_strength_1m_vs_nifty": 3.47,
-      "relative_strength_3m_vs_nifty": 29.03,
+      "relative_strength_1m_vs_nifty": 3.57,
+      "relative_strength_3m_vs_nifty": 29.14,
       "vol_ratio": 0.56,
       "sma_20": 618.29,
       "sma_50": 504.98,
@@ -2850,14 +2586,14 @@
         "PAT Growth: +0.0%",
         "RSI(14): 40.7",
         "ATR(14): 9.52%",
-        "RS vs Nifty 1M: +3.5%",
+        "RS vs Nifty 1M: +3.6%",
         "Stop Loss: ₹454.75",
         "Gov Score: +0.60",
         "Debt Health: -0.70",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News Market Catalysts · 1.3h ago] Cupid hits 20% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20% (Moneycontrol.com)"
+        "[Google News Market Catalysts · 1.6h ago] Cupid hits 20% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20% (Moneycontrol.com)"
       ],
       "news_sources_checked": [
         "Google News Market Catalysts"
@@ -2867,6 +2603,142 @@
         "[Technical Breakdown] \"Cupid hits 20% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
         "Broke 10-day support low (₹607.55)",
         "Trading below 20-DMA (₹618.29)",
+        "Weak closing near day's low (sellers in control)"
+      ]
+    },
+    {
+      "symbol": "AONESTEELS",
+      "name": "A-ONE STEELS INDIA LTD",
+      "sector": "Basic Materials",
+      "cohort": "UNIVERSAL_DEMAT",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 409.55,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -15.06,
+      "ret_5d_pct": -21.85,
+      "ret_1m_pct": -11.7,
+      "ret_3m_pct": -1.68,
+      "ret_6m_pct": -1.68,
+      "pct_from_6m_high": -29.72,
+      "relative_strength_1m_vs_nifty": -7.98,
+      "relative_strength_3m_vs_nifty": -10.49,
+      "vol_ratio": 0.77,
+      "sma_20": 532.64,
+      "sma_50": 465.61,
+      "rsi_14": 22.2,
+      "atr_14_pct": 8.67,
+      "volatility_20d_pct": 90.8,
+      "close_pos_in_range": 0.1,
+      "support_10d": 415.4,
+      "resistance_10d": 582.7,
+      "suggested_stop_loss": 364.5,
+      "risk_reward_ratio": null,
+      "entry_signal": "CAUTION",
+      "early_warning_flags": [
+        "BROKE_20D_SUPPORT",
+        "BELOW_50DMA_DOWNTREND",
+        "CLOSED_NEAR_DAY_LOW",
+        "NEGATIVE_NEWS_CATALYST"
+      ],
+      "event_score": 0.103,
+      "cause_effect_score": 0.0,
+      "profit_score": -1.74,
+      "pre_fall_risk_score": 64.6,
+      "fall_warning_level": "ELEVATED",
+      "surge_radar_score": 0.0,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -1.37,
+          "target_price": 403.94,
+          "downside_risk_pct": 75.4,
+          "confidence_pct": 70.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -2.31,
+          "target_price": 400.09,
+          "downside_risk_pct": 73.2,
+          "confidence_pct": 69.4
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -3.14,
+          "target_price": 396.69,
+          "downside_risk_pct": 70.9,
+          "confidence_pct": 68.0
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": -4.12,
+          "target_price": 392.68,
+          "downside_risk_pct": 70.1,
+          "confidence_pct": 67.5
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
+        "[2021 · Feb-Aug 2021] Budget Capex (+34.5% to ₹5.54L Cr) & Steel/Iron-Ore Supercycle (Capex ₹5.54 Lakh Cr (+34.5%))",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Live NSE/BSE demat equity (AONESTEELS) evaluated via fundamentals, multi-source news & cause-effect engine"
+      ],
+      "key_historical_events": [],
+      "financial_numbers": [
+        "Market Cap: ₹3,163.19 Cr",
+        "Rev Growth: +6.3% YoY",
+        "Earnings Growth: +508.7% YoY",
+        "OPM: 7.3%",
+        "Debt/Equity: 82.9%",
+        "P/E: 16.9x"
+      ],
+      "event_impacts": [
+        "+ Live earnings growth (+508.7% YoY) supports upside momentum",
+        "- Elevated leverage increases sensitivity to policy rate hikes",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
+        "2021 CAPEX_ORDER_QIP: Strong EBITDA & cash-flow compounding",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Market Cap: ₹3,163.19 Cr",
+        "Rev Growth: +6.3% YoY",
+        "Earnings Growth: +508.7% YoY",
+        "OPM: 7.3%",
+        "Debt/Equity: 82.9%",
+        "P/E: 16.9x",
+        "20.0%",
+        "Rev Growth: +6.3%",
+        "PAT Growth: +508.7%",
+        "RSI(14): 22.2",
+        "ATR(14): 8.67%",
+        "RS vs Nifty 1M: -8.0%",
+        "Stop Loss: ₹364.5",
+        "Gov Score: +0.60",
+        "Debt Health: -0.25",
+        "Reg Risk: 0.22"
+      ],
+      "recent_headlines": [
+        "[Google News India · 5.0h ago] A-ONE STEELS INDIA LTD Share Price (Upstox)",
+        "[Google News India · 48.9h ago] AONESTEELS Share Price News: Price Fall and Fundamentals (Univest)",
+        "[Google News India · 48.7h ago] A-One Steels India Ltd Locks at Lower Circuit With 20.0% Loss — Sellers Queue, No Buyers in Sight (MarketsMojo)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Technical Breakdown] \"A-One Steels India Ltd Locks at Lower Circuit With 20.0% Loss — Sellers Queue, No Buyers in Sight\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
+        "Broke 20-day support low (₹415.40)",
+        "Trading below 20-DMA (₹532.64)",
+        "Below 50-DMA (₹465.61) with 1M drop -11.7%",
         "Weak closing near day's low (sellers in control)"
       ]
     },
@@ -2888,9 +2760,9 @@
       "ret_3m_pct": -18.93,
       "ret_6m_pct": -8.32,
       "pct_from_6m_high": -22.4,
-      "relative_strength_1m_vs_nifty": -4.31,
-      "relative_strength_3m_vs_nifty": -27.85,
-      "vol_ratio": 0.26,
+      "relative_strength_1m_vs_nifty": -4.21,
+      "relative_strength_3m_vs_nifty": -27.74,
+      "vol_ratio": 0.28,
       "sma_20": 790.8,
       "sma_50": 808.36,
       "rsi_14": 27.1,
@@ -2978,19 +2850,19 @@
         "PAT Growth: -40.0%",
         "RSI(14): 27.1",
         "ATR(14): 2.37%",
-        "RS vs Nifty 1M: -4.3%",
+        "RS vs Nifty 1M: -4.2%",
         "Stop Loss: ₹713.17",
         "Gov Score: +0.75",
         "Debt Health: +0.70",
         "Reg Risk: 0.20"
       ],
       "recent_headlines": [
-        "[Google News India · 8.6h ago] Whirlpool (WHR) Falls More Steeply Than Broader Market: What Investors Need to Know (Yahoo Finance)",
-        "[Google News India · 11.1h ago] Whirlpool resumes slide after brief rebound (WHR) (Seeking Alpha)",
-        "[Google News India · 10.5h ago] WHR Stock Falls 8% as Whirlpool Nears 52-Week Low (GuruFocus)",
-        "[Google News India · 11.0h ago] Whirlpool Shares Fall 8% as Decline Resumes After Rebound (www.tokenpost.com)",
-        "[Google News India · 6.0h ago] Whirlpool (WHR): Value Trap or Bargain? (GuruFocus)",
-        "[Google News India · 27.3h ago] Whirlpool of India Downgraded to Strong Sell Amidst Weak Financials and Bearish Technicals (MarketsMojo)"
+        "[Google News India · 8.9h ago] Whirlpool (WHR) Falls More Steeply Than Broader Market: What Investors Need to Know (Yahoo Finance)",
+        "[Google News India · 11.4h ago] Whirlpool resumes slide after brief rebound (WHR) (Seeking Alpha)",
+        "[Google News India · 10.9h ago] WHR Stock Falls 8% as Whirlpool Nears 52-Week Low (GuruFocus)",
+        "[Google News India · 11.3h ago] Whirlpool Shares Fall 8% as Decline Resumes After Rebound (www.tokenpost.com)",
+        "[Google News India · 6.3h ago] Whirlpool (WHR): Value Trap or Bargain? (GuruFocus)",
+        "[Google News India · 27.6h ago] Whirlpool of India Downgraded to Strong Sell Amidst Weak Financials and Bearish Technicals (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -3012,28 +2884,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 66.84,
+      "ltp": 67.21,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": -14.73,
-      "ret_5d_pct": -14.33,
-      "ret_1m_pct": -4.65,
-      "ret_3m_pct": 26.07,
-      "ret_6m_pct": 61.53,
-      "pct_from_6m_high": -23.15,
-      "relative_strength_1m_vs_nifty": -1.03,
-      "relative_strength_3m_vs_nifty": 17.15,
-      "vol_ratio": 2.03,
-      "sma_20": 76.94,
+      "day_change_pct": -14.26,
+      "ret_5d_pct": -13.86,
+      "ret_1m_pct": -4.12,
+      "ret_3m_pct": 26.76,
+      "ret_6m_pct": 62.42,
+      "pct_from_6m_high": -22.72,
+      "relative_strength_1m_vs_nifty": -0.4,
+      "relative_strength_3m_vs_nifty": 17.95,
+      "vol_ratio": 2.09,
+      "sma_20": 76.96,
       "sma_50": 71.04,
-      "rsi_14": 38.5,
-      "atr_14_pct": 6.67,
-      "volatility_20d_pct": 64.7,
-      "close_pos_in_range": 0.26,
+      "rsi_14": 39.0,
+      "atr_14_pct": 6.63,
+      "volatility_20d_pct": 63.4,
+      "close_pos_in_range": 0.28,
       "support_10d": 73.91,
       "resistance_10d": 86.97,
-      "suggested_stop_loss": 59.49,
+      "suggested_stop_loss": 59.82,
       "risk_reward_ratio": null,
       "entry_signal": "CAUTION",
       "early_warning_flags": [
@@ -3053,28 +2925,28 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -1.53,
-          "target_price": 65.82,
+          "target_price": 66.18,
           "downside_risk_pct": 69.3,
           "confidence_pct": 71.5
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": -2.4,
-          "target_price": 65.24,
+          "target_price": 65.6,
           "downside_risk_pct": 66.2,
           "confidence_pct": 69.6
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": -2.82,
-          "target_price": 64.96,
+          "target_price": 65.31,
           "downside_risk_pct": 62.9,
           "confidence_pct": 67.5
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": -2.62,
-          "target_price": 65.09,
+          "target_price": 65.45,
           "downside_risk_pct": 60.7,
           "confidence_pct": 66.2
         }
@@ -3087,33 +2959,33 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹3,188.57 Cr",
+        "Market Cap: ₹3,209.52 Cr",
         "ROE: 41.5%",
         "Rev Growth: +85.5% YoY",
         "Earnings Growth: +0.0% YoY",
         "OPM: 8.3%",
         "Debt/Equity: 305.6%",
-        "P/E: 79.7x"
+        "P/E: 79.3x"
       ],
       "event_impacts": [
         "- Elevated leverage increases sensitivity to policy rate hikes",
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹3,188.57 Cr",
+        "Market Cap: ₹3,209.52 Cr",
         "ROE: 41.5%",
         "Rev Growth: +85.5% YoY",
         "Earnings Growth: +0.0% YoY",
         "OPM: 8.3%",
         "Debt/Equity: 305.6%",
-        "P/E: 79.7x",
+        "P/E: 79.3x",
         "ROCE/ROE: 41.5%",
         "Rev Growth: +85.5%",
         "PAT Growth: +0.0%",
-        "RSI(14): 38.5",
-        "ATR(14): 6.67%",
-        "RS vs Nifty 1M: -1.0%",
-        "Stop Loss: ₹59.49",
+        "RSI(14): 39.0",
+        "ATR(14): 6.63%",
+        "RS vs Nifty 1M: -0.4%",
+        "Stop Loss: ₹59.82",
         "Gov Score: +0.60",
         "Debt Health: -0.70",
         "Reg Risk: 0.22"
@@ -3130,9 +3002,9 @@
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "Heavy selling / distribution: -14.73% on 2.03x volume",
+        "Heavy selling / distribution: -14.26% on 2.09x volume",
         "Broke 20-day support low (₹69.73)",
-        "Trading below 20-DMA (₹76.94)"
+        "Trading below 20-DMA (₹76.96)"
       ]
     },
     {
@@ -3143,28 +3015,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 124.8,
+      "ltp": 125.5,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 13.35,
-      "ret_5d_pct": 5.58,
-      "ret_1m_pct": 21.0,
-      "ret_3m_pct": 2.09,
-      "ret_6m_pct": -5.16,
-      "pct_from_6m_high": -11.27,
-      "relative_strength_1m_vs_nifty": 24.62,
-      "relative_strength_3m_vs_nifty": -6.83,
-      "vol_ratio": 1.81,
-      "sma_20": 119.36,
-      "sma_50": 113.18,
-      "rsi_14": 54.0,
-      "atr_14_pct": 6.03,
-      "volatility_20d_pct": 95.8,
-      "close_pos_in_range": 0.61,
+      "day_change_pct": 13.99,
+      "ret_5d_pct": 6.18,
+      "ret_1m_pct": 21.68,
+      "ret_3m_pct": 2.66,
+      "ret_6m_pct": -4.63,
+      "pct_from_6m_high": -10.77,
+      "relative_strength_1m_vs_nifty": 25.4,
+      "relative_strength_3m_vs_nifty": -6.15,
+      "vol_ratio": 1.98,
+      "sma_20": 119.39,
+      "sma_50": 113.19,
+      "rsi_14": 54.7,
+      "atr_14_pct": 5.99,
+      "volatility_20d_pct": 96.9,
+      "close_pos_in_range": 0.67,
       "support_10d": 108.21,
       "resistance_10d": 126.9,
-      "suggested_stop_loss": 111.25,
+      "suggested_stop_loss": 111.97,
       "risk_reward_ratio": 0.02,
       "entry_signal": "WATCH",
       "early_warning_flags": [
@@ -3179,38 +3051,38 @@
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
-        "Volume breakout: +13.35% on 1.81x volume accumulation",
-        "Momentum above 20-DMA (₹119.36)",
-        "Trend aligned (20-DMA > 50-DMA ₹113.18)",
-        "Beating Nifty 50 by +24.6% over 1M -> Impact: Relative institutional strength",
+        "Volume breakout: +13.99% on 1.98x volume accumulation",
+        "Momentum above 20-DMA (₹119.39)",
+        "Trend aligned (20-DMA > 50-DMA ₹113.19)",
+        "Beating Nifty 50 by +25.4% over 1M -> Impact: Relative institutional strength",
         "PAT growth +70598.4% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -0.05,
-          "target_price": 124.74,
+          "target_price": 125.44,
           "downside_risk_pct": 74.7,
           "confidence_pct": 64.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": 0.23,
-          "target_price": 125.09,
+          "target_price": 125.79,
           "downside_risk_pct": 73.4,
           "confidence_pct": 64.5
         },
         "3M": {
           "trading_days": 63,
           "expected_return_pct": 1.37,
-          "target_price": 126.51,
+          "target_price": 127.22,
           "downside_risk_pct": 71.4,
           "confidence_pct": 65.7
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 1.74,
-          "target_price": 126.97,
+          "target_price": 127.68,
           "downside_risk_pct": 71.8,
           "confidence_pct": 65.5
         }
@@ -3223,12 +3095,12 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹420.22 Cr",
+        "Market Cap: ₹422.58 Cr",
         "ROE: 8.2%",
         "Earnings Growth: +70598.4% YoY",
         "OPM: 63.4%",
         "Debt/Equity: 515.6%",
-        "P/E: 35.5x"
+        "P/E: 36.0x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+70598.4% YoY) supports upside momentum",
@@ -3236,30 +3108,30 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹420.22 Cr",
+        "Market Cap: ₹422.58 Cr",
         "ROE: 8.2%",
         "Earnings Growth: +70598.4% YoY",
         "OPM: 63.4%",
         "Debt/Equity: 515.6%",
-        "P/E: 35.5x",
+        "P/E: 36.0x",
         "ROCE/ROE: 8.2%",
         "Rev Growth: +0.0%",
         "PAT Growth: +70598.4%",
-        "RSI(14): 54.0",
-        "ATR(14): 6.03%",
-        "RS vs Nifty 1M: +24.6%",
-        "Stop Loss: ₹111.25",
+        "RSI(14): 54.7",
+        "ATR(14): 5.99%",
+        "RS vs Nifty 1M: +25.4%",
+        "Stop Loss: ₹111.97",
         "Gov Score: +0.60",
         "Debt Health: -0.70",
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 0.5h ago] NDL Ventures Limited (NSE:NDLVENTURE) Reconstitutes Board, Appointments Subject to RBI Approval (Kalkine India)",
-        "[Google News India · 12.2h ago] NDL Ventures NDLVENTURE Board Meeting December 2026 Outcomes (Kalkine India)",
-        "[Google News India · 13.4h ago] NDL Ventures (NSE:NDLVENTURE): Has NCLT Cleared the Hinduja Leyland Finance Merger? (Kalkine India)",
-        "[Google News India · 29.8h ago] NDL Ventures gets stock exchanges nod for merger (scanx.trade)",
-        "[Google News India · 11.3h ago] NDL Ventures Receives Dec. 28 NCLT Order Approving Hinduja Leyland Finance Merger (TipRanks)",
-        "[Google News India · 7.1h ago] NDL Ventures Board Approves Five Director Appointments Pending RBI Approval; Sets February 05, 2027 Record Date (TipRanks)"
+        "[Google News India · 0.8h ago] NDL Ventures Limited (NSE:NDLVENTURE) Reconstitutes Board, Appointments Subject to RBI Approval (Kalkine India)",
+        "[Google News India · 12.5h ago] NDL Ventures NDLVENTURE Board Meeting December 2026 Outcomes (Kalkine India)",
+        "[Google News India · 7.5h ago] NDL Ventures Appoints Five Directors, Sets Feb. 5, 2027 Share-Allotment Record Date (TipRanks)",
+        "[Google News India · 13.7h ago] NDL Ventures (NSE:NDLVENTURE): Has NCLT Cleared the Hinduja Leyland Finance Merger? (Kalkine India)",
+        "[Google News India · 30.1h ago] NDL Ventures gets stock exchanges nod for merger (scanx.trade)",
+        "[Google News India · 11.6h ago] NDL Ventures Receives Dec. 28 NCLT Order Approving Hinduja Leyland Finance Merger (TipRanks)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3269,7 +3141,6 @@
       "fall_reasons": [
         "[Credit/Debt Stress] \"NDL Ventures (NSE:NDLVENTURE): Has NCLT Cleared the Hinduja Leyland Finance Merger?\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
         "[Credit/Debt Stress] \"NDL Ventures Receives Dec. 28 NCLT Order Approving Hinduja Leyland Finance Merger\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
-        "[Credit/Debt Stress] \"NDL Ventures Board Approves Five Director Appointments; NCLT Merger Scheme Approved\" -> Impact: Downgrade or insolvency event pressures solvency and funding",
         "[Credit/Debt Stress] \"NDL Ventures Receives Certified NCLT Order for HLFL Merger\" -> Impact: Downgrade or insolvency event pressures solvency and funding"
       ]
     },
@@ -3281,25 +3152,25 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 427.4,
+      "ltp": 427.55,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 0.9,
-      "ret_5d_pct": -1.29,
-      "ret_1m_pct": -6.81,
-      "ret_3m_pct": -7.33,
-      "ret_6m_pct": -15.01,
-      "pct_from_6m_high": -18.9,
-      "relative_strength_1m_vs_nifty": -3.19,
-      "relative_strength_3m_vs_nifty": -16.25,
-      "vol_ratio": 0.55,
-      "sma_20": 438.55,
+      "day_change_pct": 0.93,
+      "ret_5d_pct": -1.26,
+      "ret_1m_pct": -6.78,
+      "ret_3m_pct": -7.3,
+      "ret_6m_pct": -14.98,
+      "pct_from_6m_high": -18.87,
+      "relative_strength_1m_vs_nifty": -3.06,
+      "relative_strength_3m_vs_nifty": -16.11,
+      "vol_ratio": 0.59,
+      "sma_20": 438.56,
       "sma_50": 446.81,
-      "rsi_14": 27.6,
+      "rsi_14": 27.9,
       "atr_14_pct": 1.7,
-      "volatility_20d_pct": 12.0,
-      "close_pos_in_range": 0.17,
+      "volatility_20d_pct": 12.1,
+      "close_pos_in_range": 0.19,
       "support_10d": 420.0,
       "resistance_10d": 443.85,
       "suggested_stop_loss": 415.8,
@@ -3311,7 +3182,7 @@
       ],
       "event_score": -0.237,
       "cause_effect_score": 0.0,
-      "profit_score": 0.21,
+      "profit_score": 0.22,
       "pre_fall_risk_score": 35.2,
       "fall_warning_level": "WATCH",
       "surge_radar_score": 15.2,
@@ -3326,30 +3197,30 @@
         "1W": {
           "trading_days": 5,
           "expected_return_pct": -0.47,
-          "target_price": 425.39,
+          "target_price": 425.54,
           "downside_risk_pct": 69.5,
           "confidence_pct": 66.3
         },
         "1M": {
           "trading_days": 21,
           "expected_return_pct": -0.21,
-          "target_price": 426.5,
+          "target_price": 426.65,
           "downside_risk_pct": 66.5,
           "confidence_pct": 64.5
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.12,
-          "target_price": 432.19,
+          "expected_return_pct": 1.13,
+          "target_price": 432.38,
           "downside_risk_pct": 63.4,
           "confidence_pct": 65.4
         },
         "6M": {
           "trading_days": 126,
           "expected_return_pct": 2.9,
-          "target_price": 439.79,
+          "target_price": 439.95,
           "downside_risk_pct": 61.7,
-          "confidence_pct": 66.4
+          "confidence_pct": 66.5
         }
       },
       "matched_analogs": [
@@ -3378,21 +3249,21 @@
         "ROCE/ROE: 34.0%",
         "Rev Growth: +16.3%",
         "PAT Growth: -22.9%",
-        "RSI(14): 27.6",
+        "RSI(14): 27.9",
         "ATR(14): 1.7%",
-        "RS vs Nifty 1M: -3.2%",
+        "RS vs Nifty 1M: -3.1%",
         "Stop Loss: ₹415.8",
         "Gov Score: +0.55",
         "Debt Health: +0.85",
         "Reg Risk: 0.65"
       ],
       "recent_headlines": [
-        "[Google News India · 2.1h ago] IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline (Livemint)",
-        "[Google News India · 18.2h ago] IRCTC dividend: Record date on January 1; highest interim dividend since 2021 (Moneycontrol.com)",
-        "[Google News India · 3.3h ago] Chicken pieces found in vegetarian meal on Delhi-Katra Shri Shakti Express? Passenger shares video, IRCTC (The Economic Times)",
-        "[Google News India · 46.8h ago] IRCTC announces interim dividend of ₹6 per share, shares hit 52-week low; check record date, other details (Upstox)",
-        "[Google News India · 47.6h ago] Dividend Alert: IRCTC Approves Rs 6 Per Share Payout; Check Record Date (NDTV Profit)",
-        "[Google News India · 46.7h ago] Dividend Alert: IRCTC declares Rs 6 interim payout, check record date (The Financial Express)"
+        "[Google News India · 2.4h ago] IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline (Livemint)",
+        "[Google News India · 18.5h ago] IRCTC dividend: Record date on January 1; highest interim dividend since 2021 (Moneycontrol.com)",
+        "[Google News India · 3.6h ago] Chicken pieces found in vegetarian meal on Delhi-Katra Shri Shakti Express? Passenger shares video, IRCTC (The Economic Times)",
+        "[Google News India · 47.1h ago] IRCTC announces interim dividend of ₹6 per share, shares hit 52-week low; check record date, other details (Upstox)",
+        "[Google News India · 47.9h ago] Dividend Alert: IRCTC Approves Rs 6 Per Share Payout; Check Record Date (NDTV Profit)",
+        "[Google News India · 47.1h ago] Dividend Alert: IRCTC declares Rs 6 interim payout, check record date (The Financial Express)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3405,141 +3276,6 @@
       ]
     },
     {
-      "symbol": "DMART",
-      "name": "AVENUE SUPERMARTS LIMITED",
-      "sector": "Consumer Defensive",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 3474.9,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 1.92,
-      "ret_5d_pct": 0.46,
-      "ret_1m_pct": -3.87,
-      "ret_3m_pct": -9.37,
-      "ret_6m_pct": -20.68,
-      "pct_from_6m_high": -21.06,
-      "relative_strength_1m_vs_nifty": -0.25,
-      "relative_strength_3m_vs_nifty": -18.29,
-      "vol_ratio": 0.89,
-      "sma_20": 3509.51,
-      "sma_50": 3431.82,
-      "rsi_14": 37.7,
-      "atr_14_pct": 2.16,
-      "volatility_20d_pct": 19.3,
-      "close_pos_in_range": 0.68,
-      "support_10d": 3393.0,
-      "resistance_10d": 3572.0,
-      "suggested_stop_loss": 3359.07,
-      "risk_reward_ratio": null,
-      "entry_signal": "WATCH",
-      "early_warning_flags": [
-        "NEGATIVE_NEWS_CATALYST"
-      ],
-      "event_score": -0.248,
-      "cause_effect_score": 0.0,
-      "profit_score": -0.28,
-      "pre_fall_risk_score": 34.0,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 0.1,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [
-        "Trend aligned (20-DMA > 50-DMA ₹3431.82)"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -0.77,
-          "target_price": 3448.14,
-          "downside_risk_pct": 76.9,
-          "confidence_pct": 67.8
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -0.9,
-          "target_price": 3443.63,
-          "downside_risk_pct": 74.2,
-          "confidence_pct": 66.1
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 0.02,
-          "target_price": 3475.59,
-          "downside_risk_pct": 70.7,
-          "confidence_pct": 64.0
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 0.48,
-          "target_price": 3491.58,
-          "downside_risk_pct": 70.1,
-          "confidence_pct": 64.4
-        }
-      },
-      "matched_analogs": [
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (DMART) evaluated via fundamentals, multi-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹226,731.57 Cr",
-        "ROE: 12.7%",
-        "Rev Growth: +17.8% YoY",
-        "Earnings Growth: +8.7% YoY",
-        "OPM: 5.9%",
-        "Debt/Equity: 16.3%",
-        "P/E: 73.1x"
-      ],
-      "event_impacts": [
-        "Evaluated across live 6M technicals, multi-source news & 2015–2026 cause-and-effect rules",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹226,731.57 Cr",
-        "ROE: 12.7%",
-        "Rev Growth: +17.8% YoY",
-        "Earnings Growth: +8.7% YoY",
-        "OPM: 5.9%",
-        "Debt/Equity: 16.3%",
-        "P/E: 73.1x",
-        "2%",
-        "20%",
-        "ROCE/ROE: 12.7%",
-        "Rev Growth: +17.8%",
-        "PAT Growth: +8.7%",
-        "RSI(14): 37.7",
-        "ATR(14): 2.16%",
-        "RS vs Nifty 1M: -0.2%",
-        "Stop Loss: ₹3359.07",
-        "Gov Score: +0.60",
-        "Debt Health: +0.75"
-      ],
-      "recent_headlines": [
-        "[Google News India · 0.3h ago] Avenue Supermarts share price rebounds 2% after 20% fall in 6 months: Is Radhakishan Damani's DMart set for comeback? (Livemint)",
-        "[Google News India · 16.3h ago] Avenue Supermarts Redeems Rs 500 Cr Commercial Paper (Rediff MoneyWiz)",
-        "[Google News India · 42.1h ago] Avenue Supermarts receives Rs 10.55 Cr tax demand from state tax authority (scanx.trade)",
-        "[Google News India · 42.1h ago] Avenue Supermarts DMART GST Demand Order Rs 20 Crore (Kalkine India)",
-        "[Google News India · 42.1h ago] Avenue Supermarts (NSE:DMART) Faces Rs 20.01 Crore GST Demand: Key Details and Implications (Kalkine Media)",
-        "[Corporate Filings & Reports · 41.9h ago] Avenue Supermarts faces tax demand of Rs.10.55 crores by Maharashtra authorities (Business Upturn)"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports",
-        "Google News India"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Tax/Penalty Notice] \"Avenue Supermarts receives Rs 10.55 Cr tax demand from state tax authority\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag",
-        "[Tax/Penalty Notice] \"Avenue Supermarts DMART GST Demand Order Rs 20 Crore\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag",
-        "[Tax/Penalty Notice] \"Avenue Supermarts faces tax demand of Rs.10.55 crores by Maharashtra authorities\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag"
-      ]
-    },
-    {
       "symbol": "PAYTM",
       "name": "ONE 97 COMMUNICATIONS LTD",
       "sector": "Technology",
@@ -3547,28 +3283,28 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 1656.0,
+      "ltp": 1658.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 1.92,
-      "ret_5d_pct": 1.47,
-      "ret_1m_pct": -9.94,
-      "ret_3m_pct": -1.08,
-      "ret_6m_pct": 45.07,
-      "pct_from_6m_high": -15.51,
-      "relative_strength_1m_vs_nifty": -6.32,
-      "relative_strength_3m_vs_nifty": -10.0,
-      "vol_ratio": 0.52,
-      "sma_20": 1681.29,
-      "sma_50": 1721.03,
-      "rsi_14": 39.9,
+      "day_change_pct": 2.04,
+      "ret_5d_pct": 1.59,
+      "ret_1m_pct": -9.83,
+      "ret_3m_pct": -0.96,
+      "ret_6m_pct": 45.25,
+      "pct_from_6m_high": -15.41,
+      "relative_strength_1m_vs_nifty": -6.11,
+      "relative_strength_3m_vs_nifty": -9.77,
+      "vol_ratio": 0.56,
+      "sma_20": 1681.39,
+      "sma_50": 1721.07,
+      "rsi_14": 40.2,
       "atr_14_pct": 2.69,
-      "volatility_20d_pct": 28.7,
-      "close_pos_in_range": 0.79,
+      "volatility_20d_pct": 28.8,
+      "close_pos_in_range": 0.84,
       "support_10d": 1580.2,
       "resistance_10d": 1680.0,
-      "suggested_stop_loss": 1575.82,
+      "suggested_stop_loss": 1577.72,
       "risk_reward_ratio": 0.02,
       "entry_signal": "WATCH",
       "early_warning_flags": [
@@ -3577,10 +3313,10 @@
       ],
       "event_score": 0.08,
       "cause_effect_score": 0.55,
-      "profit_score": 0.05,
+      "profit_score": 0.06,
       "pre_fall_risk_score": 29.8,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 15.3,
+      "surge_radar_score": 15.4,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
@@ -3591,30 +3327,30 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 0.04,
-          "target_price": 1656.66,
-          "downside_risk_pct": 59.6,
+          "expected_return_pct": 0.05,
+          "target_price": 1658.83,
+          "downside_risk_pct": 59.5,
           "confidence_pct": 64.2
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.1,
-          "target_price": 1657.66,
-          "downside_risk_pct": 59.6,
-          "confidence_pct": 64.2
+          "expected_return_pct": 0.12,
+          "target_price": 1659.99,
+          "downside_risk_pct": 59.5,
+          "confidence_pct": 64.3
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 0.23,
-          "target_price": 1659.81,
+          "expected_return_pct": 0.26,
+          "target_price": 1662.31,
           "downside_risk_pct": 59.4,
           "confidence_pct": 64.3
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 0.19,
-          "target_price": 1659.15,
-          "downside_risk_pct": 59.7,
+          "expected_return_pct": 0.22,
+          "target_price": 1661.65,
+          "downside_risk_pct": 59.6,
           "confidence_pct": 64.2
         }
       },
@@ -3627,13 +3363,13 @@
       ],
       "key_historical_events": [],
       "financial_numbers": [
-        "Market Cap: ₹106,383.70 Cr",
+        "Market Cap: ₹106,557.19 Cr",
         "ROE: 5.3%",
         "Rev Growth: +28.5% YoY",
         "Earnings Growth: +984.4% YoY",
         "OPM: 3.3%",
         "Debt/Equity: 1.6%",
-        "P/E: 125.6x"
+        "P/E: 125.8x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+984.4% YoY) supports upside momentum",
@@ -3642,31 +3378,31 @@
         "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
       ],
       "all_granular_numbers": [
-        "Market Cap: ₹106,383.70 Cr",
+        "Market Cap: ₹106,557.19 Cr",
         "ROE: 5.3%",
         "Rev Growth: +28.5% YoY",
         "Earnings Growth: +984.4% YoY",
         "OPM: 3.3%",
         "Debt/Equity: 1.6%",
-        "P/E: 125.6x",
+        "P/E: 125.8x",
         "₹546",
         "₹1,625",
         "2023 Bu",
         "ROCE/ROE: 5.3%",
         "Rev Growth: +28.5%",
         "PAT Growth: +984.4%",
-        "RSI(14): 39.9",
+        "RSI(14): 40.2",
         "ATR(14): 2.69%",
-        "RS vs Nifty 1M: -6.3%",
-        "Stop Loss: ₹1575.82",
+        "RS vs Nifty 1M: -6.1%",
+        "Stop Loss: ₹1577.72",
         "Gov Score: +0.60"
       ],
       "recent_headlines": [
-        "[Google News India · 5.3h ago] Stock Picks Today: Infosys, Dixon Tech, Paytm, Vinati Organics, Apollo Tyres And More On Brokerages' Radar (NDTV Profit)",
-        "[Google News India · 2.3h ago] Paytm Paid ₹546 a Share in Its 2023 Buyback; Now ₹1,625 (FourWeekMBA)",
-        "[Google News India · 5.2h ago] Paytm's Rs 165 Target Cut Comes With A Twist, BofA Sees Strong Q3 Momentum Despite UPI MDR Delay (NDTV Profit)",
-        "[Google News India · 46.4h ago] One 97 Communications Ltd Sees Significant Open Interest Surge Amidst Narrow Price Movement (MarketsMojo)",
-        "[Corporate Filings & Reports · 45.4h ago] One 97 Communications Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals (MarketsMojo)"
+        "[Google News India · 5.6h ago] Stock Picks Today: Infosys, Dixon Tech, Paytm, Vinati Organics, Apollo Tyres And More On Brokerages' Radar (NDTV Profit)",
+        "[Google News India · 2.6h ago] Paytm Paid ₹546 a Share in Its 2023 Buyback; Now ₹1,625 (FourWeekMBA)",
+        "[Google News India · 5.5h ago] Paytm's Rs 165 Target Cut Comes With A Twist, BofA Sees Strong Q3 Momentum Despite UPI MDR Delay (NDTV Profit)",
+        "[Google News India · 46.7h ago] One 97 Communications Ltd Sees Significant Open Interest Surge Amidst Narrow Price Movement (MarketsMojo)",
+        "[Corporate Filings & Reports · 45.7h ago] One 97 Communications Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3675,144 +3411,7 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Supply/Rating] \"Paytm's Rs 165 Target Cut Comes With A Twist, BofA Sees Strong Q3 Momentum Despite UPI MDR Delay\" -> Impact: Stake sale, block supply, or target cut adds selling pressure",
-        "Below 50-DMA (₹1721.03) with 1M drop -9.9%"
-      ]
-    },
-    {
-      "symbol": "ANTHEM",
-      "name": "ANTHEM BIOSCIENCES LTD",
-      "sector": "Healthcare",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 1078.7,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 1.01,
-      "ret_5d_pct": 5.19,
-      "ret_1m_pct": 9.61,
-      "ret_3m_pct": 21.8,
-      "ret_6m_pct": 39.99,
-      "pct_from_6m_high": -2.73,
-      "relative_strength_1m_vs_nifty": 13.23,
-      "relative_strength_3m_vs_nifty": 12.88,
-      "vol_ratio": 0.52,
-      "sma_20": 1042.59,
-      "sma_50": 953.13,
-      "rsi_14": 65.8,
-      "atr_14_pct": 2.7,
-      "volatility_20d_pct": 41.2,
-      "close_pos_in_range": 0.37,
-      "support_10d": 1006.6,
-      "resistance_10d": 1087.3,
-      "suggested_stop_loss": 1026.28,
-      "risk_reward_ratio": 0.47,
-      "entry_signal": "WATCH",
-      "early_warning_flags": [
-        "NEGATIVE_NEWS_CATALYST"
-      ],
-      "event_score": -0.065,
-      "cause_effect_score": 0.55,
-      "profit_score": 1.87,
-      "pre_fall_risk_score": 23.4,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 13.3,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [
-        "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
-        "Momentum above 20-DMA (₹1042.59)",
-        "Trend aligned (20-DMA > 50-DMA ₹953.13)",
-        "Beating Nifty 50 by +13.2% over 1M -> Impact: Relative institutional strength"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 0.81,
-          "target_price": 1087.44,
-          "downside_risk_pct": 58.0,
-          "confidence_pct": 68.0
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 2.28,
-          "target_price": 1103.29,
-          "downside_risk_pct": 55.9,
-          "confidence_pct": 69.3
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 5.48,
-          "target_price": 1137.81,
-          "downside_risk_pct": 53.3,
-          "confidence_pct": 70.9
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 8.85,
-          "target_price": 1174.16,
-          "downside_risk_pct": 52.3,
-          "confidence_pct": 71.5
-        }
-      },
-      "matched_analogs": [
-        "[2020 · Jan-Feb 2020] 7.6% CPI Spike, DDT Abolition & COVID-19 Outbreak (CPI 7.6%, DDT 15%+ abolished, Autos -14.3%, Metals -13.2%)",
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (ANTHEM) evaluated via fundamentals, multi-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹60,789.06 Cr",
-        "ROE: 20.4%",
-        "Rev Growth: +8.0% YoY",
-        "Earnings Growth: +21.6% YoY",
-        "OPM: 35.1%",
-        "Debt/Equity: 1.3%",
-        "P/E: 99.7x"
-      ],
-      "event_impacts": [
-        "Evaluated across live 6M technicals, multi-source news & 2015–2026 cause-and-effect rules",
-        "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
-        "2020 MACRO_SHOCK: Defensive healthcare/IT rotation vs cyclical drawdown",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹60,789.06 Cr",
-        "ROE: 20.4%",
-        "Rev Growth: +8.0% YoY",
-        "Earnings Growth: +21.6% YoY",
-        "OPM: 35.1%",
-        "Debt/Equity: 1.3%",
-        "P/E: 99.7x",
-        "ROCE/ROE: 20.4%",
-        "Rev Growth: +8.0%",
-        "PAT Growth: +21.6%",
-        "RSI(14): 65.8",
-        "ATR(14): 2.7%",
-        "RS vs Nifty 1M: +13.2%",
-        "Stop Loss: ₹1026.28",
-        "Gov Score: +0.60",
-        "Debt Health: +0.75",
-        "Reg Risk: 0.22"
-      ],
-      "recent_headlines": [
-        "[Google News India · 32.1h ago] Anthem Biosciences sees Q1 revenue dip but maintains FY27 growth outlook (scanx.trade)",
-        "[Google News India · 24.2h ago] Anthem Biosciences - NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any? (The Economic Times)",
-        "[Google News India · 8.4h ago] Exclusive: Bayern München 27-28 Home Anthem Jacket Leaked - Trefoil Logo (Howl.Link)",
-        "[Google News India · 64.0h ago] Jana Gana Mana, 1911: The song that became Indias National Anthem (The Tribune)",
-        "[Google News India · 36.9h ago] Sentara outlines options for patients amid Anthem split (Williamsburg Yorktown Daily)",
-        "[Google News India · 61.1h ago] “Telephone” by Lady Gaga, featuring Beyoncé, sounds like a chaotic club anthem, but it’s actually about something deeper. #TrueCrimeStories #FirstVideoChallenge (NewsBreak: Local News & Alerts)"
-      ],
-      "news_sources_checked": [
-        "Google News India"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Earnings/Guidance] \"Anthem Biosciences sees Q1 revenue dip but maintains FY27 growth outlook\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price"
+        "Below 50-DMA (₹1721.07) with 1M drop -9.8%"
       ]
     },
     {
@@ -3823,39 +3422,39 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 1565.0,
+      "ltp": 1529.7,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 1.27,
-      "ret_5d_pct": 2.25,
-      "ret_1m_pct": 0.53,
-      "ret_3m_pct": -14.1,
-      "ret_6m_pct": -13.56,
-      "pct_from_6m_high": -26.35,
-      "relative_strength_1m_vs_nifty": 4.15,
-      "relative_strength_3m_vs_nifty": -23.02,
-      "vol_ratio": 6.48,
-      "sma_20": 1556.13,
-      "sma_50": 1676.2,
-      "rsi_14": 50.5,
-      "atr_14_pct": 3.37,
-      "volatility_20d_pct": 29.8,
-      "close_pos_in_range": 0.24,
+      "day_change_pct": -1.01,
+      "ret_5d_pct": -0.05,
+      "ret_1m_pct": -1.74,
+      "ret_3m_pct": -16.04,
+      "ret_6m_pct": -15.5,
+      "pct_from_6m_high": -28.01,
+      "relative_strength_1m_vs_nifty": 1.98,
+      "relative_strength_3m_vs_nifty": -24.85,
+      "vol_ratio": 6.63,
+      "sma_20": 1554.36,
+      "sma_50": 1675.5,
+      "rsi_14": 45.4,
+      "atr_14_pct": 3.53,
+      "volatility_20d_pct": 29.7,
+      "close_pos_in_range": 0.03,
       "support_10d": 1493.6,
       "resistance_10d": 1634.5,
       "suggested_stop_loss": 1478.66,
-      "risk_reward_ratio": 0.51,
+      "risk_reward_ratio": 0.7,
       "entry_signal": "WATCH",
       "early_warning_flags": [
         "NEGATIVE_NEWS_CATALYST"
       ],
       "event_score": 0.311,
       "cause_effect_score": 0.0,
-      "profit_score": 1.97,
-      "pre_fall_risk_score": 21.0,
+      "profit_score": 1.72,
+      "pre_fall_risk_score": 29.0,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 16.4,
+      "surge_radar_score": 15.7,
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
@@ -3865,31 +3464,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 1.07,
-          "target_price": 1581.75,
-          "downside_risk_pct": 52.4,
-          "confidence_pct": 69.2
+          "expected_return_pct": 0.77,
+          "target_price": 1541.48,
+          "downside_risk_pct": 54.9,
+          "confidence_pct": 67.8
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 2.83,
-          "target_price": 1609.29,
-          "downside_risk_pct": 50.3,
-          "confidence_pct": 70.5
+          "expected_return_pct": 2.34,
+          "target_price": 1565.49,
+          "downside_risk_pct": 52.2,
+          "confidence_pct": 69.4
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 6.34,
-          "target_price": 1664.22,
-          "downside_risk_pct": 48.0,
-          "confidence_pct": 72.0
+          "expected_return_pct": 5.71,
+          "target_price": 1617.05,
+          "downside_risk_pct": 49.3,
+          "confidence_pct": 71.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 10.31,
-          "target_price": 1726.35,
-          "downside_risk_pct": 46.7,
-          "confidence_pct": 72.7
+          "expected_return_pct": 9.64,
+          "target_price": 1677.16,
+          "downside_risk_pct": 47.7,
+          "confidence_pct": 72.2
         }
       },
       "matched_analogs": [
@@ -3918,23 +3517,25 @@
         "Q2 PAT: ₹1,023.24 Cr (+80.3% YoY)",
         "₹607 cr",
         "₹606.76 Cr",
+        "71.69%",
         "ROCE/ROE: 38.0%",
         "Rev Growth: +54.1%",
         "PAT Growth: +80.3%",
-        "RSI(14): 50.5",
-        "ATR(14): 3.37%",
-        "RS vs Nifty 1M: +4.2%",
+        "RSI(14): 45.4",
+        "ATR(14): 3.53%",
+        "RS vs Nifty 1M: +2.0%",
         "Stop Loss: ₹1478.66",
         "Gov Score: +0.75",
         "Debt Health: +0.85",
         "Reg Risk: 0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 39.8h ago] Lloyds Metals and Energy acquires 3.5 crore shares in Thriveni Earthmovers for ₹607 crore (CNBC TV18)",
-        "[Google News India · 22.3h ago] Lloyds Metals and Energy Limited (NSE:LLOYDSME) Allotted TEIL Rights Issue Shares for ₹606.76 Crore (Kalkine India)",
-        "[Google News India · 25.0h ago] Lloyds Metals Share Price Target 2030: Rs 2,180 Base Case (Univest)",
-        "[Corporate Filings & Reports · 22.4h ago] Credit Only When It’s Due: Lessons From CCI’s Lloyds Metals Order (Legal 500)",
-        "[Corporate Filings & Reports · 45.7h ago] CCI Imposes Penalty On Lloyds Metals For Gun-Jumping Through Corporate Guarantee (Legal 500)"
+        "[Google News India · 40.1h ago] Lloyds Metals and Energy acquires 3.5 crore shares in Thriveni Earthmovers for ₹607 crore (CNBC TV18)",
+        "[Google News India · 22.6h ago] Lloyds Metals and Energy Limited (NSE:LLOYDSME) Allotted TEIL Rights Issue Shares for ₹606.76 Crore (Kalkine India)",
+        "[Google News India · 25.3h ago] Lloyds Metals Share Price Target 2030: Rs 2,180 Base Case (Univest)",
+        "[Google News India · 41.4h ago] Lloyds Metals Increases Stake In Thriveni Earthmovers To 71.69% With ₹606.76 Crore Investment (Sahi)",
+        "[Corporate Filings & Reports · 22.7h ago] Credit Only When It’s Due: Lessons From CCI’s Lloyds Metals Order (Legal 500)",
+        "[Corporate Filings & Reports · 46.0h ago] CCI Imposes Penalty On Lloyds Metals For Gun-Jumping Through Corporate Guarantee (Legal 500)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3942,7 +3543,145 @@
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "[Tax/Penalty Notice] \"CCI Imposes Penalty On Lloyds Metals For Gun-Jumping Through Corporate Guarantee\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag"
+        "[Tax/Penalty Notice] \"CCI Imposes Penalty On Lloyds Metals For Gun-Jumping Through Corporate Guarantee\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag",
+        "Trading below 20-DMA (₹1554.36)"
+      ]
+    },
+    {
+      "symbol": "ANTHEM",
+      "name": "ANTHEM BIOSCIENCES LTD",
+      "sector": "Healthcare",
+      "cohort": "UNIVERSAL_DEMAT",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 1076.3,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 0.79,
+      "ret_5d_pct": 4.95,
+      "ret_1m_pct": 9.36,
+      "ret_3m_pct": 21.53,
+      "ret_6m_pct": 39.68,
+      "pct_from_6m_high": -2.95,
+      "relative_strength_1m_vs_nifty": 13.08,
+      "relative_strength_3m_vs_nifty": 12.72,
+      "vol_ratio": 0.57,
+      "sma_20": 1042.47,
+      "sma_50": 953.08,
+      "rsi_14": 65.3,
+      "atr_14_pct": 2.71,
+      "volatility_20d_pct": 41.1,
+      "close_pos_in_range": 0.3,
+      "support_10d": 1006.6,
+      "resistance_10d": 1087.3,
+      "suggested_stop_loss": 1023.8,
+      "risk_reward_ratio": 0.46,
+      "entry_signal": "WATCH",
+      "early_warning_flags": [
+        "NEGATIVE_NEWS_CATALYST"
+      ],
+      "event_score": -0.065,
+      "cause_effect_score": 0.55,
+      "profit_score": 1.85,
+      "pre_fall_risk_score": 23.4,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 13.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [
+        "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
+        "Momentum above 20-DMA (₹1042.47)",
+        "Trend aligned (20-DMA > 50-DMA ₹953.08)",
+        "Beating Nifty 50 by +13.1% over 1M -> Impact: Relative institutional strength"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.79,
+          "target_price": 1084.8,
+          "downside_risk_pct": 58.2,
+          "confidence_pct": 67.9
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.24,
+          "target_price": 1100.41,
+          "downside_risk_pct": 56.1,
+          "confidence_pct": 69.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 5.43,
+          "target_price": 1134.74,
+          "downside_risk_pct": 53.4,
+          "confidence_pct": 70.8
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 8.8,
+          "target_price": 1171.01,
+          "downside_risk_pct": 52.4,
+          "confidence_pct": 71.4
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Jan-Feb 2020] 7.6% CPI Spike, DDT Abolition & COVID-19 Outbreak (CPI 7.6%, DDT 15%+ abolished, Autos -14.3%, Metals -13.2%)",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Live NSE/BSE demat equity (ANTHEM) evaluated via fundamentals, multi-source news & cause-effect engine"
+      ],
+      "key_historical_events": [],
+      "financial_numbers": [
+        "Market Cap: ₹60,665.03 Cr",
+        "ROE: 20.4%",
+        "Rev Growth: +8.0% YoY",
+        "Earnings Growth: +21.6% YoY",
+        "OPM: 35.1%",
+        "Debt/Equity: 1.3%",
+        "P/E: 99.5x"
+      ],
+      "event_impacts": [
+        "Evaluated across live 6M technicals, multi-source news & 2015–2026 cause-and-effect rules",
+        "Cause-Effect Tailwind (Google News India Macro): \"India's Rupee Slips As A Stronger Dollar Weighs\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
+        "2020 MACRO_SHOCK: Defensive healthcare/IT rotation vs cyclical drawdown",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Market Cap: ₹60,665.03 Cr",
+        "ROE: 20.4%",
+        "Rev Growth: +8.0% YoY",
+        "Earnings Growth: +21.6% YoY",
+        "OPM: 35.1%",
+        "Debt/Equity: 1.3%",
+        "P/E: 99.5x",
+        "ROCE/ROE: 20.4%",
+        "Rev Growth: +8.0%",
+        "PAT Growth: +21.6%",
+        "RSI(14): 65.3",
+        "ATR(14): 2.71%",
+        "RS vs Nifty 1M: +13.1%",
+        "Stop Loss: ₹1023.8",
+        "Gov Score: +0.60",
+        "Debt Health: +0.75",
+        "Reg Risk: 0.22"
+      ],
+      "recent_headlines": [
+        "[Google News India · 32.4h ago] Anthem Biosciences sees Q1 revenue dip but maintains FY27 growth outlook (scanx.trade)",
+        "[Google News India · 24.5h ago] Anthem Biosciences - NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any? (The Economic Times)",
+        "[Google News India · 8.7h ago] Exclusive: Bayern München 27-28 Home Anthem Jacket Leaked - Trefoil Logo (Howl.Link)",
+        "[Google News India · 64.3h ago] Jana Gana Mana, 1911: The song that became Indias National Anthem (The Tribune)",
+        "[Google News India · 37.2h ago] Sentara outlines options for patients amid Anthem split (Williamsburg Yorktown Daily)",
+        "[Google News India · 61.4h ago] “Telephone” by Lady Gaga, featuring Beyoncé, sounds like a chaotic club anthem, but it’s actually about something deeper. #TrueCrimeStories #FirstVideoChallenge (NewsBreak: Local News & Alerts)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Earnings/Guidance] \"Anthem Biosciences sees Q1 revenue dip but maintains FY27 growth outlook\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price"
       ]
     },
     {
@@ -3953,25 +3692,25 @@
       "is_tagged": false,
       "is_custom_demat": false,
       "price_source": "yfinance_live",
-      "ltp": 1621.0,
+      "ltp": 1620.0,
       "tagged_baseline_price": null,
       "since_tagged_change_inr": null,
       "since_tagged_change_pct": null,
-      "day_change_pct": 1.7,
-      "ret_5d_pct": -3.02,
-      "ret_1m_pct": -3.46,
-      "ret_3m_pct": 28.99,
-      "ret_6m_pct": 68.56,
-      "pct_from_6m_high": -7.64,
-      "relative_strength_1m_vs_nifty": 0.16,
-      "relative_strength_3m_vs_nifty": 20.07,
-      "vol_ratio": 0.77,
-      "sma_20": 1670.68,
-      "sma_50": 1602.26,
-      "rsi_14": 44.6,
+      "day_change_pct": 1.64,
+      "ret_5d_pct": -3.08,
+      "ret_1m_pct": -3.52,
+      "ret_3m_pct": 28.91,
+      "ret_6m_pct": 68.46,
+      "pct_from_6m_high": -7.69,
+      "relative_strength_1m_vs_nifty": 0.2,
+      "relative_strength_3m_vs_nifty": 20.1,
+      "vol_ratio": 0.79,
+      "sma_20": 1670.63,
+      "sma_50": 1602.24,
+      "rsi_14": 44.5,
       "atr_14_pct": 3.48,
       "volatility_20d_pct": 28.4,
-      "close_pos_in_range": 0.77,
+      "close_pos_in_range": 0.75,
       "support_10d": 1575.5,
       "resistance_10d": 1755.0,
       "suggested_stop_loss": 1559.74,
@@ -3989,35 +3728,35 @@
       "surge_level": "LOW",
       "rapid_rise_alert": false,
       "surge_reasons": [
-        "Trend aligned (20-DMA > 50-DMA ₹1602.26)",
+        "Trend aligned (20-DMA > 50-DMA ₹1602.24)",
         "PAT growth +149.0% YoY -> Impact: Earnings compounding tailwind"
       ],
       "forecasts": {
         "1W": {
           "trading_days": 5,
           "expected_return_pct": 0.28,
-          "target_price": 1625.54,
-          "downside_risk_pct": 62.1,
+          "target_price": 1624.54,
+          "downside_risk_pct": 62.2,
           "confidence_pct": 65.4
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 0.77,
-          "target_price": 1633.48,
+          "expected_return_pct": 0.76,
+          "target_price": 1632.31,
           "downside_risk_pct": 61.5,
           "confidence_pct": 65.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 1.79,
-          "target_price": 1650.02,
+          "expected_return_pct": 1.78,
+          "target_price": 1648.84,
           "downside_risk_pct": 60.7,
-          "confidence_pct": 66.3
+          "confidence_pct": 66.2
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 2.72,
-          "target_price": 1665.09,
+          "expected_return_pct": 2.71,
+          "target_price": 1663.9,
           "downside_risk_pct": 60.6,
           "confidence_pct": 66.3
         }
@@ -4046,7 +3785,7 @@
         "ROCE/ROE: 11.0%",
         "Rev Growth: +16.6%",
         "PAT Growth: +149.0%",
-        "RSI(14): 44.6",
+        "RSI(14): 44.5",
         "ATR(14): 3.48%",
         "RS vs Nifty 1M: +0.2%",
         "Stop Loss: ₹1559.74",
@@ -4055,12 +3794,12 @@
         "Reg Risk: 0.20"
       ],
       "recent_headlines": [
-        "[Google News India · 49.0h ago] PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now? (Livemint)",
-        "[Google News India · 29.3h ago] PVR Inox promoter Ajay Kumar Bijli sells 2.05 lakh shares (scanx.trade)",
-        "[Google News India · 48.7h ago] PVR Inox Share Price Falls Despite Record Box Office: Hold? (Univest)",
-        "[Google News India · 21.8h ago] PVR INOX IEPF Transfer: Unclaimed Dividend and Shares Notice (Kalkine India)",
-        "[Google News India · 27.8h ago] PVR Inox Ltd Downgraded to Buy Amid Mixed Technical Signals and Strong Financials (MarketsMojo)",
-        "[Google News India · 38.6h ago] PVR INOX Turns Bearish After Rectangular Channel Pattern: Trade Setup & Timeframe (FlipItMoney)"
+        "[Google News India · 49.3h ago] PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now? (Livemint)",
+        "[Google News India · 29.6h ago] PVR Inox promoter Ajay Kumar Bijli sells 2.05 lakh shares (scanx.trade)",
+        "[Google News India · 49.0h ago] PVR Inox Share Price Falls Despite Record Box Office: Hold? (Univest)",
+        "[Google News India · 22.1h ago] PVR INOX IEPF Transfer: Unclaimed Dividend and Shares Notice (Kalkine India)",
+        "[Google News India · 28.1h ago] PVR Inox Ltd Downgraded to Buy Amid Mixed Technical Signals and Strong Financials (MarketsMojo)",
+        "[Google News India · 38.9h ago] PVR INOX Turns Bearish After Rectangular Channel Pattern: Trade Setup & Timeframe (FlipItMoney)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
