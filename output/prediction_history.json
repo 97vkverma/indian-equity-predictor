@@ -1,17 +1,7 @@
 {
-  "updated_at_ist": "2026-12-30 11:41 IST",
+  "updated_at_ist": "2026-12-30 12:01 IST",
   "by_ipo": {
     "conceptia-technologies": [
-      {
-        "at_ist": "2026-12-28 17:01 IST",
-        "status": "OPEN",
-        "expected_listing_base": 123.35,
-        "fundamental_expected_listing_base": 113.74,
-        "gmp_inr": 48.75,
-        "gmp_source_count": 4,
-        "total_x": 37.03,
-        "qib_x": 0.01
-      },
       {
         "at_ist": "2026-12-28 17:13 IST",
         "status": "OPEN",
@@ -721,19 +711,27 @@
         "pricing_basis": "Upper Band · Peer P/E 119.9x · QIB 4.8x · Sub 381.24x · GMP +55.6% (5 src, w=60%)",
         "total_x": 381.24,
         "qib_x": 4.8
+      },
+      {
+        "at_ist": "2026-12-30 12:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 108.2,
+        "expected_listing_base": 125.09,
+        "expected_listing_bull": 141.98,
+        "fundamental_expected_listing_base": 123.73,
+        "gmp_inr": 45.0,
+        "gmp_pct": 55.56,
+        "gmp_implied_price": 126.0,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 119.9x · QIB 15.8x · Sub 414.25x · GMP +55.6% (5 src, w=60%)",
+        "total_x": 414.25,
+        "qib_x": 15.81
       }
     ],
     "oswal-cables": [
-      {
-        "at_ist": "2026-12-28 17:01 IST",
-        "status": "OPEN",
-        "expected_listing_base": 112.11,
-        "fundamental_expected_listing_base": 115.27,
-        "gmp_inr": 4.0,
-        "gmp_source_count": 4,
-        "total_x": 0.43,
-        "qib_x": 0.17
-      },
       {
         "at_ist": "2026-12-28 17:20 IST",
         "status": "OPEN",
@@ -1443,19 +1441,27 @@
         "pricing_basis": "Upper Band · Peer P/E 38.6x · Sub 2.28x · GMP +1.9% (5 src, w=60%)",
         "total_x": 2.28,
         "qib_x": 0.47
+      },
+      {
+        "at_ist": "2026-12-30 12:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 100.18,
+        "expected_listing_base": 111.93,
+        "expected_listing_bull": 123.68,
+        "fundamental_expected_listing_base": 117.83,
+        "gmp_inr": 2.0,
+        "gmp_pct": 1.89,
+        "gmp_implied_price": 108.0,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 38.6x · Sub 2.40x · GMP +1.9% (5 src, w=60%)",
+        "total_x": 2.4,
+        "qib_x": 0.47
       }
     ],
     "shriram-food-industry": [
-      {
-        "at_ist": "2026-12-28 17:40 IST",
-        "status": "OPEN",
-        "expected_listing_base": 59.23,
-        "fundamental_expected_listing_base": 60.19,
-        "gmp_inr": 0.0,
-        "gmp_source_count": 4,
-        "total_x": 2.821,
-        "qib_x": 15.6
-      },
       {
         "at_ist": "2026-12-28 18:16 IST",
         "status": "OPEN",
@@ -2165,19 +2171,27 @@
         "pricing_basis": "Upper Band · Peer P/E 11.5x · QIB 15.9x · Sub 7.46x · GMP +0.0% (5 src, w=60%)",
         "total_x": 7.463,
         "qib_x": 15.89
+      },
+      {
+        "at_ist": "2026-12-30 12:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 52.4,
+        "expected_listing_base": 58.55,
+        "expected_listing_bull": 64.7,
+        "fundamental_expected_listing_base": 60.88,
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "gmp_implied_price": 57.0,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 11.5x · QIB 15.9x · Sub 7.72x · GMP +0.0% (5 src, w=60%)",
+        "total_x": 7.722,
+        "qib_x": 15.89
       }
     ],
     "transline-technologies": [
-      {
-        "at_ist": "2026-12-28 18:16 IST",
-        "status": "OPEN",
-        "expected_listing_base": 263.87,
-        "fundamental_expected_listing_base": 253.18,
-        "gmp_inr": 6.0,
-        "gmp_source_count": 5,
-        "total_x": 1.63,
-        "qib_x": 0.66
-      },
       {
         "at_ist": "2026-12-28 20:16 IST",
         "status": "OPEN",
@@ -2894,6 +2908,24 @@
         "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
         "pricing_basis": "Upper Band · Peer P/E 16.4x · Sub 5.06x · GMP +1.0% (5 src, w=60%)",
         "total_x": 5.06,
+        "qib_x": 0.97
+      },
+      {
+        "at_ist": "2026-12-30 12:01 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 236.0,
+        "expected_listing_base": 263.68,
+        "expected_listing_bull": 291.37,
+        "fundamental_expected_listing_base": 257.58,
+        "gmp_inr": 2.75,
+        "gmp_pct": 1.04,
+        "gmp_implied_price": 267.75,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 16.4x · Sub 5.31x · GMP +1.0% (5 src, w=60%)",
+        "total_x": 5.313,
         "qib_x": 0.97
       }
     ],
@@ -6103,6 +6135,24 @@
         "expected_listing_base": 65.6,
         "expected_listing_bull": 72.82,
         "fundamental_expected_listing_base": 65.6,
+        "gmp_inr": null,
+        "gmp_pct": null,
+        "gmp_implied_price": null,
+        "gmp_weight_used": 0.0,
+        "gmp_source_count": 0,
+        "confidence_pct": 60.0,
+        "prediction_mode": "Fundamentals + Demand Only",
+        "pricing_basis": "Upper Band · Peer P/E 15.2x",
+        "total_x": 0.0,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-30 12:01 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 58.38,
+        "expected_listing_base": 65.59,
+        "expected_listing_bull": 72.81,
+        "fundamental_expected_listing_base": 65.59,
         "gmp_inr": null,
         "gmp_pct": null,
         "gmp_implied_price": null,
