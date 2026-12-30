@@ -3225,6 +3225,118 @@ def _build_gmp_rumours_payload(
     }
 
 
+def _freeze_listed_from_history(
+    rec: IpoRecord,
+    series: Any,
+) -> Optional[str]:
+    """Freeze a LISTED IPO's expected pricing fields to its last saved pre-listing snapshot.
+
+    Returns the snapshot timestamp string if a real pre-listing snapshot was applied, else None.
+    """
+    if rec.status != "LISTED" or not isinstance(series, list) or not series:
+        return None
+    upper = rec.price_high if rec.price_high > 0 else rec.price_low
+    if upper <= 0:
+        return None
+
+    closed_snaps = [
+        p for p in series
+        if isinstance(p, dict)
+        and p.get("status") == "CLOSED"
+        and p.get("expected_listing_base") is not None
+        and float(p["expected_listing_base"]) > 0
+    ]
+    if closed_snaps:
+        snap = closed_snaps[-1]
+    else:
+        pre_snaps = [
+            p for p in series
+            if isinstance(p, dict)
+            and p.get("status") in ("OPEN", "UPCOMING")
+            and p.get("expected_listing_base") is not None
+            and float(p["expected_listing_base"]) > 0
+        ]
+        if not pre_snaps:
+            return None
+        snap = pre_snaps[-1]
+
+    snap_at = str(snap.get("at_ist") or "").strip()
+    frozen_base = round(float(snap["expected_listing_base"]), 2)
+    rec.expected_listing_base = frozen_base
+    rec.expected_gain_pct_base = round(((frozen_base - upper) / upper) * 100.0, 2)
+
+    if snap.get("fundamental_expected_listing_base") is not None:
+        rec.fundamental_expected_listing_base = round(float(snap["fundamental_expected_listing_base"]), 2)
+
+    src_cnt = int(snap.get("gmp_source_count") or 0)
+    rec.gmp_fresh_source_count = src_cnt
+    if snap.get("gmp_inr") is not None:
+        gmp_val = round(float(snap["gmp_inr"]), 2)
+        rec.gmp_inr = gmp_val
+        rec.gmp_pct = round(float(snap["gmp_pct"]), 2) if snap.get("gmp_pct") is not None else round((gmp_val / upper) * 100.0, 2)
+        rec.gmp_implied_price = (
+            round(float(snap["gmp_implied_price"]), 2)
+            if snap.get("gmp_implied_price") is not None
+            else round(upper + gmp_val, 2)
+        )
+        if snap.get("gmp_weight_used") is not None:
+            rec.gmp_weight_used = round(float(snap["gmp_weight_used"]), 2)
+        elif rec.fundamental_expected_listing_base is not None:
+            denom = rec.gmp_implied_price - rec.fundamental_expected_listing_base
+            if abs(denom) >= 0.01:
+                est_w = (frozen_base - rec.fundamental_expected_listing_base) / denom
+                rec.gmp_weight_used = round(max(0.0, min(0.75, est_w)), 2)
+
+    if snap.get("expected_listing_bear") is not None and snap.get("expected_listing_bull") is not None:
+        rec.expected_listing_bear = round(float(snap["expected_listing_bear"]), 2)
+        rec.expected_listing_bull = round(float(snap["expected_listing_bull"]), 2)
+    else:
+        spread = 0.08 if snap.get("status") == "CLOSED" else 0.13
+        if src_cnt >= 3:
+            spread -= 0.025
+        elif src_cnt >= 1:
+            spread -= 0.01
+        if rec.segment == "SME":
+            spread += 0.03
+        spread = max(0.055, min(0.18, spread))
+        rec.expected_listing_bear = round(max(upper * 0.70, frozen_base * (1.0 - spread)), 2)
+        rec.expected_listing_bull = round(frozen_base * (1.0 + spread), 2)
+
+    if rec.lot_size > 0:
+        gain_per_sh = rec.expected_listing_base - upper
+        ret_sh = rec.lot_distribution.get("retail", {}).get("min_shares", rec.lot_size)
+        shni_sh = rec.lot_distribution.get("shni_2l_to_10l", {}).get("min_shares", rec.lot_size * 14)
+        rec.expected_retail_lot_gain_inr = round(gain_per_sh * ret_sh, 2)
+        rec.expected_shni_lot_gain_inr = round(gain_per_sh * shni_sh, 2)
+
+    if snap.get("confidence_pct") is not None:
+        rec.confidence_pct = round(float(snap["confidence_pct"]), 1)
+
+    if snap.get("prediction_mode"):
+        mode_txt = str(snap["prediction_mode"])
+        rec.prediction_mode = mode_txt if "Frozen" in mode_txt else f"{mode_txt} (Frozen Pre-Listing)"
+    elif rec.gmp_inr is not None:
+        rec.prediction_mode = "Frozen Pre-Listing (Fundamentals + Demand + Live GMP)"
+    else:
+        rec.prediction_mode = "Frozen Pre-Listing Estimate"
+
+    if snap.get("pricing_basis"):
+        basis_txt = str(snap["pricing_basis"])
+        rec.pricing_basis = basis_txt if "Frozen" in basis_txt else f"{basis_txt} · Frozen {snap_at}"
+    else:
+        parts = [f"Frozen Pre-Listing ({snap_at})" if snap_at else "Frozen Pre-Listing"]
+        if rec.gmp_pct is not None:
+            w_txt = f", w={int(rec.gmp_weight_used * 100)}%" if rec.gmp_weight_used > 0 else ""
+            parts.append(f"GMP {rec.gmp_pct:+.1f}% ({src_cnt} src{w_txt})")
+        rec.pricing_basis = " · ".join(parts)
+
+    rec.prev_expected_listing_base = frozen_base
+    rec.expected_listing_delta_inr = 0.0
+    rec.expected_listing_delta_pct = 0.0
+    rec.prediction_change_trend = "UNCHANGED"
+    return snap_at or "pre-listing"
+
+
 def _update_prediction_history(
     history_doc: Dict[str, Any],
     records: List[Dict[str, Any]],
@@ -3239,10 +3351,18 @@ def _update_prediction_history(
         point = {
             "at_ist": now_ist_str,
             "status": r["status"],
+            "expected_listing_bear": r.get("expected_listing_bear"),
             "expected_listing_base": r.get("expected_listing_base"),
+            "expected_listing_bull": r.get("expected_listing_bull"),
             "fundamental_expected_listing_base": r.get("fundamental_expected_listing_base"),
             "gmp_inr": r.get("gmp_inr"),
+            "gmp_pct": r.get("gmp_pct"),
+            "gmp_implied_price": r.get("gmp_implied_price"),
+            "gmp_weight_used": r.get("gmp_weight_used", 0.0),
             "gmp_source_count": r.get("gmp_fresh_source_count", 0),
+            "confidence_pct": r.get("confidence_pct"),
+            "prediction_mode": r.get("prediction_mode", ""),
+            "pricing_basis": r.get("pricing_basis", ""),
             "total_x": r.get("total_x", 0.0),
             "qib_x": r.get("qib_x", 0.0),
         }
@@ -3531,6 +3651,7 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
             recent_listing_avg_pct=recent_listing_avg_pct,
             prev_entry=prev_entry,
         )
+        frozen_at = _freeze_listed_from_history(rec, series)
         # Fallback 1-day GMP trend from saved history if detail page didn't expose it
         if rec.gmp_trend_1d_inr is None and rec.gmp_inr is not None and isinstance(series, list):
             older = [
@@ -3542,7 +3663,10 @@ def run_ipo_monitor(out_dir: str = "output") -> Dict[str, Any]:
             if older:
                 rec.gmp_trend_1d_inr = round(rec.gmp_inr - float(older[-1]["gmp_inr"]), 2)
 
-        records_out.append(_attach_retail_deltas(asdict(rec), now_ist_str))
+        rec_dict = _attach_retail_deltas(asdict(rec), now_ist_str)
+        if frozen_at:
+            rec_dict["pre_listing_frozen_at_ist"] = frozen_at
+        records_out.append(rec_dict)
 
     order = {"OPEN": 0, "CLOSED": 1, "UPCOMING": 2, "LISTED": 3}
     records_out.sort(key=lambda r: (order.get(r["status"], 9), r.get("open_date") or "9999-99-99", r["company"]))
