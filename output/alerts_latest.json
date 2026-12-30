@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-30 08:20:41 IST",
+  "generated_at_ist": "2026-12-30 08:40:41 IST",
   "universe_scope": "ALL_NSE_BSE_DEMAT_EQUITIES",
   "max_tagged_stocks": 25,
   "custom_selected_symbols": [],
@@ -7,7 +7,7 @@
     "live_price_count": 103,
     "fallback_price_count": 0,
     "invalid_price_dropped": 0,
-    "stocks_with_headlines": 79,
+    "stocks_with_headlines": 77,
     "macro_ce_active_count": 18,
     "nifty_benchmark": {
       "nifty_last": 25274.85,
@@ -27,7 +27,7 @@
       "fresh_breakout_starters_selected": 12,
       "top_candidates_selected": 42,
       "crash_candidates_selected": 12,
-      "elapsed_sec": 3.0,
+      "elapsed_sec": 1.32,
       "status": "ok"
     },
     "discovery": {
@@ -158,7 +158,6 @@
         "OPM: 24.2%",
         "Debt/Equity: 64.7%",
         "P/E: 67.7x",
-        "53%",
         "Rev Growth: +52.8%",
         "PAT Growth: -62.6%",
         "RSI(14): 67.6",
@@ -170,12 +169,11 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 3.1h ago] RENTOMOJO LIMITED Share Price (Upstox)",
-        "[Google News India · 16.4h ago] Rentomojo Ltd. Share Price Today - Rentomojo Ltd. Stock Price Live NSE/BSE (CNBC TV18)",
-        "[Google News India · 21.9h ago] Indian Startup IPOs 2026: OYO Parent PRISM, Rentomojo, Shiprocket and Atomberg List (BW Disrupt)",
-        "[Google News India · 27.6h ago] Rentomojo releases Q2FY27 earnings call transcript; highlights 53% revenue growth (scanx.trade)",
-        "[Google News India · 19.1h ago] Broad-Based Technical Strength Lifts Rentomojo Ltd to 52-Week High of Rs 667.95 (MarketsMojo)",
-        "[Google News India · 20.3h ago] Strong Momentum Meets Stretched Valuations as Rentomojo Ltd Reaches All-Time High (MarketsMojo)"
+        "[Google News India · 3.4h ago] RENTOMOJO LIMITED Share Price (Upstox)",
+        "[Google News India · 16.7h ago] Rentomojo Ltd. Share Price Today - Rentomojo Ltd. Stock Price Live NSE/BSE (CNBC TV18)",
+        "[Google News India · 22.3h ago] Indian Startup IPOs 2026: OYO Parent PRISM, Rentomojo, Shiprocket and Atomberg List (BW Disrupt)",
+        "[Google News India · 19.5h ago] Broad-Based Technical Strength Lifts Rentomojo Ltd to 52-Week High of Rs 667.95 (MarketsMojo)",
+        "[Google News India · 20.6h ago] Strong Momentum Meets Stretched Valuations as Rentomojo Ltd Reaches All-Time High (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -213,20 +211,20 @@
       "support_10d": 726.05,
       "resistance_10d": 841.0,
       "suggested_stop_loss": 856.41,
-      "risk_reward_ratio": 0.49,
+      "risk_reward_ratio": 0.48,
       "entry_signal": "BREAKOUT",
       "early_warning_flags": [],
-      "event_score": 0.292,
+      "event_score": 0.282,
       "cause_effect_score": 0.0,
-      "profit_score": 3.22,
+      "profit_score": 3.17,
       "pre_fall_risk_score": 3.1,
       "fall_warning_level": "LOW",
-      "surge_radar_score": 92.9,
+      "surge_radar_score": 91.3,
       "surge_level": "EXPLOSIVE",
       "rapid_rise_alert": true,
       "surge_reasons": [
-        "[Corporate Action/Capex] \"Sheetal Cool Products Limited (NSE:SCPL) Sets Record Date for Sub-division and 5:1 Bonus Issue\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
-        "[Corporate Action/Capex] \"Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"Sheetal Cool Products (NSE:SCPL): What Are the Record Date Details for Its Stock Split and Bonus Issue?\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
+        "[Corporate Action/Capex] \"Sheetal Cool Products Fixes January 7, 2027 as Record Date for Share Sub-Division and 5:1 Bonus Issue | EquityBulls\" -> Impact: Deleveraging, capacity expansion, declared dividend, buyback, split, or bonus acts as catalyst",
         "Volume breakout: +13.86% on 34.66x volume accumulation",
         "Cleared 20-day resistance high (₹841.00)",
         "Momentum above 20-DMA (₹770.66)"
@@ -234,31 +232,31 @@
       "forecasts": {
         "1W": {
           "trading_days": 5,
-          "expected_return_pct": 2.38,
-          "target_price": 951.47,
-          "downside_risk_pct": 34.0,
-          "confidence_pct": 75.6
+          "expected_return_pct": 2.34,
+          "target_price": 951.1,
+          "downside_risk_pct": 34.4,
+          "confidence_pct": 75.4
         },
         "1M": {
           "trading_days": 21,
-          "expected_return_pct": 3.85,
-          "target_price": 965.13,
-          "downside_risk_pct": 38.5,
-          "confidence_pct": 72.9
+          "expected_return_pct": 3.78,
+          "target_price": 964.48,
+          "downside_risk_pct": 38.7,
+          "confidence_pct": 72.8
         },
         "3M": {
           "trading_days": 63,
-          "expected_return_pct": 4.63,
-          "target_price": 972.38,
-          "downside_risk_pct": 43.6,
+          "expected_return_pct": 4.58,
+          "target_price": 971.91,
+          "downside_risk_pct": 43.7,
           "confidence_pct": 69.8
         },
         "6M": {
           "trading_days": 126,
-          "expected_return_pct": 5.54,
-          "target_price": 980.84,
-          "downside_risk_pct": 45.4,
-          "confidence_pct": 68.7
+          "expected_return_pct": 5.49,
+          "target_price": 980.37,
+          "downside_risk_pct": 45.5,
+          "confidence_pct": 68.6
         }
       },
       "matched_analogs": [
@@ -301,10 +299,9 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 18.3h ago] Sheetal Cool Products Limited (NSE:SCPL) Sets Record Date for Sub-division and 5:1 Bonus Issue (Kalkine India)",
-        "[Google News India · 38.6h ago] Sheetal Cool Products (NSE:SCPL): What Are the Record Date Details for Its Stock Split and Bonus Issue? (Kalkine India)",
-        "[Google News India · 13.2h ago] Sheetal Cool Products Fixes January 7, 2027 as Record Date for Share Sub-Division and 5:1 Bonus Issue | EquityBulls (Howl.Link)",
-        "[Corporate Filings & Reports · 38.6h ago] Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue (scanx.trade)"
+        "[Google News India · 39.0h ago] Sheetal Cool Products (NSE:SCPL): What Are the Record Date Details for Its Stock Split and Bonus Issue? (Kalkine India)",
+        "[Google News India · 13.6h ago] Sheetal Cool Products Fixes January 7, 2027 as Record Date for Share Sub-Division and 5:1 Bonus Issue | EquityBulls (Howl.Link)",
+        "[Corporate Filings & Reports · 38.9h ago] Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue (scanx.trade)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -430,8 +427,8 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 25.9h ago] Sedemac Mechatronics Q1FY27 PAT surges 95% on strong Mobility demand (scanx.trade)",
-        "[Google News India · 21.9h ago] Sedemac Mechatronics Ltd Surges 7.39% to Day's High of Rs 3850 — Outperforms Sector by 5.58 Percentage Points (MarketsMojo)"
+        "[Google News India · 26.3h ago] Sedemac Mechatronics Q1FY27 PAT surges 95% on strong Mobility demand (scanx.trade)",
+        "[Google News India · 22.2h ago] Sedemac Mechatronics Ltd Surges 7.39% to Day's High of Rs 3850 — Outperforms Sector by 5.58 Percentage Points (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -562,8 +559,8 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 20.6h ago] Krishana Phoschem Ltd Surges to All-Time High, Outperforming Sensex by Wide Margin (MarketsMojo)",
-        "[Google News India · 22.2h ago] Krishana Phoschem Ltd is Rated Hold (MarketsMojo)"
+        "[Google News India · 20.9h ago] Krishana Phoschem Ltd Surges to All-Time High, Outperforming Sensex by Wide Margin (MarketsMojo)",
+        "[Google News India · 22.5h ago] Krishana Phoschem Ltd is Rated Hold (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -693,134 +690,15 @@
         "RS vs Nifty 1M: +8.5%"
       ],
       "recent_headlines": [
-        "[Google News India · 23.3h ago] SKYWAYS AIR SERVICES LTD Share Price (Upstox)",
-        "[Google News India · 16.8h ago] Skyways Air Services shares surge nearly 15% as trading volumes spike (Business Standard)",
-        "[Google News India · 37.7h ago] Skyways Air Services CFO Himanshu Chhabra buys 5,000 shares on Dec 24 (scanx.trade)",
-        "[Google News India · 20.6h ago] SKYWAYS: Air-export leadership, rapid growth and tech-led expansion anchor the investment story (TradingView)",
-        "[Google News India · 39.8h ago] Skyways’ 32.2% cargo CAGR topped India’s 8.4% market growth (Multibagg AI)",
-        "[Google News India · 15.4h ago] Yashpal Sharma Discloses On-Market Acquisition of 9,520 Skyways Shares on Dec. 24, 2026 (TipRanks)"
+        "[Google News India · 23.6h ago] SKYWAYS AIR SERVICES LTD Share Price (Upstox)",
+        "[Google News India · 17.2h ago] Skyways Air Services shares surge nearly 15% as trading volumes spike (Business Standard)",
+        "[Google News India · 38.0h ago] Skyways Air Services CFO Himanshu Chhabra buys 5,000 shares on Dec 24 (scanx.trade)",
+        "[Google News India · 21.0h ago] SKYWAYS: Air-export leadership, rapid growth and tech-led expansion anchor the investment story (TradingView)",
+        "[Google News India · 40.1h ago] Skyways’ 32.2% cargo CAGR topped India’s 8.4% market growth (Multibagg AI)",
+        "[Google News India · 15.8h ago] Yashpal Sharma Discloses On-Market Acquisition of 9,520 Skyways Shares on Dec. 24, 2026 (TipRanks)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
-        "Google News India"
-      ],
-      "major_fall_alert": false,
-      "fall_reasons": []
-    },
-    {
-      "symbol": "KWIL",
-      "name": "KWALITY WALL'S (INDIA) L",
-      "sector": "Consumer Defensive",
-      "cohort": "UNIVERSAL_DEMAT",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 43.22,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": 5.78,
-      "ret_5d_pct": 6.64,
-      "ret_1m_pct": 4.17,
-      "ret_3m_pct": 5.91,
-      "ret_6m_pct": 23.84,
-      "pct_from_6m_high": -14.72,
-      "relative_strength_1m_vs_nifty": 5.47,
-      "relative_strength_3m_vs_nifty": -3.68,
-      "vol_ratio": 2.83,
-      "sma_20": 40.75,
-      "sma_50": 39.73,
-      "rsi_14": 66.3,
-      "atr_14_pct": 4.23,
-      "volatility_20d_pct": 39.4,
-      "close_pos_in_range": 0.75,
-      "support_10d": 38.78,
-      "resistance_10d": 44.23,
-      "suggested_stop_loss": 39.93,
-      "risk_reward_ratio": 0.29,
-      "entry_signal": "BREAKOUT",
-      "early_warning_flags": [],
-      "event_score": 0.105,
-      "cause_effect_score": 0.0,
-      "profit_score": 1.23,
-      "pre_fall_risk_score": 3.1,
-      "fall_warning_level": "LOW",
-      "surge_radar_score": 77.3,
-      "surge_level": "EXPLOSIVE",
-      "rapid_rise_alert": true,
-      "surge_reasons": [
-        "[M&A/Stake Hike] \"Retail India News: Kwality Wall's India to Acquire 63.7 Pc Stake in Go Zero\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
-        "Volume breakout: +5.78% on 2.83x volume accumulation",
-        "Momentum above 20-DMA (₹40.75)",
-        "Trend aligned (20-DMA > 50-DMA ₹39.73)",
-        "Beating Nifty 50 by +5.5% over 1M -> Impact: Relative institutional strength"
-      ],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": 1.71,
-          "target_price": 43.96,
-          "downside_risk_pct": 39.4,
-          "confidence_pct": 72.4
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": 2.24,
-          "target_price": 44.19,
-          "downside_risk_pct": 44.6,
-          "confidence_pct": 69.2
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 1.32,
-          "target_price": 43.79,
-          "downside_risk_pct": 50.4,
-          "confidence_pct": 65.7
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 0.29,
-          "target_price": 43.35,
-          "downside_risk_pct": 52.7,
-          "confidence_pct": 64.2
-        }
-      },
-      "matched_analogs": [
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Live NSE/BSE demat equity (KWIL) evaluated via fundamentals, multi-source news & cause-effect engine"
-      ],
-      "key_historical_events": [],
-      "financial_numbers": [
-        "Market Cap: ₹10,154.93 Cr",
-        "Rev Growth: +45.2% YoY",
-        "OPM: -8.2%",
-        "Debt/Equity: 74.2%"
-      ],
-      "event_impacts": [
-        "Evaluated across live 6M technicals, multi-source news & 2015–2026 cause-and-effect rules",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Market Cap: ₹10,154.93 Cr",
-        "Rev Growth: +45.2% YoY",
-        "OPM: -8.2%",
-        "Debt/Equity: 74.2%",
-        "Rev Growth: +45.2%",
-        "PAT Growth: +0.0%",
-        "RSI(14): 66.3",
-        "ATR(14): 4.23%",
-        "RS vs Nifty 1M: +5.5%",
-        "Stop Loss: ₹39.93",
-        "Gov Score: +0.60",
-        "Debt Health: +0.25",
-        "Reg Risk: 0.22"
-      ],
-      "recent_headlines": [
-        "[Google News India · 16.5h ago] Retail India News: Kwality Wall's India to Acquire 63.7 Pc Stake in Go Zero (Indian Retailer)"
-      ],
-      "news_sources_checked": [
         "Google News India"
       ],
       "major_fall_alert": false,
@@ -932,7 +810,6 @@
         "OPM: 7.7%",
         "Debt/Equity: 18.8%",
         "P/E: 42.5x",
-        "2.71%",
         "ROCE/ROE: 15.1%",
         "Rev Growth: +33.6%",
         "PAT Growth: +20.7%",
@@ -945,12 +822,11 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 60.8h ago] ENDURANCE Share Price Today - Endurance Technologies on NSE/BSE (scanx.trade)",
-        "[Google News India · 18.2h ago] Endurance Technologies Share Price rises 2.71% to Rs 2,935.3 (Univest)",
-        "[Google News India · 20.0h ago] Endurance Technologies Ltd. Hits All-Time High of Rs 3,081 as Momentum Builds Across Timeframes (MarketsMojo)",
-        "[Google News India · 45.7h ago] Weekly CFO churn: Hyundai, Scimplify, Bharat Biotech appoint new CFOs; Endurance CFO to exit (cfo.economictimes.indiatimes.com)",
-        "[Google News India · 19.2h ago] Broad-Based Technical Strength Lifts Endurance Technologies Ltd. to 52-Week High of Rs 3088 (MarketsMojo)",
-        "[Google News India · 23.1h ago] 10 Stocks to Buy Today, 29 Dec 2026: Endurance, Star Health, Max (Univest)"
+        "[Google News India · 20.3h ago] Endurance Technologies Ltd. Hits All-Time High of Rs 3,081 as Momentum Builds Across Timeframes (MarketsMojo)",
+        "[Google News India · 46.0h ago] Weekly CFO churn: Hyundai, Scimplify, Bharat Biotech appoint new CFOs; Endurance CFO to exit (cfo.economictimes.indiatimes.com)",
+        "[Google News India · 23.5h ago] 10 Stocks to Buy Today, 29 Dec 2026: Endurance, Star Health, Max (Univest)",
+        "[Google News India · 19.5h ago] Broad-Based Technical Strength Lifts Endurance Technologies Ltd. to 52-Week High of Rs 3088 (MarketsMojo)",
+        "[Google News India · 46.5h ago] Endurance Technologies Ltd. is Rated Buy (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -1079,7 +955,7 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 66.9h ago] Syncom Formulations (India) (NSEI:SYNCOMF) - Stock Analysis (Simply Wall St)"
+        "[Google News India · 67.2h ago] Syncom Formulations (India) (NSEI:SYNCOMF) - Stock Analysis (Simply Wall St)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -1338,7 +1214,7 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 19.5h ago] ALIVUS Share Price Near 52-Week High: Price Action View (Univest)"
+        "[Google News India · 19.8h ago] ALIVUS Share Price Near 52-Week High: Price Action View (Univest)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -1599,9 +1475,9 @@
         "Debt Health: -0.25"
       ],
       "recent_headlines": [
-        "[Google News India · 45.4h ago] Lumax Industries Share Price Today: 5.26% Gain and Context (Univest)",
-        "[Google News India · 14.3h ago] Lumax Industries Ltd Forms Golden Cross Amid Mixed Technical Signals (MarketsMojo)",
-        "[Google News India · 45.2h ago] Lumax Industries Ltd Surges 7.16% to Day's High of Rs 6120.3 — Outperforms Sector by 7.46 Percentage Points (MarketsMojo)"
+        "[Google News India · 45.7h ago] Lumax Industries Share Price Today: 5.26% Gain and Context (Univest)",
+        "[Google News India · 14.7h ago] Lumax Industries Ltd Forms Golden Cross Amid Mixed Technical Signals (MarketsMojo)",
+        "[Google News India · 45.6h ago] Lumax Industries Ltd Surges 7.16% to Day's High of Rs 6120.3 — Outperforms Sector by 7.46 Percentage Points (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -1722,10 +1598,10 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 42.5h ago] MANIKA PLASTECH LIMITED Share Price (Upstox)"
+        "[Corporate Filings & Reports · 42.8h ago] MANIKA PLASTECH LIMITED Share Price (Upstox)"
       ],
       "news_sources_checked": [
-        "Google News India"
+        "Corporate Filings & Reports"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -1846,9 +1722,9 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 19.3h ago] MK SONS FINE JEWELS LTD Share Price (Upstox)",
-        "[Google News India · 45.5h ago] MK Sons Fine Jewels Ltd. Share Price gains 13%: analysis (Univest)",
-        "[Google News India · 45.9h ago] MK Sons Fine Jewels Share Price Today Near One-Year High (Univest)"
+        "[Google News India · 19.6h ago] MK SONS FINE JEWELS LTD Share Price (Upstox)",
+        "[Google News India · 45.8h ago] MK Sons Fine Jewels Ltd. Share Price gains 13%: analysis (Univest)",
+        "[Google News India · 46.2h ago] MK Sons Fine Jewels Share Price Today Near One-Year High (Univest)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -1949,7 +1825,7 @@
         "Earnings Growth: +63.6% YoY",
         "OPM: 34.0%",
         "Debt/Equity: 0.0%",
-        "P/E: 104.6x"
+        "P/E: 102.2x"
       ],
       "event_impacts": [
         "+ Live earnings growth (+63.6% YoY) supports upside momentum",
@@ -1964,7 +1840,7 @@
         "Earnings Growth: +63.6% YoY",
         "OPM: 34.0%",
         "Debt/Equity: 0.0%",
-        "P/E: 104.6x",
+        "P/E: 102.2x",
         "ROCE/ROE: 20.1%",
         "Rev Growth: +35.4%",
         "PAT Growth: +63.6%",
@@ -2250,12 +2126,12 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 42.9h ago] Stock of the day : Engineers India Ltd by Target Rs. 358 - Religare Broking Ltd (Investment Guru India)",
-        "[Google News India · 10.4h ago] Engineers India ENGINERSIN Executive Director Promotions Dec 2026 (Kalkine India)",
-        "[Google News India · 42.2h ago] Engineers India (ENGINERSIN) 52 Week High Streak: Second Straight Session at Rs 344.8 (Univest)",
-        "[Google News India · 43.2h ago] Broad-Based Technical Strength Lifts Engineers India Ltd. to 52-Week High of Rs 344.8 (MarketsMojo)",
-        "[Google News India · 70.3h ago] Engineers India Ltd Gains 10.17%: 4 Key Factors Driving the Surge (MarketsMojo)",
-        "[Corporate Filings & Reports · 70.8h ago] ENGINEERS INDIA LTD (ENGINERSIN4.BO) Seasonal returns chart (Yahoo Finance UK)"
+        "[Google News India · 43.3h ago] Stock of the day : Engineers India Ltd by Target Rs. 358 - Religare Broking Ltd (Investment Guru India)",
+        "[Google News India · 10.8h ago] Engineers India ENGINERSIN Executive Director Promotions Dec 2026 (Kalkine India)",
+        "[Google News India · 42.5h ago] Engineers India (ENGINERSIN) 52 Week High Streak: Second Straight Session at Rs 344.8 (Univest)",
+        "[Google News India · 43.6h ago] Broad-Based Technical Strength Lifts Engineers India Ltd. to 52-Week High of Rs 344.8 (MarketsMojo)",
+        "[Google News India · 70.7h ago] Engineers India Ltd Gains 10.17%: 4 Key Factors Driving the Surge (MarketsMojo)",
+        "[Corporate Filings & Reports · 71.1h ago] ENGINEERS INDIA LTD (ENGINERSIN4.BO) Seasonal returns chart (Yahoo Finance UK)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -2381,10 +2257,10 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 7.2h ago] Elina Svitolina Shifts Focus Away From Gael Monfils Split With Heartfelt Year-End Message (Yahoo Sports)",
-        "[Google News India · 13.3h ago] Fine Gael attempts to reinvent itself must not be at expense of low-paid workers - Maurice Quinlivan TD (sinnfein.ie)",
-        "[Google News India · 20.5h ago] Gael Profile (OneFootball)",
-        "[Google News India · 7.8h ago] Elina Svitolina Drops Sizzling Christmas Outfit After Shifting Tone on Gael Monfils Split (Athlon Sports)"
+        "[Google News India · 7.5h ago] Elina Svitolina Shifts Focus Away From Gael Monfils Split With Heartfelt Year-End Message (Yahoo Sports)",
+        "[Google News India · 13.6h ago] Fine Gael attempts to reinvent itself must not be at expense of low-paid workers - Maurice Quinlivan TD (sinnfein.ie)",
+        "[Google News India · 20.8h ago] Gael Profile (OneFootball)",
+        "[Google News India · 8.2h ago] Elina Svitolina Drops Sizzling Christmas Outfit After Shifting Tone on Gael Monfils Split (Athlon Sports)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -2510,14 +2386,13 @@
         "Debt Health: +0.75"
       ],
       "recent_headlines": [
-        "[Google News India · 18.7h ago] Emami Shares Surge Nearly 8% Intraday in a Weak Market (Equitypandit)",
-        "[Google News India · 21.9h ago] Emami Ltd. Share Price today: stock rises on key metrics (Univest)",
-        "[Google News India · 18.0h ago] Pritesh Sadani named Head of Performance Marketing, E-commerce at Emami (Exchange4Media)",
-        "[Google News India · 27.5h ago] Emami extinguishes 73 lakh buyback shares, capital falls to 42.92 crore (scanx.trade)",
-        "[Livemint Markets · 17.2h ago] Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?"
+        "[Corporate Filings & Reports · 19.0h ago] Emami Shares Surge Nearly 8% Intraday in a Weak Market (Equitypandit)",
+        "[Corporate Filings & Reports · 27.9h ago] Emami extinguishes 73 lakh buyback shares, capital falls to 42.92 crore (scanx.trade)",
+        "[Corporate Filings & Reports · 18.4h ago] Pritesh Sadani named Head of Performance Marketing, E-commerce at Emami (Exchange4Media)",
+        "[Livemint Markets · 17.6h ago] Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?"
       ],
       "news_sources_checked": [
-        "Google News India",
+        "Corporate Filings & Reports",
         "Livemint Markets"
       ],
       "major_fall_alert": false,
@@ -2568,8 +2443,8 @@
         "[M&A/Stake Hike] \"SMFG plans $8.1bn acquisition of Yes Bank – report\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
         "[M&A/Stake Hike] \"Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
         "[Sharp Rally] \"Yes Bank Shares Jump Around 7% as 30 December Board Meeting and Potential SMFG Stake Increase Draw Attention\" -> Impact: Strong headline-backed surge indicates heavy buyer momentum",
-        "[M&A/Stake Hike] \"Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
-        "[M&A/Stake Hike] \"Japan's SMFG set to acquire controlling stake in YES Bank in ₹74,000 crore deal, board meeting on December 30\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand"
+        "[M&A/Stake Hike] \"YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
+        "[M&A/Stake Hike] \"Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand"
       ],
       "forecasts": {
         "1W": {
@@ -2633,31 +2508,161 @@
         "$8.1bn",
         "$8.1 b",
         "7%",
+        "5%",
+        "2%",
+        "16%",
         "$8 b",
         "40%",
         "₹74,000 cr",
-        "20%",
         "ROCE/ROE: 6.0%",
         "Rev Growth: +22.7%",
         "PAT Growth: +65.0%",
         "RSI(14): 82.7",
         "ATR(14): 3.48%",
         "RS vs Nifty 1M: +20.5%",
-        "Stop Loss: ₹19.88",
-        "Gov Score: +0.60",
-        "Debt Health: +0.45"
+        "Stop Loss: ₹19.88"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 41.4h ago] SMFG plans $8.1bn acquisition of Yes Bank – report",
-        "[Yahoo Finance · 50.1h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-        "[Corporate Filings & Reports · 44.3h ago] Yes Bank Shares Jump Around 7% as 30 December Board Meeting and Potential SMFG Stake Increase Draw Attention (Kotak Neo)",
-        "[Corporate Filings & Reports · 62.9h ago] Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report (Business Standard)",
-        "[Corporate Filings & Reports · 60.6h ago] Japan's SMFG plans to buy India's Yes Bank, sources say (Reuters)",
-        "[Corporate Filings & Reports · 15.2h ago] Yes Bank Trades at 40% Discount to Federal Bank (Equitypandit)"
+        "[Yahoo Finance · 41.7h ago] SMFG plans $8.1bn acquisition of Yes Bank – report",
+        "[Yahoo Finance · 50.4h ago] Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+        "[Google News India · 29.1h ago] YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart (Upstox)",
+        "[Google News India · 44.6h ago] Yes Bank Shares Jump Around 7% as 30 December Board Meeting and Potential SMFG Stake Increase Draw Attention (Kotak Neo)",
+        "[Google News India · 46.7h ago] YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz (Business Standard)",
+        "[Google News India · 20.4h ago] Yes Bank shares fall 2% after 16% rally in three sessions. Should you buy this dip? (The Economic Times)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
+        "Google News India",
         "Yahoo Finance"
+      ],
+      "major_fall_alert": false,
+      "fall_reasons": []
+    },
+    {
+      "symbol": "BIRLAPREC",
+      "name": "BIRLA PRECISION TECH L",
+      "sector": "Industrials",
+      "cohort": "UNIVERSAL_DEMAT",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 53.26,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 5.51,
+      "ret_5d_pct": 11.12,
+      "ret_1m_pct": 4.35,
+      "ret_3m_pct": -6.02,
+      "ret_6m_pct": 45.96,
+      "pct_from_6m_high": -16.11,
+      "relative_strength_1m_vs_nifty": 5.65,
+      "relative_strength_3m_vs_nifty": -15.61,
+      "vol_ratio": 2.24,
+      "sma_20": 48.92,
+      "sma_50": 49.17,
+      "rsi_14": 70.9,
+      "atr_14_pct": 5.3,
+      "volatility_20d_pct": 34.4,
+      "close_pos_in_range": 0.89,
+      "support_10d": 44.0,
+      "resistance_10d": 51.5,
+      "suggested_stop_loss": 48.18,
+      "risk_reward_ratio": 0.07,
+      "entry_signal": "BREAKOUT",
+      "early_warning_flags": [],
+      "event_score": -0.155,
+      "cause_effect_score": 0.0,
+      "profit_score": 0.2,
+      "pre_fall_risk_score": 3.1,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 50.5,
+      "surge_level": "MODERATE",
+      "rapid_rise_alert": true,
+      "surge_reasons": [
+        "Volume breakout: +5.51% on 2.24x volume accumulation",
+        "Cleared 10-day resistance high (₹51.50)",
+        "Momentum above 20-DMA (₹48.92)",
+        "Beating Nifty 50 by +5.7% over 1M -> Impact: Relative institutional strength"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.58,
+          "target_price": 53.57,
+          "downside_risk_pct": 48.4,
+          "confidence_pct": 66.8
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 0.65,
+          "target_price": 53.61,
+          "downside_risk_pct": 50.6,
+          "confidence_pct": 65.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 0.17,
+          "target_price": 53.35,
+          "downside_risk_pct": 52.7,
+          "confidence_pct": 64.2
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": -0.82,
+          "target_price": 52.82,
+          "downside_risk_pct": 54.2,
+          "confidence_pct": 64.7
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
+        "[2024 · 22 Jan & 4 Jun 2024] ZEEL-Sony Merger Termination & Election Verdict Volatility (ZEEL -33% Jan 22, Nifty -5.93% Jun 4)",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Live NSE/BSE demat equity (BIRLAPREC) evaluated via fundamentals, multi-source news & cause-effect engine"
+      ],
+      "key_historical_events": [],
+      "financial_numbers": [
+        "Market Cap: ₹400.61 Cr",
+        "ROE: 5.3%",
+        "Rev Growth: +21.6% YoY",
+        "Earnings Growth: -97.1% YoY",
+        "OPM: 0.6%",
+        "Debt/Equity: 38.9%",
+        "P/E: 42.8x"
+      ],
+      "event_impacts": [
+        "- Weak earnings growth (-97.1% YoY) increases drawdown sensitivity",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
+        "2024 GOVERNANCE_DEBT: Governance/deal failures punished; infra rebounds on continuity",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Market Cap: ₹400.61 Cr",
+        "ROE: 5.3%",
+        "Rev Growth: +21.6% YoY",
+        "Earnings Growth: -97.1% YoY",
+        "OPM: 0.6%",
+        "Debt/Equity: 38.9%",
+        "P/E: 42.8x",
+        "ROCE/ROE: 5.3%",
+        "Rev Growth: +21.6%",
+        "PAT Growth: -97.1%",
+        "RSI(14): 70.9",
+        "ATR(14): 5.3%",
+        "RS vs Nifty 1M: +5.7%",
+        "Stop Loss: ₹48.18",
+        "Gov Score: +0.60",
+        "Debt Health: +0.25",
+        "Reg Risk: 0.22"
+      ],
+      "recent_headlines": [
+        "[Google News India · 21.8h ago] Birla Precision Technologies Share Price today at Rs 57.70 (Univest)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
       ],
       "major_fall_alert": false,
       "fall_reasons": []
@@ -2774,10 +2779,10 @@
         "OPM: 6.9%",
         "Debt/Equity: 19.1%",
         "P/E: 58.7x",
+        "20%",
         "₹615.60",
         "17.37%",
         "34%",
-        "20%",
         "35%",
         "14%",
         "31%",
@@ -2787,12 +2792,12 @@
         "PAT Growth: +5.7%"
       ],
       "recent_headlines": [
-        "[Google News India · 19.4h ago] Cyient DLM Ltd (CYIENTDLM) Financials: Income Statement, Balance Sheet and Cash Flow (TechGraph)",
-        "[Google News India · 19.0h ago] Cyient DLM Falls 17.37% to ₹615.60 After FY27 Guidance Cut (HDFC Sky)",
-        "[Google News India · 22.8h ago] Cyient DLM continues to bleed; stock crashes 34% in two sessions after Q3 warning — what you need to know (Upstox)",
-        "[Google News India · 9.7h ago] Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut (TradingView)",
-        "[Google News India · 45.8h ago] Cyient DLM shares crash 20% to hit lower circuit after guidance cut; analysts see further downside (TradingView)",
-        "[Google News India · 18.5h ago] Cyient DLM shares extend losses after guidance cut – CNBC TV18 (cedarnews.net)"
+        "[Google News India · 10.1h ago] Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut (TradingView)",
+        "[Google News India · 19.4h ago] Cyient DLM Falls 17.37% to ₹615.60 After FY27 Guidance Cut (HDFC Sky)",
+        "[Google News India · 23.1h ago] Cyient DLM continues to bleed; stock crashes 34% in two sessions after Q3 warning — what you need to know (Upstox)",
+        "[Google News India · 47.0h ago] Cyient DLM shares hit 20% lower circuit: The Q3 warning that rattled investors (Upstox)",
+        "[Google News India · 46.2h ago] Cyient DLM shares crash 20% to hit lower circuit after guidance cut; analysts see further downside (TradingView)",
+        "[Google News India · 18.9h ago] Cyient DLM shares extend losses after guidance cut – CNBC TV18 (cedarnews.net)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -2801,11 +2806,11 @@
       ],
       "major_fall_alert": true,
       "fall_reasons": [
+        "[Earnings/Guidance] \"Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price",
         "[Earnings/Guidance] \"Cyient DLM Falls 17.37% to ₹615.60 After FY27 Guidance Cut\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price",
         "[Sharp Sell-Off] \"Cyient DLM continues to bleed; stock crashes 34% in two sessions after Q3 warning — what you need to know\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
-        "[Earnings/Guidance] \"Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price",
+        "[Technical Breakdown] \"Cyient DLM shares hit 20% lower circuit: The Q3 warning that rattled investors\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
         "[Earnings/Guidance] \"Cyient DLM shares crash 20% to hit lower circuit after guidance cut; analysts see further downside\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price",
-        "[Earnings/Guidance] \"Cyient DLM shares extend losses after guidance cut – CNBC TV18\" -> Impact: Profit/revenue drop, wider loss, or guidance cut pressures near-term price",
         "Heavy selling / distribution: -16.72% on 23.89x volume",
         "Broke 20-day support low (₹745.00)",
         "Trading below 20-DMA (₹852.99)",
@@ -2935,10 +2940,10 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 19.8h ago] Marsons Ltd. Share Price Near 52-Week Low, Price Action (Univest)",
-        "[Google News India · 23.3h ago] Marsons Ltd Downgraded to Sell Amid Technical Weakness and Valuation Concerns (MarketsMojo)",
-        "[Google News India · 22.9h ago] Marsons Lower Circuit Streak: Day 2 Price and Data (Univest)",
-        "[Google News India · 24.2h ago] Marsons Ltd Faces Technical Setback Amid Sharp Price Decline and Downgrade (MarketsMojo)"
+        "[Google News India · 20.1h ago] Marsons Ltd. Share Price Near 52-Week Low, Price Action (Univest)",
+        "[Google News India · 23.6h ago] Marsons Ltd Downgraded to Sell Amid Technical Weakness and Valuation Concerns (MarketsMojo)",
+        "[Google News India · 23.2h ago] Marsons Lower Circuit Streak: Day 2 Price and Data (Univest)",
+        "[Google News India · 24.5h ago] Marsons Ltd Faces Technical Setback Amid Sharp Price Decline and Downgrade (MarketsMojo)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -3068,12 +3073,12 @@
         "Reg Risk: 0.70"
       ],
       "recent_headlines": [
-        "[Google News India · 14.1h ago] Vodafone Idea Share Price news: today’s fall and valuation (Univest)",
-        "[Google News India · 18.6h ago] Vodafone Idea, LIC among 22 stocks to be hit with 15% margin hike from January 1 - Check full list (CNBC TV18)",
-        "[Google News India · 28.9h ago] Vodafone Idea Q1 Results: Earnings call scheduled for Aug 11 (scanx.trade)",
-        "[Google News India · 19.3h ago] Trending Stocks Today, December 29, 2026: Oyo Parent Oravel Stays, Ola Electric, YES Bank, Vodafone Idea (HDFC Sky)",
-        "[Google News India · 45.5h ago] Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data (Business Today)",
-        "[Google News India · 44.4h ago] Reliance Jio, Airtel, Vodafone Idea Shares in Focus: Jefferies Stays Bullish (TelecomTalk)"
+        "[Google News India · 14.4h ago] Vodafone Idea Share Price news: today’s fall and valuation (Univest)",
+        "[Google News India · 29.2h ago] Vodafone Idea Q1 Results: Earnings call scheduled for Aug 11 (scanx.trade)",
+        "[Google News India · 18.9h ago] Vodafone Idea, LIC among 22 stocks to be hit with 15% margin hike from January 1 - Check full list (CNBC TV18)",
+        "[Google News India · 19.6h ago] Trending Stocks Today, December 29, 2026: Oyo Parent Oravel Stays, Ola Electric, YES Bank, Vodafone Idea (HDFC Sky)",
+        "[Google News India · 45.8h ago] Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data (Business Today)",
+        "[Google News India · 44.7h ago] Reliance Jio, Airtel, Vodafone Idea Shares in Focus: Jefferies Stays Bullish (TelecomTalk)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3198,21 +3203,21 @@
         "53%",
         "10%",
         "48%",
-        "60%",
         "54%",
         "ROCE/ROE: 3.7%",
         "Rev Growth: +126.9%",
         "PAT Growth: -43.4%",
         "RSI(14): 25.2",
-        "ATR(14): 13.8%"
+        "ATR(14): 13.8%",
+        "RS vs Nifty 1M: -32.6%"
       ],
       "recent_headlines": [
-        "[Google News India · 43.4h ago] Hubtown stock tanks 51% in four days, nears 52-week low; here's why (Business Standard)",
-        "[Google News India · 21.7h ago] Hubtown shares continue to dwindle, crack 53% in five sessions; what's next for this small cap realty stock? (Business Today)",
-        "[Google News India · 15.5h ago] Hubtown Share Price Target 2027 to 2030 (Univest)",
-        "[Google News India · 42.1h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four... (Moneycontrol.com)",
-        "[Google News India · 42.1h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes over 60% in 4 days (TradingView)",
-        "[Google News India · 56.2h ago] Hubtown receives notice from investigating officer under Companies Act (scanx.trade)"
+        "[Google News India · 43.8h ago] Hubtown stock tanks 51% in four days, nears 52-week low; here's why (Business Standard)",
+        "[Google News India · 22.0h ago] Hubtown shares continue to dwindle, crack 53% in five sessions; what's next for this small cap realty stock? (Business Today)",
+        "[Google News India · 15.9h ago] Hubtown Share Price Target 2027 to 2030 (Univest)",
+        "[Google News India · 42.4h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four... (Moneycontrol.com)",
+        "[Google News India · 42.4h ago] Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in four days (TradingView)",
+        "[Google News India · 56.5h ago] Hubtown receives notice from investigating officer under Companies Act (scanx.trade)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3351,12 +3356,12 @@
         "Gov Score: +0.60"
       ],
       "recent_headlines": [
-        "[Google News India · 24.3h ago] Ratnaveer Precision targets ₹3,914 crore revenue and ₹775 crore EBITDA by FY29 (scanx.trade)",
-        "[Google News India · 22.9h ago] Ratnaveer Precision Engineering Lower Circuit Streak: Day 2 (Univest)",
-        "[Google News India · 15.5h ago] Ratnaveer Precision Engineering Trading Window Closes From Jan. 1, 2027 Until Unaudited Q3 Results (TipRanks)",
-        "[Google News India · 46.8h ago] Ratnaveer Precision Engineering Lower Circuit Today (Univest)",
-        "[Google News India · 10.7h ago] Ratnaveer Shares Soar 150% in 6 Months: Is New Venture Boosting Earnings? (FlipItMoney)",
-        "[Google News India · 12.3h ago] Ratnaveer Precision Engineering Shares Rally 150% in 6 Months: Is New Business Venture Changing Company's Earnings Potential? (Trade Brains)"
+        "[Google News India · 24.7h ago] Ratnaveer Precision targets ₹3,914 crore revenue and ₹775 crore EBITDA by FY29 (scanx.trade)",
+        "[Google News India · 23.2h ago] Ratnaveer Precision Engineering Lower Circuit Streak: Day 2 (Univest)",
+        "[Google News India · 15.8h ago] Ratnaveer Precision Engineering Trading Window Closes From Jan. 1, 2027 Until Unaudited Q3 Results (TipRanks)",
+        "[Google News India · 47.1h ago] Ratnaveer Precision Engineering Lower Circuit Today (Univest)",
+        "[Google News India · 11.0h ago] Ratnaveer Shares Soar 150% in 6 Months: Is New Venture Boosting Earnings? (FlipItMoney)",
+        "[Google News India · 12.7h ago] Ratnaveer Precision Engineering Shares Rally 150% in 6 Months: Is New Business Venture Changing Company's Earnings Potential? (Trade Brains)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -3368,135 +3373,6 @@
         "Trading below 20-DMA (₹441.65)",
         "Below 50-DMA (₹395.27) with 1M drop -39.7%",
         "Underperforming Nifty 50 by -38.4% over 1M -> Impact: Relative weakness warning"
-      ]
-    },
-    {
-      "symbol": "IRCTC",
-      "name": "IRCTC",
-      "sector": "Railways & Tourism",
-      "cohort": "LAGGARD_10Y_LOW",
-      "is_tagged": false,
-      "is_custom_demat": false,
-      "price_source": "yfinance_live",
-      "ltp": 423.6,
-      "tagged_baseline_price": null,
-      "since_tagged_change_inr": null,
-      "since_tagged_change_pct": null,
-      "day_change_pct": -0.41,
-      "ret_5d_pct": -3.25,
-      "ret_1m_pct": -6.74,
-      "ret_3m_pct": -8.67,
-      "ret_6m_pct": -15.93,
-      "pct_from_6m_high": -19.62,
-      "relative_strength_1m_vs_nifty": -5.44,
-      "relative_strength_3m_vs_nifty": -18.26,
-      "vol_ratio": 0.95,
-      "sma_20": 440.08,
-      "sma_50": 447.8,
-      "rsi_14": 21.4,
-      "atr_14_pct": 1.62,
-      "volatility_20d_pct": 11.2,
-      "close_pos_in_range": 0.55,
-      "support_10d": 424.2,
-      "resistance_10d": 443.85,
-      "suggested_stop_loss": 408.77,
-      "risk_reward_ratio": null,
-      "entry_signal": "CAUTION",
-      "early_warning_flags": [
-        "BROKE_20D_SUPPORT",
-        "BELOW_50DMA_DOWNTREND",
-        "NEGATIVE_NEWS_CATALYST"
-      ],
-      "event_score": -0.268,
-      "cause_effect_score": 0.0,
-      "profit_score": 0.07,
-      "pre_fall_risk_score": 63.0,
-      "fall_warning_level": "ELEVATED",
-      "surge_radar_score": 2.8,
-      "surge_level": "LOW",
-      "rapid_rise_alert": false,
-      "surge_reasons": [],
-      "forecasts": {
-        "1W": {
-          "trading_days": 5,
-          "expected_return_pct": -0.75,
-          "target_price": 420.42,
-          "downside_risk_pct": 69.7,
-          "confidence_pct": 67.7
-        },
-        "1M": {
-          "trading_days": 21,
-          "expected_return_pct": -0.6,
-          "target_price": 421.06,
-          "downside_risk_pct": 66.0,
-          "confidence_pct": 65.4
-        },
-        "3M": {
-          "trading_days": 63,
-          "expected_return_pct": 0.99,
-          "target_price": 427.79,
-          "downside_risk_pct": 61.7,
-          "confidence_pct": 65.2
-        },
-        "6M": {
-          "trading_days": 126,
-          "expected_return_pct": 3.1,
-          "target_price": 436.73,
-          "downside_risk_pct": 59.4,
-          "confidence_pct": 66.6
-        }
-      },
-      "matched_analogs": [
-        "[2024 · 22 Jan & 4 Jun 2024] ZEEL-Sony Merger Termination & Election Verdict Volatility (ZEEL -33% Jan 22, Nifty -5.93% Jun 4)",
-        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
-      ],
-      "key_2026_events": [
-        "Q2 FY27 rev ₹1,333.07 Cr (+16.33% YoY), exceptional loss -₹116.30 Cr (Rail Neer GST), PAT ₹263.56 Cr (-22.94% YoY)"
-      ],
-      "key_historical_events": [
-        "-11.57% 5Y CAGR; SEBI Reg. 17(1)(b) independent director non-compliance"
-      ],
-      "financial_numbers": [
-        "Exceptional loss: -₹116.30 Cr",
-        "Q2 PAT: ₹263.56 Cr (-22.94% YoY)"
-      ],
-      "event_impacts": [
-        "- -22.94% PAT drop & SEBI board compliance notice",
-        "2024 GOVERNANCE_DEBT: Governance/deal failures punished; infra rebounds on continuity",
-        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
-      ],
-      "all_granular_numbers": [
-        "Exceptional loss: -₹116.30 Cr",
-        "Q2 PAT: ₹263.56 Cr (-22.94% YoY)",
-        "₹6",
-        "ROCE/ROE: 34.0%",
-        "Rev Growth: +16.3%",
-        "PAT Growth: -22.9%",
-        "RSI(14): 21.4",
-        "ATR(14): 1.62%",
-        "RS vs Nifty 1M: -5.4%",
-        "Stop Loss: ₹408.77",
-        "Gov Score: +0.55",
-        "Debt Health: +0.85",
-        "Reg Risk: 0.65"
-      ],
-      "recent_headlines": [
-        "[Corporate Filings & Reports · 14.1h ago] IRCTC dividend: Record date on January 1; highest interim dividend since 2021 (Moneycontrol.com)",
-        "[Corporate Filings & Reports · 37.8h ago] IRCTC dividend 2026: Railway PSU declares highest-ever payout of ₹6 since stock split; record date, payment date fixed (Livemint)",
-        "[Corporate Filings & Reports · 42.8h ago] IRCTC announces interim dividend of ₹6 per share, shares hit 52-week low; check record date, other details (Upstox)",
-        "[Corporate Filings & Reports · 43.6h ago] Dividend Alert: IRCTC Approves Rs 6 Per Share Payout; Check Record Date (NDTV Profit)",
-        "[Corporate Filings & Reports · 42.7h ago] Dividend Alert: IRCTC declares Rs 6 interim payout, check record date (The Financial Express)",
-        "[Corporate Filings & Reports · 29.0h ago] IRCTC Shareholders To Receive Rs 6 Dividend, Government Gets Major Payout (BW Businessworld)"
-      ],
-      "news_sources_checked": [
-        "Corporate Filings & Reports"
-      ],
-      "major_fall_alert": true,
-      "fall_reasons": [
-        "[Technical Breakdown] \"IRCTC announces interim dividend of ₹6 per share, shares hit 52-week low; check record date, other details\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
-        "Broke 20-day support low (₹424.20)",
-        "Trading below 20-DMA (₹440.08)",
-        "Below 50-DMA (₹447.80) with 1M drop -6.7%"
       ]
     },
     {
@@ -3619,12 +3495,12 @@
         "Reg Risk: 0.30"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 17.4h ago] Bandhan Bank becomes latest Indian lender to flag cyber incident",
-        "[Google News India · 20.2h ago] Bandhan Bank Shares Fall 2% as Cybersecurity Incident Keeps Stock in Focus; Monthly Losses Approach 10% (Kotak Neo)",
-        "[Google News India · 20.6h ago] Bandhan Bank shares plunge over 2% after cybersecurity incident disclosure (Business Standard)",
-        "[Google News India · 13.4h ago] Bandhan Bank updates on cyber security incident | EquityBulls (Howl.Link)",
-        "[Google News India · 23.9h ago] Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement (Livemint)",
-        "[Google News India · 12.4h ago] SBI restores its digital banking services after hours-long outage,Bandhan Bank detects cybersecurity incident (Asia Insurance Post)"
+        "[Yahoo Finance · 17.7h ago] Bandhan Bank becomes latest Indian lender to flag cyber incident",
+        "[Google News India · 20.5h ago] Bandhan Bank Shares Fall 2% as Cybersecurity Incident Keeps Stock in Focus; Monthly Losses Approach 10% (Kotak Neo)",
+        "[Google News India · 13.7h ago] Bandhan Bank updates on cyber security incident | EquityBulls (Howl.Link)",
+        "[Google News India · 20.9h ago] Bandhan Bank shares plunge over 2% after cybersecurity incident disclosure (Business Standard)",
+        "[Google News India · 24.2h ago] Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement (Livemint)",
+        "[Google News India · 12.7h ago] SBI restores its digital banking services after hours-long outage,Bandhan Bank detects cybersecurity incident (Asia Insurance Post)"
       ],
       "news_sources_checked": [
         "Corporate Filings & Reports",
@@ -3638,6 +3514,135 @@
         "Trading below 20-DMA (₹155.71)",
         "Below 50-DMA (₹161.21) with 1M drop -12.9%",
         "Underperforming Nifty 50 by -11.6% over 1M -> Impact: Relative weakness warning"
+      ]
+    },
+    {
+      "symbol": "IRCTC",
+      "name": "IRCTC",
+      "sector": "Railways & Tourism",
+      "cohort": "LAGGARD_10Y_LOW",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 423.6,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -0.41,
+      "ret_5d_pct": -3.25,
+      "ret_1m_pct": -6.74,
+      "ret_3m_pct": -8.67,
+      "ret_6m_pct": -15.93,
+      "pct_from_6m_high": -19.62,
+      "relative_strength_1m_vs_nifty": -5.44,
+      "relative_strength_3m_vs_nifty": -18.26,
+      "vol_ratio": 0.95,
+      "sma_20": 440.08,
+      "sma_50": 447.8,
+      "rsi_14": 21.4,
+      "atr_14_pct": 1.62,
+      "volatility_20d_pct": 11.2,
+      "close_pos_in_range": 0.55,
+      "support_10d": 424.2,
+      "resistance_10d": 443.85,
+      "suggested_stop_loss": 408.77,
+      "risk_reward_ratio": null,
+      "entry_signal": "CAUTION",
+      "early_warning_flags": [
+        "BROKE_20D_SUPPORT",
+        "BELOW_50DMA_DOWNTREND",
+        "NEGATIVE_NEWS_CATALYST"
+      ],
+      "event_score": -0.255,
+      "cause_effect_score": 0.0,
+      "profit_score": 0.08,
+      "pre_fall_risk_score": 62.9,
+      "fall_warning_level": "ELEVATED",
+      "surge_radar_score": 3.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -0.7,
+          "target_price": 420.63,
+          "downside_risk_pct": 68.5,
+          "confidence_pct": 67.4
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -0.52,
+          "target_price": 421.4,
+          "downside_risk_pct": 64.9,
+          "confidence_pct": 65.2
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 1.04,
+          "target_price": 428.01,
+          "downside_risk_pct": 60.8,
+          "confidence_pct": 65.3
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 3.17,
+          "target_price": 437.03,
+          "downside_risk_pct": 58.5,
+          "confidence_pct": 66.7
+        }
+      },
+      "matched_analogs": [
+        "[2024 · 22 Jan & 4 Jun 2024] ZEEL-Sony Merger Termination & Election Verdict Volatility (ZEEL -33% Jan 22, Nifty -5.93% Jun 4)",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 rev ₹1,333.07 Cr (+16.33% YoY), exceptional loss -₹116.30 Cr (Rail Neer GST), PAT ₹263.56 Cr (-22.94% YoY)"
+      ],
+      "key_historical_events": [
+        "-11.57% 5Y CAGR; SEBI Reg. 17(1)(b) independent director non-compliance"
+      ],
+      "financial_numbers": [
+        "Exceptional loss: -₹116.30 Cr",
+        "Q2 PAT: ₹263.56 Cr (-22.94% YoY)"
+      ],
+      "event_impacts": [
+        "- -22.94% PAT drop & SEBI board compliance notice",
+        "2024 GOVERNANCE_DEBT: Governance/deal failures punished; infra rebounds on continuity",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Exceptional loss: -₹116.30 Cr",
+        "Q2 PAT: ₹263.56 Cr (-22.94% YoY)",
+        "₹6",
+        "ROCE/ROE: 34.0%",
+        "Rev Growth: +16.3%",
+        "PAT Growth: -22.9%",
+        "RSI(14): 21.4",
+        "ATR(14): 1.62%",
+        "RS vs Nifty 1M: -5.4%",
+        "Stop Loss: ₹408.77",
+        "Gov Score: +0.55",
+        "Debt Health: +0.85",
+        "Reg Risk: 0.65"
+      ],
+      "recent_headlines": [
+        "[Google News India · 16.1h ago] PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets (Livemint)",
+        "[Google News India · 14.5h ago] IRCTC dividend: Record date on January 1; highest interim dividend since 2021 (Moneycontrol.com)",
+        "[Google News India · 43.1h ago] IRCTC announces interim dividend of ₹6 per share, shares hit 52-week low; check record date, other details (Upstox)",
+        "[Google News India · 43.9h ago] Dividend Alert: IRCTC Approves Rs 6 Per Share Payout; Check Record Date (NDTV Profit)",
+        "[Google News India · 43.1h ago] Dividend Alert: IRCTC declares Rs 6 interim payout, check record date (The Financial Express)",
+        "[Google News India · 38.7h ago] IRCTC dividend: Railway PSU declares interim dividend of Rs 6 per share, fixes January 1 as record date (The Economic Times)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Technical Breakdown] \"IRCTC announces interim dividend of ₹6 per share, shares hit 52-week low; check record date, other details\" -> Impact: New multi-year/52-week low or sustained slide signals weak demand",
+        "Broke 20-day support low (₹424.20)",
+        "Trading below 20-DMA (₹440.08)",
+        "Below 50-DMA (₹447.80) with 1M drop -6.7%"
       ]
     },
     {
@@ -3753,11 +3758,11 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 27.0h ago] Amir Chand Jagdish Kumar symbol changes to AEROPLANE (scanx.trade)",
-        "[Google News India · 42.0h ago] Amir Chand Jagdish Kumar Share Price Fall: What It Shows (Univest)",
-        "[Google News India · 22.9h ago] Amir Chand Jagdish Kumar (Exports) (AEROPLANE) Share Price Falls Again in Second Straight Session (Univest)",
-        "[Google News India · 22.9h ago] Amir Chand Jagdish Kumar (Exports) Lower Circuit Streak: Day 2 (Univest)",
-        "[Google News India · 41.8h ago] Amir Chand Jagdish Kumar (Exports) Lower Circuit Today (Univest)"
+        "[Google News India · 27.3h ago] Amir Chand Jagdish Kumar symbol changes to AEROPLANE (scanx.trade)",
+        "[Google News India · 42.3h ago] Amir Chand Jagdish Kumar Share Price Fall: What It Shows (Univest)",
+        "[Google News India · 23.2h ago] Amir Chand Jagdish Kumar (Exports) (AEROPLANE) Share Price Falls Again in Second Straight Session (Univest)",
+        "[Google News India · 23.2h ago] Amir Chand Jagdish Kumar (Exports) Lower Circuit Streak: Day 2 (Univest)",
+        "[Google News India · 42.2h ago] Amir Chand Jagdish Kumar (Exports) Lower Circuit Today (Univest)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -3884,10 +3889,10 @@
         "Reg Risk: 0.35"
       ],
       "recent_headlines": [
-        "[Google News India · 44.3h ago] Zee Entertainment stock down 3%, hits multiyear low on huge volume (Business Standard)",
-        "[Google News India · 26.0h ago] Zee Entertainment files offer for ₹6,000 crore equity buyback (scanx.trade)",
-        "[Google News India · 46.7h ago] Zee Entertainment Enterprises Ltd. (ZEEL): ZEEL 52 Week Low Streak Extends for Second Straight Session (Univest)",
-        "[Google News India · 40.1h ago] Zee Entertainment ZEEL Trading Window Closed Q3 FY27 (Kalkine India)"
+        "[Google News India · 44.6h ago] Zee Entertainment stock down 3%, hits multiyear low on huge volume (Business Standard)",
+        "[Google News India · 26.3h ago] Zee Entertainment files offer for ₹6,000 crore equity buyback (scanx.trade)",
+        "[Google News India · 47.0h ago] Zee Entertainment Enterprises Ltd. (ZEEL): ZEEL 52 Week Low Streak Extends for Second Straight Session (Univest)",
+        "[Google News India · 40.5h ago] Zee Entertainment ZEEL Trading Window Closed Q3 FY27 (Kalkine India)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -4011,11 +4016,11 @@
         "Reg Risk: 0.20"
       ],
       "recent_headlines": [
-        "[Yahoo Finance · 24.7h ago] Why AB Fashion And Retail (NSEI:ABFRL) Bears Were Right Before A 58% Drop",
-        "[Google News India · 10.5h ago] Aditya Birla Fashion Q2 loss widens 28% to ₹376 crore; festive shift hits margins (scanx.trade)"
+        "[Yahoo Finance · 25.1h ago] Why AB Fashion And Retail (NSEI:ABFRL) Bears Were Right Before A 58% Drop",
+        "[Corporate Filings & Reports · 10.9h ago] Aditya Birla Fashion Q2 loss widens 28% to ₹376 crore; festive shift hits margins (scanx.trade)"
       ],
       "news_sources_checked": [
-        "Google News India",
+        "Corporate Filings & Reports",
         "Yahoo Finance"
       ],
       "major_fall_alert": true,
@@ -4135,12 +4140,12 @@
         "Reg Risk: 0.20"
       ],
       "recent_headlines": [
-        "[Google News India · 45.0h ago] PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now? (Livemint)",
-        "[Google News India · 44.7h ago] PVR Inox Share Price Falls Despite Record Box Office: Hold? (Univest)",
-        "[Google News India · 23.8h ago] PVR Inox Ltd Downgraded to Buy Amid Mixed Technical Signals and Strong Financials (MarketsMojo)",
-        "[Google News India · 34.6h ago] PVR INOX Turns Bearish After Rectangular Channel Pattern: Trade Setup & Timeframe (FlipItMoney)",
-        "[Google News India · 18.0h ago] Shyam Steel and Macaw Paints Transform Cinema Merchandise into an Innovative Branding Experience at PVR INOX (The Tribune)",
-        "[Google News India · 45.3h ago] ‘Act of cowardice’: PVR INOX starts screening Shah Rukh Khan’s King without Durga Puja scene; social media reacts (Livemint)"
+        "[Google News India · 45.3h ago] PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now? (Livemint)",
+        "[Google News India · 25.6h ago] PVR Inox promoter Ajay Kumar Bijli sells 2.05 lakh shares (scanx.trade)",
+        "[Google News India · 18.1h ago] PVR INOX IEPF Transfer: Unclaimed Dividend and Shares Notice (Kalkine India)",
+        "[Google News India · 45.0h ago] PVR Inox Share Price Falls Despite Record Box Office: Hold? (Univest)",
+        "[Google News India · 24.1h ago] PVR Inox Ltd Downgraded to Buy Amid Mixed Technical Signals and Strong Financials (MarketsMojo)",
+        "[Google News India · 34.9h ago] PVR INOX Turns Bearish After Rectangular Channel Pattern: Trade Setup & Timeframe (FlipItMoney)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -4150,6 +4155,137 @@
         "[Sharp Sell-Off] \"PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now?\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "Broke 20-day support low (₹1608.30)",
         "Trading below 20-DMA (₹1671.88)"
+      ]
+    },
+    {
+      "symbol": "WHIRLPOOL",
+      "name": "Whirlpool of India",
+      "sector": "Consumer Electronics",
+      "cohort": "LAGGARD_10Y_LOW",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 751.1,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": 1.04,
+      "ret_5d_pct": -3.92,
+      "ret_1m_pct": -4.87,
+      "ret_3m_pct": -11.99,
+      "ret_6m_pct": -6.15,
+      "pct_from_6m_high": -21.76,
+      "relative_strength_1m_vs_nifty": -3.57,
+      "relative_strength_3m_vs_nifty": -21.58,
+      "vol_ratio": 0.63,
+      "sma_20": 794.11,
+      "sma_50": 810.24,
+      "rsi_14": 27.9,
+      "atr_14_pct": 2.33,
+      "volatility_20d_pct": 20.1,
+      "close_pos_in_range": 0.47,
+      "support_10d": 733.8,
+      "resistance_10d": 834.65,
+      "suggested_stop_loss": 726.46,
+      "risk_reward_ratio": null,
+      "entry_signal": "WATCH",
+      "early_warning_flags": [
+        "NEGATIVE_NEWS_CATALYST"
+      ],
+      "event_score": -0.184,
+      "cause_effect_score": -0.55,
+      "profit_score": -0.68,
+      "pre_fall_risk_score": 40.4,
+      "fall_warning_level": "WATCH",
+      "surge_radar_score": 0.0,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": -1.12,
+          "target_price": 742.69,
+          "downside_risk_pct": 78.1,
+          "confidence_pct": 69.5
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": -1.47,
+          "target_price": 740.06,
+          "downside_risk_pct": 74.8,
+          "confidence_pct": 67.4
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": -0.69,
+          "target_price": 745.92,
+          "downside_risk_pct": 70.6,
+          "confidence_pct": 64.9
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": -0.4,
+          "target_price": 748.1,
+          "downside_risk_pct": 69.7,
+          "confidence_pct": 64.3
+        }
+      },
+      "matched_analogs": [
+        "[2020 · Oct-Nov 2020] On-Tap TLTRO (₹1L Cr), Vaccine Breakthroughs & ₹1.46L Cr 10-Sector PLI (Nov FPI +₹60,358 Cr, 10-sector PLI ₹1,45,980 Cr, Oct Mfg PMI 58.9)",
+        "[2025 · Feb-Sep 2025] Budget ₹12L Tax Rebate, 125 bps Repo Cuts & GST 2.0 (28%->18%) (₹12L tax-free slab, Repo 6.50% -> 5.25%, GST 28% -> 18%)",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 income ₹1,930.96 Cr (+13.8% YoY, -30.9% QoQ), PAT ₹25.08 Cr (-40% YoY, -75.6% QoQ); net margin 1.3%"
+      ],
+      "key_historical_events": [
+        "Parent stake sale overhang (75%->51% toward ~20%) & seasonal margin squeeze"
+      ],
+      "financial_numbers": [
+        "Q2 PAT: ₹25.08 Cr (-40.0% YoY, -75.6% QoQ)",
+        "Net margin: 1.3%"
+      ],
+      "event_impacts": [
+        "- -40% YoY / -75.6% QoQ PAT drop & 1.3% net margin",
+        "Cause-Effect Headwind (Google News India Macro): \"Indian Stocks Open Lower as Oil Prices Rise and Rupee Weakens\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters",
+        "2020 CAPEX_ORDER_QIP: Broad cyclical, manufacturing & banking breakout",
+        "2025 POLICY_RATE_BUDGET: Lower rates & tax relief fuel consumption & credit",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Q2 PAT: ₹25.08 Cr (-40.0% YoY, -75.6% QoQ)",
+        "Net margin: 1.3%",
+        "8%",
+        "3.4%",
+        "44%",
+        "ROCE/ROE: 12.0%",
+        "Rev Growth: +13.8%",
+        "PAT Growth: -40.0%",
+        "RSI(14): 27.9",
+        "ATR(14): 2.33%",
+        "RS vs Nifty 1M: -3.6%",
+        "Stop Loss: ₹726.46",
+        "Gov Score: +0.75",
+        "Debt Health: +0.70",
+        "Reg Risk: 0.20"
+      ],
+      "recent_headlines": [
+        "[Google News India · 4.9h ago] Whirlpool (WHR) Falls More Steeply Than Broader Market: What Investors Need to Know (Yahoo Finance)",
+        "[Google News India · 7.4h ago] Whirlpool resumes slide after brief rebound (WHR) (Seeking Alpha)",
+        "[Google News India · 6.9h ago] WHR Stock Falls 8% as Whirlpool Nears 52-Week Low (GuruFocus)",
+        "[Google News India · 7.3h ago] Whirlpool Shares Fall 8% as Decline Resumes After Rebound (www.tokenpost.com)",
+        "[Google News India · 2.3h ago] Whirlpool (WHR): Value Trap or Bargain? (GuruFocus)",
+        "[Google News India · 23.6h ago] Whirlpool of India Downgraded to Strong Sell Amidst Weak Financials and Bearish Technicals (MarketsMojo)"
+      ],
+      "news_sources_checked": [
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Sharp Sell-Off] \"WHR Stock Falls 8% as Whirlpool Nears 52-Week Low\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
+        "[Sharp Sell-Off] \"Whirlpool Shares Fall 8% as Decline Resumes After Rebound\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
+        "Cause-Effect Headwind (Google News India Macro): \"Indian Stocks Open Lower as Oil Prices Rise and Rupee Weakens\" -> INR depreciation boosts export realization and operating margins for IT services and pharma exporters"
       ]
     },
     {
@@ -4251,36 +4387,37 @@
         "Q2 PAT: ₹56.2 Cr (+135.1% YoY)",
         "FY27 PAT guidance: ₹250-275 Cr",
         "8%",
-        "260%",
         "5%",
         "4.5%",
+        "260%",
         "6%",
         "20%",
         "300%",
         "304%",
+        "492%",
         "ROCE/ROE: 28.0%",
         "Rev Growth: +122.5%",
         "PAT Growth: +135.1%",
         "RSI(14): 32.1",
         "ATR(14): 6.63%",
-        "RS vs Nifty 1M: -1.3%",
-        "Stop Loss: ₹367.29"
+        "RS vs Nifty 1M: -1.3%"
       ],
       "recent_headlines": [
-        "[Google News India · 18.2h ago] Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook (Business Standard)",
-        "[Google News India · 0.3h ago] Groww, Lenskart, Cupid among 7 stocks that join F&O segment today. Will this trigger a sharp rally? (The Economic Times)",
-        "[Google News India · 2.0h ago] Cupid shares begin trading with futures and options contracts today; Details here (CNBC TV18)",
-        "[Google News India · 40.5h ago] Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead (Livemint)",
-        "[Google News India · 45.8h ago] Cupid shares see profitbooking in year end; what's next for the multibagger? (Business Today)",
-        "[Google News India · 41.9h ago] Cupid Shares Falls 5% Over Profit Booking and Upcoming F&O Entry (Equitypandit)"
+        "[Google News India · 18.5h ago] Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook (Business Standard)",
+        "[Google News India · 0.4h ago] NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today (Livemint)",
+        "[Google News India · 2.3h ago] Cupid shares begin trading with futures and options contracts today; Details here (CNBC TV18)",
+        "[Google News India · 0.7h ago] Groww, Lenskart, Cupid among 7 stocks that join F&O segment today. Will this trigger a sharp rally? (The Economic Times)",
+        "[Google News India · 46.2h ago] Cupid shares see profitbooking in year end; what's next for the multibagger? (Business Today)",
+        "[Google News India · 42.2h ago] Cupid Shares Falls 5% Over Profit Booking and Upcoming F&O Entry (Equitypandit)"
       ],
       "news_sources_checked": [
+        "Corporate Filings & Reports",
         "Google News India"
       ],
       "major_fall_alert": true,
       "fall_reasons": [
-        "[Sharp Sell-Off] \"Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Sharp Sell-Off] \"Cupid Shares Falls 5% Over Profit Booking and Upcoming F&O Entry\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
+        "[Sharp Sell-Off] \"Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave",
         "[Sharp Sell-Off] \"Cupid shares fall 6%, extend slide to 20% from peak as multibagger's one-year 300% run pauses\" -> Impact: Headline flags an active sharp sell-off / profit-booking wave"
       ]
     },
@@ -4412,8 +4549,8 @@
         "Reg Risk: 0.22"
       ],
       "recent_headlines": [
-        "[Google News India · 20.0h ago] ICICI Lombard GST Demand Order December 2026 | NSE:ICICIGI (Kalkine India)",
-        "[Google News India · 17.0h ago] ICICI Lombard Receives FY2022-23 GST Order With ₹10,69,27,860 Demand (TipRanks)"
+        "[Google News India · 20.4h ago] ICICI Lombard GST Demand Order December 2026 | NSE:ICICIGI (Kalkine India)",
+        "[Google News India · 17.3h ago] ICICI Lombard Receives FY2022-23 GST Order With ₹10,69,27,860 Demand (TipRanks)"
       ],
       "news_sources_checked": [
         "Google News India"
@@ -4421,6 +4558,138 @@
       "major_fall_alert": true,
       "fall_reasons": [
         "[Tax/Penalty Notice] \"ICICI Lombard GST Demand Order December 2026 | NSE:ICICIGI\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag"
+      ]
+    },
+    {
+      "symbol": "LLOYDSME",
+      "name": "Lloyds Metals and Energy",
+      "sector": "Mining (Industrial Minerals)",
+      "cohort": "TOP_25_WINNER",
+      "is_tagged": false,
+      "is_custom_demat": false,
+      "price_source": "yfinance_live",
+      "ltp": 1545.3,
+      "tagged_baseline_price": null,
+      "since_tagged_change_inr": null,
+      "since_tagged_change_pct": null,
+      "day_change_pct": -1.12,
+      "ret_5d_pct": -0.78,
+      "ret_1m_pct": 0.2,
+      "ret_3m_pct": -18.28,
+      "ret_6m_pct": -14.42,
+      "pct_from_6m_high": -27.28,
+      "relative_strength_1m_vs_nifty": 1.5,
+      "relative_strength_3m_vs_nifty": -27.87,
+      "vol_ratio": 0.36,
+      "sma_20": 1554.47,
+      "sma_50": 1681.78,
+      "rsi_14": 54.3,
+      "atr_14_pct": 3.4,
+      "volatility_20d_pct": 30.1,
+      "close_pos_in_range": 0.35,
+      "support_10d": 1493.6,
+      "resistance_10d": 1634.5,
+      "suggested_stop_loss": 1478.66,
+      "risk_reward_ratio": 0.66,
+      "entry_signal": "WATCH",
+      "early_warning_flags": [
+        "NEGATIVE_NEWS_CATALYST"
+      ],
+      "event_score": 0.311,
+      "cause_effect_score": 0.0,
+      "profit_score": 2.08,
+      "pre_fall_risk_score": 21.0,
+      "fall_warning_level": "LOW",
+      "surge_radar_score": 16.2,
+      "surge_level": "LOW",
+      "rapid_rise_alert": false,
+      "surge_reasons": [
+        "[M&A/Stake Hike] \"Lloyds Metals and Energy acquires 3.5 crore shares in Thriveni Earthmovers for ₹607 crore\" -> Impact: Strategic acquisition, open offer, or promoter/institutional stake hike boosts demand",
+        "PAT growth +80.3% YoY -> Impact: Earnings compounding tailwind"
+      ],
+      "forecasts": {
+        "1W": {
+          "trading_days": 5,
+          "expected_return_pct": 0.97,
+          "target_price": 1560.29,
+          "downside_risk_pct": 49.3,
+          "confidence_pct": 68.7
+        },
+        "1M": {
+          "trading_days": 21,
+          "expected_return_pct": 2.83,
+          "target_price": 1589.03,
+          "downside_risk_pct": 46.3,
+          "confidence_pct": 70.5
+        },
+        "3M": {
+          "trading_days": 63,
+          "expected_return_pct": 6.77,
+          "target_price": 1649.92,
+          "downside_risk_pct": 43.1,
+          "confidence_pct": 72.5
+        },
+        "6M": {
+          "trading_days": 126,
+          "expected_return_pct": 11.34,
+          "target_price": 1720.54,
+          "downside_risk_pct": 41.3,
+          "confidence_pct": 73.6
+        }
+      },
+      "matched_analogs": [
+        "[2021 · Feb-Aug 2021] Budget Capex (+34.5% to ₹5.54L Cr) & Steel/Iron-Ore Supercycle (Capex ₹5.54 Lakh Cr (+34.5%))",
+        "[2024 · Q4 CY24] Record >₹1.3 Lakh Cr QIP Capital-Raising Wave (>₹1.3 Lakh Cr CY24 QIPs)",
+        "[2026 · Oct-Dec 2026] Q2 FY27 Earnings Wave, RBI +50 bps Hike to 6.00% (Dec 4) & SEBI CAS 3:30-3:45 PM (Dec 7) (Repo +50 bps to 6.00% (Dec 4), CAS 3:30-3:45 PM (Dec 7), FY27 GDP 7.5%)"
+      ],
+      "key_2026_events": [
+        "Q2 FY27 income ₹5,712.06 Cr (+54.1% YoY, -23.7% QoQ), PAT ₹1,023.24 Cr (+80.3% YoY, -41.0% QoQ); H1 PAT ₹2,757.1 Cr"
+      ],
+      "key_historical_events": [
+        "96.7x 10Y multiple (58% CAGR); Surjagarh 26 MTPA EC & net-debt-free turnaround"
+      ],
+      "financial_numbers": [
+        "Q2 FY27 income: ₹5,712.06 Cr (+54.1% YoY)",
+        "Q2 PAT: ₹1,023.24 Cr (+80.3% YoY)"
+      ],
+      "event_impacts": [
+        "+ Integrated mining/pellet/DRI scale drives +80% YoY PAT growth",
+        "2021 CAPEX_ORDER_QIP: Strong EBITDA & cash-flow compounding",
+        "2024 CAPEX_ORDER_QIP: Funds capacity expansion & boosts ROCE",
+        "2026 POLICY_RATE_BUDGET: Earnings-beat leaders re-rate; rate-sensitive NBFCs/durables monitored"
+      ],
+      "all_granular_numbers": [
+        "Q2 FY27 income: ₹5,712.06 Cr (+54.1% YoY)",
+        "Q2 PAT: ₹1,023.24 Cr (+80.3% YoY)",
+        "₹606.76 Cr",
+        "₹607 cr",
+        "71.69%",
+        "ROCE/ROE: 38.0%",
+        "Rev Growth: +54.1%",
+        "PAT Growth: +80.3%",
+        "RSI(14): 54.3",
+        "ATR(14): 3.4%",
+        "RS vs Nifty 1M: +1.5%",
+        "Stop Loss: ₹1478.66",
+        "Gov Score: +0.75",
+        "Debt Health: +0.85",
+        "Reg Risk: 0.25"
+      ],
+      "recent_headlines": [
+        "[Google News India · 18.6h ago] Lloyds Metals and Energy Limited (NSE:LLOYDSME) Allotted TEIL Rights Issue Shares for ₹606.76 Crore (Kalkine India)",
+        "[Google News India · 36.1h ago] Lloyds Metals and Energy acquires 3.5 crore shares in Thriveni Earthmovers for ₹607 crore (CNBC TV18)",
+        "[Google News India · 21.3h ago] Lloyds Metals Share Price Target 2030: Rs 2,180 Base Case (Univest)",
+        "[Google News India · 37.4h ago] Lloyds Metals Increases Stake In Thriveni Earthmovers To 71.69% With ₹606.76 Crore Investment (Sahi)",
+        "[Corporate Filings & Reports · 18.7h ago] Credit Only When It’s Due: Lessons From CCI’s Lloyds Metals Order (Legal 500)",
+        "[Corporate Filings & Reports · 42.0h ago] CCI Imposes Penalty On Lloyds Metals For Gun-Jumping Through Corporate Guarantee (Legal 500)"
+      ],
+      "news_sources_checked": [
+        "Corporate Filings & Reports",
+        "Google News India"
+      ],
+      "major_fall_alert": true,
+      "fall_reasons": [
+        "[Tax/Penalty Notice] \"CCI Imposes Penalty On Lloyds Metals For Gun-Jumping Through Corporate Guarantee\" -> Impact: Regulatory tax demand or penalty order adds overhang and cash/legal drag"
       ]
     }
   ]
