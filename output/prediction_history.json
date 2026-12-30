@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-30 07:41 IST",
+  "updated_at_ist": "2026-12-30 08:01 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -1807,16 +1807,6 @@
     ],
     "transline-technologies": [
       {
-        "at_ist": "2026-12-28 15:35 IST",
-        "status": "OPEN",
-        "expected_listing_base": 273.41,
-        "fundamental_expected_listing_base": 275.52,
-        "gmp_inr": 7.0,
-        "gmp_source_count": 5,
-        "total_x": 1.31,
-        "qib_x": 0.62
-      },
-      {
         "at_ist": "2026-12-28 15:39 IST",
         "status": "OPEN",
         "expected_listing_base": 273.41,
@@ -2406,6 +2396,24 @@
       },
       {
         "at_ist": "2026-12-30 07:21 IST",
+        "status": "OPEN",
+        "expected_listing_bear": 235.17,
+        "expected_listing_base": 262.76,
+        "expected_listing_bull": 290.35,
+        "fundamental_expected_listing_base": 255.27,
+        "gmp_inr": 2.75,
+        "gmp_pct": 1.04,
+        "gmp_implied_price": 267.75,
+        "gmp_weight_used": 0.6,
+        "gmp_source_count": 5,
+        "confidence_pct": 82.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 16.4x · Sub 3.30x · GMP +1.0% (5 src, w=60%)",
+        "total_x": 3.3,
+        "qib_x": 0.79
+      },
+      {
+        "at_ist": "2026-12-30 08:01 IST",
         "status": "OPEN",
         "expected_listing_bear": 235.17,
         "expected_listing_base": 262.76,
