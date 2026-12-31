@@ -1,5 +1,11 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "PGEL",
+    "SOLEX"
+  ],
+  "baselines": {
+    "PGEL": 518.8,
+    "SOLEX": 487.1
+  }
 }
