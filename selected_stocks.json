@@ -1,5 +1,9 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "INTERARCH"
+  ],
+  "baselines": {
+    "INTERARCH": 261.6
+  }
 }
