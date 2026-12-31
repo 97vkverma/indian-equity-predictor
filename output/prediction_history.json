@@ -1,17 +1,7 @@
 {
-  "updated_at_ist": "2026-12-31 07:41 IST",
+  "updated_at_ist": "2026-12-31 08:01 IST",
   "by_ipo": {
     "conceptia-technologies": [
-      {
-        "at_ist": "2026-12-29 13:18 IST",
-        "status": "OPEN",
-        "expected_listing_base": 123.05,
-        "fundamental_expected_listing_base": 114.88,
-        "gmp_inr": 47.5,
-        "gmp_source_count": 3,
-        "total_x": 118.86,
-        "qib_x": 0.01
-      },
       {
         "at_ist": "2026-12-29 13:21 IST",
         "status": "OPEN",
@@ -906,6 +896,24 @@
       },
       {
         "at_ist": "2026-12-31 07:21 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 118.93,
+        "expected_listing_base": 129.97,
+        "expected_listing_bull": 141.02,
+        "fundamental_expected_listing_base": 131.08,
+        "gmp_inr": 48.5,
+        "gmp_pct": 59.88,
+        "gmp_implied_price": 129.5,
+        "gmp_weight_used": 0.7,
+        "gmp_source_count": 5,
+        "confidence_pct": 92.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 119.9x · QIB 239.3x · Sub 1037.65x · GMP +59.9% (5 src, w=70%)",
+        "total_x": 1037.65,
+        "qib_x": 239.273
+      },
+      {
+        "at_ist": "2026-12-31 08:01 IST",
         "status": "CLOSED",
         "expected_listing_bear": 118.93,
         "expected_listing_base": 129.97,
@@ -2777,16 +2785,6 @@
     ],
     "transline-technologies": [
       {
-        "at_ist": "2026-12-29 13:41 IST",
-        "status": "OPEN",
-        "expected_listing_base": 262.82,
-        "fundamental_expected_listing_base": 252.8,
-        "gmp_inr": 4.5,
-        "gmp_source_count": 4,
-        "total_x": 2.6,
-        "qib_x": 0.67
-      },
-      {
         "at_ist": "2026-12-29 14:01 IST",
         "status": "OPEN",
         "expected_listing_base": 262.64,
@@ -3696,6 +3694,24 @@
       },
       {
         "at_ist": "2026-12-31 07:21 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 251.48,
+        "expected_listing_base": 266.12,
+        "expected_listing_bull": 280.75,
+        "fundamental_expected_listing_base": 262.3,
+        "gmp_inr": 2.75,
+        "gmp_pct": 1.04,
+        "gmp_implied_price": 267.75,
+        "gmp_weight_used": 0.7,
+        "gmp_source_count": 5,
+        "confidence_pct": 92.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 16.4x · QIB 1.6x · Sub 12.20x · GMP +1.0% (5 src, w=70%)",
+        "total_x": 12.201,
+        "qib_x": 1.64
+      },
+      {
+        "at_ist": "2026-12-31 08:01 IST",
         "status": "CLOSED",
         "expected_listing_bear": 251.48,
         "expected_listing_base": 266.12,
