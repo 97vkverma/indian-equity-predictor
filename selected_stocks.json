@@ -1,5 +1,9 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "MSUMI"
+  ],
+  "baselines": {
+    "MSUMI": 38.03
+  }
 }
