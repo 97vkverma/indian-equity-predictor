@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-31 07:21 IST",
+  "updated_at_ist": "2026-12-31 07:41 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -925,16 +925,6 @@
     ],
     "oswal-cables": [
       {
-        "at_ist": "2026-12-29 13:01 IST",
-        "status": "OPEN",
-        "expected_listing_base": 111.55,
-        "fundamental_expected_listing_base": 115.36,
-        "gmp_inr": 3.0,
-        "gmp_source_count": 3,
-        "total_x": 0.93,
-        "qib_x": 0.29
-      },
-      {
         "at_ist": "2026-12-29 13:18 IST",
         "status": "OPEN",
         "expected_listing_base": 111.54,
@@ -1835,19 +1825,27 @@
         "pricing_basis": "Upper Band · Peer P/E 38.6x · QIB 1.5x · Sub 6.09x · GMP +1.4% (4 src, w=70%)",
         "total_x": 6.09,
         "qib_x": 1.46
+      },
+      {
+        "at_ist": "2026-12-31 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 105.39,
+        "expected_listing_base": 111.53,
+        "expected_listing_bull": 117.66,
+        "fundamental_expected_listing_base": 120.92,
+        "gmp_inr": 1.5,
+        "gmp_pct": 1.42,
+        "gmp_implied_price": 107.5,
+        "gmp_weight_used": 0.7,
+        "gmp_source_count": 5,
+        "confidence_pct": 92.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 38.6x · QIB 1.5x · Sub 6.09x · GMP +1.4% (5 src, w=70%)",
+        "total_x": 6.09,
+        "qib_x": 1.46
       }
     ],
     "shriram-food-industry": [
-      {
-        "at_ist": "2026-12-29 13:21 IST",
-        "status": "OPEN",
-        "expected_listing_base": 58.25,
-        "fundamental_expected_listing_base": 60.13,
-        "gmp_inr": 0.0,
-        "gmp_source_count": 3,
-        "total_x": 4.52,
-        "qib_x": 15.71
-      },
       {
         "at_ist": "2026-12-29 13:41 IST",
         "status": "OPEN",
@@ -2757,6 +2755,24 @@
         "pricing_basis": "Upper Band · Peer P/E 11.5x · QIB 23.0x · Sub 12.53x · GMP +0.0% (4 src, w=70%)",
         "total_x": 12.53,
         "qib_x": 23.03
+      },
+      {
+        "at_ist": "2026-12-31 07:41 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 55.19,
+        "expected_listing_base": 58.41,
+        "expected_listing_bull": 61.62,
+        "fundamental_expected_listing_base": 61.69,
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "gmp_implied_price": 57.0,
+        "gmp_weight_used": 0.7,
+        "gmp_source_count": 5,
+        "confidence_pct": 92.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 11.5x · QIB 23.0x · Sub 12.53x · GMP +0.0% (5 src, w=70%)",
+        "total_x": 12.53,
+        "qib_x": 23.032
       }
     ],
     "transline-technologies": [
@@ -6413,16 +6429,6 @@
     ],
     "utazzo-services": [
       {
-        "at_ist": "2026-12-29 10:01 IST",
-        "status": "CLOSED",
-        "expected_listing_base": 65.57,
-        "fundamental_expected_listing_base": 65.57,
-        "gmp_inr": null,
-        "gmp_source_count": 0,
-        "total_x": 0.0,
-        "qib_x": 0.0
-      },
-      {
         "at_ist": "2026-12-29 10:21 IST",
         "status": "CLOSED",
         "expected_listing_base": 65.47,
@@ -7276,6 +7282,24 @@
       },
       {
         "at_ist": "2026-12-31 07:01 IST",
+        "status": "CLOSED",
+        "expected_listing_bear": 58.39,
+        "expected_listing_base": 65.61,
+        "expected_listing_bull": 72.83,
+        "fundamental_expected_listing_base": 65.61,
+        "gmp_inr": null,
+        "gmp_pct": null,
+        "gmp_implied_price": null,
+        "gmp_weight_used": 0.0,
+        "gmp_source_count": 0,
+        "confidence_pct": 60.0,
+        "prediction_mode": "Fundamentals + Demand Only",
+        "pricing_basis": "Upper Band · Peer P/E 15.2x",
+        "total_x": 0.0,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-31 07:41 IST",
         "status": "CLOSED",
         "expected_listing_bear": 58.39,
         "expected_listing_base": 65.61,
