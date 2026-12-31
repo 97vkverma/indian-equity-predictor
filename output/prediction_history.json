@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "2026-12-31 13:41 IST",
+  "updated_at_ist": "2026-12-31 14:01 IST",
   "by_ipo": {
     "conceptia-technologies": [
       {
@@ -8389,6 +8389,24 @@
         "confidence_pct": 56.0,
         "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
         "pricing_basis": "Upper Band · Peer P/E 93.3x · GMP +0.0% (2 src, w=50%)",
+        "total_x": 0.0,
+        "qib_x": 0.0
+      },
+      {
+        "at_ist": "2026-12-31 14:01 IST",
+        "status": "UPCOMING",
+        "expected_listing_bear": 130.46,
+        "expected_listing_base": 153.48,
+        "expected_listing_bull": 176.5,
+        "fundamental_expected_listing_base": 170.93,
+        "gmp_inr": 0.0,
+        "gmp_pct": 0.0,
+        "gmp_implied_price": 125.0,
+        "gmp_weight_used": 0.38,
+        "gmp_source_count": 1,
+        "confidence_pct": 56.0,
+        "prediction_mode": "Combined (Fundamentals + Demand + Live GMP)",
+        "pricing_basis": "Upper Band · Peer P/E 93.3x · GMP +0.0% (1 src, w=38%)",
         "total_x": 0.0,
         "qib_x": 0.0
       }
