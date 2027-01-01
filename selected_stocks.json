@@ -1,5 +1,11 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "KAYNES",
+    "NEOGEN"
+  ],
+  "baselines": {
+    "KAYNES": 2453,
+    "NEOGEN": 2338.6
+  }
 }
