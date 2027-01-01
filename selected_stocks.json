@@ -1,10 +1,12 @@
 {
   "max_stocks": 25,
   "symbols": [
+    "BIRLAPREC",
     "EICHERMOT",
     "EIMCOELECO"
   ],
   "baselines": {
+    "BIRLAPREC": 66.12,
     "EICHERMOT": 8846,
     "EIMCOELECO": 3079
   }
