@@ -1,9 +1,11 @@
 {
   "max_stocks": 25,
   "symbols": [
+    "EICHERMOT",
     "EIMCOELECO"
   ],
   "baselines": {
+    "EICHERMOT": 8846,
     "EIMCOELECO": 3079
   }
 }
