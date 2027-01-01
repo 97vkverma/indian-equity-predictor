@@ -1,6 +1,7 @@
 {
   "max_stocks": 25,
   "symbols": [
+    "AETHER",
     "BIRLAPREC",
     "EICHERMOT",
     "EIMCOELECO",
@@ -9,6 +10,7 @@
     "SSWL"
   ],
   "baselines": {
+    "AETHER": 2150.5,
     "BIRLAPREC": 66.12,
     "EICHERMOT": 8846,
     "EIMCOELECO": 3079,
