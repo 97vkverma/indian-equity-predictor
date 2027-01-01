@@ -1,5 +1,9 @@
 {
   "max_stocks": 25,
-  "symbols": [],
-  "baselines": {}
+  "symbols": [
+    "EIMCOELECO"
+  ],
+  "baselines": {
+    "EIMCOELECO": 3079
+  }
 }
